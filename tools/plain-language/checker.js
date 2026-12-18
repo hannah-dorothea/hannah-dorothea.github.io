@@ -25,6 +25,10 @@ const WORDY = {
   "is able to": "can", "are able to": "can", "has the ability to": "can",
   "make a decision": "decide", "give consideration to": "consider", "provide assistance": "help",
   "notwithstanding": "despite", "henceforth": "from now on", "hereby": "(leave out)",
+  "utilised": "used", "utilising": "using", "utilises": "uses", "commenced": "started",
+  "facilitated": "helped", "facilitates": "helps", "required": "needed", "requires": "needs",
+  "ensured": "made sure", "ensures": "makes sure", "obtained": "got", "purchased": "bought",
+  "demonstrated": "showed", "demonstrates": "shows", "terminated": "ended", "implemented": "carried out",
   "aforementioned": "this", "therein": "in it", "whilst": "while", "pursuant to": "under",
 };
 
@@ -82,6 +86,22 @@ function analyse(text) {
   return { sentences, words, sentenceCount: real.length, avg, ease };
 }
 
+// Edited version: swaps complicated words for simpler ones, keeping a capital
+// letter at the start. Each swapped word is wrapped in two invisible marker
+// characters (START and END) so the page can underline it afterwards.
+const START = "\u0001", END = "\u0002";
+function rewriteMarked(text) {
+  const out = text.replace(WORDY_RE, word => {
+    let better = WORDY[word.toLowerCase()];
+    if (better.startsWith("(")) return "";                   // e.g. "hereby": just leave it out
+    if (/^[A-Z]/.test(word)) better = better[0].toUpperCase() + better.slice(1);
+    return START + better + END;
+  });
+  // Tidy up spaces left behind when a word is removed.
+  return out.replace(/ {2,}/g, " ").replace(/ +([.,;:!?])/g, "$1");
+}
+function rewrite(text) { return rewriteMarked(text).split(START).join("").split(END).join(""); }
+
 function easeLabel(e) {
   if (e === null) return "reading ease (0–100, higher is easier)";
   if (e >= 70) return "reading ease: easy";
@@ -124,6 +144,15 @@ if (typeof document !== "undefined") {
     }
     $("output").innerHTML = input.value.trim() ? html : "";
 
+    // Edited version: swap words, then mark sentences that are still over 25 words.
+    let ehtml = "";
+    for (const sent of splitSentences(rewriteMarked(input.value))) {
+      const words = countWords(sent);
+      const inner = esc(sent).split(START).join('<u class="changed">').split(END).join("</u>");
+      ehtml += words > 25 ? `<span class="long" title="${words} words: split it">${inner}</span>` : inner;
+    }
+    $("edited").innerHTML = input.value.trim() ? ehtml : "";
+
     const tips = [];
     if (long) tips.push(`${long} sentence${long > 1 ? "s" : ""} over 25 words. Split ${long > 1 ? "them" : "it"} in two: try breaking at “and”, “but”, “which” or a semicolon.`);
     if (r.sentenceCount && r.avg > 15) tips.push(`Your sentences average ${r.avg.toFixed(1)} words. The Style Manual suggests about 15.`);
@@ -134,6 +163,11 @@ if (typeof document !== "undefined") {
   }
 
   input.addEventListener("input", render);
+  $("copy").addEventListener("click", async () => {
+    await navigator.clipboard.writeText(rewrite(input.value));
+    $("copy").textContent = "Copied!";
+    setTimeout(() => { $("copy").textContent = "Copy edited text"; }, 1500);
+  });
   $("clear").addEventListener("click", () => { input.value = ""; render(); input.focus(); });
   $("example").addEventListener("click", () => {
     input.value = "In order to facilitate the commencement of the project, it has been decided by the steering group that a number of additional stakeholders will be consulted prior to the implementation phase, and that their feedback, which is expected to be received in a timely manner, will be utilised to optimise the final requirements document.\n\nWe will email you before the meeting. Please bring your notes.";

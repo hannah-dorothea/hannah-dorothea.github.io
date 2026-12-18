@@ -1,17 +1,20 @@
 /* Shared look for every page on the site.
    Change the colours here and the whole site follows. */
 :root {
-  --text: #16181d;
-  --muted: #5d6470;
-  --line: #e3e6eb;
-  --bg: #ffffff;
-  --panel: #f6f7f9;
-  --accent: #2b59c3;      /* the one strong colour */
+  --text: #23281f;
+  --muted: #66695c;
+  --line: #ebe2c8;
+  --bg: #fffdf6;          /* soft cream background */
+  --panel: #faf4e2;
+  --accent: #2f6b3a;      /* leaf green: links and labels */
+  --gold: #e8a40f;        /* sunflower gold: decoration */
   --long: #fff1a8;        /* yellow: sentence over 25 words */
   --passive: #cfe0ff;     /* blue: passive voice */
   --wordy: #c9f0d2;       /* green: complicated word or phrase */
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
 }
 * { box-sizing: border-box; }
+html { scroll-behavior: smooth; }   /* "Back to top" glides instead of jumping */
 body {
   margin: 0;
   background: var(--bg);
@@ -19,22 +22,46 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   line-height: 1.55;
 }
-a { color: var(--accent); }
+/* Sunflower vines down both sides, only on screens wide enough to fit them. */
+@media (min-width: 1180px) {
+  body {
+    min-height: 100vh;
+    background-image: url("assets/vine.svg"), url("assets/vine-right.svg");
+    background-repeat: repeat-y, repeat-y;
+    background-position: left 12px top 0, right 12px top 220px;
+  }
+}
+h1, h2 { font-family: var(--serif); font-weight: 600; color: var(--accent); }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { color: #1f4d28; }
 .page { max-width: 44rem; margin: 0 auto; padding: 4rem 1.25rem 5rem; }
-.page.wide { max-width: 60rem; }
+.page.wide { max-width: 52rem; }
 
 /* Home page */
-.intro h1 { font-size: 2.4rem; letter-spacing: -0.02em; margin: 0 0 0.25rem; }
-.tagline { color: var(--muted); font-size: 1.15rem; margin: 0 0 3rem; }
+.intro { margin-bottom: 3rem; }
+.intro h1 { font-size: 2.8rem; letter-spacing: -0.01em; margin: 0 0 0.25rem; }
+.intro h1::after {
+  /* a short gold line under your name */
+  content: ""; display: block; width: 3.5rem; height: 4px; border-radius: 2px;
+  background: var(--gold); margin-top: 0.6rem;
+}
+.tagline { color: var(--muted); font-size: 1.15rem; margin: 0.9rem 0 0; }
 .things { list-style: none; padding: 0; margin: 0; }
-.things li { border-top: 1px solid var(--line); padding: 1.25rem 0; }
+.things li {
+  border-top: 1px solid var(--line); padding: 1.25rem 0.75rem; margin: 0 -0.75rem;
+  transition: background 0.2s, transform 0.2s;
+}
+.things li:hover { background: var(--panel); transform: translateX(4px); }
 .tag {
   display: inline-block; font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
   letter-spacing: 0.06em; color: var(--accent); margin-right: 0.5rem;
 }
 .date { font-size: 0.85rem; color: var(--muted); }
-.things .title { display: block; font-size: 1.25rem; font-weight: 600; margin: 0.2rem 0; text-decoration: none; }
-.things .title:hover { text-decoration: underline; }
+.things .title {
+  display: block; font-family: var(--serif); font-size: 1.4rem; font-weight: 600;
+  margin: 0.2rem 0; text-decoration: none; color: var(--text); transition: color 0.2s;
+}
+.things li:hover .title { color: var(--accent); }
 .things p { margin: 0; color: var(--muted); }
 
 /* Tool pages */
@@ -43,14 +70,15 @@ a { color: var(--accent); }
 .lead { color: var(--muted); margin-top: -0.5rem; }
 textarea {
   width: 100%; min-height: 12rem; padding: 0.9rem; font: inherit; color: inherit;
-  background: var(--panel); border: 1px solid var(--line); border-radius: 8px; resize: vertical;
+  background: #fff; border: 1px solid var(--line); border-radius: 8px; resize: vertical;
 }
 textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 button {
   font: inherit; font-size: 0.9rem; padding: 0.4rem 0.9rem; border-radius: 6px; cursor: pointer;
   border: 1px solid var(--line); background: var(--bg); color: var(--text);
 }
-button:hover { border-color: var(--accent); color: var(--accent); }
+button { transition: border-color 0.2s, color 0.2s, background 0.2s; }
+button:hover { border-color: var(--accent); color: var(--accent); background: var(--panel); }
 .buttons { display: flex; gap: 0.5rem; margin: 0.6rem 0 1.5rem; }
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 0.75rem; margin-bottom: 1.5rem; }
 .stat { background: var(--panel); border-radius: 8px; padding: 0.8rem 1rem; }
@@ -66,4 +94,18 @@ mark.passive { background: var(--passive); }
 mark.wordy { background: var(--wordy); }
 .tips { padding-left: 1.2rem; }
 .tips li { margin-bottom: 0.35rem; }
+u.changed { text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .small { font-size: 0.85rem; color: var(--muted); }
+.footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); }
+
+/* Sign-off at the bottom of tool pages */
+.signoff { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); text-align: center; }
+.footer + .signoff { border-top: none; padding-top: 0; margin-top: 2.5rem; }
+.signoff a { display: inline-flex; flex-direction: column; align-items: center; gap: 0.4rem; text-decoration: none; }
+.signoff img {
+  width: 56px; height: 56px; border-radius: 50%; object-fit: cover;
+  border: 3px solid #fff; box-shadow: 0 0 0 2px var(--gold); transition: transform 0.2s;
+}
+.signoff a:hover img { transform: rotate(-8deg) scale(1.05); }
+.signoff span { font-family: var(--serif); font-size: 0.95rem; }
+.signoff a:hover span { text-decoration: underline; }

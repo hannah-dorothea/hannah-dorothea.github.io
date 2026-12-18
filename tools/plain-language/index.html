@@ -6,6 +6,9 @@
   <title>Plain-language checker · Hannah Dorothea</title>
   <meta name="description" content="Highlight long sentences, passive voice and stuffy words, with plainer alternatives.">
   <link rel="stylesheet" href="../../style.css">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 </head>
 <body>
   <main class="page wide">
@@ -33,21 +36,35 @@
     </div>
     <div id="output" class="output"></div>
 
+    <h2>Edited version</h2>
+    <p class="small">Complicated words are swapped for simpler ones (underlined). Long sentences and passive voice still need a human touch: they stay marked so you can fix them yourself. Read it through, as a swapped word can occasionally need its sentence adjusted.</p>
+    <div id="edited" class="output"></div>
+    <div class="buttons"><button id="copy" type="button">Copy edited text</button></div>
+
     <h2>Suggestions</h2>
     <ul id="tips" class="tips"><li class="small">Paste some text to see suggestions.</li></ul>
 
-    <h2>The 4 key things</h2>
-    <p>The Style Manual lists 4 key things you can do to write in plain language:</p>
+    <h2>Four things to remember</h2>
+    <p>Plain language comes down to four things:</p>
     <ol class="tips">
       <li><b>Structure</b> your content so the most important information comes first.</li>
       <li><b>Choose simple words</b> over complicated ones.</li>
-      <li><b>Use active voice</b>: it helps people understand who is doing what.</li>
+      <li><b>Use active voice</b>: it makes clear who does what.</li>
       <li><b>Write short sentences</b>: an average of about 15 words, and no more than 25.</li>
     </ol>
     <p>This checker can help with the last three. Structure is up to you!</p>
     <p>Read more: <a href="https://www.stylemanual.gov.au/style-manual-resources/quick-guides/quick-guide-plain-language">Quick guide: plain language</a> and <a href="https://www.stylemanual.gov.au/format-writing-and-structure/clear-language-and-writing-style">Clear language and writing style</a> in the Australian Government Style Manual.</p>
 
-    <p class="small">These are rules of thumb, not rules. A passive verb is sometimes the right choice: the checker just points things out so you can decide. Reading ease uses the Flesch formula, which works for English only. This is a personal project, not an official government tool.</p>
+    <p class="small">These are rules of thumb, not rules. A passive verb is sometimes the right choice: the checker just points things out so you can decide. Reading ease uses the Flesch formula, which works for English only. </p>
+    <p class="small">Based on guidance in the Australian Government Style Manual (© Commonwealth of Australia). This is a personal project, not an official tool, and isn't endorsed by the Australian Government.</p>
+
+    <!-- Sign-off: the sunflower photo with my name underneath, linking back to the home page -->
+    <footer class="signoff">
+      <a href="../../">
+        <img src="../../assets/sunflower-photo.jpg" alt="" width="56" height="56">
+        <span>Hannah Dorothea</span>
+      </a>
+    </footer>
   </main>
   <script src="checker.js"></script>
 </body>
