@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plain-language checker · Hannah Dorothea</title>
+  <meta name="description" content="Highlight long sentences, passive voice and stuffy words, with plainer alternatives.">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <main class="page wide">
+    <a class="back" href="../../">← Hannah Dorothea</a>
+    <h1>Plain-language checker</h1>
+    <p class="lead">Checks your writing against the plain language advice in the <a href="https://www.stylemanual.gov.au/style-manual-resources/quick-guides/quick-guide-plain-language">Australian Government Style Manual</a>. Everything happens in your browser: nothing you type is sent anywhere.</p>
+
+    <textarea id="input" placeholder="Paste or type your text here…"></textarea>
+    <div class="buttons">
+      <button id="example" type="button">Try an example</button>
+      <button id="clear" type="button">Clear</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b id="s-words">0</b><span>words</span></div>
+      <div class="stat"><b id="s-sentences">0</b><span>sentences</span></div>
+      <div class="stat"><b id="s-avg">–</b><span>average words per sentence (aim for about 15)</span></div>
+      <div class="stat"><b id="s-ease">–</b><span id="s-ease-label">reading ease (0–100, higher is easier)</span></div>
+    </div>
+
+    <div class="legend">
+      <span><i class="long"></i>sentence over 25 words: split it</span>
+      <span><i style="background:var(--passive)"></i>possible passive voice</span>
+      <span><i style="background:var(--wordy)"></i>complicated word: hover for a simpler one</span>
+    </div>
+    <div id="output" class="output"></div>
+
+    <h2>Suggestions</h2>
+    <ul id="tips" class="tips"><li class="small">Paste some text to see suggestions.</li></ul>
+
+    <h2>The 4 key things</h2>
+    <p>The Style Manual lists 4 key things you can do to write in plain language:</p>
+    <ol class="tips">
+      <li><b>Structure</b> your content so the most important information comes first.</li>
+      <li><b>Choose simple words</b> over complicated ones.</li>
+      <li><b>Use active voice</b>: it helps people understand who is doing what.</li>
+      <li><b>Write short sentences</b>: an average of about 15 words, and no more than 25.</li>
+    </ol>
+    <p>This checker can help with the last three. Structure is up to you!</p>
+    <p>Read more: <a href="https://www.stylemanual.gov.au/style-manual-resources/quick-guides/quick-guide-plain-language">Quick guide: plain language</a> and <a href="https://www.stylemanual.gov.au/format-writing-and-structure/clear-language-and-writing-style">Clear language and writing style</a> in the Australian Government Style Manual.</p>
+
+    <p class="small">These are rules of thumb, not rules. A passive verb is sometimes the right choice: the checker just points things out so you can decide. Reading ease uses the Flesch formula, which works for English only. This is a personal project, not an official government tool.</p>
+  </main>
+  <script src="checker.js"></script>
+</body>
+</html>
