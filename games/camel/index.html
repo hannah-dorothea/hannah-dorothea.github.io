@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watch out camel! – a game for kids · Hannah Dorothea</title>
+  <meta name="description" content="A gentle jumping game for little ones: help Camel jump over the bees and wasps and find the zoo.">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head>
+<body>
+  <main class="page wide">
+    <a class="back" href="../../">← Hannah Dorothea</a>
+    <h1>Watch out camel! – a game for kids</h1>
+    <p class="lead">Camel is lost in the city. Help Camel jump over the bees and wasps and find the way home to the zoo.</p>
+
+    <div class="game-box camel-box">
+      <canvas id="game" aria-label="Watch out Camel! game"></canvas>
+      <div id="overlay" class="game-overlay">
+        <h2 class="camel-title">Watch out camel!</h2>
+        <p class="camel-sub">A game for kids. Don't step on the bees and wasps!</p>
+        <button id="play" type="button" class="big-play">▶ Play</button>
+        <p class="small">Tap the screen or press any key to jump.</p>
+      </div>
+      <button id="again" type="button" class="big-play again" hidden>▶ Play again</button>
+      <div class="game-controls">
+        <button id="music" type="button" aria-pressed="true">🎵 Music on</button>
+        <button id="full" type="button">⛶ Full screen</button>
+      </div>
+    </div>
+
+    <h2>For grown-ups</h2>
+    <ul class="tips">
+      <li><b>One button:</b> tapping anywhere on the game, clicking, or pressing any key makes Camel jump.</li>
+      <li><b>No lives, no losing:</b> if Camel bumps a bee or wasp, it just buzzes away, and Camel keeps walking.</li>
+      <li><b>A helping hoof:</b> a "Jump!" bubble shows when a bee is coming. If someone taps a little early, Camel waits and jumps at just the right moment.</li>
+      <li><b>At the zoo:</b> tap the animals to make them hop and sing.</li>
+      <li><b>Full screen</b> keeps little fingers in the game. Press Esc to leave it.</li>
+    </ul>
+
+    <!-- Sign-off: the sunflower photo with my name underneath, linking back to the home page -->
+    <footer class="signoff">
+      <a href="../../">
+        <img src="../../assets/sunflower-photo.jpg" alt="" width="56" height="56">
+        <span>Hannah Dorothea</span>
+      </a>
+    </footer>
+  </main>
+  <script src="camel.js"></script>
+</body>
+</html>
