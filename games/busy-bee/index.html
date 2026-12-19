@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Busy Bee · Hannah Dorothea</title>
+  <meta name="description" content="Help a little bee collect pollen from sunflowers and fly it home to the hive.">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head>
+<body>
+  <main class="page wide">
+    <a class="back" href="../../">← Hannah Dorothea</a>
+    <h1>Busy Bee</h1>
+    <p class="lead">Help the little bee collect pollen from the sunflowers and fly it home to the hive.</p>
+
+    <div class="game-box">
+      <canvas id="game" aria-label="Busy Bee game"></canvas>
+      <div id="overlay" class="game-overlay" hidden></div>
+    </div>
+
+    <h2>How to play</h2>
+    <ul class="tips">
+      <li><b>Fly:</b> tap the game, click it, or press Space. Each tap lifts the bee up a little.</li>
+      <li><b>Pollen:</b> fly through a sunflower to collect its pollen. Small sunflowers have 1 drop, big ones have 2.</li>
+      <li><b>Lives:</b> you have 3. Bumping into the ground, a wall, a spiky vine, a flytrap or a wasp costs one.</li>
+      <li><b>Levels:</b> there are 5. Each ends at the hive, and each one adds something new to avoid.</li>
+      <li><b>High scores:</b> your total pollen. Scores are saved in this browser only.</li>
+    </ul>
+
+    <!-- Sign-off: the sunflower photo with my name underneath, linking back to the home page -->
+    <footer class="signoff">
+      <a href="../../">
+        <img src="../../assets/sunflower-photo.jpg" alt="" width="56" height="56">
+        <span>Hannah Dorothea</span>
+      </a>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
