@@ -21,7 +21,7 @@ function seededRandom(seed) {
   };
 }
 
-// Lays out the journey: bees and wasps on the grass, city buildings, signposts and the zoo gate.
+// Lays out the journey: bees on the grass, city buildings, signposts, the zoo gate and Camel's house.
 function makeJourney() {
   const rnd = seededRandom(2027);
   const between = (a, b) => a + (b - a) * rnd();
@@ -44,11 +44,13 @@ function makeJourney() {
     near.push({ x: bx, w: between(100, 150), h: between(90, 160), c: ["#ff9f7a", "#ffd166", "#7fc8f8", "#a0e8af", "#f4a6d7", "#ffb4a2"][Math.floor(rnd() * 6)],
                 awning: rnd() < 0.6, tree: rnd() < 0.5 });
   }
-  return { bugs, gate, signs, far, near, cityEnd };
+  const house = gate + 420;                 // Camel's house, inside the zoo: the journey ends at its door
+  return { bugs, gate, house, signs, far, near, cityEnd, saidZoo: false };
 }
 
 // The camel's jump helper: if a little one taps a bit early, wait and jump at just the right moment.
-function shouldWait(dist) { return dist > IDEAL && dist < IDEAL + 260; }
+const HELP = 70;                            // how far ahead the "Jump!" bubble shows (about half a second)
+function shouldWait(dist) { return dist > IDEAL && dist < IDEAL + HELP; }
 
 // ---------- Part 2: the page ----------
 if (typeof document !== "undefined") {
@@ -204,7 +206,10 @@ if (typeof document !== "undefined") {
         pops.push({ x: CAMEL_X, y: GROUND - 170, t: 0, text: ["Yay!", "Hooray!", "Good jumping!", "Wheee!"][stars % 4] });
       }
     }
-    if (state === "walking" && camX + CAMEL_X >= journey.gate + 40) { state = "arriving"; fade = 0.001; sfx.fanfare(); }
+    if (state === "walking" && !journey.saidZoo && camX + CAMEL_X >= journey.gate - 60) {
+      journey.saidZoo = true; bubble = { text: "The zoo! There's my house!", until: time + 3 };
+    }
+    if (state === "walking" && camX + CAMEL_X >= journey.house) { state = "arriving"; fade = 0.001; sfx.fanfare(); }
     if (state === "arriving") {
       fade += dt;
       if (fade >= 0.8) { state = "zoo"; zooTime = 0; againBtn.hidden = false; }
@@ -301,8 +306,66 @@ if (typeof document !== "undefined") {
     ["Z", "O", "O"].forEach((l, i) => { ctx.fillStyle = ["#ffe15a", "#8ecae6", "#a0e8af"][i]; ctx.fillText(l, x - 34 + i * 34, 243); });
   }
 
+  // The zoo seen from the street: animals behind fences, trees, and Camel's house inside.
+  const ZOO_ANIMALS = [                     // dx: how far from the gate; y: where their feet are
+    { kind: "giraffe", dx: -820, y: 345, s: 0.8 },
+    { kind: "elephant", dx: -620, y: 345, s: 0.8 },
+    { kind: "zebra", dx: -440, y: 345, s: 0.8 },
+    { kind: "lion", dx: -260, y: 318, s: 0.75, rock: true },
+    { kind: "monkey", dx: 200, y: 214, s: 0.8, tree: true },
+    { kind: "elephant", dx: 720, y: 345, s: 0.9, flip: true },
+    { kind: "giraffe", dx: 930, y: 345, s: 0.85, flip: true },
+  ];
+  function drawZooOutside() {
+    const g = journey.gate - camX;
+    if (g > W + 1000 || g < -1200) return;
+    for (const a of ZOO_ANIMALS) {
+      const x = g + a.dx;
+      if (x < -150 || x > W + 150) continue;
+      if (a.rock) { ellipse(x + 10, 334, 46, 20, "#a39b8f"); ellipse(x, 328, 30, 12, "#b8b0a4"); }
+      if (a.tree) {
+        ctx.fillStyle = "#8a5a2b"; ctx.fillRect(x + 30, 200, 14, 150);
+        ctx.strokeStyle = "#8a5a2b"; ctx.lineWidth = 8; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(x - 20, 212); ctx.lineTo(x + 80, 212); ctx.stroke();
+        for (const [tx, ty, r] of [[x + 10, 190, 34], [x + 40, 170, 40], [x + 72, 192, 32]]) ellipse(tx, ty, r, r * 0.8, "#4fae45");
+      }
+      drawAnimal({ kind: a.kind, x, y: a.y, s: a.s, flip: a.flip, hop: 0, phase: a.dx });   // phase: so moving past them doesn't speed up their swinging
+    }
+    // wooden fences on both sides of the gate
+    ctx.fillStyle = "#b07b46";
+    for (const [from, to] of [[-960, -104], [104, 1100]]) {
+      const x0 = Math.max(-10, g + from), x1 = Math.min(W + 10, g + to);
+      if (x1 <= x0) continue;
+      ctx.fillRect(x0, 296, x1 - x0, 6); ctx.fillRect(x0, 318, x1 - x0, 6);
+      for (let px = g + from; px <= g + to; px += 36) if (px > -10 && px < W + 10) { ctx.fillRect(px - 3, 286, 6, 59); ellipse(px, 286, 3, 3, "#b07b46"); }
+    }
+    drawCamelHouse(journey.house - camX);
+  }
+
+  function drawCamelHouse(x) {
+    if (x < -200 || x > W + 200) return;
+    ctx.fillStyle = "#f4d9a6"; ctx.fillRect(x - 120, 190, 240, 155);                                   // walls
+    ctx.fillStyle = "#e9c88c"; for (let by = 205; by < 345; by += 22) ctx.fillRect(x - 120, by, 240, 2);   // planks
+    ctx.fillStyle = "#e8475f"; ctx.beginPath(); ctx.moveTo(x - 142, 194); ctx.lineTo(x, 118); ctx.lineTo(x + 142, 194); ctx.fill();   // roof
+    ctx.fillStyle = "#c73a50"; ctx.fillRect(x - 142, 190, 284, 8);
+    ctx.strokeStyle = "#555"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x, 118); ctx.lineTo(x, 92); ctx.stroke();   // flag
+    ctx.fillStyle = "#ffd23f"; ctx.beginPath(); ctx.moveTo(x, 92); ctx.lineTo(x + 24, 99 + Math.sin(time * 5) * 3); ctx.lineTo(x, 106); ctx.fill();
+    ctx.fillStyle = "#8a5a2b"; ctx.beginPath(); ctx.moveTo(x - 40, 345); ctx.lineTo(x - 40, 285); ctx.arc(x, 285, 40, Math.PI, 0); ctx.lineTo(x + 40, 345); ctx.fill();   // big door
+    ctx.fillStyle = "#6b4423"; ctx.beginPath(); ctx.moveTo(x - 30, 345); ctx.lineTo(x - 30, 288); ctx.arc(x, 288, 30, Math.PI, 0); ctx.lineTo(x + 30, 345); ctx.fill();
+    ellipse(x, 300, 18, 14, "#f2c94c"); ellipse(x, 300, 12, 9, "#ffe9a8");                             // warm light inside
+    for (const wx of [x - 88, x + 64]) {                                                                // windows with flower boxes
+      ctx.fillStyle = "#cfefff"; roundRect(wx, 232, 26, 28, 4); ctx.fill();
+      ctx.fillStyle = "#fff"; ctx.fillRect(wx + 12, 232, 2, 28); ctx.fillRect(wx, 245, 26, 2);
+      ctx.fillStyle = "#8a5a2b"; ctx.fillRect(wx - 3, 260, 32, 7);
+      for (let i = 0; i < 4; i++) ellipse(wx + 2 + i * 8, 258, 4, 4, ["#ff7eb6", "#ffd23f", "#c79bff", "#ff7eb6"][i]);
+    }
+    ctx.fillStyle = "#fff"; roundRect(x - 68, 204, 136, 24, 10); ctx.fill();                          // sign
+    ctx.fillStyle = "#3b2a10"; ctx.font = `bold 15px ${FONT}`; ctx.textAlign = "center"; ctx.fillText("🐪 Camel House", x, 221);
+  }
+
   // ----- Characters -----
-  function drawCamel(x, y, s, step, flip, blanket, inAir) {
+  const CAMEL_COLOURS = { body: "#dba25c", back: "#b98544", dark: "#c98f4c", snout: "#e8bd82" };
+  const FRIEND_COLOURS = { body: "#9c6633", back: "#7f5128", dark: "#6e4522", snout: "#c4915e" };   // the camel friend is darker brown
+  function drawCamel(x, y, s, step, flip, blanket, inAir, c = CAMEL_COLOURS) {
     ctx.save(); ctx.translate(x, y); ctx.scale(flip ? -s : s, s);
     const leg = (lx, a, colour) => {
       ctx.save(); ctx.translate(lx, -60); ctx.rotate(a);
@@ -311,25 +374,25 @@ if (typeof document !== "undefined") {
       ellipse(inAir ? 9 : 1, 59, 7, 4, "#6b4a2a"); ctx.restore();
     };
     const swing = k => inAir ? (k % 2 ? -0.5 : 0.5) : Math.sin(step + k * Math.PI) * 0.35;
-    leg(-30, swing(1), "#b98544"); leg(22, swing(0), "#b98544");                      // legs behind
-    ctx.strokeStyle = "#c98f4c"; ctx.lineWidth = 4;                                     // tail
+    leg(-30, swing(1), c.back); leg(22, swing(0), c.back);                      // legs behind
+    ctx.strokeStyle = c.dark; ctx.lineWidth = 4;                                     // tail
     ctx.beginPath(); ctx.moveTo(-46, -80); ctx.quadraticCurveTo(-60, -70, -56, -52); ctx.stroke(); ellipse(-56, -50, 4, 7, "#8a5a2b");
-    ellipse(0, -76, 50, 27, "#dba25c");                                                  // body
-    ellipse(-17, -99, 19, 19, "#dba25c"); ellipse(15, -99, 17, 17, "#dba25c");          // humps
+    ellipse(0, -76, 50, 27, c.body);                                                  // body
+    ellipse(-17, -99, 19, 19, c.body); ellipse(15, -99, 17, 17, c.body);          // humps
     ctx.fillStyle = blanket; roundRect(-20, -88, 44, 26, 5); ctx.fill();                 // circus blanket
     ctx.fillStyle = "#ffd23f"; for (let i = -16; i < 24; i += 8) ellipse(i, -61, 3, 3, "#ffd23f");
-    ctx.strokeStyle = "#dba25c"; ctx.lineWidth = 20; ctx.lineCap = "round";            // neck
+    ctx.strokeStyle = c.body; ctx.lineWidth = 20; ctx.lineCap = "round";            // neck
     ctx.beginPath(); ctx.moveTo(36, -84); ctx.quadraticCurveTo(56, -96, 58, -120); ctx.stroke();
-    ellipse(68, -126, 21, 13, "#dba25c", -0.1);                                         // head
-    ellipse(84, -121, 10, 9, "#e8bd82");                                                // snout
+    ellipse(68, -126, 21, 13, c.body, -0.1);                                         // head
+    ellipse(84, -121, 10, 9, c.snout);                                                // snout
     ellipse(88, -124, 2, 1.5, "#6b4a2a");
-    ellipse(52, -138, 6, 4, "#c98f4c", -0.6);                                           // ear
+    ellipse(52, -138, 6, 4, c.dark, -0.6);                                           // ear
     ellipse(66, -131, 5.5, 6, "#fff"); ellipse(67.5, -130, 3, 3.5, "#2a2116");          // eye
     ctx.strokeStyle = "#2a2116"; ctx.lineWidth = 1.5;
     for (const a of [-2.2, -1.8, -1.4]) { ctx.beginPath(); ctx.moveTo(66 + Math.cos(a) * 6, -131 + Math.sin(a) * 6); ctx.lineTo(66 + Math.cos(a) * 9, -131 + Math.sin(a) * 9); ctx.stroke(); }
     ctx.beginPath(); ctx.arc(80, -117, 5, 0.3, 2.4); ctx.stroke();                        // smile
     ellipse(73, -119, 4, 2.5, "rgba(255,140,150,0.6)");                                   // rosy cheek
-    leg(-20, swing(0), "#dba25c"); leg(32, swing(1), "#dba25c");                        // legs in front
+    leg(-20, swing(0), c.body); leg(32, swing(1), c.body);                        // legs in front
     ctx.restore();
   }
 
@@ -386,12 +449,24 @@ if (typeof document !== "undefined") {
     ctx.fillStyle = "rgba(255,255,255,0.9)"; roundRect(14, 12, 92, 40, 20); ctx.fill();
     ctx.font = `bold 24px ${FONT}`; ctx.textAlign = "left"; ctx.fillStyle = "#3b2a10"; ctx.fillText(`⭐ ${stars}`, 28, 41);
     // the way to the zoo: Camel's face moves along the line
-    const p = Math.min(1, (camX + CAMEL_X) / journey.gate), x0 = 250, x1 = 560;
+    const p = Math.min(1, (camX + CAMEL_X) / journey.house), x0 = 250, x1 = 560;
     ctx.strokeStyle = "rgba(255,255,255,0.9)"; ctx.lineWidth = 10; ctx.lineCap = "round";
     ctx.beginPath(); ctx.moveTo(x0, 32); ctx.lineTo(x1, 32); ctx.stroke();
     ctx.strokeStyle = "#ffb703"; ctx.beginPath(); ctx.moveTo(x0, 32); ctx.lineTo(x0 + (x1 - x0) * p, 32); ctx.stroke();
     ctx.font = `26px ${FONT}`; ctx.textAlign = "center"; ctx.fillText("🐪", x0 + (x1 - x0) * p, 42);
-    ctx.fillText("🎪", x1 + 30, 42);
+    drawMiniZoo(x1 + 36, 50);
+  }
+
+  // a tiny copy of the zoo gate, with a giraffe peeking over, for the top of the screen
+  function drawMiniZoo(x, y) {
+    ctx.save(); ctx.translate(x, y);
+    ctx.font = `20px ${FONT}`; ctx.textAlign = "center"; ctx.fillText("🦒", 14, -28);                  // a giraffe peeking over
+    ctx.fillStyle = "#b07b46"; ctx.fillRect(-22, -14, 44, 3); ctx.fillRect(-22, -7, 44, 3);         // fence
+    ctx.fillStyle = "#ffb703"; ctx.fillRect(-24, -30, 6, 30); ctx.fillRect(18, -30, 6, 30);          // gate posts
+    ctx.fillStyle = "#e8475f"; roundRect(-27, -34, 54, 16, 5); ctx.fill();                           // sign
+    ctx.font = `bold 13px ${FONT}`; ctx.textAlign = "center";
+    ["Z", "O", "O"].forEach((l, i) => { ctx.fillStyle = ["#ffe15a", "#8ecae6", "#a0e8af"][i]; ctx.fillText(l, -11 + i * 11, -21.5); });
+    ctx.restore();
   }
 
   function drawPops() {
@@ -409,10 +484,10 @@ if (typeof document !== "undefined") {
     { kind: "elephant", x: 185, y: 386, s: 0.62, hop: 0, note: 55 },
     { kind: "monkey", x: 262, y: 118, s: 1, hop: 0, note: 79 },
     { kind: "monkey", x: 338, y: 126, s: 0.85, hop: 0, note: 83 },
-    { kind: "lion", x: 255, y: 405, s: 0.8, hop: 0, note: 45 },
-    { kind: "camel", x: 505, y: 392, s: 0.8, hop: 0, note: 57 },
+    { kind: "lion", x: 272, y: 405, s: 0.8, hop: 0, note: 45 },
+    { kind: "camel", x: 565, y: 392, s: 0.8, hop: 0, note: 57 },
     { kind: "zebra", x: 610, y: 330, s: 0.7, hop: 0, note: 62 },
-    { kind: "giraffe", x: 735, y: 372, s: 1, hop: 0, note: 67 },
+    { kind: "giraffe", x: 735, y: 372, s: 1, hop: 0, note: 67, flip: true },
     { kind: "flamingo", x: 640, y: 405, s: 0.9, hop: 0, note: 74 },
     { kind: "penguin", x: 560, y: 425, s: 0.8, hop: 0, note: 72 },
     { kind: "penguin", x: 590, y: 432, s: 0.7, hop: 0, note: 76 },
@@ -441,7 +516,7 @@ if (typeof document !== "undefined") {
       const d = Math.hypot(px - a.x, py - ay);
       if (d < bestD) { best = a; bestD = d; }
     }
-    if (Math.hypot(px - 410, py - 300) < bestD) { sfx.pop(64); pops.push({ x: 380, y: 200, t: 0, text: "Hello!" }); return; }
+    if (Math.hypot(px - 385, py - 300) < bestD) { sfx.pop(64); pops.push({ x: 355, y: 200, t: 0, text: "Hello!" }); return; }
     if (!best) return;
     best.hop = 0.5; sfx.pop(best.note);
     if (best.kind === "elephant") spray(best);
@@ -475,8 +550,8 @@ if (typeof document !== "undefined") {
 
   function drawAnimal(a) {
     const bob = a.hop > 0 ? -Math.sin(a.hop / 0.5 * Math.PI) * 30 : 0;
-    const x = a.x, y = a.y + bob, s = a.s, t = zooTime;
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    const x = a.x, y = a.y + bob, s = a.s, t = time;
+    ctx.save(); ctx.translate(x, y); ctx.scale(a.flip ? -s : s, s);              // flip: facing left
     if (a.kind === "elephant") {
       for (const lx of [-34, -14, 12, 30]) { ctx.fillStyle = "#8f99a4"; roundRect(lx - 9, -40, 18, 40, 6); ctx.fill(); }
       ellipse(0, -58, 52, 36, "#9aa3ad");
@@ -487,7 +562,7 @@ if (typeof document !== "undefined") {
       ellipse(56, -88, 4, 4.5, "#2a2116"); ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.moveTo(60, -68); ctx.lineTo(72, -60); ctx.lineTo(62, -62); ctx.fill();
       ctx.strokeStyle = "#8f99a4"; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(-50, -60); ctx.lineTo(-60, -45); ctx.stroke();
     } else if (a.kind === "monkey") {
-      ctx.rotate(Math.sin(t * 2 + a.x) * 0.35);                                               // swinging from the branch
+      ctx.rotate(Math.sin(t * 2 + (a.phase ?? a.x)) * 0.35);                                               // swinging from the branch
       ctx.strokeStyle = "#7a4b2a"; ctx.lineWidth = 6; ctx.lineCap = "round";
       ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, 30); ctx.stroke();                     // arm
       ellipse(0, 52, 15, 20, "#8b5a33");
@@ -497,29 +572,52 @@ if (typeof document !== "undefined") {
       ellipse(-4, 26, 2, 2.5, "#2a2116"); ellipse(4, 26, 2, 2.5, "#2a2116");
       ctx.lineWidth = 1.5; ctx.strokeStyle = "#2a2116"; ctx.beginPath(); ctx.arc(0, 31, 4, 0.2, 2.9); ctx.stroke();
     } else if (a.kind === "lion") {
-      for (const lx of [-24, -10, 12, 24]) { ctx.fillStyle = "#e0a85a"; roundRect(lx - 6, -26, 12, 26, 5); ctx.fill(); }
-      ellipse(0, -36, 34, 18, "#f0b968");
-      ctx.strokeStyle = "#e0a85a"; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(-32, -38); ctx.quadraticCurveTo(-50, -50, -46, -66); ctx.stroke();
-      ellipse(-46, -68, 5, 6, "#b5651d");
-      ellipse(34, -54, 26, 26, "#d9822b"); ellipse(36, -54, 17, 17, "#f0b968");               // mane and face
-      ellipse(30, -58, 2.5, 3, "#2a2116"); ellipse(42, -58, 2.5, 3, "#2a2116"); ellipse(36, -50, 4, 3, "#7a3e1d");
+      ctx.strokeStyle = "#e0a85a"; ctx.lineWidth = 5; ctx.lineCap = "round";                // tail with a fluffy tip
+      ctx.beginPath(); ctx.moveTo(-30, -40); ctx.quadraticCurveTo(-52, -44 + Math.sin(t * 3) * 4, -48, -68); ctx.stroke();
+      ellipse(-48, -70, 6, 8, "#b5651d");
+      for (const lx of [-24, 12]) { ctx.fillStyle = "#d99a4e"; roundRect(lx - 6, -26, 12, 26, 5); ctx.fill(); }   // back legs
+      ellipse(0, -36, 34, 19, "#f0b968");                                                    // body
+      ellipse(2, -28, 22, 8, "#f7d39a");                                                     // tummy
+      for (const lx of [-10, 24]) { ctx.fillStyle = "#e9ad5f"; roundRect(lx - 6, -26, 12, 26, 5); ctx.fill(); ellipse(lx + 1, -1, 8, 4, "#f7d39a"); }   // front legs and paws
+      for (let i = 0; i < 14; i++) {                                                         // fluffy mane
+        const a = i * Math.PI / 7;
+        ellipse(34 + Math.cos(a) * 23, -54 + Math.sin(a) * 23, 10, 10, i % 2 ? "#c9661f" : "#d9822b");
+      }
+      ellipse(34, -54, 24, 24, "#d9822b");
+      ellipse(22, -70, 6, 6, "#f0b968"); ellipse(46, -70, 6, 6, "#f0b968");                 // ears
+      ellipse(22, -70, 3, 3, "#d99a4e"); ellipse(46, -70, 3, 3, "#d99a4e");
+      ellipse(34, -53, 17, 17, "#f0b968");                                                   // face
+      ellipse(29, -45, 6.5, 5, "#fbe3b5"); ellipse(39, -45, 6.5, 5, "#fbe3b5");             // muzzle
+      ellipse(28.5, -58, 3.5, 4, "#fff"); ellipse(39.5, -58, 3.5, 4, "#fff");               // eyes
+      ellipse(29, -57.5, 2, 2.5, "#2a2116"); ellipse(40, -57.5, 2, 2.5, "#2a2116");
+      ctx.fillStyle = "#7a3e1d"; ctx.beginPath(); ctx.moveTo(30, -51); ctx.lineTo(38, -51); ctx.lineTo(34, -46); ctx.fill();   // nose
+      ctx.strokeStyle = "#7a3e1d"; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(34, -46); ctx.lineTo(34, -43);
+      ctx.moveTo(30, -42); ctx.quadraticCurveTo(34, -40, 34, -43); ctx.quadraticCurveTo(34, -40, 38, -42); ctx.stroke();      // smile
+      ellipse(23, -48, 3.5, 2.2, "rgba(255,140,150,0.6)"); ellipse(45, -48, 3.5, 2.2, "rgba(255,140,150,0.6)");                // rosy cheeks
+      for (const [wx, wy] of [[27, -46], [25, -44], [41, -46], [43, -44]]) ellipse(wx, wy, 0.9, 0.9, "#b5651d");               // whisker dots
     } else if (a.kind === "camel") {
-      ctx.restore(); drawCamel(x, y, s, 0, true, "#4fc3f7", false); return;
+      ctx.restore(); drawCamel(x, y, s, 0, true, "#4fc3f7", false, FRIEND_COLOURS); return;
     } else if (a.kind === "zebra") {
-      for (const lx of [-24, -10, 12, 24]) { ctx.fillStyle = "#fff"; ctx.fillRect(lx - 4, -34, 8, 34); }
-      ctx.save(); ctx.beginPath(); ctx.ellipse(0, -44, 34, 18, 0, 0, 7); ctx.ellipse(32, -64, 10, 22, 0.5, 0, 7);
-      ctx.ellipse(48, -86, 18, 10, 0.35, 0, 7); ctx.clip();                                    // body, neck and head
-      ctx.fillStyle = "#fff"; ctx.fillRect(-40, -110, 110, 90);
-      ctx.fillStyle = "#2a2116"; for (let i = -36; i < 56; i += 11) ctx.fillRect(i, -110, 5, 90);
+      ctx.strokeStyle = "#2a2116"; ctx.lineWidth = 3; ctx.lineCap = "round";                // tail
+      ctx.beginPath(); ctx.moveTo(-32, -48); ctx.quadraticCurveTo(-42, -40, -40, -26); ctx.stroke(); ellipse(-40, -24, 3, 6, "#2a2116");
+      for (const lx of [-24, -10, 12, 24]) { ctx.fillStyle = "#fff"; ctx.fillRect(lx - 4, -34, 8, 30); ctx.fillStyle = "#2a2116"; ctx.fillRect(lx - 4, -20, 8, 3); ctx.fillRect(lx - 4, -5, 8, 5); }   // legs and hooves
+      ctx.save(); ctx.beginPath(); ctx.ellipse(0, -44, 34, 18, 0, 0, 7);                    // body, neck and head share the stripes
+      ctx.moveTo(14, -50); ctx.lineTo(34, -98); ctx.lineTo(50, -90); ctx.lineTo(36, -48); ctx.closePath();
+      ctx.moveTo(72, -82); ctx.ellipse(56, -88, 18, 10, 0.45, 0, 7); ctx.clip();
+      ctx.fillStyle = "#fff"; ctx.fillRect(-40, -110, 120, 90);
+      ctx.fillStyle = "#2a2116";
+      for (let i = -30; i < 30; i += 10) ctx.fillRect(i, -64, 5, 40);                       // body stripes
+      for (let k = -96; k < -50; k += 9) { ctx.beginPath(); ctx.moveTo(10, k + 6); ctx.lineTo(54, k - 6); ctx.lineTo(54, k - 2); ctx.lineTo(10, k + 10); ctx.fill(); }   // neck stripes
       ctx.restore();
-      ellipse(62, -80, 8, 7, "#3a3a3a", 0.35);                                               // dark muzzle
-      ctx.strokeStyle = "#2a2116"; ctx.lineWidth = 5; ctx.lineCap = "round";                // mane
-      ctx.beginPath(); ctx.moveTo(22, -60); ctx.quadraticCurveTo(28, -84, 40, -96); ctx.stroke();
-      ellipse(38, -100, 4, 8, "#fff", -0.3); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.ellipse(38, -100, 4, 8, -0.3, 0, 7); ctx.stroke();   // ear
-      ellipse(48, -90, 4, 4.5, "#fff"); ellipse(49, -90, 2, 2.5, "#2a2116");                 // eye
+      ellipse(68, -80, 8, 7, "#3a3a3a", 0.45);                                               // dark muzzle
+      ellipse(70, -80, 1.5, 1.5, "#111");
+      ctx.strokeStyle = "#2a2116"; ctx.lineWidth = 6; ctx.lineCap = "round";                // short mane on the back of the neck
+      ctx.beginPath(); ctx.moveTo(15, -54); ctx.lineTo(33, -97); ctx.stroke();
+      ellipse(40, -102, 4, 8, "#fff", -0.3); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.ellipse(40, -102, 4, 8, -0.3, 0, 7); ctx.stroke();   // ear
+      ellipse(52, -92, 4, 4.5, "#fff"); ellipse(53, -92, 2, 2.5, "#2a2116");                 // eye
     } else if (a.kind === "giraffe") {
       const nod = Math.sin(t * 1.5) * 0.08;
-      for (const lx of [-22, -8, 10, 24]) { ctx.fillStyle = "#f5c04a"; ctx.fillRect(lx - 4, -70, 8, 70); }
+      for (const lx of [-22, -8, 10, 24]) { ctx.fillStyle = "#f5c04a"; ctx.fillRect(lx - 4, -70, 8, 66); ctx.fillStyle = "#7a4b2a"; ctx.fillRect(lx - 4, -5, 8, 5); }
       ellipse(0, -80, 32, 20, "#f5c04a");
       const lean = 0.18 + nod, nx = 20 + Math.sin(lean) * 150, ny = -90 - Math.cos(lean) * 150;   // top of the neck
       ctx.strokeStyle = "#f5c04a"; ctx.lineWidth = 15; ctx.lineCap = "round";
@@ -534,12 +632,19 @@ if (typeof document !== "undefined") {
       ellipse(nx + 6, ny - 3, 4, 4.5, "#fff"); ellipse(nx + 7, ny - 3, 2, 2.5, "#2a2116");     // eye
       for (const [sx, sy] of [[-14, -86], [4, -74], [16, -88], [-4, -90]]) ellipse(sx, sy, 6, 5, "#c27a2c");
     } else if (a.kind === "flamingo") {
-      ctx.strokeStyle = "#f48fb1"; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -40); ctx.stroke();
+      ctx.strokeStyle = "#f48fb1"; ctx.lineWidth = 3; ctx.lineCap = "round";
+      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -40); ctx.stroke();                   // standing on one leg
+      ctx.beginPath(); ctx.moveTo(-2, -40); ctx.lineTo(8, -26); ctx.lineTo(-2, -22); ctx.stroke();   // the other leg tucked up
       ellipse(0, -48, 20, 12, "#f48fb1");
+      ellipse(-3, -50, 12, 7, "#ec6f9c", -0.2);                                              // wing
       ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(14, -52); ctx.bezierCurveTo(30, -70, 4, -84, 18, -96); ctx.stroke();
-      ellipse(20, -98, 7, 6, "#f48fb1"); ctx.fillStyle = "#2a2116"; ctx.beginPath(); ctx.moveTo(25, -99); ctx.lineTo(32, -94); ctx.lineTo(25, -95); ctx.fill();
+      ellipse(20, -98, 7, 6, "#f48fb1");
+      ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.moveTo(25, -101); ctx.lineTo(32, -97); ctx.lineTo(30, -93); ctx.lineTo(25, -95); ctx.fill();   // beak
+      ctx.fillStyle = "#2a2116"; ctx.beginPath(); ctx.moveTo(29.5, -98.5); ctx.lineTo(32, -97); ctx.lineTo(30, -93); ctx.lineTo(28.5, -94); ctx.fill();   // black tip
+      ellipse(19, -100, 2.6, 2.6, "#fff"); ellipse(19.5, -100, 1.4, 1.5, "#2a2116");          // eye
     } else if (a.kind === "penguin") {
-      ctx.rotate(Math.sin(t * 6 + a.x) * 0.12);                                                // waddle
+      ctx.rotate(Math.sin(t * 6 + (a.phase ?? a.x)) * 0.12);                                                // waddle
+      ellipse(-14, -24, 4, 11, "#2a2a3a", 0.35); ellipse(14, -24, 4, 11, "#2a2a3a", -0.35);   // flippers
       ellipse(0, -24, 15, 24, "#2a2a3a"); ellipse(0, -20, 10, 18, "#fff");
       ellipse(-5, -40, 4, 4.5, "#fff"); ellipse(5, -40, 4, 4.5, "#fff");
       ellipse(-4.5, -40, 2, 2.5, "#2a2116"); ellipse(5.5, -40, 2, 2.5, "#2a2116");
@@ -559,7 +664,7 @@ if (typeof document !== "undefined") {
     animals.filter(a => a.kind === "elephant").forEach(drawAnimal);
     animals.filter(a => a.kind === "giraffe" || a.kind === "lion" || a.kind === "camel").forEach(drawAnimal);
     const hop = Math.abs(Math.sin(zooTime * 3)) * 10;
-    drawCamel(410, 400 - hop, 1, 0, false, "#e8475f", false);                                   // our camel, happy to be home
+    drawCamel(385, 400 - hop, 1, 0, false, "#e8475f", false);                                   // our camel, happy to be home
     animals.filter(a => a.kind === "flamingo" || a.kind === "penguin").forEach(drawAnimal);
     for (const d of drops) ellipse(d.x, d.y, 3, 4, "#4fc3f7");
     for (const c of confetti) { ctx.fillStyle = c.c; ctx.fillRect(c.x + Math.sin(c.y * 0.05) * 8, c.y, 6, 9); }
@@ -567,9 +672,9 @@ if (typeof document !== "undefined") {
     ctx.fillStyle = "#e8475f"; roundRect(W / 2 - 230, 170, 460, 54, 18); ctx.fill();
     ctx.fillStyle = "#fff"; ctx.font = `bold 30px ${FONT}`; ctx.textAlign = "center";
     ctx.fillText("Welcome home, Camel!", W / 2, 207);
-    ctx.fillStyle = "rgba(255,255,255,0.9)"; roundRect(W / 2 - 190, 232, 380, 34, 17); ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,0.9)"; roundRect(W / 2 - 235, 232, 470, 34, 17); ctx.fill();
     ctx.fillStyle = "#3b2a10"; ctx.font = `bold 18px ${FONT}`;
-    ctx.fillText(`You jumped over ${stars} 🐝⭐  Tap the animals!`, W / 2, 255);
+    ctx.fillText(`⭐ You jumped over ${stars} ${stars === 1 ? "bee" : "bees"}! 🐝   Tap the animals!`, W / 2, 255);
     drawPops();
   }
 
@@ -578,12 +683,12 @@ if (typeof document !== "undefined") {
     if (state === "zoo") {
       drawZoo();
     } else {
-      drawSky(); drawCity(); journey.signs.forEach(drawSign); drawGate(); drawGround(); drawBugs();
+      drawSky(); drawCity(); drawZooOutside(); journey.signs.forEach(drawSign); drawGate(); drawGround(); drawBugs();
       drawCamel(CAMEL_X, GROUND + camel.y, 1, camel.step, false, "#e8475f", !camel.onGround);
       if (state === "walking") {
         const bug = nextBug(), dist = bug ? bug.x - (camX + CAMEL_X) : Infinity;
         if (bubble && time < bubble.until) drawBubble(bubble.text, CAMEL_X + 60, GROUND - 175);
-        else if (camel.onGround && dist < IDEAL + 260 && dist > -10) drawBubble("Jump!", CAMEL_X + 50, GROUND - 175 - Math.abs(Math.sin(time * 6)) * 10);
+        else if (camel.onGround && dist < IDEAL + HELP && dist > -10) drawBubble("Jump!", CAMEL_X + 50, GROUND - 175 - Math.abs(Math.sin(time * 6)) * 10);
         drawHud(); drawPops();
       }
     }

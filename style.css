@@ -38,7 +38,9 @@ a:hover { color: #1f4d28; }
 .page.wide { max-width: 52rem; }
 
 /* Home page */
-.intro { margin-bottom: 3rem; }
+.intro { margin-bottom: 3rem; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.intro-photo { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+@media (max-width: 500px) { .intro-photo { width: 64px; height: 64px; } }
 .intro h1 { font-size: 2.8rem; letter-spacing: -0.01em; margin: 0 0 0.25rem; }
 .intro h1::after {
   /* a short gold line under your name */
