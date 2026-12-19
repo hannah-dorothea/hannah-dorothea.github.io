@@ -21,7 +21,7 @@ function seededRandom(seed) {
   };
 }
 
-// Lays out the journey: bees on the grass, city buildings, signposts, the zoo gate and Camel's house.
+// Lays out the journey: bees on the grass, city buildings, signposts and the zoo gate.
 function makeJourney() {
   const rnd = seededRandom(2027);
   const between = (a, b) => a + (b - a) * rnd();
@@ -44,8 +44,7 @@ function makeJourney() {
     near.push({ x: bx, w: between(100, 150), h: between(90, 160), c: ["#ff9f7a", "#ffd166", "#7fc8f8", "#a0e8af", "#f4a6d7", "#ffb4a2"][Math.floor(rnd() * 6)],
                 awning: rnd() < 0.6, tree: rnd() < 0.5 });
   }
-  const house = gate + 420;                 // Camel's house, inside the zoo: the journey ends at its door
-  return { bugs, gate, house, signs, far, near, cityEnd, saidZoo: false };
+  return { bugs, gate, signs, far, near, cityEnd, saidZoo: false };
 }
 
 // The camel's jump helper: if a little one taps a bit early, wait and jump at just the right moment.
@@ -206,10 +205,10 @@ if (typeof document !== "undefined") {
         pops.push({ x: CAMEL_X, y: GROUND - 170, t: 0, text: ["Yay!", "Hooray!", "Good jumping!", "Wheee!"][stars % 4] });
       }
     }
-    if (state === "walking" && !journey.saidZoo && camX + CAMEL_X >= journey.gate - 60) {
-      journey.saidZoo = true; bubble = { text: "The zoo! There's my house!", until: time + 3 };
+    if (state === "walking" && !journey.saidZoo && camX + CAMEL_X >= journey.gate - 420) {
+      journey.saidZoo = true; bubble = { text: "Look! The zoo!", until: time + 3 };
     }
-    if (state === "walking" && camX + CAMEL_X >= journey.house) { state = "arriving"; fade = 0.001; sfx.fanfare(); }
+    if (state === "walking" && camX + CAMEL_X >= journey.gate + 40) { state = "arriving"; fade = 0.001; sfx.fanfare(); }
     if (state === "arriving") {
       fade += dt;
       if (fade >= 0.8) { state = "zoo"; zooTime = 0; againBtn.hidden = false; }
@@ -306,15 +305,15 @@ if (typeof document !== "undefined") {
     ["Z", "O", "O"].forEach((l, i) => { ctx.fillStyle = ["#ffe15a", "#8ecae6", "#a0e8af"][i]; ctx.fillText(l, x - 34 + i * 34, 243); });
   }
 
-  // The zoo seen from the street: animals behind fences, trees, and Camel's house inside.
+  // The zoo seen from the street: animals behind fences and a monkey tree.
   const ZOO_ANIMALS = [                     // dx: how far from the gate; y: where their feet are
     { kind: "giraffe", dx: -820, y: 345, s: 0.8 },
     { kind: "elephant", dx: -620, y: 345, s: 0.8 },
     { kind: "zebra", dx: -440, y: 345, s: 0.8 },
     { kind: "lion", dx: -260, y: 318, s: 0.75, rock: true },
     { kind: "monkey", dx: 200, y: 214, s: 0.8, tree: true },
-    { kind: "elephant", dx: 720, y: 345, s: 0.9, flip: true },
-    { kind: "giraffe", dx: 930, y: 345, s: 0.85, flip: true },
+    { kind: "elephant", dx: 420, y: 345, s: 0.9, flip: true },
+    { kind: "giraffe", dx: 620, y: 345, s: 0.85, flip: true },
   ];
   function drawZooOutside() {
     const g = journey.gate - camX;
@@ -332,34 +331,12 @@ if (typeof document !== "undefined") {
     }
     // wooden fences on both sides of the gate
     ctx.fillStyle = "#b07b46";
-    for (const [from, to] of [[-960, -104], [104, 1100]]) {
+    for (const [from, to] of [[-960, -104], [104, 800]]) {
       const x0 = Math.max(-10, g + from), x1 = Math.min(W + 10, g + to);
       if (x1 <= x0) continue;
       ctx.fillRect(x0, 296, x1 - x0, 6); ctx.fillRect(x0, 318, x1 - x0, 6);
       for (let px = g + from; px <= g + to; px += 36) if (px > -10 && px < W + 10) { ctx.fillRect(px - 3, 286, 6, 59); ellipse(px, 286, 3, 3, "#b07b46"); }
     }
-    drawCamelHouse(journey.house - camX);
-  }
-
-  function drawCamelHouse(x) {
-    if (x < -200 || x > W + 200) return;
-    ctx.fillStyle = "#f4d9a6"; ctx.fillRect(x - 120, 190, 240, 155);                                   // walls
-    ctx.fillStyle = "#e9c88c"; for (let by = 205; by < 345; by += 22) ctx.fillRect(x - 120, by, 240, 2);   // planks
-    ctx.fillStyle = "#e8475f"; ctx.beginPath(); ctx.moveTo(x - 142, 194); ctx.lineTo(x, 118); ctx.lineTo(x + 142, 194); ctx.fill();   // roof
-    ctx.fillStyle = "#c73a50"; ctx.fillRect(x - 142, 190, 284, 8);
-    ctx.strokeStyle = "#555"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x, 118); ctx.lineTo(x, 92); ctx.stroke();   // flag
-    ctx.fillStyle = "#ffd23f"; ctx.beginPath(); ctx.moveTo(x, 92); ctx.lineTo(x + 24, 99 + Math.sin(time * 5) * 3); ctx.lineTo(x, 106); ctx.fill();
-    ctx.fillStyle = "#8a5a2b"; ctx.beginPath(); ctx.moveTo(x - 40, 345); ctx.lineTo(x - 40, 285); ctx.arc(x, 285, 40, Math.PI, 0); ctx.lineTo(x + 40, 345); ctx.fill();   // big door
-    ctx.fillStyle = "#6b4423"; ctx.beginPath(); ctx.moveTo(x - 30, 345); ctx.lineTo(x - 30, 288); ctx.arc(x, 288, 30, Math.PI, 0); ctx.lineTo(x + 30, 345); ctx.fill();
-    ellipse(x, 300, 18, 14, "#f2c94c"); ellipse(x, 300, 12, 9, "#ffe9a8");                             // warm light inside
-    for (const wx of [x - 88, x + 64]) {                                                                // windows with flower boxes
-      ctx.fillStyle = "#cfefff"; roundRect(wx, 232, 26, 28, 4); ctx.fill();
-      ctx.fillStyle = "#fff"; ctx.fillRect(wx + 12, 232, 2, 28); ctx.fillRect(wx, 245, 26, 2);
-      ctx.fillStyle = "#8a5a2b"; ctx.fillRect(wx - 3, 260, 32, 7);
-      for (let i = 0; i < 4; i++) ellipse(wx + 2 + i * 8, 258, 4, 4, ["#ff7eb6", "#ffd23f", "#c79bff", "#ff7eb6"][i]);
-    }
-    ctx.fillStyle = "#fff"; roundRect(x - 68, 204, 136, 24, 10); ctx.fill();                          // sign
-    ctx.fillStyle = "#3b2a10"; ctx.font = `bold 15px ${FONT}`; ctx.textAlign = "center"; ctx.fillText("🐪 Camel House", x, 221);
   }
 
   // ----- Characters -----
@@ -449,7 +426,7 @@ if (typeof document !== "undefined") {
     ctx.fillStyle = "rgba(255,255,255,0.9)"; roundRect(14, 12, 92, 40, 20); ctx.fill();
     ctx.font = `bold 24px ${FONT}`; ctx.textAlign = "left"; ctx.fillStyle = "#3b2a10"; ctx.fillText(`⭐ ${stars}`, 28, 41);
     // the way to the zoo: Camel's face moves along the line
-    const p = Math.min(1, (camX + CAMEL_X) / journey.house), x0 = 250, x1 = 560;
+    const p = Math.min(1, (camX + CAMEL_X) / journey.gate), x0 = 250, x1 = 560;
     ctx.strokeStyle = "rgba(255,255,255,0.9)"; ctx.lineWidth = 10; ctx.lineCap = "round";
     ctx.beginPath(); ctx.moveTo(x0, 32); ctx.lineTo(x1, 32); ctx.stroke();
     ctx.strokeStyle = "#ffb703"; ctx.beginPath(); ctx.moveTo(x0, 32); ctx.lineTo(x0 + (x1 - x0) * p, 32); ctx.stroke();
@@ -562,15 +539,20 @@ if (typeof document !== "undefined") {
       ellipse(56, -88, 4, 4.5, "#2a2116"); ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.moveTo(60, -68); ctx.lineTo(72, -60); ctx.lineTo(62, -62); ctx.fill();
       ctx.strokeStyle = "#8f99a4"; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(-50, -60); ctx.lineTo(-60, -45); ctx.stroke();
     } else if (a.kind === "monkey") {
-      ctx.rotate(Math.sin(t * 2 + (a.phase ?? a.x)) * 0.35);                                               // swinging from the branch
-      ctx.strokeStyle = "#7a4b2a"; ctx.lineWidth = 6; ctx.lineCap = "round";
-      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, 30); ctx.stroke();                     // arm
-      ellipse(0, 52, 15, 20, "#8b5a33");
-      ctx.beginPath(); ctx.moveTo(8, 66); ctx.quadraticCurveTo(30, 80, 22, 56); ctx.stroke();  // tail
-      ellipse(0, 26, 15, 14, "#8b5a33"); ellipse(0, 29, 10, 9, "#f2c99b");                     // head
-      ellipse(-14, 24, 5, 5, "#f2c99b"); ellipse(14, 24, 5, 5, "#f2c99b");
-      ellipse(-4, 26, 2, 2.5, "#2a2116"); ellipse(4, 26, 2, 2.5, "#2a2116");
-      ctx.lineWidth = 1.5; ctx.strokeStyle = "#2a2116"; ctx.beginPath(); ctx.arc(0, 31, 4, 0.2, 2.9); ctx.stroke();
+      ctx.rotate(Math.sin(t * 2 + (a.phase ?? a.x)) * 0.35);                                  // swinging from the branch by one hand
+      const fur = "#8b5a33", skin = "#f2c99b";
+      ctx.strokeStyle = fur; ctx.lineWidth = 6; ctx.lineCap = "round";
+      ctx.beginPath(); ctx.moveTo(-8, 50); ctx.quadraticCurveTo(-20, 58, -22, 72); ctx.stroke(); ellipse(-22, 74, 4, 4, skin);   // other arm, dangling
+      ctx.beginPath(); ctx.moveTo(-5, 70); ctx.lineTo(-8, 86); ctx.moveTo(6, 70); ctx.lineTo(10, 85); ctx.stroke();               // legs
+      ellipse(-9, 88, 5, 3, skin); ellipse(11, 87, 5, 3, skin);                                                                  // feet
+      ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(10, 64); ctx.quadraticCurveTo(30, 74, 26, 52); ctx.quadraticCurveTo(24, 44, 18, 48); ctx.stroke();   // curly tail
+      ellipse(0, 56, 14, 17, fur); ellipse(0, 59, 8, 11, "#b07a4c");                                                             // body and tummy
+      ellipse(-8, 34, 15, 14, fur); ellipse(-8, 37, 10, 9, skin);                                                                // head
+      ellipse(-22, 32, 5, 5, skin);                                                                                              // ear
+      ellipse(-12, 34, 2, 2.5, "#2a2116"); ellipse(-4, 34, 2, 2.5, "#2a2116");
+      ctx.lineWidth = 1.5; ctx.strokeStyle = "#2a2116"; ctx.beginPath(); ctx.arc(-8, 39, 4, 0.2, 2.9); ctx.stroke();
+      ctx.strokeStyle = fur; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(8, 46); ctx.quadraticCurveTo(10, 20, 2, 2); ctx.stroke();   // arm up to the branch
+      ellipse(1, 1, 5, 4, skin);                                                                                                 // hand holding on
     } else if (a.kind === "lion") {
       ctx.strokeStyle = "#e0a85a"; ctx.lineWidth = 5; ctx.lineCap = "round";                // tail with a fluffy tip
       ctx.beginPath(); ctx.moveTo(-30, -40); ctx.quadraticCurveTo(-52, -44 + Math.sin(t * 3) * 4, -48, -68); ctx.stroke();
