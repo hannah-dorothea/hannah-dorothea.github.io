@@ -7,7 +7,7 @@
   const KEY = "hiitTimer.settings";
   const DEFAULTS = {
     work: 60, rest: 20, rounds: 8, prep: 10, warnSecs: 5,
-    voice: true, beeps: true, quietRest: true,
+    voice: true, beeps: true,
     music: "pump", musicVol: 0.6, cueVol: 0.9,
   };
   let S = { ...DEFAULTS };
@@ -15,7 +15,7 @@
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* private mode */ } };
 
   const NUMBERS = ["work", "rest", "rounds", "prep", "warnSecs"];
-  const CHECKS = ["voice", "beeps", "quietRest"];
+  const CHECKS = ["voice", "beeps"];
 
   function clampField(id, value) {
     const el = $(id);
@@ -46,7 +46,7 @@
   }));
   document.querySelectorAll('input[name="music"]').forEach((r) => r.addEventListener("change", () => {
     S.music = r.value; save();
-    if (status === "running" || previewing) startMusic();
+    if (status === "running" || previewing === "work") startMusic();
   }));
   $("musicVol").addEventListener("input", () => { S.musicVol = Number($("musicVol").value); save(); musicLevel(); });
   $("cueVol").addEventListener("input", () => { S.cueVol = Number($("cueVol").value); save(); if (cueGain) cueGain.gain.value = S.cueVol; });
@@ -100,34 +100,48 @@
     speechSynthesis.speak(u);
   }
 
-  // Music is quieter while the voice speaks, and softer and muffled during rest.
+  // Music is quieter while the voice speaks.
   function musicLevel() {
     if (!ac) return;
-    const ph = phases[idx];
-    const resting = S.quietRest && status === "running" && ph && ph.type !== "work";
-    HiitMusic.setMuffled(resting);
     let level = S.musicVol * 0.5;
-    if (resting) level *= 0.6;
     if (speaking) level *= 0.35;
     if (status === "paused") level = 0;
     HiitMusic.setLevel(level);
   }
 
+  // Exercise uses the chosen style; rest and get ready use the calm rest tune.
+  function wantedTune() {
+    if (previewing === "rest") return "rest";
+    if (S.music === "off") return null;
+    if (previewing) return S.music;
+    const ph = phases[idx];
+    return status === "running" && ph && ph.type !== "work" ? "rest" : S.music;
+  }
+
   function startMusic() {
     if (!ac) return;
-    if (S.music === "off") { HiitMusic.stop(); return; }
-    HiitMusic.play(S.music);
+    const tune = wantedTune();
+    if (!tune) { HiitMusic.stop(); return; }
+    if (HiitMusic.playing() !== tune) HiitMusic.play(tune);
     musicLevel();
   }
 
-  $("preview").addEventListener("click", () => {
-    if (status === "running") return;
-    initAudio();
-    previewing = !previewing;
-    $("preview").textContent = previewing ? "■ Stop" : "▶ Listen";
-    if (previewing) startMusic(); else HiitMusic.stop();
+  // Two "Listen" buttons: one for the exercise music, one for the rest tune.
+  const PREVIEW_LABEL = { work: "▶ Listen", rest: "▶ Rest music" };
+  function setPreview(which) {
+    previewing = which;
+    $("preview").textContent = which === "work" ? "■ Stop" : PREVIEW_LABEL.work;
+    $("previewRest").textContent = which === "rest" ? "■ Stop" : PREVIEW_LABEL.rest;
+  }
+  ["work", "rest"].forEach((which) => {
+    $(which === "work" ? "preview" : "previewRest").addEventListener("click", () => {
+      if (status === "running") return;
+      initAudio();
+      setPreview(previewing === which ? false : which);
+      if (previewing && wantedTune()) startMusic(); else { setPreview(false); HiitMusic.stop(); }
+    });
   });
-  function endPreview() { previewing = false; $("preview").textContent = "▶ Listen"; }
+  function endPreview() { setPreview(false); }
 
   // ---------- Keep the screen awake while the timer runs ----------
   let wakeLock = null;
@@ -212,6 +226,7 @@
     $("next").textContent = after ? (after.type === "work" ? `Next: ${roundName(after.round)}` : `Next: ${after.dur} s rest`) : "Next: finish!";
     $("warn").textContent = "";
     drawBar();
+    startMusic(); // switches between the exercise music and the rest tune
     // A short "flash" so the change of phase catches your eye.
     $("panel").classList.add("flash");
     setTimeout(() => $("panel").classList.remove("flash"), 600);
@@ -229,13 +244,13 @@
     $("phase").textContent = LABEL.done;
     $("round").textContent = `${S.rounds} rounds done`;
     $("time").textContent = "🌻";
-    $("next").textContent = "Well done!";
+    $("next").textContent = "Finished";
     $("warn").textContent = "";
     $("total").textContent = "";
     setRing(1);
     idx = phases.length; drawBar();
     beep(1320, 0.15); beep(1568, 0.15, 0.18); beep(2093, 0.5, 0.36);
-    say("Well done! Workout complete.");
+    $("live").textContent = "Finished"; // for screen readers; the voice stays quiet
     HiitMusic.stop();
     keepAwake(false);
     $("start").textContent = "▶ Start again";
@@ -296,8 +311,7 @@
     $("start").textContent = "❚❚ Pause";
     $("skip").disabled = false;
     $("reset").disabled = false;
-    startMusic();
-    enterPhase(0, performance.now());
+    enterPhase(0, performance.now()); // this also starts the music
     clearInterval(loop);
     loop = setInterval(tick, 50);
     tick();
