@@ -154,3 +154,66 @@ mark.wordy { background: var(--wordy); }
 }
 .camel-box:fullscreen #game, .camel-box:-webkit-full-screen #game { width: min(100vw, calc((100vh - 4rem) * 16 / 9)); }
 .camel-box:fullscreen .game-overlay, .camel-box:-webkit-full-screen .game-overlay { inset: auto; width: min(100vw, calc((100vh - 4rem) * 16 / 9)); height: auto; aspect-ratio: 16 / 9; }
+
+/* HIIT timer. Phase colours: yellow = get ready, green = exercise, blue = rest. */
+.hiit {
+  --phase: var(--accent); --phase-bg: var(--panel);
+  background: var(--phase-bg); border-radius: 16px; padding: 1.25rem; margin: 1rem 0 2rem;
+  box-shadow: 0 0 0 2px var(--gold), 0 6px 20px rgba(80, 60, 0, 0.12);
+  transition: background 0.4s; text-align: center;
+}
+.hiit.phase-prep { --phase: #b07800; --phase-bg: #fff4c2; }
+.hiit.phase-work { --phase: #2f6b3a; --phase-bg: #dcf2e0; }
+.hiit.phase-rest { --phase: #2f5ea8; --phase-bg: #dde9ff; }
+.hiit.phase-done { --phase: #b07800; --phase-bg: #fff4c2; }
+.hiit-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.hiit-phase { font-family: var(--serif); font-size: 1.8rem; font-weight: 600; color: var(--phase); }
+.hiit-round { color: var(--muted); font-weight: 600; }
+.hiit-ring { position: relative; width: min(100%, 22rem); margin: 0.5rem auto; aspect-ratio: 1; }
+.hiit-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.ring-bg { fill: #fff; stroke: rgba(0, 0, 0, 0.07); stroke-width: 12; }
+.ring-fg { fill: none; stroke: var(--phase); stroke-width: 12; stroke-linecap: round; transition: stroke 0.3s; }
+.hiit-centre { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.hiit-time { font-size: clamp(4rem, 18vw, 7rem); font-weight: 700; line-height: 1; color: var(--phase); font-variant-numeric: tabular-nums; }
+.hiit-next { color: var(--muted); margin-top: 0.5rem; }
+.hiit-warn { min-height: 1.6rem; font-weight: 700; font-size: 1.2rem; color: #c2410c; text-transform: uppercase; letter-spacing: 0.05em; }
+/* Warning: the ring turns orange and the panel gets an orange edge. */
+.hiit.warn { box-shadow: 0 0 0 4px #f97316, 0 6px 20px rgba(80, 60, 0, 0.12); }
+.hiit.warn .ring-fg { stroke: #f97316; }
+.hiit.warn .hiit-time { color: #c2410c; }
+/* Last three seconds: the number jumps once each second. */
+.hiit.pulse .hiit-time { animation: hiit-pulse 0.5s ease-out; }
+@keyframes hiit-pulse { 0% { transform: scale(1.3); } 100% { transform: scale(1); } }
+/* A quick flash when the phase changes. */
+.hiit.flash { animation: hiit-flash 0.6s ease-out; }
+@keyframes hiit-flash { 0% { filter: brightness(1.25) saturate(1.6); } 100% { filter: none; } }
+.hiit-bar { display: flex; gap: 2px; height: 10px; margin: 0.75rem 0 0.25rem; }
+.hiit-bar .seg { border-radius: 3px; opacity: 0.85; }
+.seg-prep { background: #f5c842; } .seg-work { background: #5aa469; } .seg-rest { background: #7aa2e3; }
+.hiit-bar .seg.past { opacity: 0.2; }
+.hiit-bar .seg.now { outline: 2px solid var(--text); outline-offset: 1px; }
+.hiit-total { min-height: 1.4rem; font-size: 0.9rem; color: var(--muted); }
+.hiit-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-top: 0.75rem; }
+.hiit-buttons .hiit-main { font-size: 1.1rem; padding: 0.55rem 1.8rem; background: var(--accent); color: #fff; border-color: var(--accent); min-width: 9rem; }
+.hiit-buttons .hiit-main:hover { background: #24572e; color: #fff; }
+button:disabled { opacity: 0.45; cursor: default; }
+.hiit:fullscreen, .hiit:-webkit-full-screen { margin: 0; border-radius: 0; display: flex; flex-direction: column; justify-content: center; }
+.hiit:fullscreen .hiit-ring { width: min(80vw, 62vh); }
+.hiit:fullscreen .hiit-time { font-size: min(14vw, 20vh); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.hiit-settings { border: none; padding: 0; margin: 0; min-width: 0; }
+.hiit-settings:disabled { opacity: 0.55; }
+.hiit-settings h3 { font-family: var(--serif); color: var(--accent); margin: 1.5rem 0 0.5rem; }
+.presets { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 1rem; }
+.fields { display: grid; gap: 0.6rem; }
+.field { display: grid; grid-template-columns: 6.5rem auto 1fr; align-items: center; gap: 0.75rem; }
+.field label { font-weight: 600; }
+.stepper { display: inline-flex; align-items: center; }
+.stepper button { width: 2.2rem; height: 2.2rem; padding: 0; font-size: 1.2rem; }
+.stepper input { width: 4rem; height: 2.2rem; margin: 0 0.3rem; text-align: center; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+.toggles, .music-row, .sliders { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; align-items: center; margin-bottom: 0.75rem; }
+.music-row > span { font-weight: 600; }
+.sliders input { vertical-align: middle; accent-color: var(--accent); }
+.toggles input, .music-row input { accent-color: var(--accent); }
+@media (max-width: 500px) { .field { grid-template-columns: 1fr auto; } .field .small { grid-column: 1 / -1; margin-top: -0.4rem; } }

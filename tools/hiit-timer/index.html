@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HIIT timer · Hannah Dorothea</title>
+  <meta name="description" content="An interval timer for exercise, with spoken and visual warnings and background music.">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="../../">← Hannah Dorothea</a>
+    <h1>HIIT timer</h1>
+    <p class="lead">Exercise, rest, repeat. A voice and a change of colour warn you before each switch, so you can keep your eyes off the screen.</p>
+
+    <!-- The big timer. Its colour changes with the phase: yellow = get ready, green = exercise, blue = rest. -->
+    <section id="panel" class="hiit phase-idle" aria-label="Timer">
+      <div class="hiit-top">
+        <span id="phase" class="hiit-phase">Ready when you are</span>
+        <span id="round" class="hiit-round"></span>
+      </div>
+      <div class="hiit-ring">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <circle class="ring-bg" cx="100" cy="100" r="90"></circle>
+          <circle id="ring" class="ring-fg" cx="100" cy="100" r="90"></circle>
+        </svg>
+        <div class="hiit-centre">
+          <div id="warn" class="hiit-warn"></div>
+          <div id="time" class="hiit-time">1:00</div>
+          <div id="next" class="hiit-next"></div>
+        </div>
+      </div>
+      <div id="bar" class="hiit-bar" aria-hidden="true"></div>
+      <div class="hiit-total"><span id="total"></span></div>
+      <div class="hiit-buttons">
+        <button id="start" class="hiit-main" type="button">▶ Start</button>
+        <button id="skip" type="button" disabled>Skip ›</button>
+        <button id="reset" type="button" disabled>Reset</button>
+        <button id="full" type="button">⛶ Full screen</button>
+      </div>
+      <p id="live" class="visually-hidden" aria-live="polite"></p>
+    </section>
+
+    <h2>Settings</h2>
+    <fieldset id="settings" class="hiit-settings">
+      <div class="presets">
+        <span class="small">Quick picks:</span>
+        <button type="button" data-preset="60,20">60 / 20</button>
+        <button type="button" data-preset="45,15">45 / 15</button>
+        <button type="button" data-preset="40,20">40 / 20</button>
+        <button type="button" data-preset="30,30">30 / 30</button>
+        <button type="button" data-preset="20,10">20 / 10</button>
+      </div>
+
+      <div class="fields">
+        <div class="field">
+          <label for="work">Exercise</label>
+          <div class="stepper"><button type="button" data-for="work" data-d="-5" aria-label="Less">−</button><input id="work" type="number" min="5" max="900" step="5" inputmode="numeric"><button type="button" data-for="work" data-d="5" aria-label="More">+</button></div>
+          <span class="small">seconds</span>
+        </div>
+        <div class="field">
+          <label for="rest">Rest</label>
+          <div class="stepper"><button type="button" data-for="rest" data-d="-5" aria-label="Less">−</button><input id="rest" type="number" min="0" max="900" step="5" inputmode="numeric"><button type="button" data-for="rest" data-d="5" aria-label="More">+</button></div>
+          <span class="small">seconds</span>
+        </div>
+        <div class="field">
+          <label for="rounds">Rounds</label>
+          <div class="stepper"><button type="button" data-for="rounds" data-d="-1" aria-label="Fewer">−</button><input id="rounds" type="number" min="1" max="99" step="1" inputmode="numeric"><button type="button" data-for="rounds" data-d="1" aria-label="More">+</button></div>
+          <span class="small">exercises</span>
+        </div>
+        <div class="field">
+          <label for="prep">Get ready</label>
+          <div class="stepper"><button type="button" data-for="prep" data-d="-5" aria-label="Less">−</button><input id="prep" type="number" min="0" max="120" step="5" inputmode="numeric"><button type="button" data-for="prep" data-d="5" aria-label="More">+</button></div>
+          <span class="small">seconds before the first round</span>
+        </div>
+        <div class="field">
+          <label for="warnSecs">Warning</label>
+          <div class="stepper"><button type="button" data-for="warnSecs" data-d="-1" aria-label="Earlier">−</button><input id="warnSecs" type="number" min="0" max="30" step="1" inputmode="numeric"><button type="button" data-for="warnSecs" data-d="1" aria-label="Later">+</button></div>
+          <span class="small">seconds before each switch (0 = off)</span>
+        </div>
+      </div>
+      <p class="small" id="summary"></p>
+
+      <h3>Sound</h3>
+      <div class="toggles">
+        <label><input type="checkbox" id="voice"> Spoken warnings</label>
+        <label><input type="checkbox" id="beeps"> Beeps for the last 3 seconds</label>
+        <label><input type="checkbox" id="quietRest"> Calmer music during rest (no drums or bass)</label>
+      </div>
+
+      <div class="music-row">
+        <span>Music:</span>
+        <label><input type="radio" name="music" value="off"> Off</label>
+        <label><input type="radio" name="music" value="pump"> Pump (fast)</label>
+        <label><input type="radio" name="music" value="groove"> Groove (funky)</label>
+        <label><input type="radio" name="music" value="chill"> Chill (gentle)</label>
+        <button type="button" id="preview">▶ Listen</button>
+      </div>
+
+      <div class="sliders">
+        <label>Music volume <input type="range" id="musicVol" min="0" max="1" step="0.05"></label>
+        <label>Voice and beep volume <input type="range" id="cueVol" min="0" max="1" step="0.05"></label>
+      </div>
+    </fieldset>
+
+    <h2>Tips</h2>
+    <ul class="tips">
+      <li><b>Space bar</b> starts and pauses the timer.</li>
+      <li>The screen stays on while the timer runs (in most browsers).</li>
+      <li>On an iPhone, turn off silent mode to hear the music and beeps.</li>
+      <li>Your settings are saved in this browser for next time.</li>
+    </ul>
+
+    <p class="small">The music is made in your browser as you listen. This is a personal project, not fitness or medical advice: go at your own pace, and check with a health professional before starting a new kind of exercise.</p>
+
+    <!-- Sign-off: the sunflower photo with my name underneath, linking back to the home page -->
+    <footer class="signoff">
+      <a href="../../">
+        <img src="../../assets/sunflower-photo.jpg" alt="" width="56" height="56">
+        <span>Hannah Dorothea</span>
+      </a>
+    </footer>
+  </main>
+  <script src="music.js"></script>
+  <script src="timer.js"></script>
+</body>
+</html>
