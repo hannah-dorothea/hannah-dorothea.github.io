@@ -40,7 +40,19 @@ a:hover { color: #1f4d28; }
 /* Home page */
 .intro { margin-bottom: 3rem; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
 .intro-photo { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
-@media (max-width: 500px) { .intro-photo { width: 64px; height: 64px; } }
+@media (max-width: 500px) {
+  /* Phones: "Dorothea" goes on its own line, and the sunflower sits halfway down the name,
+     centred in the space between the end of the name and the right edge. */
+  .intro { display: grid; grid-template-columns: auto 1fr; column-gap: 1rem; }
+  .intro > div { display: contents; }               /* lets the name, photo and tagline line up in one grid */
+  .intro h1 { grid-column: 1; grid-row: 1; }
+  .intro h1 .name-2 { display: block; }
+  .intro-photo {
+    width: 64px; height: 64px; grid-column: 2; grid-row: 1; align-self: center; justify-self: center;
+    margin-bottom: calc(0.85rem + 4px);              /* ignore the gold line when centring up and down */
+  }
+  .tagline { grid-column: 1 / -1; }
+}
 .intro h1 { font-size: 2.8rem; letter-spacing: -0.01em; margin: 0 0 0.25rem; }
 .intro h1::after {
   /* a short gold line under your name */
