@@ -1,0 +1,42 @@
+/* Workout timer: extra styles on top of the site's style.css (which already has the .hiit timer panel).
+   Phase colours: red = high intensity, green = low intensity, blue = rest,
+   purple = warm-up and cool-down, yellow = get ready. */
+.hiit.phase-high { --phase: #a3261b; --phase-bg: #fde0dc; }
+.hiit.phase-low  { --phase: #2f6b3a; --phase-bg: #dcf2e0; }
+.hiit.phase-rest { --phase: #2f5ea8; --phase-bg: #dde9ff; }
+.hiit.phase-warm, .hiit.phase-cool { --phase: #6b4fa3; --phase-bg: #ece4fb; }
+.seg-high { background: #e0675c; } .seg-low { background: #5aa469; }
+.seg-warm, .seg-cool { background: #a48bd6; }
+
+/* While the timer runs, the settings below are greyed out and can't be changed. */
+#settings.locked { opacity: 0.55; pointer-events: none; }
+
+#settings input[type="text"], #settings input[type="number"] {
+  font: inherit; height: 2.2rem; padding: 0 0.4rem; text-align: center;
+  border: 1px solid var(--line); border-radius: 6px; background: #fff;
+}
+.wt-time, #cycles, #warnSecs { width: 4.5rem; }
+#settings select { font: inherit; height: 2.2rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+
+/* My workouts: a list of buttons to tap. */
+.wt-library { list-style: none; padding: 0; margin: 0 0 0.75rem; display: grid; gap: 0.4rem; }
+.wt-library li { display: flex; gap: 0.5rem; align-items: center; }
+.wt-library .wt-open { flex: 1; text-align: left; display: flex; justify-content: space-between; gap: 1rem; }
+.wt-library .wt-open.current { border-color: var(--accent); background: var(--panel); font-weight: 600; }
+.wt-library .wt-len { color: var(--muted); font-weight: 400; }
+.wt-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0 1rem; }
+
+.wt-name { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.wt-name label { font-weight: 600; }
+#settings .wt-name input { flex: 1; min-width: 10rem; text-align: left; }
+.wt-grid { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; margin: 0.75rem 0; }
+.wt-grid label { font-weight: 600; }
+
+/* One block: a card with its steps and how many times to repeat them. */
+.wt-block { border: 1px solid var(--line); border-radius: 12px; padding: 0.75rem; margin-bottom: 0.75rem; background: #fff; }
+.wt-block-head { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; justify-content: space-between; margin-bottom: 0.5rem; }
+.wt-block-head b { font-family: var(--serif); color: var(--accent); }
+.wt-step { display: flex; gap: 0.5rem; align-items: center; margin: 0.35rem 0; padding-left: 0.6rem; border-left: 6px solid var(--line); }
+.wt-step.high { border-left-color: #e0675c; } .wt-step.low { border-left-color: #5aa469; } .wt-step.rest { border-left-color: #7aa2e3; }
+.wt-x { width: 2.2rem; height: 2.2rem; padding: 0; }
+.wt-summary { font-weight: 600; }
