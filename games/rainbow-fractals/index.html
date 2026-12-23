@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rainbow fractals · Hannah Dorothea</title>
+  <meta name="description" content="A touch toy for babies: a glowing pencil draws swirls from the Mandelbrot set wherever little fingers touch the screen.">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head>
+<body>
+  <main class="page wide">
+    <a class="back" href="../">← Games</a>
+    <h1>Rainbow fractals</h1>
+    <p class="lead">A touch toy for babies. Touch the screen and a glowing pencil starts drawing from your finger, slowly tracing the swirls and spirals of a fractal. Each touch brings the next colour of the rainbow.</p>
+
+    <div class="game-box fractal-box" id="box">
+      <canvas id="game" aria-label="Rainbow fractals: touch to make fractals"></canvas>
+      <p id="hint" class="fractal-hint">Getting the drawings ready…</p>
+    </div>
+    <div class="game-controls">
+      <button id="full" type="button">⛶ Full screen</button>
+    </div>
+
+    <h2>For grown-ups</h2>
+    <ul class="tips">
+      <li><b>Touch anywhere:</b> each touch starts a new drawing from that spot. Older drawings keep going, and fade away once their pencil leaves the screen.</li>
+      <li><b>Gentle colours:</b> each new drawing is the next colour along the rainbow. Nothing flashes, and there is no sound.</li>
+      <li><b>The fractal</b> is the Mandelbrot set: the famous shape you get by repeating one simple sum, z² + c, over and over. Its edge has endless detail, however far you zoom in. The pencil follows a curve that wraps around that edge, at eight different spots and zoom levels.</li>
+      <li><b>Full screen</b> hides everything else on the screen. The screen stays on while the toy is open.</li>
+      <li><b>On a computer,</b> clicking or pressing any key starts a drawing too.</li>
+    </ul>
+
+    <h2>Lock the phone to this page</h2>
+    <p>Full screen alone doesn't stop little fingers from pressing the back or home button. Phones have a built-in setting that locks the screen to one app until you unlock it. Set it up once, and then use it whenever you hand over the phone.</p>
+
+    <h3>Android: App pinning</h3>
+    <ol class="tips">
+      <li>Open <b>Settings</b> and search for <b>pin</b>. The setting is called <b>App pinning</b>, or <b>Pin app</b> on Samsung phones.</li>
+      <li>Turn it on, and turn on asking for your PIN (or pattern) before unpinning.</li>
+      <li>Open this page in your browser, then open the <b>recent apps</b> view (the ||| button, or swipe up from the bottom and hold).</li>
+      <li>Tap the browser's icon at the top of its card and choose <b>Pin this app</b>.</li>
+      <li>To unpin: hold the <b>back</b> and <b>recent apps</b> buttons together, or swipe up and hold if you use gestures. Then unlock the phone.</li>
+    </ol>
+
+    <h3>iPhone and iPad: Guided Access</h3>
+    <ol class="tips">
+      <li>Open <b>Settings</b> → <b>Accessibility</b> → <b>Guided Access</b> and turn it on.</li>
+      <li>Under <b>Passcode Settings</b>, set a Guided Access passcode.</li>
+      <li>Open this page in Safari, then quickly press the <b>side button</b> three times (or the <b>home button</b> on older models). Tap <b>Start</b>.</li>
+      <li>To stop: press the same button three times again and enter your passcode.</li>
+    </ol>
+    <p class="small">iPhones don't let web pages go full screen, but Guided Access still keeps the toy on screen.</p>
+
+    <!-- Sign-off: the sunflower photo with my name underneath, linking back to the home page -->
+    <footer class="signoff">
+      <a href="../../">
+        <img src="../../assets/sunflower-photo.jpg" alt="" width="56" height="56">
+        <span>Hannah Dorothea</span>
+      </a>
+    </footer>
+  </main>
+  <script src="fractals.js"></script>
+  <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c4aeeeaa9c0b43aea60f724ebf2b6980"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

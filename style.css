@@ -230,3 +230,18 @@ button:disabled { opacity: 0.45; cursor: default; }
 .sliders input { vertical-align: middle; accent-color: var(--accent); }
 .toggles input, .music-row input { accent-color: var(--accent); }
 @media (max-width: 500px) { .field { grid-template-columns: 1fr auto; } .field .small { grid-column: 1 / -1; margin-top: -0.4rem; } }
+
+/* Rainbow fractals */
+.fractal-box { margin-bottom: 0; }
+.fractal-box #game { background: #000; touch-action: none; aspect-ratio: 16 / 10; }
+@media (max-width: 600px) { .fractal-box #game { aspect-ratio: 3 / 4; } }   /* taller on phones */
+.fractal-hint {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; margin: 0;
+  color: rgba(255, 255, 255, 0.55); font-size: 1.3rem; pointer-events: none; transition: opacity 1.5s;
+}
+.fractal-hint.gone { opacity: 0; }
+.fractal-box:fullscreen, .fractal-box:-webkit-full-screen { background: #000; margin: 0; }
+.fractal-box:fullscreen #game, .fractal-box:-webkit-full-screen #game {
+  width: 100vw; height: 100vh; aspect-ratio: auto; border-radius: 0; box-shadow: none;
+}
+.page h3 { font-family: var(--serif); color: var(--accent); margin: 1.5rem 0 0.25rem; }

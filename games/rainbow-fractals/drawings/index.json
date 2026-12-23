@@ -1,0 +1,58 @@
+[
+  {
+    "name": "seahorse-valley",
+    "file": "seahorse-valley.bin",
+    "jumpAt": 24383,
+    "length": 13.747,
+    "level": 95
+  },
+  {
+    "name": "seahorse-spiral",
+    "file": "seahorse-spiral.bin",
+    "jumpAt": 22410,
+    "length": 40.652,
+    "level": 110
+  },
+  {
+    "name": "elephant-valley",
+    "file": "elephant-valley.bin",
+    "jumpAt": 38336,
+    "length": 22.35,
+    "level": 70
+  },
+  {
+    "name": "double-spiral",
+    "file": "double-spiral.bin",
+    "jumpAt": 8823,
+    "length": 12.392,
+    "level": 70
+  },
+  {
+    "name": "seahorse-tail",
+    "file": "seahorse-tail.bin",
+    "jumpAt": 40506,
+    "length": 27.78,
+    "level": 150
+  },
+  {
+    "name": "double-spiral-deep",
+    "file": "double-spiral-deep.bin",
+    "jumpAt": 7987,
+    "length": 10.469,
+    "level": 100
+  },
+  {
+    "name": "mini-spirals",
+    "file": "mini-spirals.bin",
+    "jumpAt": 8759,
+    "length": 11.824,
+    "level": 160
+  },
+  {
+    "name": "curls",
+    "file": "curls.bin",
+    "jumpAt": 27111,
+    "length": 25.905,
+    "level": 200
+  }
+]
