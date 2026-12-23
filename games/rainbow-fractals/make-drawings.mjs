@@ -28,7 +28,7 @@ const SIZE = 2048;              // points across, for contour lines: higher = fi
 const FAMILIES = [
   {
     id: "mandelbrot", name: "Mandelbrot set",
-    about: "Take a number c, start at 0 and keep doing z² + c. The Mandelbrot set is every c where z never flies off. Its edge has endless detail: spirals, seahorses and tiny copies of the whole set. It's named after Benoit Mandelbrot, who explored it with computers around 1980.",
+    about: "Take a number c, start z at 0, and keep doing z² + c. The Mandelbrot set is every c where z stays small forever, instead of growing without end. Its edge has endless detail: spirals, seahorses and tiny copies of the whole set. It's named after Benoit Mandelbrot, who explored it with computers around 1980.",
     drawings: [
       // cx, cy: the centre; span: how wide a piece (smaller = more zoomed in);
       // levels: which contour lines to try (higher = closer to the set). The longest one wins.
