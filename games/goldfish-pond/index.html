@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goldfish pond · Hannah Dorothea</title>
+  <meta name="description" content="A calm game for young children: tap the sunny pond to drop fish food, and watch the goldfish swim over to gobble it up.">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head>
+<body>
+  <main class="page wide">
+    <a class="back" href="../">← Games</a>
+    <h1>Goldfish pond</h1>
+    <p class="lead">A sunny pond full of goldfish. Tap the water to drop some fish food, and watch a goldfish swim over to gobble it up.</p>
+
+    <div class="game-box pond-box" id="box">
+      <canvas id="game" aria-label="Goldfish pond: tap the water to feed the fish"></canvas>
+      <div class="pond-score" aria-live="polite">🐟 Fed: <b id="fed">0</b></div>
+      <div id="overlay" class="game-overlay pond-overlay">
+        <h2>Goldfish pond</h2>
+        <p>Tap the water to feed the fish.</p>
+        <button id="play" type="button" class="big-play pond-play">▶ Play</button>
+      </div>
+    </div>
+    <div class="game-controls">
+      <button id="music" type="button" aria-pressed="true">🎵 Music on</button>
+      <button id="full" type="button">⛶ Full screen</button>
+    </div>
+
+    <h2>For grown-ups</h2>
+    <ul class="tips">
+      <li><b>Tap or click the water</b> to make ripples and drop a pellet of fish food. The nearest goldfish swims over to eat it, with a happy "bloop".</li>
+      <li><b>Slide a finger</b> through the water to stir it up (on a computer, click and drag).</li>
+      <li><b>No lives, no timer:</b> the counter just shows how many times the fish have been fed. Fed fish grow a tiny bit, until they're fully grown.</li>
+      <li><b>Calm music</b> plays while you're at the pond. It's made live in your browser, note by note.</li>
+      <li><b>Full screen</b> hides everything else on the screen. On a computer, press Esc to leave it. On a phone, the back button leaves it: to lock the phone to the game, see the <a href="../rainbow-fractals/#lock">guide on the Rainbow fractals page</a>.</li>
+    </ul>
+
+    <!-- Sign-off: the sunflower photo with my name underneath, linking back to the home page -->
+    <footer class="signoff">
+      <a href="../../">
+        <img src="../../assets/sunflower-photo.jpg" alt="" width="56" height="56">
+        <span>Hannah Dorothea</span>
+      </a>
+    </footer>
+  </main>
+  <script src="pond.js"></script>
+  <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c4aeeeaa9c0b43aea60f724ebf2b6980"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
