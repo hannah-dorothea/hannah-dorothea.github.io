@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rainbow fractals · Hannah Dorothea</title>
-  <meta name="description" content="A touch toy for babies: a glowing pencil draws swirls from the Mandelbrot set wherever little fingers touch the screen.">
+  <meta name="description" content="A drawing toy for ages 0 to 100: touch the screen and a glowing pencil draws a fractal, from the Mandelbrot set to the Koch snowflake.">
   <link rel="stylesheet" href="../../style.css">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
@@ -14,26 +14,29 @@
   <main class="page wide">
     <a class="back" href="../">← Games</a>
     <h1>Rainbow fractals</h1>
-    <p class="lead">A touch toy for babies. Touch the screen and a glowing pencil starts drawing from your finger, slowly tracing the swirls and spirals of a fractal. Each touch brings the next colour of the rainbow.</p>
+    <p class="lead">A drawing toy for ages 0 to 100. Touch the screen and a glowing pencil starts drawing from your finger, slowly tracing a fractal: the Mandelbrot set, a Koch snowflake, a dragon curve and more. Each touch brings the next colour of the rainbow.</p>
 
     <div class="game-box fractal-box" id="box">
       <canvas id="game" aria-label="Rainbow fractals: touch to make fractals"></canvas>
       <p id="hint" class="fractal-hint">Getting the drawings ready…</p>
     </div>
-    <div class="game-controls">
+    <div class="game-controls fractal-controls">
+      <label for="family">Fractal</label>
+      <select id="family"></select>
       <button id="full" type="button">⛶ Full screen</button>
     </div>
+    <p id="about" class="fractal-about"></p>
 
     <h2>For grown-ups</h2>
     <ul class="tips">
       <li><b>Touch anywhere:</b> each touch starts a new drawing from that spot. Older drawings keep going, and fade away once their pencil leaves the screen.</li>
       <li><b>Gentle colours:</b> each new drawing is the next colour along the rainbow. Nothing flashes, and there is no sound.</li>
-      <li><b>The fractal</b> is the Mandelbrot set: the famous shape you get by repeating one simple sum, z² + c, over and over. Its edge has endless detail, however far you zoom in. The pencil follows a curve that wraps around that edge, at eight different spots and zoom levels.</li>
+      <li><b>Choose a fractal</b> from the menu under the toy. Each touch draws one of a few pieces or versions of it, picked at random. The menu is outside the toy, so little fingers can't change it.</li>
       <li><b>Full screen</b> hides everything else on the screen. The screen stays on while the toy is open.</li>
       <li><b>On a computer,</b> clicking or pressing any key starts a drawing too.</li>
     </ul>
 
-    <h2>Lock the phone to this page</h2>
+    <h2 id="lock">Lock the phone to this page</h2>
     <p>Full screen alone doesn't stop little fingers from pressing the back or home button. Phones have a built-in setting that locks the screen to one app until you unlock it. Set it up once, and then use it whenever you hand over the phone.</p>
 
     <h3>Android: App pinning</h3>

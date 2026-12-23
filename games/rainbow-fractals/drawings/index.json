@@ -1,58 +1,170 @@
 [
   {
-    "name": "seahorse-valley",
-    "file": "seahorse-valley.bin",
-    "jumpAt": 24383,
-    "length": 13.747,
-    "level": 95
+    "id": "mandelbrot",
+    "name": "Mandelbrot set",
+    "about": "Take a number c, start at 0 and keep doing z² + c. The Mandelbrot set is every c where z never flies off. Its edge has endless detail: spirals, seahorses and tiny copies of the whole set. It's named after Benoit Mandelbrot, who explored it with computers around 1980.",
+    "whole": false,
+    "drawings": [
+      {
+        "name": "seahorse-valley",
+        "file": "mandelbrot-seahorse-valley.bin",
+        "jumpAt": 24383,
+        "length": 13.747
+      },
+      {
+        "name": "seahorse-spiral",
+        "file": "mandelbrot-seahorse-spiral.bin",
+        "jumpAt": 22410,
+        "length": 40.652
+      },
+      {
+        "name": "elephant-valley",
+        "file": "mandelbrot-elephant-valley.bin",
+        "jumpAt": 38336,
+        "length": 22.35
+      },
+      {
+        "name": "double-spiral",
+        "file": "mandelbrot-double-spiral.bin",
+        "jumpAt": 8823,
+        "length": 12.392
+      },
+      {
+        "name": "seahorse-tail",
+        "file": "mandelbrot-seahorse-tail.bin",
+        "jumpAt": 40506,
+        "length": 27.78
+      },
+      {
+        "name": "double-spiral-deep",
+        "file": "mandelbrot-double-spiral-deep.bin",
+        "jumpAt": 7987,
+        "length": 10.469
+      },
+      {
+        "name": "mini-spirals",
+        "file": "mandelbrot-mini-spirals.bin",
+        "jumpAt": 8759,
+        "length": 11.824
+      },
+      {
+        "name": "curls",
+        "file": "mandelbrot-curls.bin",
+        "jumpAt": 27111,
+        "length": 25.905
+      }
+    ]
   },
   {
-    "name": "seahorse-spiral",
-    "file": "seahorse-spiral.bin",
-    "jumpAt": 22410,
-    "length": 40.652,
-    "level": 110
+    "id": "julia",
+    "name": "Julia sets",
+    "about": "Cousins of the Mandelbrot set: the same sum, z² + c, but now c stays fixed and the starting point changes. Every c gives a different shape, from rabbits to dragons. Gaston Julia studied them in 1918, long before computers could draw them.",
+    "whole": true,
+    "drawings": [
+      {
+        "name": "rabbit",
+        "file": "julia-rabbit.bin",
+        "jumpAt": 34805,
+        "length": 15.716
+      },
+      {
+        "name": "dragon",
+        "file": "julia-dragon.bin",
+        "jumpAt": 21183,
+        "length": 9.366
+      },
+      {
+        "name": "spiral",
+        "file": "julia-spiral.bin",
+        "jumpAt": 6624,
+        "length": 8.284
+      }
+    ]
   },
   {
-    "name": "elephant-valley",
-    "file": "elephant-valley.bin",
-    "jumpAt": 38336,
-    "length": 22.35,
-    "level": 70
+    "id": "koch",
+    "name": "Koch snowflake",
+    "about": "Start with a triangle. Bump a smaller triangle out of the middle of every edge, then do it again and again, forever. The edge grows infinitely long, yet the snowflake never gets any bigger. Helge von Koch described it in 1904.",
+    "whole": true,
+    "drawings": [
+      {
+        "name": "snowflake",
+        "file": "koch-snowflake.bin",
+        "jumpAt": 769,
+        "length": 9.853
+      },
+      {
+        "name": "edge",
+        "file": "koch-edge.bin",
+        "jumpAt": 2305,
+        "length": 5.057
+      }
+    ]
   },
   {
-    "name": "double-spiral",
-    "file": "double-spiral.bin",
-    "jumpAt": 8823,
-    "length": 12.392,
-    "level": 70
+    "id": "dragon",
+    "name": "Dragon curves",
+    "about": "Fold a strip of paper in half again and again, then open every fold to a right angle: the paper traces a dragon. It never crosses itself, and copies of it fit together perfectly, like tiles.",
+    "whole": true,
+    "drawings": [
+      {
+        "name": "heighway-dragon",
+        "file": "dragon-heighway-dragon.bin",
+        "jumpAt": 496,
+        "length": 29.257
+      },
+      {
+        "name": "levy-c-curve",
+        "file": "dragon-levy-c-curve.bin",
+        "jumpAt": 2070,
+        "length": 29.257
+      }
+    ]
   },
   {
-    "name": "seahorse-tail",
-    "file": "seahorse-tail.bin",
-    "jumpAt": 40506,
-    "length": 27.78,
-    "level": 150
+    "id": "sierpinski",
+    "name": "Sierpiński triangle",
+    "about": "Cut a triangle from the middle of a triangle, then from the middle of every smaller triangle, forever. The pencil follows one unbroken zigzag line that ends up tracing the same shape. Wacław Sierpiński described it in 1915.",
+    "whole": true,
+    "drawings": [
+      {
+        "name": "arrowhead",
+        "file": "sierpinski-arrowhead.bin",
+        "jumpAt": 487,
+        "length": 15.438
+      },
+      {
+        "name": "square-curve",
+        "file": "sierpinski-square-curve.bin",
+        "jumpAt": 1193,
+        "length": 20.125
+      }
+    ]
   },
   {
-    "name": "double-spiral-deep",
-    "file": "double-spiral-deep.bin",
-    "jumpAt": 7987,
-    "length": 10.469,
-    "level": 100
-  },
-  {
-    "name": "mini-spirals",
-    "file": "mini-spirals.bin",
-    "jumpAt": 8759,
-    "length": 11.824,
-    "level": 160
-  },
-  {
-    "name": "curls",
-    "file": "curls.bin",
-    "jumpAt": 27111,
-    "length": 25.905,
-    "level": 200
+    "id": "space-filling",
+    "name": "Space-filling curves",
+    "about": "A single line that bends back and forth so cleverly that, if you kept going forever, it would pass through every point of a square. Giuseppe Peano found the first one in 1890, and David Hilbert a simpler one a year later.",
+    "whole": true,
+    "drawings": [
+      {
+        "name": "hilbert",
+        "file": "space-filling-hilbert.bin",
+        "jumpAt": 1024,
+        "length": 29.243
+      },
+      {
+        "name": "peano",
+        "file": "space-filling-peano.bin",
+        "jumpAt": 365,
+        "length": 25.2
+      },
+      {
+        "name": "moore",
+        "file": "space-filling-moore.bin",
+        "jumpAt": 257,
+        "length": 29.7
+      }
+    ]
   }
 ]

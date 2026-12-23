@@ -103,6 +103,10 @@ function loadScores() {
   catch (e) { return []; }
 }
 function saveScores(list) { try { localStorage.setItem(SCORE_KEY, JSON.stringify(list)); } catch (e) {} }
+// The last name typed in, so it can be filled in for next time.
+const NAME_KEY = "busyBee.lastName";
+function loadName() { try { return localStorage.getItem(NAME_KEY) || ""; } catch (e) { return ""; } }
+function saveName(name) { try { localStorage.setItem(NAME_KEY, name); } catch (e) {} }
 function makesTheBoard(score, list) { return score > 0 && (list.length < 10 || score > list[list.length - 1].score); }
 function addScore(list, entry) {
   return [...list, entry].sort((a, b) => b.score - a.score || a.date.localeCompare(b.date)).slice(0, 10);
@@ -473,7 +477,7 @@ if (typeof document !== "undefined") {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   function scoreTable(list, highlight) {
-    if (!list.length) return '<p class="small">No high scores yet. Be the first!</p>';
+    if (!list.length) return '<p class="small">No scores on this device yet. Be the first!</p>';
     return '<table class="scores"><thead><tr><th>#</th><th>Name</th><th>Pollen</th><th>Level</th><th>Date</th></tr></thead><tbody>' +
       list.map((s, i) => `<tr${s === highlight ? ' class="mine"' : ""}><td>${i + 1}</td><td>${esc(s.name)}</td><td>${s.score}</td><td>${s.level}</td><td>${esc(s.date)}</td></tr>`).join("") +
       "</tbody></table>";
@@ -484,7 +488,7 @@ if (typeof document !== "undefined") {
     showOverlay(`<h2>Busy Bee</h2>
       <p>Help the little bee collect pollen from the sunflowers and fly it home to the hive.</p>
       <p class="small">Small sunflowers have 1 drop of pollen, big ones have 2. You have 3 lives.</p>
-      <button id="play" type="button">Play</button> <button id="board" type="button" class="quiet">High scores</button>`);
+      <button id="play" type="button">Play</button> <button id="board" type="button" class="quiet">Best scores</button>`);
     overlay.querySelector("#play").onclick = newGame;
     overlay.querySelector("#board").onclick = () => showBoard(null);
   }
@@ -507,13 +511,18 @@ if (typeof document !== "undefined") {
     const reached = levelNo + 1;
     if (makesTheBoard(score, list)) {
       showOverlay(`<h2>${heading}</h2>
-        <p>You collected <b>${score}</b> pollen. That's a high score!</p>
+        <p>You collected <b>${score}</b> pollen. That's one of the best scores on this device!</p>
         <form id="nameForm"><label for="name">Your name</label>
         <input id="name" maxlength="12" autocomplete="off" required>
         <button type="submit">Save</button></form>`);
+      const nameBox = overlay.querySelector("#name");
+      nameBox.value = loadName();                          // last time's name, ready to keep or type over
+      nameBox.focus(); nameBox.select();
       overlay.querySelector("#nameForm").onsubmit = e => {
         e.preventDefault();
-        const entry = { name: overlay.querySelector("#name").value.trim() || "Bee", score, level: reached,
+        const name = nameBox.value.trim() || "Bee";
+        saveName(name);
+        const entry = { name, score, level: reached,
                         date: new Date().toISOString().slice(0, 10) };
         const updated = addScore(list, entry);
         saveScores(updated);
@@ -529,8 +538,8 @@ if (typeof document !== "undefined") {
   }
 
   function showBoard(highlight) {
-    showOverlay(`<h2>High scores</h2>${scoreTable(loadScores(), highlight)}
-      <p class="small">Scores are saved in this browser only.</p>
+    showOverlay(`<h2>Best scores on this device</h2>${scoreTable(loadScores(), highlight)}
+      <p class="small">Only games played on this device are shown here. Scores aren't shared online.</p>
       <button id="again" type="button">Play</button>`);
     // the highlighted entry is a copy after loading, so match it by its details
     if (highlight) {
@@ -552,8 +561,9 @@ if (typeof document !== "undefined") {
   canvas.addEventListener("pointerdown", e => { e.preventDefault(); flap(); });
   document.addEventListener("visibilitychange", () => { if (document.hidden && state === "playing") state = "paused"; });
 
-  // Shortcuts for testing, e.g. busyBeeTest.startLevel(2) jumps to level 3; skipTo(x) jumps along the level.
-  window.busyBeeTest = { startLevel, skipTo: x => { camX = x; } };
+  // Shortcuts for testing, e.g. busyBeeTest.startLevel(2) jumps to level 3; skipTo(x) jumps along the level;
+  // end(points) ends a game with that many pollen, to check the score screens.
+  window.busyBeeTest = { startLevel, skipTo: x => { camX = x; }, end: points => { score = points; endRun(false); } };
   showTitle();
   requestAnimationFrame(frame);
 }

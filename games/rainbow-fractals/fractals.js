@@ -17,6 +17,7 @@
   const MAX_DRAWINGS = 6;       // more than this at once, and the oldest starts fading
   const LINE_WIDTH = 2;         // thickness of the pencil line
   const ZOOM = 1.1;             // how big the picture is, compared with the screen
+  const WHOLE = 0.9;            // how big whole shapes are, compared with the shorter side of the screen
 
   // The drawings are worked out in advance by make-drawings.mjs and saved in drawings/.
   // Each is a list of points along a curve that wraps around the edge of the Mandelbrot set.
@@ -35,18 +36,48 @@
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
   }
 
-  // ---- Download the drawings ----
-  fetch("drawings/index.json").then(r => r.json()).then(list => {
-    for (const item of list) {
+  // ---- Choosing a fractal, and downloading its drawings ----
+  // drawings/index.json lists the fractal families, each with its drawings. Only the chosen
+  // family's drawings are downloaded, and each only once.
+  const choose = document.getElementById("family");
+  const about = document.getElementById("about");
+  let families = [];
+  let family = null;
+  const loaded = {};            // family id → its drawings, once downloaded
+
+  function useFamily(id) {
+    family = families.find(f => f.id === id) || families[0];
+    choose.value = family.id;
+    about.textContent = family.about;
+    try { localStorage.setItem("rainbowFractals.family", family.id); } catch (err) { /* private mode: fine */ }
+    drawings.length = 0;                                  // clear the screen for the new fractal
+    ready.length = 0;
+    if (loaded[family.id]) { ready.push(...loaded[family.id]); return; }
+    if (hint) { hint.textContent = "Getting the drawings ready…"; hint.classList.remove("gone"); }
+    const wanted = family;
+    Promise.all(family.drawings.map(item =>
       fetch("drawings/" + item.file).then(r => r.arrayBuffer()).then(bytes => {
         const raw = new Uint16Array(bytes);
         const line = new Float32Array(raw.length);
         for (let k = 0; k < raw.length; k++) line[k] = raw[k] / 65535;   // back to fractions of the picture
-        ready.push({ spot: item, line, jumpAt: item.jumpAt, length: item.length });
-        if (ready.length === 1 && hint) hint.textContent = "Touch the screen";
-      });
-    }
+        return { spot: item, line, jumpAt: item.jumpAt, length: item.length };
+      })
+    )).then(list => {
+      loaded[wanted.id] = list;
+      if (family !== wanted) return;                      // chosen something else meanwhile
+      ready.push(...list);
+      if (hint) hint.textContent = "Touch the screen";
+    });
+  }
+
+  fetch("drawings/index.json").then(r => r.json()).then(list => {
+    families = list;
+    for (const f of families) choose.add(new Option(f.name, f.id));
+    let saved = null;
+    try { saved = localStorage.getItem("rainbowFractals.family"); } catch (err) { /* fine */ }
+    useFamily(saved);
   });
+  choose.addEventListener("change", () => { useFamily(choose.value); choose.blur(); });
 
   // ---- Starting a drawing ----
   // Each drawing has its own hidden canvas. The pencil adds a little more line to it every
@@ -59,7 +90,8 @@
     const layer = document.createElement("canvas");
     layer.width = canvas.width; layer.height = canvas.height;
     const lctx = layer.getContext("2d");
-    const size = Math.max(width, height) * ZOOM;
+    // close-ups fill the screen; whole shapes (like the snowflake) are drawn small enough to fit
+    const size = family && family.whole ? Math.min(width, height) * WHOLE : Math.max(width, height) * ZOOM;
     const turn = Math.random() * Math.PI * 2;
     // the picture's starting point goes under the finger
     lctx.setTransform(ratio, 0, 0, ratio, 0, 0);
@@ -209,6 +241,7 @@
     ready: () => ready.length,
     start: (x, y, name) => start(x, y, name === undefined ? undefined : ready.find(r => r.spot.name === name)),
     lines: () => ready,
+    family: id => useFamily(id),
     jump: px => drawings.length && pencil(drawings[drawings.length - 1], px),
     info: () => drawings.map(d => ({ name: d.picture.spot.name, point: d.point, fading: d.fadeFrom !== null })),
   };
