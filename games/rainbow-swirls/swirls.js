@@ -12,7 +12,9 @@
 
   // ---- Settings you can play with ----
   const CELLS_ACROSS = 130;   // water grid along the longer side (more = finer swirls, but slower)
-  const DETAIL = 3;           // the colour grid has this many times more squares across (sharper picture)
+  const MAX_DETAIL = 6;       // the colour grid has up to this many times more squares across (sharper picture)
+  const PIXELS_PER_SQUARE = 1.5; // aim for one colour square per this many screen pixels
+  const MAX_COLOUR_SQUARES = 320000; // never more colour squares than this in total (keeps phones smooth)
   const FADE_SECONDS = 20;    // colour drops to about a third in this time
   const SWIRL = 3;            // extra spin for small swirls (the "turbulence")
   const GLOW = 3;             // how bright the colours shine
@@ -27,6 +29,8 @@
   let width = 0, height = 0, ratio = 1;
   let W = 0, H = 0;           // water grid size in cells
   let DW = 0, DH = 0;         // colour grid size in cells
+  let DETAIL = 3;             // colour squares per water square, chosen to suit the screen
+  let detailLimit = MAX_DETAIL;  // lowered automatically if the device can't keep up
   let u, v, u0, v0, p, div, curl;  // water grid
   let r, g, b, r0, g0, b0;         // colour grid
   let picture, pictureCtx, img;    // one pixel per colour cell, stretched to fill the screen
@@ -38,6 +42,9 @@
     canvas.width = Math.round(width * ratio); canvas.height = Math.round(height * ratio);
     const scale = CELLS_ACROSS / Math.max(width, height);
     W = Math.max(20, Math.round(width * scale)); H = Math.max(20, Math.round(height * scale));
+    // bigger screens get a finer colour grid, so the colour stays sharp when stretched
+    DETAIL = Math.max(3, Math.min(detailLimit, Math.round(canvas.width / PIXELS_PER_SQUARE / (W - 2))));
+    while (DETAIL > 3 && (W - 2) * (H - 2) * DETAIL * DETAIL > MAX_COLOUR_SQUARES) DETAIL--;
     DW = (W - 2) * DETAIL; DH = (H - 2) * DETAIL;
     const F = n => new Float32Array(n);
     u = F(W * H); v = F(W * H); u0 = F(W * H); v0 = F(W * H); p = F(W * H); div = F(W * H); curl = F(W * H);
@@ -76,7 +83,7 @@
     const cx = px * DW - 0.5, cy = py * DH - 0.5, rad = radius * DETAIL, reach = Math.ceil(rad * 2.5);
     for (let y = Math.max(0, Math.floor(cy - reach)); y <= Math.min(DH - 1, cy + reach); y++) {
       for (let x = Math.max(0, Math.floor(cx - reach)); x <= Math.min(DW - 1, cx + reach); x++) {
-        const dx = x - cx, dy = y - cy, w = Math.exp(-(dx * dx + dy * dy) / (rad * rad)) * amount;
+        const dx = x - cx, dy = y - cy, q = (dx * dx + dy * dy) / (rad * rad), w = Math.exp(-q * q) * amount;   // a brush with a firmer edge
         if (w < 0.004) continue;
         const i = x + y * DW;
         r[i] += col[0] * w; g[i] += col[1] * w; b[i] += col[2] * w;
@@ -216,23 +223,32 @@
     for (let i = 0; i < DW * DH; i++) { r[i] *= fade; g[i] *= fade; b[i] *= fade; }
   }
 
+  // Turn an amount of colour into a brightness from 0 to 255. The S-shaped curve
+  // dims faint haze and firms up edges, so the swirls look crisper.
+  function crisp(amount) {
+    const c = 1 - Math.exp(-GLOW * amount);
+    return 255 * c * c * (3 - 2 * c);
+  }
+
   function draw() {
     const d = img.data;
     for (let i = 0, k = 0; i < DW * DH; i++, k += 4) {
-      // soft glow: lots of colour gets brighter but never harsh
-      d[k] = 255 * (1 - Math.exp(-GLOW * r[i])); d[k + 1] = 255 * (1 - Math.exp(-GLOW * g[i]));
-      d[k + 2] = 255 * (1 - Math.exp(-GLOW * b[i])); d[k + 3] = 255;
+      d[k] = crisp(r[i]); d[k + 1] = crisp(g[i]); d[k + 2] = crisp(b[i]); d[k + 3] = 255;
     }
     pictureCtx.putImageData(img, 0, 0);
     ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = "high";
     ctx.drawImage(picture, 0, 0, canvas.width, canvas.height);
   }
 
-  let last = performance.now();
+  let last = performance.now(), busy = 10;   // busy = how long a frame's work takes (milliseconds, averaged)
   function frame(now) {
     const dt = Math.min(0.033, (now - last) / 1000); last = now;
+    const t0 = performance.now();
     step(dt);
     draw();
+    busy = 0.95 * busy + 0.05 * (performance.now() - t0);
+    // if this device is struggling, use a slightly coarser colour grid (starts the picture afresh)
+    if (busy > 24 && DETAIL > 3) { detailLimit = DETAIL - 1; resize(); busy = 10; }
     requestAnimationFrame(frame);
   }
 
