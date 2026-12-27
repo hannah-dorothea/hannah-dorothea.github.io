@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pick an age · Hannah Dorothea</title>
+  <meta name="description" content="Fun, sourced facts about what babies and young children are up to, from before birth to age 7, with gentle games to try together.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="age.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="../">← Hannah Dorothea</a>
+    <h1>Pick an age</h1>
+    <p class="lead">Tiny humans are doing amazing things all the time, most of them invisible. Pick an age to find out what’s going on in there, plus some silly facts and gentle games to try together.</p>
+    <p class="small">Every child grows at their own pace, so these are fun facts, not checklists. If anything here makes you wonder, your GP or child health nurse is always happy to chat.</p>
+
+    <!-- The age buttons are made by age.js from the list in facts.js -->
+    <nav id="picker" class="age-picker" aria-label="Choose an age"></nav>
+
+    <!-- The card for the chosen age -->
+    <section id="card" class="age-card" aria-live="polite" hidden></section>
+
+    <p class="small">The age you choose stays on your screen. It is not saved or sent anywhere.</p>
+
+    <footer class="age-footer">
+      <p><strong>Know a fun fact that isn’t here?</strong> Send it through this form <em>(form link coming)</em> with the age it fits and a link to where you found it. Please don’t include names or personal details about children. I read every suggestion, but can’t promise to add them all.</p>
+      <p>Every child is different. Ages here are rough ranges, and “not yet” is always a fine answer. If you’re ever worried, ask your GP or child health nurse.</p>
+      <p>Every fact has a numbered source at the bottom of its card. Most are health services, hospitals, universities or research journals.</p>
+      <p>This is a personal project, made for fun. It isn’t medical advice and isn’t connected to any employer or government agency.</p>
+      <p>Visits to this page are counted, without cookies. The age you choose is not saved or sent anywhere. Fun facts sent through the form go to the site owner for review.</p>
+    </footer>
+  </main>
+  <script src="facts.js"></script>
+  <script src="age.js"></script>
+  <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c4aeeeaa9c0b43aea60f724ebf2b6980"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
