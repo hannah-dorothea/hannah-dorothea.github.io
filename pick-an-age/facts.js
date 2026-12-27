@@ -84,7 +84,7 @@ const AGES = [
     ]
    },
    {
-    "text": "Before birth, a little flap-door in the heart lets blood skip the lungs. With the first breath, the pressure changes and the door starts to close.",
+    "text": "Before birth, a little flap in the heart lets blood skip the lungs. With the first breath, the pressure changes and the flap starts to close.",
     "sources": [
      "[StatPearls: Physiology, Newborn](https://www.ncbi.nlm.nih.gov/books/NBK499951/)"
     ]
@@ -656,7 +656,7 @@ const AGES = [
     ]
    },
    {
-    "text": "Babies grow in bursts: up to 2.5 cm in one go, then days or weeks with no growth at all.",
+    "text": "Babies grow in bursts: up to 2.5 cm in one go, then days or weeks with no growth at all. (Not every scientist agrees, though.)",
     "sources": [
      "[Lampl et al. 1992, Science](https://pubmed.ncbi.nlm.nih.gov/1439787/)"
     ]
