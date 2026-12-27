@@ -1,0 +1,13 @@
+<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">Bar chart: 4 in 100 questions ask for an explanation at 2 to 2½ years, and 30 in 100 at 5 years</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<rect x="105" y="180" width="70" height="20" fill="#6b6e62"/>
+<rect x="225" y="50" width="70" height="150" fill="#6b6e62"/>
+<path d="M70 200 L330 200"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<text x="200" y="22" text-anchor="middle" font-size="13">questions that ask for an explanation</text>
+<text x="140" y="172" text-anchor="middle">4 in 100</text>
+<text x="260" y="42" text-anchor="middle">30 in 100</text>
+<text x="140" y="220" text-anchor="middle">2 to 2½ years</text>
+<text x="260" y="220" text-anchor="middle">5 years</text>
+</g></svg>

@@ -1,0 +1,32 @@
+<svg viewBox="0 0 470 255" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">A horseshoe-shaped row of ten lower baby teeth, each numbered with the usual order it comes through: front teeth 1, side front teeth 2, first molars 3, canines 4, back molars 5</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M88.6 157.1 L89.8 152.2 L91.2 147.4 L92.7 142.5 L94.4 137.7 L96.2 133.0 L98.2 128.4 L100.4 123.8 L102.7 119.3 L105.2 114.9 L107.8 110.5 L110.5 106.3 L113.4 102.1 L116.5 98.1 L119.6 94.1 L122.9 90.3 L126.4 86.6 L129.9 83.0 L133.6 79.5 L137.4 76.1 L141.3 72.9 L145.3 69.8 L149.4 66.8 L153.6 64.0 L157.9 61.3 L162.3 58.8 L166.7 56.4 L171.3 54.2 L175.9 52.1 L180.6 50.2 L185.3 48.5 L190.1 46.9 L195.0 45.4 L199.9 44.2 L204.8 43.1 L209.8 42.1 L214.8 41.4 L219.8 40.8 L224.9 40.3 L229.9 40.1 L235.0 40.0 L240.1 40.1 L245.1 40.3 L250.2 40.8 L255.2 41.4 L260.2 42.1 L265.2 43.1 L270.1 44.2 L275.0 45.4 L279.9 46.9 L284.7 48.5 L289.4 50.2 L294.1 52.1 L298.7 54.2 L303.3 56.4 L307.7 58.8 L312.1 61.3 L316.4 64.0 L320.6 66.8 L324.7 69.8 L328.7 72.9 L332.6 76.1 L336.4 79.5 L340.1 83.0 L343.6 86.6 L347.1 90.3 L350.4 94.1 L353.5 98.1 L356.6 102.1 L359.5 106.3 L362.2 110.5 L364.8 114.9 L367.3 119.3 L369.6 123.8 L371.8 128.4 L373.8 133.0 L375.6 137.7 L377.3 142.5 L378.8 147.4 L380.2 152.2 L381.4 157.1" stroke="#8a8c80" stroke-width="0.9" stroke-dasharray="3 4"/>
+<ellipse cx="251.5" cy="40.9" rx="13" ry="9.8" fill="#fffdf6" transform="rotate(6.3 251.5 40.9)"/>
+<ellipse cx="218.5" cy="40.9" rx="13" ry="9.8" fill="#fffdf6" transform="rotate(-6.3 218.5 40.9)"/>
+<ellipse cx="283.6" cy="48.1" rx="12" ry="9.0" fill="#fffdf6" transform="rotate(18.9 283.6 48.1)"/>
+<ellipse cx="186.4" cy="48.1" rx="12" ry="9.0" fill="#fffdf6" transform="rotate(-18.9 186.4 48.1)"/>
+<ellipse cx="314.7" cy="62.9" rx="13" ry="9.8" fill="#fffdf6" transform="rotate(32.1 314.7 62.9)"/>
+<ellipse cx="155.3" cy="62.9" rx="13" ry="9.8" fill="#fffdf6" transform="rotate(-32.1 155.3 62.9)"/>
+<rect x="330.7" y="79.5" width="36" height="25.2" rx="7" fill="#fffdf6" transform="rotate(49.3 348.7 92.1)"/>
+<rect x="103.3" y="79.5" width="36" height="25.2" rx="7" fill="#fffdf6" transform="rotate(-49.3 121.3 92.1)"/>
+<rect x="354.9" y="123.8" width="42" height="29.4" rx="7" fill="#fffdf6" transform="rotate(69.9 375.9 138.5)"/>
+<rect x="73.1" y="123.8" width="42" height="29.4" rx="7" fill="#fffdf6" transform="rotate(-69.9 94.1 138.5)"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<text x="251.5" y="45.4" text-anchor="middle" fill="#23281f" font-weight="600" font-size="13">1</text>
+<text x="218.5" y="45.4" text-anchor="middle" fill="#23281f" font-weight="600" font-size="13">1</text>
+<text x="283.6" y="52.6" text-anchor="middle" fill="#23281f" font-weight="600" font-size="13">2</text>
+<text x="186.4" y="52.6" text-anchor="middle" fill="#23281f" font-weight="600" font-size="13">2</text>
+<text x="314.7" y="67.4" text-anchor="middle" fill="#23281f" font-weight="600" font-size="13">4</text>
+<text x="155.3" y="67.4" text-anchor="middle" fill="#23281f" font-weight="600" font-size="13">4</text>
+<text x="348.7" y="96.6" text-anchor="middle" fill="#23281f" font-weight="600" font-size="13">3</text>
+<text x="121.3" y="96.6" text-anchor="middle" fill="#23281f" font-weight="600" font-size="13">3</text>
+<text x="375.9" y="143.0" text-anchor="middle" fill="#23281f" font-weight="600" font-size="13">5</text>
+<text x="94.1" y="143.0" text-anchor="middle" fill="#23281f" font-weight="600" font-size="13">5</text>
+<text x="235" y="20" text-anchor="middle">front of the mouth</text>
+<text x="183" y="100">1  front teeth</text>
+<text x="183" y="118">2  side front teeth</text>
+<text x="183" y="136">3  first molars</text>
+<text x="183" y="154">4  canines</text>
+<text x="183" y="172">5  back molars</text>
+<text x="235" y="245" text-anchor="middle">lower teeth; the upper teeth follow much the same order</text></g></svg>

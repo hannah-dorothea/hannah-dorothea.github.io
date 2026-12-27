@@ -1,0 +1,19 @@
+<svg viewBox="0 0 440 250" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">The puppet story: Teddy walks away, the ball is moved from the basket to the box, and the question is where Teddy will look</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="204" cy="31" r="5.5" fill="#fffdf6"/><circle cx="226" cy="31" r="5.5" fill="#fffdf6"/><circle cx="215" cy="42" r="13" fill="#fffdf6"/><circle cx="210" cy="40" r="1.3" fill="#23281f" stroke="none"/><circle cx="220" cy="40" r="1.3" fill="#23281f" stroke="none"/><ellipse cx="215" cy="74" rx="15" ry="19" fill="#fffdf6"/><path d="M207 92 L203 104 M223 92 L228 104"/>
+<path d="M60 160 L160 160 L148 215 L72 215 Z" fill="#fffdf6"/>
+<path d="M66 178 L154 178 M70 196 L151 196" stroke-width="1.4"/>
+<path d="M280 160 L296 144 L396 144 L396 199 L380 215 L380 160 Z" fill="#fffdf6"/>
+<path d="M280 160 L296 144 L396 144 L380 160 Z" fill="#e9e8dc"/>
+<circle cx="330" cy="157" r="13" fill="#6b6e62"/>
+<path d="M280 160 L380 160 L380 215 L280 215 Z" fill="#fffdf6"/>
+<path d="M115 150 C160 105, 250 105, 312 140" stroke="#8a8c80" stroke-dasharray="4 5"/>
+<path d="M300 129 L313 141 L296 144" stroke="#8a8c80"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<text x="245" y="60">Teddy goes for a walk</text>
+<text x="110" y="235" text-anchor="middle">basket</text>
+<text x="335" y="235" text-anchor="middle">box</text>
+<text x="220" y="140" text-anchor="middle">Bunny moves the ball</text>
+<text x="220" y="20" text-anchor="middle" font-size="13">where will Teddy look?</text>
+</g></svg>

@@ -1,0 +1,11 @@
+<svg viewBox="0 0 470 245" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">A hand mirror showing a toddler's face with a sticker on the nose, and a small hand reaching up to touch the real nose</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="200" cy="100" rx="78" ry="88" fill="#fffdf6"/><path d="M200 188 L200 215" stroke-width="7"/><path d="M200 188 L200 215" stroke="#fffdf6" stroke-width="3"/>
+<circle cx="200" cy="96" r="44"/><path d="M184 88 a2 2 0 0 0 0.1 0 M216 88 a2 2 0 0 0 0.1 0" stroke-width="4"/><path d="M188 116 Q200 124 212 116" stroke-width="1.8"/>
+<circle cx="200" cy="102" r="6" fill="#6b6e62" stroke-width="1.4"/>
+<path d="M164 60 C172 50 186 46 196 50" stroke-width="1.6"/>
+
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<path d="M206 102 L300 70" stroke="#8a8c80" stroke-width="0.9" fill="none"/><text x="304" y="74">sticker on the nose</text><text x="340" y="150" text-anchor="middle">do they reach for</text><text x="340" y="165" text-anchor="middle">their own nose?</text>
+</g></svg>

@@ -1,0 +1,17 @@
+<svg viewBox="-48 0 561 260" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">Labelled line drawing of a baby's skull from above, showing the bony plates and the soft spots at the front and back</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="200" cy="130" rx="92" ry="118"/>
+<path d="M200 12 L200 74 M200 98 L200 206 M200 222 L200 248"/>
+<path d="M112 92 C140 80 168 82 186 86 M214 86 C232 82 260 80 288 92"/>
+<path d="M186 86 L200 74 L214 86 L200 98 Z"/>
+<path d="M200 206 L192 214 L200 222 L208 214 Z"/>
+<path d="M192 214 C170 222 150 232 136 240 M208 214 C230 222 250 232 264 240"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<text x="296" y="20">front (forehead)</text>
+<text x="302" y="64">soft spot on top</text><text x="302" y="78">(closes about 7 to 19 months)</text>
+<text x="302" y="196">soft spot at the back</text><text x="302" y="210">(closes about 1 to 2 months)</text>
+<text x="-44" y="140">bony plates,</text><text x="-44" y="154">joined by soft seams</text>
+</g>
+<g stroke="#8a8c80" stroke-width="0.9" fill="none"><path d="M300 70 L216 84"/><path d="M300 202 L210 212"/><path d="M106 146 L150 150"/><path d="M294 16 L262 30"/></g>
+</svg>

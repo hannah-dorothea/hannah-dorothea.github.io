@@ -1,0 +1,11 @@
+<svg viewBox="0 0 450 270" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">Two footprints: a flat footprint filled in all the way across, and a footprint with an arch that curves in at the middle</title>
+<g fill="#6b6e62" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round">
+<g transform="translate(0 0)"><path d="M100 70 C90 90, 92 120, 95 150 C97 175, 100 205, 122 208 C145 210, 150 185, 150 160 C150 130, 152 100, 148 80 C144 62, 108 58, 100 70 Z"/><circle cx="106" cy="52" r="9"/><circle cx="124" cy="45" r="6"/><circle cx="136" cy="47" r="5.5"/><circle cx="146" cy="53" r="5"/><circle cx="154" cy="62" r="4.5"/></g>
+<g transform="translate(200 0)"><path d="M100 70 C96 85, 104 100, 118 115 C128 128, 128 150, 112 170 C100 185, 100 205, 122 208 C145 210, 150 185, 150 160 C150 130, 152 100, 148 80 C144 62, 108 58, 100 70 Z"/><circle cx="106" cy="52" r="9"/><circle cx="124" cy="45" r="6"/><circle cx="136" cy="47" r="5.5"/><circle cx="146" cy="53" r="5"/><circle cx="154" cy="62" r="4.5"/></g>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<text x="125" y="234" text-anchor="middle">flat foot: very common</text>
+<text x="125" y="249" text-anchor="middle">in little children</text>
+<text x="325" y="234" text-anchor="middle">arch: most children</text>
+<text x="325" y="249" text-anchor="middle">have one by about 6</text>
+</g></svg>

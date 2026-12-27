@@ -1,0 +1,11 @@
+<svg viewBox="0 0 470 235" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">A full-size chair next to a tiny doll's chair, with a dotted outline of a toddler trying to sit on the tiny one</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M20 200 L450 200"/>
+<path d="M80 200 L80 120 L160 120 L160 200 M80 120 L80 40 M80 40 L90 40 L90 120 M80 70 L90 70 M80 95 L90 95 M160 120 L160 160 M118 120 L118 200" fill="none"/>
+<path d="M70 120 L170 120" stroke-width="4"/>
+<path d="M300 200 L300 184 L320 184 L320 200 M300 184 L300 166 M298 184 L322 184" stroke-width="2"/>
+<g stroke-dasharray="4 4" stroke="#8a8c80" stroke-width="1.4"><circle cx="318" cy="112" r="16"/><path d="M300 176 C300 140 336 140 336 176 Z M302 176 L290 198 M334 176 L344 198"/></g>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<text x="120" y="222" text-anchor="middle">a real chair</text><text x="318" y="222" text-anchor="middle">a doll’s chair</text><text x="318" y="90" text-anchor="middle">scale error: trying to sit on it</text>
+</g></svg>

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 470 220" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">Two scenes: a ball seeming to pass through a wall, and a toy car seeming to hover in mid-air past the edge of a ledge</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M20 130 L210 130"/><rect x="100" y="60" width="16" height="70" fill="#fffdf6"/>
+<circle cx="60" cy="118" r="12" stroke-dasharray="3 3"/><circle cx="160" cy="118" r="12" fill="#fffdf6"/>
+<path d="M76 118 L92 118 M124 118 L140 118 M135 113 L140 118 L135 123" stroke-width="1.6"/>
+<path d="M250 130 L340 130 L340 160"/>
+<path d="M368 92 L368 80 L378 74 L396 74 L404 80 L408 80 L408 92 Z" fill="#fffdf6"/><circle cx="378" cy="96" r="5" fill="#fffdf6"/><circle cx="400" cy="96" r="5" fill="#fffdf6"/>
+<path d="M300 112 L350 100" stroke-width="1.6" stroke-dasharray="3 3"/>
+<path d="M370 112 L370 124 M388 112 L388 128 M404 112 L404 122" stroke="#8a8c80" stroke-width="0.9" stroke-dasharray="2 3"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42"><text x="115" y="160" text-anchor="middle">through a wall?</text><text x="115" y="176" text-anchor="middle">babies banged it</text>
+<text x="360" y="185" text-anchor="middle">floating in mid-air?</text><text x="360" y="201" text-anchor="middle">babies dropped it</text></g></svg>

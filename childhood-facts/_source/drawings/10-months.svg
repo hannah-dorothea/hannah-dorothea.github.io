@@ -1,0 +1,10 @@
+<svg viewBox="0 0 470 220" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">A hill with a round character trying to climb it, a triangle pushing it up and a square pushing it down</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M20 180 L120 180 C200 180 260 60 330 60 L450 60"/>
+<circle cx="235" cy="104" r="16" fill="#fffdf6"/><path d="M229 101 a1.5 1.5 0 0 0 0.1 0 M240 99 a1.5 1.5 0 0 0 0.1 0" stroke-width="3"/>
+<path d="M188 150 L214 104 L224 146 Z" fill="#fffdf6"/>
+<rect x="262" y="58" width="30" height="30" rx="2" fill="#fffdf6" transform="rotate(-25 277 73)"/>
+<path d="M196 160 L212 132 M206 136 L212 132 L213 139" stroke-width="1.6"/>
+<path d="M262 98 L250 112 M251 105 L250 112 L257 110" stroke-width="1.6"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42"><text x="150" y="200" text-anchor="middle">helper: pushes up</text><text x="320" y="125" text-anchor="middle">hinderer: pushes down</text><text x="235" y="40" text-anchor="middle">trying to climb the hill</text></g></svg>

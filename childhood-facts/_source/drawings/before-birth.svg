@@ -1,0 +1,5 @@
+<svg viewBox="0 0 430 200" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">Line drawing: three dots arranged like a face, followed more often, and the same dots upside down, followed less often</title>
+<g fill="none" stroke="#23281f" stroke-width="2"><circle cx="110" cy="90" r="62" stroke-dasharray="4 5"/><circle cx="290" cy="90" r="62" stroke-dasharray="4 5"/></g>
+<g fill="#23281f"><circle cx="88" cy="74" r="9"/><circle cx="132" cy="74" r="9"/><circle cx="110" cy="112" r="9"/><circle cx="268" cy="106" r="9"/><circle cx="312" cy="106" r="9"/><circle cx="290" cy="68" r="9"/></g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42" text-anchor="middle"><text x="110" y="176">like a face:</text><text x="110" y="191">followed more often</text><text x="290" y="176">upside down:</text><text x="290" y="191">followed less often</text></g>
+</svg>

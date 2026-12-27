@@ -1,0 +1,280 @@
+"""Build the Childhood facts pages from the draft documents (markdown exports).
+
+  python3 -I build_pages.py draft3.md draft2.md OUT_DIR
+
+draft3.md = version 3 (new-style pages). draft2.md = version 2, used for ages
+not yet rewritten in version 3, so every page exists while we work.
+"""
+import html, json, re, sys
+from pathlib import Path
+
+v3_path, v2_path, out_dir = sys.argv[1], sys.argv[2], Path(sys.argv[3])
+
+# slug, title as in the drafts, short label, age in months (for the age box)
+AGES = [("before-birth", "Before birth", "Before birth", -1),
+        ("newborn", "Newborn (0 to 1 month)", "Newborn", 0),
+        ("1-month", "1 month", "1 month", 1)]
+AGES += [(f"{m}-months", f"{m} months", f"{m} months", m) for m in range(2, 12)]
+AGES += [(f"{m}-months", f"{m} months", f"{m} months", m) for m in (12, 15, 18, 21)]
+AGES += [("2-years", "2 years", "2 years", 24), ("2-and-a-half-years", "2½ years", "2½ years", 30),
+         ("3-years", "3 years", "3 years", 36), ("3-and-a-half-years", "3½ years", "3½ years", 42),
+         ("4-years", "4 years", "4 years", 48), ("4-and-a-half-years", "4½ years", "4½ years", 54),
+         ("5-years", "5 years", "5 years", 60), ("5-to-7-years", "Older children (5 to 7)", "5 to 7 years", 72)]
+
+ANALYTICS = """  <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c4aeeeaa9c0b43aea60f724ebf2b6980"}'></script><!-- End Cloudflare Web Analytics -->"""
+
+FOOTER = """    <footer class="cf-footer">
+      <p>Every child is different. Ages here are rough ranges, and “not yet” is always a fine answer. If you’re ever worried, ask your GP or child health nurse.</p>
+      <p>Know a fun fact that isn’t here? A suggestion form is coming soon.</p>
+      <p>This is a personal project, made for fun. It isn’t medical advice and isn’t connected to any employer or government agency.</p>
+      <p>Visits to this page are counted, without cookies. Nothing you type or choose here is saved or sent anywhere.</p>
+    </footer>"""
+
+DRAWINGS_DIR = Path(__file__).parent / "drawings"
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def inline(s):
+    """Markdown-lite to HTML: links, bold/italic, escapes. Input is trusted draft text."""
+    s = s.replace("\\[", "[").replace("\\]", "]").replace("\\!", "!")
+    s = re.sub(r"\s*\*\[Draft:[^\]]*\]\*", "", s)       # notes for Hannah
+    s = re.sub(r"\*\[(?:New|Changed)\]\*\s*", "", s)    # change markers (version 2)
+    links = []
+    def keep(m):
+        links.append((m.group(1), m.group(2)))
+        return f"\x00{len(links) - 1}\x00"
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", keep, s)
+    s = esc(s)
+    s = re.sub(r"\*\*\*(.+?)\*\*\*", r"<strong><em>\1</em></strong>", s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
+    def put(m):
+        text, url = links[int(m.group(1))]
+        return f'<a href="{esc(url)}" target="_blank" rel="noopener">{inline(text)}</a>'
+    return re.sub(r"\x00(\d+)\x00", put, s)
+
+
+class Notes:
+    """Numbers a page's footnotes in the order they first appear; same source = same number."""
+    def __init__(self, defs):
+        self.defs, self.order, self.num = defs, [], {}
+
+    def cite(self, text):
+        def rep(m):
+            src = self.defs.get(m.group(1), "")
+            urls = re.findall(r"\]\((https?://[^)\s]+)\)", src)
+            key = urls[0].rstrip("/") if len(urls) == 1 else src.strip()   # same single paper = same number
+            if key not in self.num:
+                self.order.append(src)
+                self.num[key] = len(self.order)
+            n = self.num[key]
+            return f'<sup class="cite"><a href="#src-{n}" aria-label="Source {n}">{n}</a></sup>'
+        return re.sub(r"\[\^(\w+)\]", rep, text)
+
+    def html(self):
+        if not self.order:
+            return ""
+        items = "".join(f'<li id="src-{i + 1}">{inline(s)}</li>' for i, s in enumerate(self.order))
+        return f'<h2 class="cf-h">Sources</h2>\n<ol class="cf-sources">{items}</ol>'
+
+
+def render(text, notes):
+    """Cite first (turns [^x] into markers), then format. Markers survive formatting."""
+    marked, cites = [], []
+    def hold(m):
+        cites.append(m.group(0)); return f"\x01{len(cites) - 1}\x01"
+    t = re.sub(r"\[\^\w+\]", hold, text)
+    t = inline(t)
+    return re.sub(r"\x01(\d+)\x01", lambda m: notes.cite(cites[int(m.group(1))]), t)
+
+
+def parse_v3(path):
+    text = Path(path).read_text(encoding="utf-8")
+    defs = dict(re.findall(r"^\[\^(\w+)\]:\s*(.+)$", text, flags=re.M))
+    pages = {}
+    for sec in re.split(r"^## ", text, flags=re.M)[1:]:
+        title, _, body = sec.partition("\n")
+        title = title.strip()
+        if title not in {a[1] for a in AGES}:
+            continue
+        page = {"intro": "", "caption": "", "parts": []}
+        m = re.search(r"^\*\*Intro:\*\*\s*(.+)", body, flags=re.M)
+        if m:
+            page["intro"] = m.group(1).strip()
+        m = re.search(r"\*\*Caption:\*\*\s*(.+)", body)
+        if m:
+            page["caption"] = m.group(1).strip()
+        for part in re.split(r"^### ", body, flags=re.M)[1:]:
+            name, _, content = part.partition("\n")
+            items, paras = [], []
+            for line in content.split("\n"):
+                if re.match(r"^\[\^\w+\]:", line):
+                    continue
+                if re.match(r"^- ", line):
+                    items.append({"text": line[2:].strip(), "more": []})
+                elif re.match(r"^\s{2,}- ", line) and items:
+                    items[-1]["more"].append(line.strip()[2:])
+                elif line.strip():
+                    paras.append(line.strip())
+            page["parts"].append({"name": name.strip(), "items": items, "paras": paras})
+        pages[title] = page
+    return pages, defs
+
+
+def parse_v2(path):
+    text = Path(path).read_text(encoding="utf-8")
+    defs = dict(re.findall(r"^\[\^(\w+)\]:\s*(.+)$", text, flags=re.M))
+    pages = {}
+    for sec in re.split(r"^## ", text, flags=re.M)[1:]:
+        title, _, body = sec.partition("\n")
+        title = title.strip()
+        intro, facts, tries, mode = "", [], [], None
+        for line in body.split("\n"):
+            s = line.strip()
+            if not s or s.startswith("[^"):
+                continue
+            if s == "**Did you know?**": mode = "f"; continue
+            if s == "**Try this**": mode = "t"; continue
+            if s.startswith("- "):
+                (facts if mode == "f" else tries).append(s[2:])
+            elif mode is None and not intro:
+                intro = s
+        pages[title] = {"intro": intro, "facts": facts, "tries": tries}
+    return pages, defs
+
+
+v3, v3defs = parse_v3(v3_path)
+v2, v2defs = parse_v2(v2_path)
+
+
+def nav(i):
+    prev_a = AGES[i - 1] if i > 0 else None
+    next_a = AGES[i + 1] if i < len(AGES) - 1 else None
+    p = f'<a class="cf-prev" href="../{prev_a[0]}/">← {esc(prev_a[2])}</a>' if prev_a else '<span class="cf-prev"></span>'
+    n = f'<a class="cf-next" href="../{next_a[0]}/">{esc(next_a[2])} →</a>' if next_a else '<span class="cf-next"></span>'
+    return f'<nav class="cf-nav" aria-label="Ages">{p}<a class="cf-all" href="../ages/">All ages</a>{n}</nav>'
+
+
+def head(title, desc, depth):
+    up = "../" * depth
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{esc(title)} · Hannah Dorothea</title>
+  <meta name="description" content="{esc(desc)}">
+  <link rel="stylesheet" href="{up}style.css">
+  <link rel="stylesheet" href="{'../' * (depth - 1)}childhood.css">
+  <link rel="icon" href="{up}favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{up}favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="{up}apple-touch-icon.png">
+</head>
+<body>
+  <main class="page">
+"""
+
+
+def tail():
+    return f"{FOOTER}\n  </main>\n{ANALYTICS}\n</body>\n</html>\n"
+
+
+def age_page(i):
+    slug, title, label, _ = AGES[i]
+    heading = "Newborn" if title.startswith("Newborn") else ("5 to 7 years" if title.startswith("Older") else title)
+    out = [head(f"{heading} · Childhood facts", f"Fun, sourced facts about children at {heading.lower()}: the science of what’s going on, plus gentle games to try.", 2)]
+    out.append('    <a class="back" href="../">← Childhood facts</a>\n    ' + nav(i))
+    out.append(f'    <h1>{esc(heading)}</h1>')
+    if title in v3:
+        p = v3[title]
+        notes = Notes(v3defs)
+        if p["intro"]:
+            out.append(f'    <p class="lead cf-intro">{render(p["intro"], notes)}</p>')
+        svg = DRAWINGS_DIR / f"{slug}.svg"
+        figure = svg.exists()
+        parts = sorted(p["parts"], key=lambda q: q["name"] != "Fun facts")  # cards first
+        for part in parts:
+            name = part["name"]
+            if name != "Fun facts" and figure:
+                out.append(f'    <figure class="cf-figure">{svg.read_text(encoding="utf-8")}<figcaption>{render(p["caption"], notes)}</figcaption></figure>')
+                figure = False
+            out.append(f'    <h2 class="cf-h">{esc(name)}</h2>')
+            for para in part["paras"]:
+                out.append(f'    <p>{render(para, notes)}</p>')
+            if part["items"]:
+                cls = "cf-facts" if name == "Fun facts" else "cf-list"
+                lis = []
+                for it in part["items"]:
+                    li = f'<p>{render(it["text"], notes)}</p>'
+                    if it["more"]:
+                        more = "".join(f"<p>{render(m, notes)}</p>" for m in it["more"])
+                        li += f'<details><summary>More</summary>{more}</details>'
+                    lis.append(f"<li>{li}</li>")
+                out.append(f'    <ul class="{cls}">' + "".join(lis) + "</ul>")
+        out.append("    " + notes.html())
+    else:
+        p = v2.get(title, {"intro": "", "facts": [], "tries": []})
+        notes = Notes(v2defs)
+        out.append('    <p class="cf-draft">This page is still the older version. The new, fuller version is on its way.</p>')
+        if p["intro"]:
+            out.append(f'    <p class="lead">{render(p["intro"], notes)}</p>')
+        if p["facts"]:
+            out.append('    <h2 class="cf-h">Fun facts</h2>\n    <ul class="cf-facts">' + "".join(f"<li><p>{render(f, notes)}</p></li>" for f in p["facts"]) + "</ul>")
+        if p["tries"]:
+            out.append('    <h2 class="cf-h">Try this</h2>\n    <ul class="cf-list">' + "".join(f"<li><p>{render(t, notes)}</p></li>" for t in p["tries"]) + "</ul>")
+        out.append("    " + notes.html())
+    out.append("    " + nav(i))
+    out.append(tail())
+    d = out_dir / slug
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text("\n".join(out), encoding="utf-8")
+
+
+def directory():
+    groups = [("Before and just after birth", AGES[0:2]), ("First year", AGES[2:13]),
+              ("Second year", AGES[13:17]), ("2 to 7 years", AGES[17:])]
+    out = [head("All ages · Childhood facts", "Every age in Childhood facts, from before birth to 7 years.", 2)]
+    out.append('    <a class="back" href="../">← Childhood facts</a>\n    <h1>All ages</h1>')
+    for name, ages in groups:
+        lis = "".join(f'<li><a href="../{s}/">{esc(l)}</a>{"" if t in v3 else " <span class=cf-soon>older version</span>"}</li>' for s, t, l, _ in ages)
+        out.append(f'    <h2 class="cf-h">{esc(name)}</h2>\n    <ul class="cf-index">{lis}</ul>')
+    out.append(tail())
+    d = out_dir / "ages"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text("\n".join(out), encoding="utf-8")
+
+
+def landing():
+    data = [{"slug": s, "label": l, "months": m} for s, t, l, m in AGES]
+    out = [head("Childhood facts", "Fun, sourced facts about babies and young children, month by month: bones, brains, senses and silly science, from before birth to 7.", 1).replace('href="childhood.css"', 'href="childhood.css"')]
+    out.append("""    <a class="back" href="../">← Hannah Dorothea</a>
+    <h1>Childhood facts</h1>
+    <p class="lead">Tiny humans are doing amazing things all the time, most of them invisible. Pick an age to read what’s going on in there: bones, brains and senses, plus silly facts, animal babies and gentle games to try together.</p>
+    <p class="small">Every child grows at their own pace, so these are fun facts, not checklists. Every fact links to its source.</p>
+
+    <form class="cf-picker" id="picker" autocomplete="off">
+      <label for="age-input">Your child’s age</label>
+      <p class="small" id="age-help">Type a number followed by months or years, like 7 months or 3 years. Numbers written as words (like “seven”) don’t work.</p>
+      <div class="cf-combo">
+        <input id="age-input" name="cf-age-lookup" type="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="age-list" aria-describedby="age-help" placeholder="A number, then months or years">
+        <ul id="age-list" role="listbox" hidden></ul>
+      </div>
+      <button type="submit" id="age-go" disabled>Go</button>
+      <p class="small" id="age-hint" aria-live="polite"></p>
+    </form>
+    <p><a href="ages/">Or see all ages →</a></p>
+""")
+    out.append(f"    <script>const CF_AGES = {json.dumps(data, ensure_ascii=False)};</script>\n    <script src=\"picker.js\"></script>")
+    out.append(tail())
+    (out_dir / "index.html").write_text("\n".join(out), encoding="utf-8")
+
+
+out_dir.mkdir(parents=True, exist_ok=True)
+for i in range(len(AGES)):
+    age_page(i)
+directory()
+landing()
+print("built", len(AGES), "age pages; new-style:", ", ".join(v3) or "none")

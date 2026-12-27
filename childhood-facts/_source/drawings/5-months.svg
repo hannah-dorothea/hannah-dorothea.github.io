@@ -1,0 +1,16 @@
+<svg viewBox="0 0 470 210" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">A baby sitting between two loudspeakers, one playing the baby's own name and one playing a different name</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<rect x="61" y="61" width="28" height="48" rx="4" fill="#fffdf6"/><circle cx="75" cy="76" r="5"/><circle cx="75" cy="94" r="9"/><path d="M97 76 q7 9 0 18 M105 68 q12 17 0 34" stroke-width="1.6"/>
+<rect x="381" y="61" width="28" height="48" rx="4" fill="#fffdf6"/><circle cx="395" cy="76" r="5"/><circle cx="395" cy="94" r="9"/><path d="M373 76 q-7 9 0 18 M365 68 q-12 17 0 34" stroke-width="1.6"/>
+<path d="M228 74 C232 68 240 69 242 74" stroke-width="1.6"/>
+<path d="M206 150 C206 112 264 112 264 150 Z" fill="#fffdf6"/>
+<path d="M212 122 C200 130 198 138 204 142 M258 122 C270 130 272 138 266 142"/>
+<path d="M206 150 C196 156 196 164 214 164 L230 160 M264 150 C274 156 274 164 256 164 L240 160"/>
+<circle cx="235" cy="94" r="24" fill="#fffdf6"/>
+<path d="M225 98 a3 3 0 0 0 0.1 0 M245 98 a3 3 0 0 0 0.1 0" stroke-width="3.5"/>
+<path d="M229 108 Q235 112 241 108" stroke-width="1.6"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<text x="75" y="133" text-anchor="middle">their own name</text>
+<text x="395" y="133" text-anchor="middle">a different name</text><text x="395" y="148" text-anchor="middle">with the same rhythm</text>
+<text x="235" y="195" text-anchor="middle">babies listened longer to their own name</text></g></svg>

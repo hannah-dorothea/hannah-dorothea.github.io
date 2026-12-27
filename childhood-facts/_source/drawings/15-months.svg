@@ -1,0 +1,18 @@
+<svg viewBox="0 0 470 225" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">A washing line with pegs, one peg dropped on the ground and a grown-up's hand reaching towards it</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M20 40 Q235 70 450 40" stroke-width="1.6"/>
+<path d="M58 50 L54 100 L106 100 L102 50" stroke-width="1.4" fill="#fffdf6"/>
+
+
+<path d="M348 50 L344 100 L396 100 L392 50" stroke-width="1.4" fill="#fffdf6"/>
+<g transform="rotate(0 80 34)"><rect x="76" y="34" width="8" height="30" rx="2" fill="#fffdf6"/><path d="M80 38 L80 64" stroke-width="1.2"/><circle cx="80" cy="44" r="2" stroke-width="1.2"/></g>
+<g transform="rotate(0 150 40)"><rect x="146" y="40" width="8" height="30" rx="2" fill="#fffdf6"/><path d="M150 44 L150 70" stroke-width="1.2"/><circle cx="150" cy="50" r="2" stroke-width="1.2"/></g>
+<g transform="rotate(0 300 40)"><rect x="296" y="40" width="8" height="30" rx="2" fill="#fffdf6"/><path d="M300 44 L300 70" stroke-width="1.2"/><circle cx="300" cy="50" r="2" stroke-width="1.2"/></g>
+<g transform="rotate(0 370 34)"><rect x="366" y="34" width="8" height="30" rx="2" fill="#fffdf6"/><path d="M370 38 L370 64" stroke-width="1.2"/><circle cx="370" cy="44" r="2" stroke-width="1.2"/></g>
+<path d="M20 190 L450 190"/>
+<g transform="rotate(80 240 178)"><rect x="236" y="178" width="8" height="30" rx="2" fill="#fffdf6"/><path d="M240 182 L240 208" stroke-width="1.2"/><circle cx="240" cy="188" r="2" stroke-width="1.2"/></g>
+<path d="M450 120 L330 150 M452 136 L336 164" /><path d="M330 150 C318 152 306 160 300 168 C296 174 300 178 306 176 L320 170 M336 164 C330 172 322 180 314 186 M306 176 C300 182 296 188 300 190 C304 192 312 188 318 182 M318 182 C314 188 316 192 320 190 L330 180" fill="#fffdf6"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<text x="140" y="150" text-anchor="middle">a grown-up reaches</text><text x="140" y="165" text-anchor="middle">for a dropped peg</text><text x="235" y="212" text-anchor="middle">many toddlers pick it up and hand it back, without being asked</text>
+</g></svg>

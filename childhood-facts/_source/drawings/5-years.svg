@@ -1,0 +1,20 @@
+<svg viewBox="0 0 470 270" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">The card sorting game: a red rabbit card on the left, a blue boat card on the right, and a new blue rabbit card between them</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<rect x="40" y="110" width="90" height="110" rx="6" fill="#fffdf6"/>
+<rect x="340" y="110" width="90" height="110" rx="6" fill="#fffdf6"/>
+<rect x="200" y="30" width="70" height="90" rx="6" fill="#fffdf6"/>
+<ellipse cx="78" cy="170" rx="15" ry="11" fill="#6b6e62"/><circle cx="91" cy="156" r="8" fill="#6b6e62"/><path d="M88 149 C84 134, 87 128, 90 134 L91 149 M94 149 C94 132, 99 130, 99 138 L96 150" fill="#6b6e62"/>
+<path d="M363 166 L407 166 L399 178 L371 178 Z" fill="#fffdf6"/><path d="M385 166 L385 132"/><path d="M387 134 L405 161 L387 161 Z" fill="#fffdf6"/>
+<ellipse cx="228" cy="82" rx="15" ry="11" fill="#fffdf6"/><circle cx="241" cy="68" r="8" fill="#fffdf6"/><path d="M238 61 C234 46, 237 40, 240 46 L241 61 M244 61 C244 44, 249 42, 249 50 L246 62" fill="#fffdf6"/>
+<path d="M330 150 C310 125, 295 100, 278 88" stroke="#8a8c80" stroke-dasharray="4 5"/>
+<path d="M140 150 C160 125, 175 100, 192 88" stroke="#8a8c80" stroke-dasharray="4 5"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<text x="85" y="238" text-anchor="middle">red rabbit</text>
+<text x="385" y="238" text-anchor="middle">blue boat</text>
+<text x="235" y="138" text-anchor="middle">new card: blue rabbit</text>
+<text x="85" y="88" text-anchor="middle">shape game:</text>
+<text x="85" y="102" text-anchor="middle">goes here</text>
+<text x="385" y="88" text-anchor="middle">colour game:</text>
+<text x="385" y="102" text-anchor="middle">goes here</text>
+</g></svg>

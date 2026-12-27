@@ -1,0 +1,10 @@
+<svg viewBox="0 0 400 190" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">Line drawing of two paths following a toy: a zigzag of little jumps at 1 month and a smooth line at 3 to 4 months</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 60 L30 52 L80 52 L80 66 L118 66 L118 50 L170 50 L170 64 L214 64 L214 48 L262 48 L262 62 L300 62"/>
+<path d="M30 140 C110 136 200 144 300 138"/>
+<path d="M300 62 l8 -4 M300 138 l8 -4" stroke-width="0"/>
+</g>
+<g fill="none" stroke="#23281f" stroke-width="2"><path d="M336 46 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1 Z"/><path d="M336 122 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1 Z"/></g>
+<g fill="#23281f"><circle cx="30" cy="60" r="4"/><circle cx="30" cy="140" r="4"/></g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42"><text x="30" y="30">1 month: little jumps</text><text x="30" y="116">3 to 4 months: smooth</text><text x="316" y="182">the toy</text></g>
+</svg>

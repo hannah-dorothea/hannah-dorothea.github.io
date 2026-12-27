@@ -1,0 +1,17 @@
+<svg viewBox="0 0 440 230" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">Side view of a newborn eyeball, about 16 mm long, next to a 3-year-old eyeball, about 22 mm long</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="120" cy="110" r="32" fill="#fffdf6"/>
+<path d="M102.4 83.4 A16.0 16.0 0 0 0 102.4 136.6" fill="#fffdf6"/>
+<ellipse cx="100.2" cy="110" rx="3.8" ry="9.6" stroke-width="1.6"/>
+<path d="M152.0 104 L170.0 101 M152.0 116 L170.0 119" stroke-width="1.8"/>
+<circle cx="300" cy="110" r="44" fill="#fffdf6"/>
+<path d="M275.8 73.5 A22.0 22.0 0 0 0 275.8 146.5" fill="#fffdf6"/>
+<ellipse cx="272.7" cy="110" rx="5.3" ry="13.2" stroke-width="1.6"/>
+<path d="M344.0 104 L362.0 101 M344.0 116 L362.0 119" stroke-width="1.8"/>
+<path d="M86.4 175 L152.0 175 M86.4 169 L86.4 181 M152.0 169 L152.0 181" stroke="#8a8c80" stroke-width="1.2"/>
+<path d="M253.8 175 L344.0 175 M253.8 169 L253.8 181 M344.0 169 L344.0 181" stroke="#8a8c80" stroke-width="1.2"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
+<text x="118" y="198" text-anchor="middle">newborn: about 16 mm</text>
+<text x="298" y="198" text-anchor="middle">3 years: about 22 mm</text>
+</g></svg>

@@ -1,0 +1,11 @@
+<svg viewBox="-8 0 478 215" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">Two scenes: a baby with a real person reading a picture book, and a baby watching the same person on a screen</title>
+<g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M40 120 C40 25 100 25 100 120" fill="#fffdf6"/><circle cx="70" cy="28" r="20" fill="#fffdf6"/>
+<path d="M130 146 C130 93 170 93 170 146 Z" fill="#fffdf6"/><circle cx="150" cy="88" r="16" fill="#fffdf6"/><path d="M145 87 a1.5 1.5 0 0 0 0.1 0 M155 87 a1.5 1.5 0 0 0 0.1 0" stroke-width="3"/>
+<path d="M92 100 L118 92 L118 118 L92 126 Z M118 92 L144 100 L144 126 L118 118" fill="#fffdf6" stroke-width="1.8"/>
+<rect x="290" y="40" width="120" height="84" rx="6" fill="#fffdf6"/><path d="M340 124 L330 140 M360 124 L370 140 M322 140 L378 140"/>
+<path d="M326 118 C326 80 374 80 374 118"/><circle cx="350" cy="72" r="14" fill="#fffdf6"/>
+<path d="M383.0 159.3 C383.0 114.25 417.0 114.25 417.0 159.3 Z" fill="#fffdf6"/><circle cx="400" cy="110" r="13.6" fill="#fffdf6"/><path d="M395.75 109.15 a1.5 1.5 0 0 0 0.1 0 M404.25 109.15 a1.5 1.5 0 0 0 0.1 0" stroke-width="3"/>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42"><text x="110" y="185" text-anchor="middle">a real person speaking Mandarin:</text><text x="110" y="200" text-anchor="middle">babies learned the sounds</text>
+<text x="350" y="185" text-anchor="middle">the same speaker on a screen:</text><text x="350" y="200" text-anchor="middle">no learning</text></g></svg>
