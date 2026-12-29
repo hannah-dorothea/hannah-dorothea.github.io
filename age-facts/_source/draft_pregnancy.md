@@ -1,0 +1,495 @@
+## 8 weeks pregnant
+
+**Intro:** Raspberry-sized, already wriggling, with a heart that’s racing ahead.
+
+**Drawing:** a raspberry with a leafy top. **Caption:** This week, your baby is about the size of a raspberry.[^pw8_1]
+
+### Fun facts
+
+- Your baby is about 1.2 to 1.6 cm long, about the size of a raspberry.[^pw8_1]
+    - The head is large compared with the body, because the brain is growing so fast. The arms are getting longer, and they’re ahead of the legs, because the top half of the body grows faster than the bottom half.
+- Your baby still has a little tail. It’s getting shorter and will disappear.[^pw8_2]
+- Tiny fingers are starting to grow from paddle-shaped hands. For now, the arms and legs are made of soft cartilage, not bone.[^pw8_2]
+- Your baby is already moving, even though you can’t feel it yet. The first little movements start at about 6 to 9 weeks.[^pw8_3]
+    - Most mothers don’t feel any movement until about 16 to 24 weeks. Early on, the baby is simply too small to feel.
+- Your baby’s heart is speeding up. By about 9 to 10 weeks, it beats about 170 to 180 times a minute, two to three times as fast as yours.[^pw8_4]
+    - It slows down again later in pregnancy, to about 130 beats a minute by birth.
+- Around 8 to 10 weeks, the word for your baby changes from “embryo” to “fetus”. Fetus comes from Latin, and it means “offspring”.[^pw8_5]
+- Many languages have a gentle way to say “pregnant”. In German, a mother-to-be is *in guter Hoffnung*: “in good hope”. In Mandarin, one way to say it is 有喜 (*yǒuxǐ*): “to have happiness”.[^pw8_9]
+    - German also says *in anderen Umständen*, “in other circumstances”. Old English had its own word, *bearnēacen*, which means “child-enlarged”. The English word “pregnant” comes from Latin, and probably means “before birth”.
+
+### About this age
+
+At 8 weeks, your baby is about the size of a raspberry,[^pw8_10] but the eyes and nose are already visible, and the inner ears and tongue are forming.[^pw8_2] For now, the yolk sac feeds your baby. From about 10 weeks, the placenta takes over.[^pw8_2] Your baby floats in amniotic fluid, which cushions them and the umbilical cord.[^pw8_2]
+
+Your uterus has grown to about the size of a tennis ball, and for many mothers this is when morning sickness is at its worst.[^pw8_2] If you’re wondering about anything, your midwife or GP is a good person to ask.
+
+### Animal facts
+
+- A cat’s whole pregnancy lasts about 60 to 65 days, around 9 weeks.[^pw8_6]
+- Pregnant gorillas can get morning sickness too.[^pw8_8]
+- A weedy seadragon father carries the eggs stuck under his tail for about 8 weeks. Up to 250 babies can hatch from one batch.[^pw8_sd]
+
+### Try this
+
+- *Feel the beat.* Find your pulse on your wrist and count it for one minute. Then try tapping two to three times as fast. That’s about how fast your baby’s heart will soon be beating.[^pw8_4]
+- *Raspberry check.* Next time you’re at the shops, pick up a raspberry and hold it in your palm. That’s about how big your baby is this week. Pregnancy, Birth and Baby has a fruit for every week, from a poppy seed at 4 weeks to a watermelon at 40.[^pw8_10]
+
+### Looking for milestones?
+
+This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
+
+- [Pregnancy, Birth and Baby: pregnancy at week 8](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-8)
+- [Raising Children Network: 8 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/8-weeks)
+
+[^pw8_1]: [NHS Best Start in Life: week 8](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-8/); [Raising Children Network: 8 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/8-weeks); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
+[^pw8_2]: [Pregnancy, Birth and Baby: pregnancy at week 8](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-8); [Raising Children Network: 8 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/8-weeks)
+[^pw8_3]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf); [Pregnancy, Birth and Baby: baby movements during pregnancy](https://www.pregnancybirthbaby.org.au/baby-movements-during-pregnancy)
+[^pw8_4]: [NHS Best Start in Life: week 10](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-10/); [NHS Best Start in Life: week 28](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-28/)
+[^pw8_5]: [NHS Best Start in Life: week 8](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-8/); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
+[^pw8_6]: [MSD Veterinary Manual (Australian edition): reproduction in cats](https://www.msdvetmanual.com/en-au/cat-owners/reproductive-disorders-of-cats/management-of-reproduction-of-cats)
+[^pw8_8]: [Smithsonian’s National Zoo: morning sickness and eating for two](https://nationalzoo.si.edu/node/10231)
+[^pw8_sd]: [Australian Museum: common seadragon](https://australian.museum/learn/animals/fishes/weedy-seadragon-phyllopteryx-taeniolatus/)
+[^pw8_9]: [DWDS (German dictionary): Hoffnung](https://www.dwds.de/wb/Hoffnung); [DWDS: Umstand](https://www.dwds.de/wb/Umstand); [Wiktionary: 有喜](https://en.wiktionary.org/wiki/%E6%9C%89%E5%96%9C); [Wiktionary: pregnant](https://en.wiktionary.org/wiki/pregnant)
+[^pw8_10]: [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+
+## 12 weeks pregnant
+
+**Intro:** Plum-sized, fully formed, and practising breathing, swallowing and the odd wee.
+
+**Drawing:** two mittens, one marked L and one marked R. **Caption:** Left or right? Babies already prefer one hand from about 10 weeks.[^pw12_5]
+
+### Fun facts
+
+- Your baby has almost doubled in size in the past 4 weeks, to about 5.4 to 6 cm from head to bottom, about the size of a plum. They now fill your whole uterus.[^pw12_1]
+- Your baby’s chest rises and falls. They’re practising breathing movements, long before there’s any air to breathe.[^pw12_9]
+- Your baby drinks the fluid around them, then wees it back out. It’s good practice for the kidneys and gut.[^pw12_2]
+    - The fluid around your baby is called amniotic fluid. Swallowing it helps the lungs, gut and muscles develop. By about 25 weeks, most of this fluid is your baby’s wee.
+- Your baby’s first poo has already started to form. It’s made from what they swallow, and it stays put until after birth.[^pw12_3]
+    - It’s called meconium, from an ancient Greek word for poppy juice. It’s made of swallowed amniotic fluid, fine hair and skin cells, and it usually comes out after birth as a dark, sticky, greenish poo.
+- All 20 baby teeth are already tucked away in the gums.[^pw12_9]
+- Tiny fingernails are growing, and the fingers and toes are separating.[^pw12_4]
+- Left or right hand? Babies already prefer one hand from about 10 weeks.[^pw12_5]
+    - In a study from Northern Ireland, researchers followed up children who had been seen sucking their thumb on a scan before birth. All 60 who sucked their right thumb grew up right-handed. Of the 15 who sucked their left thumb, 10 grew up left-handed.
+
+### About this age
+
+By 12 weeks, your baby is fully formed, with all of their organs, muscles, limbs and bones in place. The kidneys and gut are starting to work.[^pw12_1] The skeleton is still mostly soft, and it is slowly hardening into bone.[^pw12_4]
+
+You’re nearly at the end of the first trimester. “Trimester” comes from the Latin for “of three months”.[^pw12_10] From here on, your baby’s main job is growing. Many mothers start to feel less sick and a bit more energetic around now, and this is often when pregnancy check-ups begin.[^pw12_1]
+
+### Animal facts
+
+- An echidna is a mammal that lays eggs. The mother lays one egg at a time, and it hatches after about 10 days. The baby stays in her pouch, drinking milk, for two or three months, until it grows spines and gets too prickly. Then she digs it a burrow.[^pw12_6]
+- A platypus lays 1 to 3 eggs and keeps them warm by curling up and holding them against her belly with her tail. Platypus mothers have no nipples. The babies drink milk from two patches of skin on her tummy for 3 to 4 months before they leave the burrow.[^pw12_7]
+
+### Try this
+
+- *Listen in.* From about 12 to 14 weeks, your midwife or doctor may be able to find your baby’s heartbeat with a small handheld monitor. If you’d like to hear it, ask at a check-up.[^pw12_8]
+- *Dear baby.* Start a little diary or write letters to your baby about being pregnant: what you’re craving, what you’ve told people, what you hope they’ll love. It’s one of the ways Pregnancy, Birth and Baby suggests bonding before birth.[^pw12_11]
+
+### Looking for milestones?
+
+This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
+
+- [Pregnancy, Birth and Baby: pregnancy at week 12](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-12)
+- [Raising Children Network: 12 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/12-weeks)
+
+[^pw12_1]: [Pregnancy, Birth and Baby: pregnancy at week 12](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-12); [NHS Best Start in Life: week 12](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/); [Raising Children Network: 12 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/12-weeks); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+[^pw12_2]: [Pregnancy, Birth and Baby: pregnancy at week 12](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-12); [NHS Best Start in Life: week 25](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-25/)
+[^pw12_3]: [Tessler et al. 2008, Pediatric Research](https://pubmed.ncbi.nlm.nih.gov/18360312/); [NHS Best Start in Life: week 38](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-38/); [Wiktionary: meconium](https://en.wiktionary.org/wiki/meconium); [Dictionary.com: meconium](https://www.dictionary.com/browse/meconium)
+[^pw12_4]: [NHS Best Start in Life: week 11](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-11/); [NHS Best Start in Life: week 12](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/)
+[^pw12_5]: [Hepper 2005, The Psychologist: unravelling our beginnings](https://bps.org.uk/psychologist/unravelling-our-beginnings); [Hepper, Wells & Lynch 2005, Neuropsychologia](https://pubmed.ncbi.nlm.nih.gov/15707608/)
+[^pw12_6]: [Australian Museum: short-beaked echidna](https://australian.museum/learn/animals/mammals/short-beaked-echidna/)
+[^pw12_7]: [Australian Museum: platypus](https://australian.museum/learn/animals/mammals/platypus/)
+[^pw12_8]: [NHS Best Start in Life: week 14](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-14/)
+[^pw12_9]: [Raising Children Network: 12 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/12-weeks)
+[^pw12_10]: [Wiktionary: trimester](https://en.wiktionary.org/wiki/trimester); [NHS Best Start in Life: week 12](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/); [Dictionary.com: trimester](https://www.dictionary.com/browse/trimester)
+[^pw12_11]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
+
+## 16 weeks pregnant
+
+**Intro:** Eyebrows, eyelashes, taste buds, a thumb to suck, and a lot of funny faces.
+
+**Drawing:** a bulb of garlic with smell lines. **Caption:** Flavours from your food reach the fluid around your baby. In one study, garlic did too.[^pw16_5]
+
+### Fun facts
+
+- Your baby is about 11.5 cm from head to bottom and weighs about 110 grams, about the size of an avocado.[^pw16_2]
+    - Your baby is about to have a growth spurt, and will roughly double in size over the next month.
+- Your baby pulls faces: frowns, squints, little smiles. For now they’re random, because the face muscles aren’t under control yet.[^pw16_3]
+- Your baby may have started sucking their thumb. It’s good practice for feeding after birth.[^pw16_11]
+    - In a Belfast study, researchers watched babies on ultrasound from 15 weeks until birth. Most preferred to suck the thumb of their right hand, and kept the same preference all through pregnancy.
+- Your baby sometimes holds on to the umbilical cord.[^pw16_4]
+    - All the joints work now, and your baby can wriggle their fingers and toes and make fists. The umbilical cord is fully formed, with three blood vessels inside: two arteries and a vein.
+- Twins reach out for each other. By 14 weeks, twins make movements aimed at their twin, not just at the walls of the womb.[^pw16_12]
+    - Italian researchers filmed five pairs of twins with 4D ultrasound at 14 and 18 weeks. Movements towards the other twin were slower and more careful than movements towards the womb wall, just like the gentle movements babies make towards their own eyes.
+- The tongue already has taste buds, and the fluid around your baby carries flavours from your food.[^pw16_5]
+    - In one study, mothers took either garlic capsules or plain capsules about 45 minutes before a routine test that collected a little of the fluid around the baby. A panel of adults sniffed the samples. Most of the samples from the garlic group smelled more of garlic.
+- Babies yawn before birth, starting in the first half of pregnancy.[^pw16_6]
+- A soft, fine hair called lanugo is growing all over your baby’s body. Most of it falls out before birth.[^pw16_7]
+    - Lanugo comes from the Latin word for wool.
+- Your baby floats in about 180 ml of amniotic fluid, about three-quarters of a cup.[^pw16_13]
+
+### About this age
+
+Your baby is growing fast. Their eyes have moved from the sides of the head to the front, the ears are in place, and all the joints are working.[^pw16_4] Eyebrows, eyelashes and taste buds have appeared.[^pw16_1] The eyelids are still sealed, but the eyes are already sensitive to light.[^pw16_13]
+
+Some mothers feel the first movements around now, especially if it isn’t their first pregnancy. Many don’t notice anything for a few more weeks: the first movements are usually felt somewhere between 16 and 24 weeks, and they’re often described as butterflies in your tummy.[^pw16_8] There’s a lovely old word for that first feeling: “quickening”. In old English, “quick” meant “alive”.[^pw16_14]
+
+### Animal facts
+
+- A pig’s pregnancy lasts about 115 days, about 16 weeks. Farmers remember it as “3 months, 3 weeks and 3 days”.[^pw16_9]
+
+### Try this
+
+- *Play what you love.* Listen to music you enjoy. Researchers suggest that when you enjoy the music, that matters more than the style: classical isn’t necessarily better. Skip very loud music, and there’s no need for speakers on your bump.[^pw16_10]
+
+### Looking for milestones?
+
+This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
+
+- [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16)
+- [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks)
+
+[^pw16_1]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
+[^pw16_2]: [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks); [NHS Best Start in Life: week 16](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-16/); [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+[^pw16_3]: [NHS Best Start in Life: week 16](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-16/); [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16); [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks)
+[^pw16_4]: [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16); [NHS Best Start in Life: week 16](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-16/)
+[^pw16_5]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week); [Mennella, Johnson & Beauchamp 1995, Chemical Senses](https://pubmed.ncbi.nlm.nih.gov/7583013/)
+[^pw16_6]: [Walusinski 2006, yawning from birth to old age](https://pubmed.ncbi.nlm.nih.gov/16556517/); [Reissland, Francis & Mason 2012, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/23185638/)
+[^pw16_7]: [NHS Best Start in Life: week 15](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-15/); [NHS Best Start in Life: week 21](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-21/); [Wiktionary: lanugo](https://en.wiktionary.org/wiki/lanugo); [Dictionary.com: lanugo](https://www.dictionary.com/browse/lanugo)
+[^pw16_8]: [Pregnancy, Birth and Baby: baby movements during pregnancy](https://www.pregnancybirthbaby.org.au/baby-movements-during-pregnancy); [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16); [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks)
+[^pw16_9]: [Penn State Extension: developmental milestones during pig gestation](https://extension.psu.edu/developmental-milestones-during-pig-gestation)
+[^pw16_10]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf)
+[^pw16_11]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week); [NHS Best Start in Life: week 13](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-13/); [Hepper, Shahidullah & White 1991, Neuropsychologia](https://pubmed.ncbi.nlm.nih.gov/1775228/)
+[^pw16_12]: [Castiello et al. 2010, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/20949058/)
+[^pw16_13]: [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks)
+[^pw16_14]: [Wiktionary: quickening](https://en.wiktionary.org/wiki/quickening); [Wiktionary: quick](https://en.wiktionary.org/wiki/quick); [Dictionary.com: quick](https://www.dictionary.com/browse/quick)
+
+## 20 weeks pregnant
+
+**Intro:** Halfway! Mango-sized, with fingerprints, and ears tuned in to you.
+
+**Drawing:** a big swirly fingerprint. **Caption:** No two fingerprints are the same, not even for identical twins.[^pw20_2]
+
+### Fun facts
+
+- Your baby is about 25 cm long and weighs about 320 grams, about the size of a mango.[^pw20_1]
+    - From about 20 weeks, babies are measured from head to heel. Before that, they’re measured from head to bottom, because the legs are curled up and hard to see on a scan.
+- Your baby has fingerprints. Even identical twins have different fingerprints.[^pw20_2]
+    - Scientists in Edinburgh found that fingerprint ridges start at a few spots on each fingertip and spread outwards in waves. Where the waves begin and meet decides whether a fingerprint becomes a loop, a whorl or an arch.[^pw20_3]
+- Your baby can hear. The first sounds babies respond to are middle-pitched hums, and they hear low sounds before high ones.[^pw20_4]
+    - In a study in Belfast, researchers played single notes through a speaker on the mother’s belly and watched for movements on ultrasound. The first response was at 19 weeks, to a note of 500 Hz, close to the B above middle C. Babies then started to respond to lower notes, and only later to high ones.
+- Your baby’s soundtrack includes your heartbeat and the gurgles of your tummy.[^pw20_12]
+- The adult teeth are already there, lined up in the gums behind the baby teeth.[^pw20_5]
+- Your baby is covered in a white, creamy layer called vernix, which comes from the Latin word for “varnish”.[^pw20_6]
+    - It’s thought to protect the skin in the fluid of the womb. Some babies are born still covered in it, and for others it’s mostly gone.
+- Your baby’s bone marrow is starting to make blood cells.[^pw20_7]
+- If your baby is a girl, she already has eggs in her ovaries.[^pw20_7]
+- Your baby is building up brown fat, a special kind of fat that will help keep them warm after birth.[^pw20_7]
+
+### About this age
+
+You’re halfway there. The top of your uterus is now about level with your belly button. At check-ups, the midwife may measure your bump: from about now, it usually measures about as many centimetres as the weeks you are pregnant.[^pw20_7]
+
+Your baby has fingerprints, and the cartilage in their body is turning into bone.[^pw20_7] They can hear muffled sounds from outside the womb.[^pw20_6] Your baby is busy: kicking, punching, turning around, and maybe sucking their thumb.[^pw20_13] Many mothers feel their baby move by around now: the first movements often feel like fluttering, bubbling or tiny kicks.[^pw20_8]
+
+### Animal facts
+
+- A sheep’s pregnancy lasts about 147 days, a bit over 20 weeks.[^pw20_9]
+- Zebra finch parents call to their eggs when the weather is hot (above 26 °C). Chicks that heard these calls as embryos grew differently in hot nests, and as adults they chose warmer places to breed.[^pw20_10]
+
+### Try this
+
+- *Sing to your bump.* It doesn’t matter if you sing in tune, or whether you sing, hum or just speak. If you enjoy singing, sing.[^pw20_11]
+- *Big brother, big sister.* If you have older children, let them put a hand on your bump to feel the baby move. Young children don’t really understand time, so link the due date to something they know: “The baby will come soon after Grandma’s birthday.”[^pw20_14]
+
+### Looking for milestones?
+
+This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
+
+- [Pregnancy, Birth and Baby: pregnancy at week 20](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-20)
+- [Raising Children Network: 20 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/20-weeks)
+
+[^pw20_1]: [NHS Best Start in Life: week 20](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-20/); [Raising Children Network: 20 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/20-weeks); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+[^pw20_2]: [Pregnancy, Birth and Baby: pregnancy at week 20](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-20); [NHS Best Start in Life: week 17](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-17/)
+[^pw20_3]: [University of Edinburgh: gene activity and digit structure define fingerprint pattern](https://www.ed.ac.uk/node/144018); [Glover et al. 2023, Cell](https://pubmed.ncbi.nlm.nih.gov/36764291/)
+[^pw20_4]: [Hepper & Shahidullah 1994, Archives of Disease in Childhood](https://pubmed.ncbi.nlm.nih.gov/7979483/)
+[^pw20_5]: [Pregnancy, Birth and Baby: pregnancy at week 20](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-20); [Raising Children Network: 20 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/20-weeks)
+[^pw20_6]: [NHS Best Start in Life: week 20](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-20/); [NHS Best Start in Life: week 39](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-39/); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
+[^pw20_7]: [Pregnancy, Birth and Baby: pregnancy at week 20](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-20)
+[^pw20_8]: [Pregnancy, Birth and Baby: baby movements during pregnancy](https://www.pregnancybirthbaby.org.au/baby-movements-during-pregnancy)
+[^pw20_9]: [MSD Veterinary Manual (Australian edition): breeding and lambing in sheep](https://www.msdvetmanual.com/en-au/veterinary/management-and-nutrition/preventative-health-care-and-husbandry-of-sheep/breeding,-parturition,-and-common-lamb-diseases-of-sheep)
+[^pw20_10]: [Mariette & Buchanan 2016, Science (Deakin University)](https://pubmed.ncbi.nlm.nih.gov/27540172/)
+[^pw20_11]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf); [NHS Best Start in Life: week 21](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-21/)
+[^pw20_12]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
+[^pw20_13]: [NHS Best Start in Life: week 20](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-20/); [Raising Children Network: 20 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/20-weeks)
+[^pw20_14]: [Raising Children Network: preparing children for a new baby](https://raisingchildren.net.au/pregnancy/preparing-for-a-baby/relationships/new-baby-preparing-children); [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
+
+## 24 weeks pregnant
+
+**Intro:** Hiccups, a touch of light, night-time wriggles, and lungs growing like a tree.
+
+**Drawing:** bubbles rising with “hic!”. **Caption:** Hic! Before about 26 weeks, hiccups are the main way your baby’s diaphragm moves.[^pw24_2]
+
+### Fun facts
+
+- Your baby is about 30 cm long and weighs about 630 grams, about the size of an eggplant.[^pw24_1]
+- Hiccups! Before about 26 weeks, hiccups are the main way your baby’s diaphragm moves. You might feel them as tiny, regular waves of movement in your belly.[^pw24_2]
+    - The diaphragm is the muscle under the lungs that does the work of breathing. Hiccups become less common after about 26 weeks, and practice breathing movements take over. A study of premature and newborn babies found that each hiccup sends a burst of signals to the brain, which may help it learn about the body.
+- Your baby likes to move when you’re trying to sleep. That’s one reason many mothers feel more movement at night.[^pw24_7]
+- Your baby’s eyes can now sense light.[^pw24_3]
+    - The eyelids have been closed for weeks. From about now they separate, and by around 26 weeks your baby opens their eyes for the first time.
+- Your baby is learning to plan ahead. More and more often, they open their mouth *before* their hand reaches it, not after.[^pw24_8]
+    - In a study at Durham University in England, 15 babies were scanned at 24, 28, 32 and 36 weeks. With each extra week, babies were more likely to open their mouth just before their hand arrived, as if they knew it was coming.
+- Your baby can tell when you touch your bump. In one study, babies moved their arms, head and mouth more when their mother stroked her belly.[^pw24_4]
+    - The researchers filmed babies from 21 to 33 weeks with 4D ultrasound. When the mother talked, babies moved their arms and head less, as if they were listening. Older babies were more likely to respond by touching their own body, crossing their arms or yawning.
+- Faces are getting more complicated. Between 24 and 35 weeks, a baby’s face movements start to combine into recognisable expressions, like a “cry face” or a “laughter face”.[^pw24_5]
+- The taste buds are becoming more sensitive.[^pw24_3]
+
+### About this age
+
+Your baby’s brain is growing fast, and their senses are developing: they can taste, sense light, and hear sounds from outside the womb.[^pw24_3] Their lungs are growing branches and getting ready to make surfactant, a substance that will help them open up when your baby starts breathing air.[^pw24_3] Your baby still looks slim, but a layer of fat is forming under the skin, so it’s becoming less see-through.[^pw24_7]
+
+The top of your uterus is now just above your belly button. Some mothers start to notice their bump going hard for a short time now and then: these practice contractions are called Braxton Hicks contractions.[^pw24_3]
+
+### Animal facts
+
+- After about six months in its mother’s pouch, a koala joey starts moving from milk to gum leaves. In between, it eats pap, a soft kind of poo from its mother.[^pw24_ko]
+
+### Try this
+
+- *Bump hello.* In a quiet moment, rest your hands on your bump and stroke it gently. Your baby may respond with a wriggle, though you won’t always feel it.[^pw24_4]
+
+### Looking for milestones?
+
+This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
+
+- [Pregnancy, Birth and Baby: pregnancy at week 24](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-24)
+- [Raising Children Network: 24 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/24-weeks)
+
+[^pw24_1]: [NHS Best Start in Life: week 24](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-24/); [Raising Children Network: 24 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/24-weeks); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+[^pw24_2]: [Pillai & James 1990, Archives of Disease in Childhood](https://pubmed.ncbi.nlm.nih.gov/2241230/); [Raising Children Network: 24 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/24-weeks); [NHS Best Start in Life: week 25](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-25/); [Whitehead et al. 2019, Clinical Neurophysiology](https://pubmed.ncbi.nlm.nih.gov/31677560/)
+[^pw24_3]: [Pregnancy, Birth and Baby: pregnancy at week 24](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-24); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week); [NHS Best Start in Life: week 26](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-26/)
+[^pw24_4]: [Marx & Nagy 2015, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/26053388/)
+[^pw24_5]: [Reissland et al. 2011, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/21904607/)
+[^pw24_ko]: [Australian Museum: koala](https://australian.museum/learn/animals/mammals/koala/)
+[^pw24_7]: [Raising Children Network: 24 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/24-weeks)
+[^pw24_8]: [Reissland et al. 2014, Developmental Psychobiology](https://pubmed.ncbi.nlm.nih.gov/24752616/)
+
+## 28 weeks pregnant
+
+**Intro:** Welcome to the third trimester. Your baby can open their eyes, practise breathing, and knows your voice.
+
+**Drawing:** sound waves carrying a “hello!” to a heart. **Caption:** Your baby knows familiar voices, including yours.[^pw28_6]
+
+### Fun facts
+
+- Your baby is about 37 cm long and weighs about 1 kg, about the size of a papaya.[^pw28_1]
+- Your baby’s heart beats about 140 times a minute. Yours beats about 80 to 85.[^pw28_2]
+    - A baby’s heart is so small that it can’t pump much blood with each beat, so it makes up for it by beating faster. By birth, it slows to about 130 beats a minute.
+- The tiny bones of the middle ear are already almost adult size.[^pw28_3]
+    - There are three of them, called the hammer, the anvil and the stirrup. They pass sound from the eardrum to the inner ear.
+- Your baby is practising breathing, using the fluid around them instead of air. These practice breaths increase most between about 26 and 32 weeks.[^pw28_4]
+- Your baby can open their eyes and is learning to blink.[^pw28_5]
+- Your baby knows familiar voices, including yours, and may jump at a loud noise.[^pw28_6]
+- Your baby may still get the hiccups. They’re caused by the diaphragm tightening, and they’re perfectly normal.[^pw28_6]
+
+### About this age
+
+Your baby’s major organ systems are now fully developed. Their lungs are making surfactant, and their brain and hearing are developing quickly.[^pw28_6] The folds of their skin are filling out with fat,[^pw28_5] and their eyelashes are growing.[^pw28_9]
+
+Many babies are still head-up at this stage, and most turn head-down by the time they’re ready to be born.[^pw28_6] By around 28 weeks, many mothers know their baby’s usual pattern of movements.[^pw28_7] If you ever notice a change, contact your midwife or doctor straight away.[^pw28_7]
+
+### Animal facts
+
+- A pygmy hippo’s pregnancy lasts about 190 to 210 days, about 27 to 30 weeks.[^pw28_8]
+
+### Try this
+
+- *Ear to the bump.* Your baby’s heart can be heard through a stethoscope. Someone close to you can try putting an ear to your bump to listen. It’s tricky to find the right spot, so don’t worry if they can’t hear it.[^pw28_2]
+- *Trace the kick.* When your baby kicks, gently trace the spot on your belly with your finger, as if to say “I felt that”. Partners and big brothers and sisters can have a turn too.[^pw28_10]
+
+### Looking for milestones?
+
+This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
+
+- [Pregnancy, Birth and Baby: pregnancy at week 28](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-28)
+- [Raising Children Network: 28 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/28-weeks)
+
+[^pw28_1]: [NHS Best Start in Life: week 28](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-28/); [Raising Children Network: 28 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/28-weeks); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+[^pw28_2]: [NHS Best Start in Life: week 28](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-28/)
+[^pw28_3]: [Takanashi et al. 2013, Annals of Anatomy](https://pubmed.ncbi.nlm.nih.gov/23706648/)
+[^pw28_4]: [Pillai & James 1990, Archives of Disease in Childhood](https://pubmed.ncbi.nlm.nih.gov/2241230/); [Pregnancy, Birth and Baby: pregnancy at week 28](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-28)
+[^pw28_5]: [NHS Best Start in Life: week 26](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-26/); [NHS Best Start in Life: week 27](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-27/)
+[^pw28_6]: [Pregnancy, Birth and Baby: pregnancy at week 28](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-28)
+[^pw28_7]: [Pregnancy, Birth and Baby: baby movements during pregnancy](https://www.pregnancybirthbaby.org.au/baby-movements-during-pregnancy); [Raising Children Network: 28 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/28-weeks)
+[^pw28_8]: [Taronga Zoo: pygmy hippopotamus](https://www.taronga.org.au/wildlife-and-conservation/animals/detail/pygmy-hippopotamus)
+[^pw28_9]: [Raising Children Network: 28 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/28-weeks)
+[^pw28_10]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
+
+## 32 weeks pregnant
+
+**Intro:** Pumpkin-sized, sleeping a lot, learning sounds, and already fussy about vegetables.
+
+**Drawing:** a smiling carrot and a frowning bunch of kale. **Caption:** After carrot, babies more often pulled a “laughter face”. After kale, they more often made a “cry face”.[^pw32_3]
+
+### Fun facts
+
+- Your baby is about 42 cm long and weighs about 1.7 kg, about the size of a pumpkin. Their weight has almost doubled in the past 4 weeks.[^pw32_1]
+    - From now on, your baby gains weight faster than they grow in length.
+- Your baby spends most of their time asleep.[^pw32_2]
+- Before birth, babies tend to be most awake and active when their mother is asleep.[^pw32_7]
+- Your baby can taste the difference between carrot and kale, and pulls faces to match.[^pw32_3]
+    - Researchers in England gave mothers a capsule of carrot or kale powder, then filmed their babies’ faces with 4D ultrasound. After carrot, babies more often pulled the corners of their mouth up, in a “laughter face”. After kale, they more often made a “cry face”.
+- Babies learn sounds before birth. Babies who heard a made-up word, “tatata”, often in late pregnancy recognised it after birth.[^pw32_4]
+    - In a Finnish study, mothers played a recording of the made-up word from 29 weeks until birth, about 60 times in all. After birth, recordings of the babies’ brainwaves showed they reacted more strongly to that word, and to small changes in how it was said, than babies who hadn’t heard it.
+- Inside the womb, voices sound muffled, a bit like hearing someone through a wall. The ups and downs of speech come through clearly, but many of the sounds that make up words don’t.[^pw32_5]
+- Your baby’s eyes can now focus.[^pw32_6]
+- Your feet may be growing too! In one study, mothers’ feet got a little longer and flatter during their first pregnancy, and stayed that way.[^pw32_9]
+    - Researchers in the US measured the feet of 49 women early in pregnancy and again about 5 months after birth. Pregnancy hormones help the body’s ligaments relax and stretch, which may be part of the reason.
+
+### About this age
+
+Your baby is fully formed, and their main job now is to put on weight.[^pw32_6] They’re getting plumper all the time as fat builds up under the skin.[^pw32_10] Their movements are strong and coordinated, and many babies have turned head-down by now, ready for birth.[^pw32_2] Their bones are hardening, except for the skull, which stays soft so the head can squeeze through at birth.[^pw32_6]
+
+Your bump is growing fast too. Your belly button might be stretched flat or even pop out.[^pw32_1]
+
+### Animal facts
+
+- A chimpanzee’s pregnancy lasts about 235 days, about 33½ weeks.[^pw32_11]
+- A red kangaroo joey leaves its mother’s pouch for good at about 235 days old, the same as a chimpanzee’s pregnancy.[^pw32_kg]
+- Superb fairy-wren mothers sing to their eggs. After hatching, the chicks beg for food using a “password” note learned from their mother’s call. Parents use it to tell their own chicks from a cuckoo chick that has hatched in their nest.[^pw32_8]
+
+### Try this
+
+- *Story time.* Pick a favourite picture book and read it aloud to your bump often. After birth, newborns may recognise, and even prefer, a story they heard again and again before they were born.[^pw32_5]
+
+### Looking for milestones?
+
+This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
+
+- [Pregnancy, Birth and Baby: pregnancy at week 32](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-32)
+- [Raising Children Network: 32 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/32-weeks)
+
+[^pw32_1]: [Pregnancy, Birth and Baby: pregnancy at week 32](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-32); [NHS Best Start in Life: week 32](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-32/); [Raising Children Network: 32 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/32-weeks); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+[^pw32_2]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
+[^pw32_3]: [Ustun et al. 2022, Psychological Science](https://pubmed.ncbi.nlm.nih.gov/36130610/)
+[^pw32_4]: [Partanen et al. 2013, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC3773755/)
+[^pw32_5]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf)
+[^pw32_6]: [NHS Best Start in Life: week 30](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-30/); [NHS Best Start in Life: week 32](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-32/); [NHS Best Start in Life: week 33](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-33/)
+[^pw32_7]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf)
+[^pw32_8]: [Colombelli-Négrel et al. 2012, Current Biology (Flinders University)](https://pubmed.ncbi.nlm.nih.gov/23142041/)
+[^pw32_9]: [Segal et al. 2013, American Journal of Physical Medicine & Rehabilitation](https://pubmed.ncbi.nlm.nih.gov/23117270/); [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16)
+[^pw32_10]: [Raising Children Network: 32 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/32-weeks)
+[^pw32_kg]: [Australian Museum: red kangaroo](https://australian.museum/learn/animals/mammals/red-kangaroo/)
+[^pw32_11]: [Taronga Zoo: chimpanzee](https://www.taronga.org.au/wildlife-and-conservation/animals/detail/chimpanzee)
+
+## 36 weeks pregnant
+
+**Intro:** Curled up tight, nearly ready, and already humming along to the soundtrack of your life.
+
+**Drawing:** a radio playing a tune. **Caption:** Babies can remember a tune they heard often before birth.[^pw36_4]
+
+### Fun facts
+
+- Your baby is about 47 cm long and weighs about 2.5 kg, about the size of a honeydew melon.[^pw36_1]
+- Your baby’s lungs are probably mature enough to breathe air, and they can already suck and digest milk.[^pw36_3]
+- Babies remember tunes they heard before birth. In one small study, newborns whose mothers watched the Australian soap *Neighbours* during pregnancy became calm and alert when they heard its theme tune.[^pw36_4]
+    - The study was done in Northern Ireland in the early 1990s. After birth, the newborns who knew the tune had a lower heart rate and moved less when it played. By about 3 weeks after birth, they seemed to have forgotten it. A newspaper report at the time said babies seemed most comforted by theme tunes they’d heard before birth.
+- When your baby’s head drops down into your pelvis, the drop has a lovely old name: “lightening”. It frees up space, so breathing may feel a little easier.[^pw36_10]
+- The soft, fine hair called lanugo is mostly gone by now, though some babies are born with patches of it.[^pw36_5]
+- Your baby is trying out faces like frowns and smiles. They’re still random, not signs of feelings.[^pw36_6]
+- By around 36 weeks, a baby has the same four states as a newborn: quiet sleep, dream (REM) sleep, quiet awake, and active awake.[^pw36_7]
+
+### About this age
+
+Your baby is fully developed and tightly curled up, ready to be born. In a first pregnancy, the head often moves down into the pelvis around now. This is called engagement, and you might feel your bump drop a little.[^pw36_2] Your baby’s head is now more in proportion with their body,[^pw36_11] and they’re getting chubbier, which will help them keep warm after birth.[^pw36_8] Your uterus reaches all the way up to your ribcage.[^pw36_2]
+
+There isn’t much room left, but your baby should keep moving right up until birth.[^pw36_2] If their movements ever change, contact your midwife or doctor straight away.[^pw36_2]
+
+### Animal facts
+
+- A gorilla’s pregnancy lasts about 8½ months. Newborn gorillas weigh about 1.5 to 2 kg, smaller than a human baby.[^pw36_9]
+
+### Try this
+
+- *Your theme tune.* Choose a song or piece of music you love and play it often, at a comfortable volume, not too loud. After birth, play it and see if your baby settles.[^pw36_4]
+
+### Looking for milestones?
+
+This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
+
+- [Pregnancy, Birth and Baby: pregnancy at week 36](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-36)
+- [Raising Children Network: 36 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/36-weeks)
+
+[^pw36_1]: [NHS Best Start in Life: week 36](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-36/); [Raising Children Network: 36 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/36-weeks); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+[^pw36_2]: [Pregnancy, Birth and Baby: pregnancy at week 36](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-36); [NHS Best Start in Life: week 34](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-34/)
+[^pw36_3]: [NHS Best Start in Life: week 36](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-36/)
+[^pw36_4]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf) (describes Hepper 1991); [Tes, 1994: early music](https://www.tes.com/magazine/archive/early-music); [Hepper 2005, The Psychologist](https://bps.org.uk/psychologist/unravelling-our-beginnings)
+[^pw36_5]: [NHS Best Start in Life: week 38](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-38/)
+[^pw36_6]: [NHS Best Start in Life: week 37](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-37/)
+[^pw36_7]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf) (describes Nijhuis et al. 1982)
+[^pw36_8]: [NHS Best Start in Life: week 35](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-35/)
+[^pw36_9]: [Taronga Zoo: gorilla](https://www.taronga.org.au/wildlife-and-conservation/animals/detail/gorilla); [Smithsonian’s National Zoo: morning sickness and eating for two](https://nationalzoo.si.edu/node/10231)
+[^pw36_10]: [NHS Best Start in Life: week 34](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-34/)
+[^pw36_11]: [Raising Children Network: 36 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/36-weeks)
+
+## 40 weeks pregnant
+
+**Intro:** Due date! Your baby is watermelon-sized, ready, and will choose their own birthday.
+
+**Drawing:** a calendar with one day circled, and a crescent Moon. **Caption:** Only about 1 in 20 babies is born on their due date.[^pw40_2]
+
+### Fun facts
+
+- A baby born at full term weighs about 3.5 kg on average, anywhere from about 2.9 to 4.2 kg, and is about 50 cm long. That’s about the size of a watermelon.[^pw40_1]
+- Only about 1 in 20 babies is born on their due date. About 2 in 3 are born within a week either side.[^pw40_2]
+    - Babies are “full term” anywhere from 37 to 42 weeks. The due date is a best guess at the middle.
+- The 40-week due date comes from a German doctor, Franz Naegele, who lived from 1778 to 1851. His rule: add 9 months and 7 days to the first day of your last period.[^pw40_8]
+    - An Australian review in 2021 says the rule is a good guide, not a definite date, because pregnancies naturally vary in length.
+- Forty weeks is 280 days. That’s about 9½ trips of the Moon through all its phases, from new Moon to new Moon.[^pw40_9]
+- Nobody knows exactly what starts labour. It’s most likely a mix of signals from both mother and baby.[^pw40_3]
+- Your baby’s skull bones are still soft and can overlap a little, so the head can squeeze through at birth. That’s why a newborn’s head can look a bit pointed at first.[^pw40_4]
+- Your baby already knows the sounds of your language.[^pw40_10]
+    - In a study in Sweden and the US, babies just hours old reacted differently to vowel sounds from their own language and from a foreign one. They sucked more on a dummy to hear the unfamiliar vowels, as if those were new and interesting.
+- A little of your baby may stay with you. During pregnancy, some of your baby’s cells cross into your body, and some can stay for many years.[^pw40_11]
+    - In a US study, scientists found cells from sons in their mothers’ blood, in one case 27 years after the son was born.
+- Your baby’s first poo is waiting. It’s sticky and dark green, and it’s made of everything they’ve swallowed in the womb, including fluid and fine hair.[^pw40_5]
+- Some babies are born covered in white, creamy vernix, and for others it’s mostly gone. Babies born after their due date often have dry, peeling skin, which comes off by itself after a few days.[^pw40_6]
+
+### About this age
+
+Every part of your baby is well developed, including their bones.[^pw40_4] They’re getting quite squashed, but they should keep moving in their usual pattern right up until birth.[^pw40_4] Labour usually starts by itself somewhere between 37 and 42 weeks.[^pw40_12] If you’re ever unsure, your midwife or doctor is there to help.
+
+Your baby has been practising for this for months: swallowing, sucking, breathing movements, and listening to your voice. Soon you’ll meet.
+
+### Animal facts
+
+- Cows are pregnant for about 283 days, about 40 weeks, almost exactly as long as people.[^pw40_7]
+
+### Try this
+
+- *Birthday sweepstake.* Ask family and friends to guess your baby’s birthday. Only about 1 in 20 babies arrives on the due date, so the winner might be whoever guessed a different day.[^pw40_2]
+- *Moon birthday.* On the day your baby is born, look at the Moon and note its shape. About 29½ days later, it will look the same again: your baby’s first “Moon birthday”.[^pw40_9]
+
+### Looking for milestones?
+
+This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
+
+- [Pregnancy, Birth and Baby: pregnancy at week 40](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-40)
+- [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks)
+
+[^pw40_1]: [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks); [Pregnancy, Birth and Baby: pregnancy at week 40](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-40); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+[^pw40_2]: [Khambalia et al. 2013, International Journal of Gynecology & Obstetrics (University of Sydney)](https://pubmed.ncbi.nlm.nih.gov/23932061/); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
+[^pw40_3]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
+[^pw40_4]: [Pregnancy, Birth and Baby: pregnancy at week 40](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-40); [NHS Best Start in Life: week 40](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-40/)
+[^pw40_5]: [NHS Best Start in Life: week 38](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-38/)
+[^pw40_6]: [NHS Best Start in Life: week 39](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-39/); [NHS Best Start in Life: week 41](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-41/)
+[^pw40_7]: [Vetvoice (Australian Veterinary Association): calving explained](https://www.vetvoice.com.au/ec/farming/calving-explained/)
+[^pw40_8]: [Lawson 2021, Australian and New Zealand Journal of Obstetrics and Gynaecology](https://pubmed.ncbi.nlm.nih.gov/33079400/)
+[^pw40_9]: [NASA: Moon phases](https://science.nasa.gov/moon/moon-phases/); [Lawson 2021, Australian and New Zealand Journal of Obstetrics and Gynaecology](https://pubmed.ncbi.nlm.nih.gov/33079400/)
+[^pw40_10]: [Moon, Lagercrantz & Kuhl 2013, Acta Paediatrica](https://pubmed.ncbi.nlm.nih.gov/23173548/)
+[^pw40_11]: [Bianchi et al. 1996, PNAS](https://pubmed.ncbi.nlm.nih.gov/8570620/)
+[^pw40_12]: [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks)
