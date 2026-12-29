@@ -1,6 +1,6 @@
 """Build the Age Facts pages from the draft documents (markdown exports).
 
-  python3 -I build_pages.py draft3.md draft2.md OUT_DIR
+  python3 -I build_pages.py draft3.md draft2.md OUT_DIR [draft_older.md ...]
 
 draft3.md = version 3 (new-style pages). draft2.md = version 2, used for ages
 not yet rewritten in version 3, so every page exists while we work.
@@ -9,6 +9,7 @@ import html, json, re, sys
 from pathlib import Path
 
 v3_path, v2_path, out_dir = sys.argv[1], sys.argv[2], Path(sys.argv[3])
+extra_paths = sys.argv[4:]          # more new-style drafts, e.g. the pages from 8 years up
 
 # slug, title as in the drafts, short label, age in months (for the age box)
 AGES = [("before-birth", "Before birth", "Before birth", -1),
@@ -20,6 +21,22 @@ AGES += [("2-years", "2 years", "2 years", 24), ("2-and-a-half-years", "2½ year
          ("3-years", "3 years", "3 years", 36), ("3-and-a-half-years", "3½ years", "3½ years", 42),
          ("4-years", "4 years", "4 years", 48), ("4-and-a-half-years", "4½ years", "4½ years", 54),
          ("5-years", "5 years", "5 years", 60), ("5-to-7-years", "Older children (5 to 7)", "5 to 7 years", 72)]
+OLD_COUNT = len(AGES)               # pages that existed under /childhood-facts/
+# Older ages cover a span: (first month, last month) for the age box
+SPANS = {"5-to-7-years": (66, 95)}
+for slug, title, start, end in [
+        ("8-to-10-years", "8 to 10 years", 8, 11), ("11-to-13-years", "11 to 13 years", 11, 14),
+        ("14-to-16-years", "14 to 16 years", 14, 17), ("17-to-19-years", "17 to 19 years", 17, 20),
+        ("your-20s", "Your 20s", 20, 30), ("your-30s", "Your 30s", 30, 40), ("your-40s", "Your 40s", 40, 50),
+        ("your-50s", "Your 50s", 50, 60), ("your-60s", "Your 60s", 60, 70), ("your-70s", "Your 70s", 70, 80),
+        ("your-80s", "Your 80s", 80, 90), ("90-and-beyond", "90 and beyond", 90, 200)]:
+    AGES.append((slug, title, title, start * 12))
+    SPANS[slug] = (start * 12, end * 12 - 1)
+# Extra words the age box understands
+WORDS = {"8-to-10-years": "tween", "11-to-13-years": "tween preteen pre-teen", "14-to-16-years": "teen teenager",
+         "17-to-19-years": "teen teenager", "your-20s": "twenties adult", "your-30s": "thirties adult",
+         "your-40s": "forties adult", "your-50s": "fifties adult", "your-60s": "sixties", "your-70s": "seventies",
+         "your-80s": "eighties", "90-and-beyond": "nineties hundred centenarian"}
 
 ANALYTICS = """  <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c4aeeeaa9c0b43aea60f724ebf2b6980"}'></script><!-- End Cloudflare Web Analytics -->"""
 
@@ -92,7 +109,7 @@ def render(text, notes):
 
 
 def parse_v3(path):
-    text = Path(path).read_text(encoding="utf-8")
+    text = "\n\n".join(Path(x).read_text(encoding="utf-8") for x in ([path] + extra_paths))
     defs = dict(re.findall(r"^\[\^(\w+)\]:\s*(.+)$", text, flags=re.M))
     pages = {}
     for sec in re.split(r"^## ", text, flags=re.M)[1:]:
@@ -194,7 +211,12 @@ def tail():
 def age_page(i):
     slug, title, label, _ = AGES[i]
     heading = "Newborn" if title.startswith("Newborn") else ("5 to 7 years" if title.startswith("Older") else title)
-    out = [head(f"{heading} · Age Facts", f"Fun, sourced facts about children at {heading.lower()}: the science of what’s going on, plus gentle games to try.", 2)]
+    if i < OLD_COUNT:
+        desc = f"Fun, sourced facts about children at {heading.lower()}: the science of what’s going on, plus gentle games to try."
+    else:
+        when = ("in " if heading.startswith("Your") else "at ") + heading.lower()
+        desc = f"Fun, sourced facts about bodies and brains {when}: the science of what’s going on, plus things to try."
+    out = [head(f"{heading} · Age Facts", desc, 2)]
     out.append('    <a class="back" href="../">← Age Facts</a>\n    ' + nav(i))
     out.append(f'    <h1>{esc(heading)}</h1>')
     if title in v3:
@@ -254,8 +276,9 @@ def age_page(i):
 
 def directory():
     groups = [("Before and just after birth", AGES[0:2]), ("First year", AGES[2:13]),
-              ("Second year", AGES[13:17]), ("2 to 7 years", AGES[17:])]
-    out = [head("All ages · Age Facts", "Every age in Age Facts. Pages so far go from before birth to 7 years, with older ages on the way.", 2)]
+              ("Second year", AGES[13:17]), ("2 to 7 years", AGES[17:OLD_COUNT]),
+              ("8 to 19 years", AGES[OLD_COUNT:OLD_COUNT + 4]), ("Adults", AGES[OLD_COUNT + 4:])]
+    out = [head("All ages · Age Facts", "Every age in Age Facts, from before birth to 90 and beyond.", 2)]
     out.append('    <a class="back" href="../">← Age Facts</a>\n    <h1>All ages</h1>')
     for name, ages in groups:
         lis = "".join(f'<li><a href="../{s}/">{esc(l)}</a>{"" if t in v3 else " <span class=cf-soon>older version</span>"}</li>' for s, t, l, _ in ages)
@@ -267,16 +290,23 @@ def directory():
 
 
 def landing():
-    data = [{"slug": s, "label": l, "months": m} for s, t, l, m in AGES]
-    out = [head("Age Facts", "Fun, sourced facts about every age: bones, brains, senses and silly science. Pages so far go from before birth to 7 years.", 1).replace('href="childhood.css"', 'href="childhood.css"')]
+    data = []
+    for s, t, l, m in AGES:
+        d = {"slug": s, "label": l, "months": m}
+        if s in SPANS:
+            d["span"] = SPANS[s]
+        if s in WORDS:
+            d["words"] = WORDS[s]
+        data.append(d)
+    out = [head("Age Facts", "Fun, sourced facts about every age, from before birth to 90 and beyond: bones, brains, senses and silly science.", 1).replace('href="childhood.css"', 'href="childhood.css"')]
     out.append("""    <a class="back" href="../">← Hannah Dorothea</a>
     <h1>Age Facts</h1>
     <p class="lead">Our bodies and brains are doing amazing things at every age, most of them invisible. Pick an age to read what’s going on in there: bones, brains and senses, plus silly facts, animal facts and things to try.</p>
-    <p class="small">Everyone grows and changes at their own pace, so these are fun facts, not checklists. Every fact links to its source. Pages so far go from before birth to 7 years, with older ages on the way.</p>
+    <p class="small">Everyone grows and changes at their own pace, so these are fun facts, not checklists. Every fact links to its source. Pages go from before birth to 90 and beyond.</p>
 
     <form class="cf-picker" id="picker" autocomplete="off">
       <label for="age-input">Pick an age</label>
-      <p class="small" id="age-help">For example: 7 months, 3 years, 6 weeks or pregnant.</p>
+      <p class="small" id="age-help">For example: 7 months, 3 years, 45 or pregnant.</p>
       <div class="cf-combo">
         <input id="age-input" name="cf-age-lookup" type="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="age-list" aria-describedby="age-help" placeholder="An age">
         <ul id="age-list" role="listbox" hidden></ul>
@@ -301,7 +331,7 @@ landing()
 def redirects():
     """Old /childhood-facts/ addresses forward to the same page under /age-facts/."""
     old = out_dir.resolve().parent / "childhood-facts"
-    for sub in [""] + ["ages/"] + [f"{a[0]}/" for a in AGES]:
+    for sub in [""] + ["ages/"] + [f"{a[0]}/" for a in AGES[:OLD_COUNT]]:
         d = old / sub
         d.mkdir(parents=True, exist_ok=True)
         new_rel = ("../" * (sub.count("/") + 1)) + "age-facts/" + sub

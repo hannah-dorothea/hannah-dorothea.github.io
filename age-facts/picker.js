@@ -1,5 +1,5 @@
 // The age box on the front page. Type an age ("7 months", "3 years old", "3y6m",
-// "6 weeks", "pregnant"); suggestions appear underneath, and only a real page can be
+// "6 weeks", "45", "pregnant"); suggestions appear underneath, and only a real page can be
 // chosen. Ages that fall between pages go to the nearest page. Go (or Enter) takes the
 // highlighted suggestion, so nobody has to tap a suggestion first.
 // CF_AGES comes from index.html.
@@ -12,7 +12,6 @@
   const pages = CF_AGES.filter(a => a.months >= 0);   // pages with an age in months
   const beforeBirth = CF_AGES.find(a => a.months < 0);
   const last = pages[pages.length - 1];
-  const MAX = 84;                                     // pages go up to 7 years
   let options = [], active = -1, chosen = null;
 
   function nearest(m) {
@@ -23,9 +22,12 @@
 
   // A suggestion for an age in months (m), with a short note when it isn't exact.
   function forMonths(m, add) {
-    if (m > MAX) return add(last, "these pages go up to 7 years");
+    if (m > last.months) return add(last, "");
     const exact = pages.find(p => p.months === m);
     if (exact) return add(exact, "");
+    // Older pages cover a span of years, e.g. 45 years → Your 40s
+    const within = pages.find(p => p.span && m >= p.span[0] && m <= p.span[1]);
+    if (within) return add(within, "");
     const p = nearest(m);
     add(p, p === last ? "" : "nearest page");
   }
@@ -65,8 +67,9 @@
         const n = parseFloat(parts[0][1]);
         const half = n % 1 !== 0;               // "2.5" most likely means years
         if (half && n <= 7) forMonths(n * 12, add);
+        if (n > 36 && !half) forMonths(n * 12, add);  // "45" most likely means years
         forMonths(n, add);
-        if (!half && n >= 1 && n <= 7) forMonths(n * 12, add);
+        if (!half && n >= 1 && n <= 36) forMonths(n * 12, add);
         for (const p of pages) if (p.months < 24 && String(p.months).startsWith(parts[0][1])) add(p, "");
       } else {
         let m = 0;
@@ -81,7 +84,7 @@
 
     // Words, e.g. "newborn", "toddler", "before"
     if (!out.length) for (const a of CF_AGES) {
-      const words = (a.label + " " + a.slug.replace(/-/g, " ")).toLowerCase();
+      const words = (a.label + " " + a.slug.replace(/-/g, " ") + " " + (a.words || "")).toLowerCase();
       if (words.includes(raw)) add(a, "");
     }
     return out.slice(0, 7);
