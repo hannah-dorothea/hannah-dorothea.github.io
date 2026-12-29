@@ -235,6 +235,10 @@ In your 20s, your skeleton finishes growing. The last growth plates close, and y
 
 Your brain is still fine-tuning too. Its wiring keeps growing and getting more efficient, and some kinds of memory are at their sharpest.[^a20_wm][^a20_nm]
 
+### Animal facts
+
+- Bowhead whales are grown up at about 25 years old, when they’re about 11 to 14 metres long. Scientists think they can live for more than 200 years.[^a20_bw]
+
 ### Try this
 
 - *Find the last bone.* Follow your collarbone in towards the middle, to where it meets your breastbone at the base of your neck. That inner end was the last part of your skeleton to finish growing.[^a20_cl]
@@ -255,6 +259,7 @@ This page is for fun. For health information at any age, visit:
 [^a20_25]: [Bethlehem et al. 2022, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC9021021/); [University of Cambridge: five ages of the human brain](https://www.cam.ac.uk/stories/five-ages-human-brain)
 [^a20_nm]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/); [Germine, Duchaine & Nakayama 2011, Cognition](https://pubmed.ncbi.nlm.nih.gov/21130422/)
 [^a20_sun]: [NASA: Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
+[^a20_bw]: [NOAA Fisheries: bowhead whale](https://www.fisheries.noaa.gov/species/bowhead-whale)
 
 ## Your 30s
 
