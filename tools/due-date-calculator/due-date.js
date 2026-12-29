@@ -8,7 +8,7 @@
   const FRUIT = { 4: "a poppy seed", 5: "a sesame seed", 6: "a lentil", 7: "a blueberry", 8: "a raspberry",
     9: "a grape", 10: "a date", 11: "a lime", 12: "a plum", 13: "a kiwi fruit", 14: "a peach", 15: "a pear",
     16: "an avocado", 17: "a navel orange", 18: "a pomegranate", 19: "a grapefruit", 20: "a mango", 21: "a rockmelon" };
-  const fruitFor = (w) => FRUIT[w] || (w >= 22 && w <= 24 ? "an eggplant" : w <= 28 ? "a papaya" : w <= 32 ? "a pumpkin"
+  const fruitFor = (w) => w < 4 ? "" : FRUIT[w] || (w >= 22 && w <= 24 ? "an eggplant" : w <= 28 ? "a papaya" : w <= 32 ? "a pumpkin"
     : w <= 36 ? "a honeydew melon" : w <= 40 ? "a watermelon" : "");
 
   // Milestones, each linking to the Age Facts page that has the fact and its sources
@@ -53,7 +53,8 @@
 
     // Work everything out from "day 0": the start of week 0, counted like a 28-day cycle
     let cycle = parseInt($("dd-cycle").value, 10);
-    if (!(cycle >= 20 && cycle <= 45)) cycle = 28;
+    let note = "";
+    if (from === "lmp" && !(cycle >= 20 && cycle <= 45)) { cycle = 28; note = "Cycle length needs to be between 20 and 45 days, so this uses 28."; }
     let start;
     if (from === "lmp") start = plus(t, cycle - 28);
     else if (from === "conception") start = plus(t, -14);
@@ -62,12 +63,13 @@
 
     const since = Math.round((today - start) / DAY);
     if (from !== "due" && t > today) { msg.textContent = "That date is in the future. Check the date and try again."; $("dd-results").hidden = true; return; }
-    msg.textContent = "";
+    if (from === "due" && t > plus(today, 280)) { msg.textContent = "That due date is more than 40 weeks away. Check the date and try again."; $("dd-results").hidden = true; return; }
+    msg.textContent = note;
     $("dd-results").hidden = false;
 
     $("dd-due").textContent = fmt.format(due);
     const left = Math.round((due - today) / DAY);
-    $("dd-due-note").textContent = left > 0 ? `${left} day${left === 1 ? "" : "s"} to go` : left === 0 ? "That’s today!" : "";
+    $("dd-due-note").textContent = left > 0 ? `${left} day${left === 1 ? "" : "s"} to go` : left === 0 ? "That’s today!" : "This due date has passed.";
 
     // Today
     const td = $("dd-today");
@@ -77,8 +79,8 @@
       const fruit = fruitFor(w);
       let page = PAGES.reduce((a, b) => Math.abs(b - w) < Math.abs(a - w) ? b : a);
       td.innerHTML = `<p>Today you’re <b>${weeksDays(since)}</b> pregnant, in the ${tri} trimester.` +
-        (fruit ? ` Your baby is about the size of ${fruit}.` : "") + `</p>` +
-        (fruit && window.FRUIT_SVG && FRUIT_SVG[fruit.replace(/^an? /, "")] ? `<figure class="dd-fruit">${FRUIT_SVG[fruit.replace(/^an? /, "")]}</figure>` : "") +
+        (fruit ? ` Your baby is about the size of ${fruit}.` : " Weeks are counted from the first day of your last period, and conception usually happens about 2 weeks after that.") + `</p>` +
+        (fruit && window.FRUIT_SVG && FRUIT_SVG[fruit.replace(/^an? /, "")] ? `<figure class="dd-fruit" aria-hidden="true">${FRUIT_SVG[fruit.replace(/^an? /, "")]}</figure>` : "") +
         `<p><a href="${AF}${page}-weeks-pregnant/">Fun facts about your baby at ${page} weeks →</a></p>`;
       td.hidden = false;
       const m = $("dd-marker");
