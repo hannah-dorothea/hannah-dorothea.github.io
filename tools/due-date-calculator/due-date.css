@@ -17,6 +17,8 @@
 .dd-big-date { font-family: var(--serif); font-size: 1.7rem; font-weight: 600; line-height: 1.25; }
 .dd-big-note { color: var(--muted); }
 .dd-today p { margin: 0.3rem 0; }
+.dd-fruit { margin: 0.4rem 0 0.6rem; }
+.dd-fruit svg { width: 110px; height: 110px; display: block; }
 .dd-today[hidden] { display: none; }
 
 .dd-timeline { margin: 1.4rem 0 0.5rem; }

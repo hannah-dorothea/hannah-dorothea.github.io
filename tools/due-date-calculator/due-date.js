@@ -14,14 +14,17 @@
   // Milestones, each linking to the Age Facts page that has the fact and its sources
   const AF = "../../age-facts/";
   const MILESTONES = {
-    4: [["About 2 mm long", "8-weeks-pregnant"]],
+    4: [["About 2 mm long", null]],
+    8: [["Heart speeding up, soon 2 to 3 times as fast as yours", "8-weeks-pregnant"]],
     12: [["Heartbeat may be heard on a handheld monitor (12 to 14 weeks)", "12-weeks-pregnant"]],
     13: [["Second trimester begins", null]],
     16: [["First movements usually felt between 16 and 24 weeks", "16-weeks-pregnant"]],
     19: [["First response to sound, in one study", "20-weeks-pregnant"]],
     20: [["Halfway! Fingerprints", "20-weeks-pregnant"]],
-    24: [["Hiccups you might feel", "24-weeks-pregnant"]],
+    24: [["You might feel hiccups", "24-weeks-pregnant"]],
     28: [["Third trimester begins", null], ["Eyes can open", "28-weeks-pregnant"]],
+    32: [["Eyes can focus", "32-weeks-pregnant"]],
+    36: [["Head may drop down: “lightening”", "36-weeks-pregnant"]],
     37: [["Full term begins", "40-weeks-pregnant"]],
     40: [["Due date", "40-weeks-pregnant"]],
     42: [["Full term ends", "40-weeks-pregnant"]],
@@ -75,6 +78,7 @@
       let page = PAGES.reduce((a, b) => Math.abs(b - w) < Math.abs(a - w) ? b : a);
       td.innerHTML = `<p>Today you’re <b>${weeksDays(since)}</b> pregnant, in the ${tri} trimester.` +
         (fruit ? ` Your baby is about the size of ${fruit}.` : "") + `</p>` +
+        (fruit && window.FRUIT_SVG && FRUIT_SVG[fruit.replace(/^an? /, "")] ? `<figure class="dd-fruit">${FRUIT_SVG[fruit.replace(/^an? /, "")]}</figure>` : "") +
         `<p><a href="${AF}${page}-weeks-pregnant/">Fun facts about your baby at ${page} weeks →</a></p>`;
       td.hidden = false;
       const m = $("dd-marker");
