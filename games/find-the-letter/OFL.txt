@@ -1,3 +1,9 @@
+Note: "School Letters" (school-letters.woff2) is a modified version of Andika: a subset
+with only the basic Latin letters, digits and a few punctuation marks, renamed as the
+licence below requires. Andika is by SIL International.
+
+-----
+
 Copyright (c) 2004-2022 SIL International  (http://www.sil.org/)
 with Reserved Font Names "Andika" and "SIL".
 

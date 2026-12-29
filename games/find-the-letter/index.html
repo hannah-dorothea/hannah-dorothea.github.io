@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Find the letter · Hannah Dorothea</title>
-  <meta name="description" content="An alphabet game for young children: listen to the letter, then pop the balloon that shows it.">
+  <meta name="description" content="An alphabet game for young children: listen to the letter, then pop the balloon that shows it. Four levels, from gentle to a balloon storm.">
   <link rel="stylesheet" href="../../style.css">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
@@ -17,16 +17,29 @@
     <h1>Find the letter</h1>
     <p class="lead">Balloons float up into the sky, each with a letter. Listen to the letter, then pop the balloon that shows it.</p>
 
+    <div class="level-pick">
+      <label for="level">Level</label>
+      <select id="level">
+        <option value="1">1: Gentle breeze</option>
+        <option value="2">2: Race the clock</option>
+        <option value="3">3: Picture puzzle</option>
+        <option value="4">4: Balloon storm</option>
+      </select>
+      <span id="level-about" class="level-about"></span>
+    </div>
+
     <div class="game-box balloon-box" id="box">
-      <canvas id="game" aria-label="Find the letter: listen to the letter and tap the matching balloon"></canvas>
+      <canvas id="game" role="img" aria-label="Find the letter: listen to the letter and tap the matching balloon"></canvas>
+      <div id="hud" class="balloon-hud" aria-live="polite" hidden></div>
       <button id="again" type="button" class="balloon-again" aria-label="Say the letter again" hidden>🔊</button>
       <div id="overlay" class="game-overlay balloon-overlay">
-        <h2>Find the letter</h2>
-        <p>Listen to the letter, then pop its balloon.</p>
+        <h2 id="start-title">Find the letter</h2>
+        <p id="start-text">Listen to the letter, then pop its balloon.</p>
         <button id="play" type="button" class="big-play balloon-play">▶ Play</button>
       </div>
       <div id="end" class="game-overlay balloon-overlay" hidden>
-        <h2>You found 20 letters!</h2>
+        <h2 id="end-title">You found 20 letters!</h2>
+        <p class="balloon-result" id="end-result"></p>
         <p class="balloon-found" id="found"></p>
         <button id="replay" type="button" class="big-play balloon-play">▶ Play again</button>
       </div>
@@ -37,14 +50,22 @@
 
     <h2>For grown-ups</h2>
     <ul class="tips">
-      <li><b>Turn the sound on.</b> A voice says a letter, its sound and a word that starts with it: "B, b, as in ball."</li>
-      <li><b>Tap the balloon</b> with that letter. It pops, confetti falls, and the picture and word appear. A wrong balloon just wobbles, and the voice says the letter again.</li>
-      <li><b>The 🔊 button</b> says the letter again. Missed balloons are fine: the right letter keeps coming back until it's found.</li>
+      <li><b>Turn the sound on.</b> A voice says a letter, its sound and a word that starts with it: "B, b, as in ball." On an iPhone, also check the silent switch on the side is off.</li>
+      <li><b>Tap the balloon</b> with that letter. It pops, confetti falls, and the picture and word appear. In levels 1 and 2, a wrong balloon just wobbles, and the voice says the letter again.</li>
+      <li><b>The 🔊 button</b> says the letter again. In levels 1, 2 and 4 the voice also keeps reminding until the letter is found. If the right balloon floats away, another one comes.</li>
+      <li><b>Four levels:</b>
+        <ul>
+          <li><b>1: Gentle breeze</b> (ages 3 and up). 3 slow balloons, no rush. Letters that look alike (b, d, p, q) never float together.</li>
+          <li><b>2: Race the clock</b> (ages 4 and up). More balloons, a bit faster, and a timer to beat your best time.</li>
+          <li><b>3: Picture puzzle</b> (ages 5 and up). No voice: a picture appears, and you pop the letter its word starts with. After two wrong balloons, or with the 🔊 button, the voice gives a hint. Other names count too: 🐰 can be b for bunny, 🐶 p for puppy. Pictures that are hard to name, like 💛 (yellow or heart), are left out, and so is x (fox ends with it).</li>
+          <li><b>4: Balloon storm</b> (ages 6 and up). Lots of balloons that get faster and faster, up to a top speed. You have 3 lives: you lose one for a wrong balloon, or if the right one floats away. The game ends when the lives run out. Quick pops and every 5 in a row earn extra points, and a golden ⭐ balloon gives an extra life.</li>
+        </ul>
+      </li>
+      <li><b>Best times and scores</b> are kept on this device only.</li>
       <li><b>Lower case letters</b> in a school-style font, with the simple "a" and "g" children learn to write.</li>
-      <li><b>20 letters</b> make one game. No letter comes twice in a game.</li>
       <li><b>Full screen</b> hides everything else on the screen. On a computer, press Esc to leave it. On a phone, the back button leaves it: to lock the phone to the game, see the <a href="../rainbow-fractals/#lock">guide on the Rainbow fractals page</a>.</li>
     </ul>
-    <p class="credit">The letters use a trimmed copy of the Andika font by SIL International, under the <a href="OFL.txt">SIL Open Font License</a>.</p>
+    <p class="credit">The letters use School Letters, a trimmed copy of the Andika font by SIL International, under the <a href="OFL.txt">SIL Open Font License</a>.</p>
 
     <!-- Sign-off: the sunflower photo with my name underneath, linking back to the home page -->
     <footer class="signoff">
