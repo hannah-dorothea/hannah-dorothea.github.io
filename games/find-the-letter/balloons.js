@@ -23,11 +23,12 @@
   // gap: seconds between new balloons. size: balloon size, as a share of the screen.
   // letters: how many to find (Infinity = until the lives run out). lives: 0 = no lives.
   // mode: "listen" (the voice says the letter) or "picture" (a picture, no voice).
-  // nextAfter: seconds from a pop to the next letter.
+  // nextAfter: seconds from a pop to the next letter. pickLow: the letter to find is always on a
+  //   balloon in the bottom half of the sky, so there's plenty of time to spot it.
   const LEVELS = {
     1: { name: "Gentle breeze", about: "Ages 3 and up: 3 slow balloons, no rush.",
          balloons: 3, rise: 10, gap: 2.2, size: 0.14, letters: 20, mode: "listen",
-         lookAlikesApart: true, nextAfter: 2.8 },
+         lookAlikesApart: true, pickLow: true, nextAfter: 2.8 },
     2: { name: "Race the clock", about: "Ages 4 and up: more balloons, and a timer to beat your best time.",
          balloons: 4, rise: 8, gap: 1.7, size: 0.13, letters: 20, mode: "listen", timer: true, nextAfter: 1.8 },
     3: { name: "Picture puzzle", about: "Ages 5 and up: pop the letter the picture starts with.",
@@ -318,7 +319,9 @@
   function pickTarget() {
     const recent = found.slice(-5);
     const allowed = l => usable().includes(l) && (L.letters < Infinity ? !found.includes(l) : !recent.includes(l));
-    const floating = left => balloons.filter(b => !b.gone && b.letter && onScreen(b) && b.y / b.speed > left && allowed(b.letter));
+    const ceiling = skyTop();   // in level 3, the picture square counts as the top of the sky
+    const floating = left => balloons.filter(b => !b.gone && b.letter && onScreen(b) && (b.y - ceiling) / b.speed > left &&
+      (!L.pickLow || b.y > height * 0.5) && allowed(b.letter));
     let pool = floating(3);
     if (!pool.length && !L.lives) pool = floating(1.8);   // a little less time is fine, except with lives
     // level 1: no b, d, p or q as the answer while another of them is floating
@@ -392,6 +395,7 @@
 
   function tap(px, py) {
     if (!started || finished) return;
+    if (onPuzzle(px, py)) return;
     // if balloons overlap, the one whose middle is nearest the finger counts
     let b = null, nearest = 1;
     for (const c of balloons) {
@@ -442,6 +446,8 @@
     spawnClock = Math.min(spawnClock, 0.1);           // a fresh balloon comes up, ready for the next letter
     let wait = L.nextAfter;
     if (L.score) {
+      stopClip(); if (window.speechSynthesis) speechSynthesis.cancel();   // found it: the voice stops at once
+      speakingUntil = 0;
       const seconds = performance.now() / 1000 - targetSince;
       const quick = Math.max(0, Math.round(10 - seconds * 2));
       streak++;
@@ -642,21 +648,30 @@
   }
 
   function puzzlePlace() {      // level 3: where the picture sits, below the star counter
-    const size = Math.min(width, height) * 0.14;
-    return { size, cx: width / 2, cy: 58 + size * 0.72, radius: size * 0.72 };
+    const size = Math.max(72, Math.min(150, Math.min(width, height) * 0.26));   // the square's side
+    return { size, cx: width / 2, cy: 56 + size / 2 };
+  }
+  const skyTop = () => (L.mode === "picture" ? puzzlePlace().cy + puzzlePlace().size / 2 : 0);
+  function onPuzzle(x, y) {     // taps on the picture don't count: it sits in front of the balloons
+    if (L.mode !== "picture" || !target) return false;
+    const p = puzzlePlace();
+    return Math.abs(x - p.cx) < p.size / 2 + 4 && Math.abs(y - p.cy) < p.size / 2 + 4;
   }
   function drawPuzzle(time) {   // level 3: the picture to find the letter for, at the top
     if (L.mode !== "picture" || !target || !started || finished) return;
+    // a white square with a thick red border, so it doesn't look like a balloon
     const { size, cx, cy } = puzzlePlace();
-    const bob = Math.sin(time * 2) * 3;
+    const x = cx - size / 2, y = cy - size / 2, border = Math.max(4, size * 0.06);
     ctx.save();
-    ctx.fillStyle = "rgba(255, 253, 246, 0.92)";
-    ctx.shadowColor = "rgba(0, 0, 0, 0.15)"; ctx.shadowBlur = 10;
-    ctx.beginPath(); ctx.arc(cx, cy + bob, size * 0.72, 0, Math.PI * 2); ctx.fill();
-    ctx.shadowBlur = 0;
+    ctx.shadowColor = "rgba(0, 0, 0, 0.2)"; ctx.shadowBlur = 12; ctx.shadowOffsetY = 3;
+    ctx.fillStyle = "#e8475f";
+    roundRect(x, y, size, size, size * 0.14);
+    ctx.shadowColor = "transparent";
+    ctx.fillStyle = "#fffdf6";
+    roundRect(x + border, y + border, size - 2 * border, size - 2 * border, size * 0.1);
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    ctx.font = `${Math.round(size * 0.9)}px ${EMOJI_FONT}`;
-    ctx.fillText(LETTERS[target].picture, cx, cy + bob + size * 0.05);
+    ctx.font = `${Math.round(size * 0.62)}px ${EMOJI_FONT}`;
+    ctx.fillText(LETTERS[target].picture, cx, cy + size * 0.04);
     ctx.restore();
   }
   function roundRect(x, y, w, h, r) {
@@ -723,6 +738,8 @@
       if (L.golden && (goldenClock -= dt) <= 0) { letGo(false, true); goldenClock = 20 + Math.random() * 15; }
       if (target) {
         const tb = targetBalloon();
+        // level 3: if the right balloon has gone up behind the picture, a fresh one comes up
+        if (L.mode === "picture" && !balloons.some(b => !b.gone && b.letter === target && b.y > skyTop() + b.r * 0.3)) letGo(true);
         if (sayWhenVisible && tb && onScreen(tb)) { sayWhenVisible = false; sayLetter(target); targetSince = time; }
         // the voice keeps reminding until the letter is found
         if (L.mode === "listen" && !sayWhenVisible && time - targetSince > REMIND_SECONDS && time > speakingUntil) {
@@ -743,8 +760,8 @@
     }
 
     drawSky(dt);
-    drawPuzzle(time);           // behind the balloons, so it never hides one
     for (const b of balloons) drawBalloon(b, time);
+    drawPuzzle(time);           // in front of the balloons
     drawPraise(dt);
     drawConfetti(dt, time);
     drawFloaters(dt);
