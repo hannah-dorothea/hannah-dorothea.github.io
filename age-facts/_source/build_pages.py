@@ -1,4 +1,4 @@
-"""Build the Childhood facts pages from the draft documents (markdown exports).
+"""Build the Age Facts pages from the draft documents (markdown exports).
 
   python3 -I build_pages.py draft3.md draft2.md OUT_DIR
 
@@ -24,7 +24,7 @@ AGES += [("2-years", "2 years", "2 years", 24), ("2-and-a-half-years", "2½ year
 ANALYTICS = """  <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c4aeeeaa9c0b43aea60f724ebf2b6980"}'></script><!-- End Cloudflare Web Analytics -->"""
 
 FOOTER = """    <footer class="cf-footer">
-      <p>Every child is different. Ages here are rough ranges, and “not yet” is always a fine answer. If you’re ever worried, ask your GP or child health nurse.</p>
+      <p>Everyone is different. Ages here are rough ranges, and nobody has to match them. If you’re ever worried about your health or a child’s, ask your GP or child health nurse.</p>
       <p>This site was built, researched and written using AI. I suggested, reviewed and discussed the site with Claude, an Anthropic AI, and the results are what you see here. If you see anything to improve or a fun fact to add, a suggestion form is coming soon.</p>
       <p>This is a personal project, made for fun. It isn’t medical advice and isn’t connected to any employer or government agency.</p>
       <p>Visits to this page are counted, without cookies. Nothing you type or choose here is saved or sent anywhere.</p>
@@ -171,7 +171,7 @@ def head(title, desc, depth):
   <meta name="description" content="{esc(desc)}">
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(desc)}">
-  <meta property="og:image" content="https://hannah-dorothea.github.io/childhood-facts/preview.png">
+  <meta property="og:image" content="https://hannah-dorothea.github.io/age-facts/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:type" content="website">
@@ -194,8 +194,8 @@ def tail():
 def age_page(i):
     slug, title, label, _ = AGES[i]
     heading = "Newborn" if title.startswith("Newborn") else ("5 to 7 years" if title.startswith("Older") else title)
-    out = [head(f"{heading} · Childhood facts", f"Fun, sourced facts about children at {heading.lower()}: the science of what’s going on, plus gentle games to try.", 2)]
-    out.append('    <a class="back" href="../">← Childhood facts</a>\n    ' + nav(i))
+    out = [head(f"{heading} · Age Facts", f"Fun, sourced facts about children at {heading.lower()}: the science of what’s going on, plus gentle games to try.", 2)]
+    out.append('    <a class="back" href="../">← Age Facts</a>\n    ' + nav(i))
     out.append(f'    <h1>{esc(heading)}</h1>')
     if title in v3:
         p = v3[title]
@@ -255,8 +255,8 @@ def age_page(i):
 def directory():
     groups = [("Before and just after birth", AGES[0:2]), ("First year", AGES[2:13]),
               ("Second year", AGES[13:17]), ("2 to 7 years", AGES[17:])]
-    out = [head("All ages · Childhood facts", "Every age in Childhood facts, from before birth to 7 years.", 2)]
-    out.append('    <a class="back" href="../">← Childhood facts</a>\n    <h1>All ages</h1>')
+    out = [head("All ages · Age Facts", "Every age in Age Facts. Pages so far go from before birth to 7 years, with older ages on the way.", 2)]
+    out.append('    <a class="back" href="../">← Age Facts</a>\n    <h1>All ages</h1>')
     for name, ages in groups:
         lis = "".join(f'<li><a href="../{s}/">{esc(l)}</a>{"" if t in v3 else " <span class=cf-soon>older version</span>"}</li>' for s, t, l, _ in ages)
         out.append(f'    <h2 class="cf-h">{esc(name)}</h2>\n    <ul class="cf-index">{lis}</ul>')
@@ -268,17 +268,17 @@ def directory():
 
 def landing():
     data = [{"slug": s, "label": l, "months": m} for s, t, l, m in AGES]
-    out = [head("Childhood facts", "Fun, sourced facts about babies and young children, month by month: bones, brains, senses and silly science, from before birth to 7.", 1).replace('href="childhood.css"', 'href="childhood.css"')]
+    out = [head("Age Facts", "Fun, sourced facts about every age: bones, brains, senses and silly science. Pages so far go from before birth to 7 years.", 1).replace('href="childhood.css"', 'href="childhood.css"')]
     out.append("""    <a class="back" href="../">← Hannah Dorothea</a>
-    <h1>Childhood facts</h1>
-    <p class="lead">Tiny humans are doing amazing things all the time, most of them invisible. Pick an age to read what’s going on in there: bones, brains and senses, plus silly facts, animal babies and gentle games to try together.</p>
-    <p class="small">Every child grows at their own pace, so these are fun facts, not checklists. Every fact links to its source.</p>
+    <h1>Age Facts</h1>
+    <p class="lead">Our bodies and brains are doing amazing things at every age, most of them invisible. Pick an age to read what’s going on in there: bones, brains and senses, plus silly facts, animal facts and things to try.</p>
+    <p class="small">Everyone grows and changes at their own pace, so these are fun facts, not checklists. Every fact links to its source. Pages so far go from before birth to 7 years, with older ages on the way.</p>
 
     <form class="cf-picker" id="picker" autocomplete="off">
-      <label for="age-input">Your child’s age</label>
+      <label for="age-input">Pick an age</label>
       <p class="small" id="age-help">For example: 7 months, 3 years, 6 weeks or pregnant.</p>
       <div class="cf-combo">
-        <input id="age-input" name="cf-age-lookup" type="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="age-list" aria-describedby="age-help" placeholder="Your child’s age">
+        <input id="age-input" name="cf-age-lookup" type="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="age-list" aria-describedby="age-help" placeholder="An age">
         <ul id="age-list" role="listbox" hidden></ul>
       </div>
       <button type="submit" id="age-go" disabled>Go</button>
@@ -296,4 +296,33 @@ for i in range(len(AGES)):
     age_page(i)
 directory()
 landing()
+
+
+def redirects():
+    """Old /childhood-facts/ addresses forward to the same page under /age-facts/."""
+    old = out_dir.resolve().parent / "childhood-facts"
+    for sub in [""] + ["ages/"] + [f"{a[0]}/" for a in AGES]:
+        d = old / sub
+        d.mkdir(parents=True, exist_ok=True)
+        new_rel = ("../" * (sub.count("/") + 1)) + "age-facts/" + sub
+        new_abs = "https://hannah-dorothea.github.io/age-facts/" + sub
+        (d / "index.html").write_text(f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>This page has moved · Age Facts</title>
+  <link rel="canonical" href="{new_abs}">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={new_rel}">
+  <script>location.replace("{new_rel}" + location.hash);</script>
+</head>
+<body>
+  <p>Childhood facts is now Age Facts. <a href="{new_rel}">Go to the new page</a>.</p>
+{ANALYTICS}
+</body>
+</html>
+""", encoding="utf-8")
+
+
+redirects()
 print("built", len(AGES), "age pages; new-style:", ", ".join(v3) or "none")
