@@ -1037,6 +1037,7 @@ The blood has changed too. Haemoglobin is the part of red blood cells that carri
 ### Try this
 
 - *Answer a why.* Next time you get a “why?”, give a real explanation and see if the next question goes deeper.[^m2y_6]
+- *Big ball catch.* Gently toss a big, soft ball from close up. Do they catch with their whole arms, or with their hands? Step back a little as they get better, and try again in a year to see how the catch has changed.[^m2y_bc]
 
 ### Further reading
 
@@ -1057,6 +1058,7 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
 [^m2y_6]: [Frazier, Gelman & Wellman 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2784636/)
 [^m2y_7]: [MSD Manual Professional: perinatal anaemia](https://www.msdmanuals.com/professional/pediatrics/perinatal-hematologic-disorders/perinatal-anemia)
 [^m2y_8]: [Australian Museum: Tasmanian devil](https://australian.museum/learn/animals/mammals/tasmanian-devil/)
+[^m2y_bc]: [Raising Children Network: playing with balls](https://raisingchildren.net.au/guides/activity-guides/movement/playing-with-balls-activity); [Raising Children Network: development at 2 to 3 years](https://raisingchildren.net.au/toddlers/development/development-tracker-1-3-years/2-3-years)
 
 ## 2½ years
 
@@ -1087,6 +1089,7 @@ Feelings are still big, and tantrums are common, because children can’t always
 
 - *Tiny tastes.* Offer one tiny taste of the same new vegetable every day for a week or so, with no pressure to eat more.[^m30_4]
 - *Question count.* For one meal, keep a tally of their questions. Are they asking “what?” or “why?”.[^m30_1]
+- *Knee kick.* Sit them on a high chair or bench with their legs dangling. Gently tap just below the kneecap with the side of your hand. Find the right spot and the leg kicks all by itself. The message only travels to the spinal cord and back, so the leg kicks before the brain gets the news.[^m30_kk]
 
 ### Further reading
 
@@ -1107,6 +1110,7 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m30_6]: [Raising Children Network: benefits of bilingualism](https://raisingchildren.net.au/babies/connecting-communicating/bilingualism-multilingualism/bilingualism); [I-LABS: milestones in bilingual language development](https://modules.ilabs.uw.edu/module/bilingual-language-development/milestones-in-bilingual-language-acquisition)
 [^m30_7]: [Yow et al. 2018, Bilingualism: Language and Cognition](https://www.cambridge.org/core/journals/bilingualism-language-and-cognition/article/codeswitching-as-a-marker-of-linguistic-competence-in-bilingual-children/DE93C61F10B151AD5EC248E8D0EB5006)
 [^m30_7]: [Australian Museum: laughing kookaburra](https://australian.museum/learn/animals/birds/laughing-kookaburra/)
+[^m30_kk]: [KidsHealth: reflexes](https://kidshealth.org/en/parents/reflexes.html); [Frontiers for Young Minds: reflexes](https://kids.frontiersin.org/articles/10.3389/frym.2017.00010)
 
 ## 3 years
 
@@ -1133,6 +1137,10 @@ At 3, many children use sentences of three to five words or more, and can have s
 
 Pretend play is getting richer, with tea parties, imaginary friends and trying out roles like doctor or parent.[^m3y_6] Children are more interested in playing with other children, and they’re starting to understand “mine” and “yours”.[^m3y_6]
 
+### Animal facts
+
+- Young bottlenose dolphins drink their mother’s milk for about 20 months, and usually stay with her until they’re 3 to 6 years old.[^m3y_an1]
+
 ### Try this
 
 - *Can I see you?* When they cover their eyes to hide, ask if you can see them.[^m3y_1]
@@ -1157,6 +1165,7 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
 [^m3y_5]: [Groot et al. 2022, meta-analysis of eye length](https://pubmed.ncbi.nlm.nih.gov/34116120/)
 [^m3y_6]: [Raising Children Network: 3 to 4 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/3-4-years)
 [^m3y_7]: [Australian Museum: short-beaked echidna](https://australian.museum/learn/animals/mammals/short-beaked-echidna/)
+[^m3y_an1]: [NOAA Fisheries: common bottlenose dolphin](https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin)
 
 ## 3½ years
 
@@ -1215,6 +1224,8 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - Bone starts in several small spots inside the kneecap. They grow and join up, and the kneecap isn’t completely bone until the teenage years.
 - In one study of music students, 63% of Mandarin speakers had perfect pitch, compared with 7% of English-speaking Americans.[^m4y_3]
     - Perfect pitch means being able to name a note just by hearing it. The study played 36 notes to 88 Mandarin-speaking music students in China and 155 English-speaking music students in the US. In both groups, students who started music lessons before age 6 were more likely to have perfect pitch. In Mandarin, the pitch of a word changes its meaning. The researcher thinks that children who learn early to link pitches with meanings, as tone-language speakers do from babyhood, may find it easier to learn the names of musical notes too.
+- Most 4-year-olds have started telling the odd fib. In one study of children at home, 94% of 4-year-olds told at least one lie. To lie, you need to understand that other people don’t know what you know, so psychologists see it as a sign of a growing mind.[^m4y_ly]
+    - In “don’t peek” experiments, a child is left alone with a hidden toy and asked not to look. Most peek. Asked about it later, many say they didn’t, but younger children often give themselves away by naming the toy.
 
 ### About this age
 
@@ -1224,6 +1235,7 @@ Make-believe play is a big part of life, and children are learning the differenc
 
 ### Animal facts
 
+- Young gorillas share their mother’s sleeping nest until they’re about 4 to 6 years old. Before that, they practise building little nests of their own during the day.[^m4y_an1]
 - For dinosaur fans: dinosaurs had no kneecaps. Birds, their descendants, do.[^m4y_2]
     - Bony kneecaps seem to have evolved separately at least three times: in birds, in lizards and in mammals. Turtles and crocodiles don’t have them.
 - Most marsupials don’t have a bony kneecap either.[^m4y_2]
@@ -1233,7 +1245,7 @@ Make-believe play is a big part of life, and children are learning the differenc
 ### Try this
 
 - *Kneecap check.* Ask them to feel their kneecaps, then tell them that inside, they’re still slowly turning from soft cartilage into bone.[^m4y_1]
-- *Name that note.* Play a note on an instrument or a music app, give it a name, and play it again later. Can they remember which one it was?[^m4y_3]
+- *Which hand?* Hide a small toy in one hand and let them guess. Then swap, and let them hide it. Can they keep a straight face, or do they show you where it is?[^m4y_ly]
 
 ### Further reading
 
@@ -1251,6 +1263,8 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
 [^m4y_3]: [Deutsch, APA Monitor](https://www.apa.org/monitor/feb05/pitch)
 [^m4y_4]: [Raising Children Network: 4 to 5 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/4-5-years)
 [^m4y_5]: [Australian Museum: platypus](https://australian.museum/learn/animals/mammals/platypus/)
+[^m4y_an1]: [PBS Nature: gorilla fact sheet](https://www.pbs.org/wnet/nature/blog/gorilla-fact-sheet); [Dian Fossey Gorilla Fund: gorilla night routines](https://gorillafund.org/gorilla-night-routines/)
+[^m4y_ly]: [Evans & Lee 2013, Developmental Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3788848/)
 
 ## 4½ years
 
@@ -1273,6 +1287,10 @@ At 4½, many children love make-believe, singing, dancing and acting, and enjoy 
 
 They may know the names of letters and numbers, count to 10, and talk about their ideas.[^m54_4] Some feel nervous about starting school, which is very normal.[^m54_4]
 
+### Animal facts
+
+- Young chimpanzees ride on their mother’s back until they stop drinking her milk, at about 3 to 5 years old. Then they keep travelling with her for another 4 or 5 years.[^m54_an1]
+
 ### Try this
 
 - *Footprints.* Wet their feet and walk them across dry paving or a sheet of brown paper. Look at the shapes together, and try again in a year.[^m54_2]
@@ -1294,6 +1312,7 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m54_3]: [University of Bristol: why children love their security blankets](https://www.bristol.ac.uk/news/2007/5335.html); [Hood & Bloom 2008, Cognition](https://pubmed.ncbi.nlm.nih.gov/17335793/)
 [^m54_4]: [Raising Children Network: 4 to 5 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/4-5-years)
 [^m54_5]: [Australian Museum: emu](https://australian.museum/learn/animals/birds/emu/)
+[^m54_an1]: [National Geographic: chimpanzee](https://www.nationalgeographic.com/animals/mammals/facts/chimpanzee); [Lonsdorf et al. 2017, American Journal of Primatology](https://pmc.ncbi.nlm.nih.gov/articles/PMC5659293/)
 
 ## 5 years
 
