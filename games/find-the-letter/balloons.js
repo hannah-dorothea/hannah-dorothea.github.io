@@ -23,6 +23,8 @@
   // gap: seconds between new balloons. size: balloon size, as a share of the screen.
   // letters: how many to find (Infinity = until the lives run out). lives: 0 = no lives.
   // mode: "listen" (the voice says the letter) or "picture" (a picture, no voice).
+  // speedUp: how much faster each letter makes the balloons. fastest: their top speed (0 = none).
+  // endless: new balloons also come quicker as they speed up, so the sky stays full.
   // nextAfter: seconds from a pop to the next letter. pickLow: the letter to find is always on a
   //   balloon in the bottom half of the sky, so there's plenty of time to spot it.
   const LEVELS = {
@@ -36,6 +38,9 @@
     4: { name: "Balloon storm", about: "Ages 6 and up: fast balloons, 3 lives, and a high score.",
          balloons: 6, rise: 6.5, gap: 0.9, size: 0.115, letters: Infinity, mode: "listen", lives: 3,
          score: true, golden: true, speedUp: 0.035, fastest: 3.6, nextAfter: 0.9 },
+    5: { name: "Endless storm", about: "For big kids and grown-ups: like the storm, but it never stops speeding up.",
+         balloons: 6, rise: 6.5, gap: 0.9, size: 0.115, letters: Infinity, mode: "listen", lives: 3,
+         score: true, golden: true, speedUp: 0.04, fastest: 0, endless: true, nextAfter: 0.9 },
   };
   const REMIND_SECONDS = 14;    // say the letter again if nobody has found it for this long
   const VOICE_RATE = 0.85;      // how fast the stand-in reading voice speaks (1 = normal)
@@ -363,7 +368,7 @@
     return others[Math.floor(Math.random() * others.length)];
   }
 
-  function riseSeconds() {      // level 4 gets faster with every letter found
+  function riseSeconds() {      // levels 4 and 5 get faster with every letter found
     if (!L.speedUp) return L.rise;
     return Math.max(L.fastest, L.rise * Math.pow(1 - L.speedUp, found.length));
   }
@@ -733,7 +738,7 @@
       spawnClock -= dt;
       if (spawnClock <= 0 && balloons.filter(b => !b.gone && !b.golden).length < L.balloons) {
         letGo();
-        spawnClock = L.gap * (0.8 + Math.random() * 0.4);
+        spawnClock = L.gap * (L.endless ? riseSeconds() / L.rise : 1) * (0.8 + Math.random() * 0.4);
       }
       if (L.golden && (goldenClock -= dt) <= 0) { letGo(false, true); goldenClock = 20 + Math.random() * 15; }
       if (target) {
@@ -768,10 +773,12 @@
     requestAnimationFrame(frame);
   }
 
-  // The right balloon floated away: in level 4 that costs a life. Either way another one
+  // The right balloon floated away: in levels 4 and 5 that costs a life. Either way another one
   // comes straight away, and the voice says the letter again once it's on screen.
   function escaped(b) {
-    if (L.lives && performance.now() / 1000 - targetSince > 2.5) { streak = 0; loseLife(Math.min(width - 30, Math.max(30, drawX(b))), 40); if (finished) return; }
+    // a moment's grace after the voice says the letter; level 5 has none, so it can't go on for ever
+    const grace = L.endless ? 0 : 2.5;
+    if (L.lives && !(L.endless && sayWhenVisible) && performance.now() / 1000 - targetSince > grace) { streak = 0; loseLife(Math.min(width - 30, Math.max(30, drawX(b))), 40); if (finished) return; }
     letGo(true);
     sayWhenVisible = L.mode === "listen";
   }
