@@ -33,9 +33,11 @@ for slug, title, start, end in [
     AGES.append((slug, title, title, start * 12))
     SPANS[slug] = (start * 12, end * 12 - 1)
 # Extra words the age box understands
-WORDS = {"8-to-10-years": "tween", "11-to-13-years": "tween preteen pre-teen", "14-to-16-years": "teen teenager",
+WORDS = {"newborn": "baby", "1-month": "baby", "12-months": "toddler", "15-months": "toddler",
+         "18-months": "toddler", "21-months": "toddler", "3-years": "preschool preschooler",
+         "4-years": "preschool preschooler", "5-years": "school", "8-to-10-years": "tween", "11-to-13-years": "tween preteen pre-teen", "14-to-16-years": "teen teenager",
          "17-to-19-years": "teen teenager", "your-20s": "twenties adult", "your-30s": "thirties adult",
-         "your-40s": "forties adult", "your-50s": "fifties adult", "your-60s": "sixties", "your-70s": "seventies",
+         "your-40s": "forties adult", "your-50s": "fifties adult", "your-60s": "sixties senior", "your-70s": "seventies senior",
          "your-80s": "eighties", "90-and-beyond": "nineties hundred centenarian"}
 
 ANALYTICS = """  <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c4aeeeaa9c0b43aea60f724ebf2b6980"}'></script><!-- End Cloudflare Web Analytics -->"""
@@ -63,13 +65,15 @@ def inline(s):
     def keep(m):
         links.append((m.group(1), m.group(2)))
         return f"\x00{len(links) - 1}\x00"
-    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", keep, s)
+    s = re.sub(r"\[([^\]]+)\]\(((?:https?://|\.\./)[^)\s]+)\)", keep, s)
     s = esc(s)
     s = re.sub(r"\*\*\*(.+?)\*\*\*", r"<strong><em>\1</em></strong>", s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
     def put(m):
         text, url = links[int(m.group(1))]
+        if url.startswith("../"):                      # a link to another Age Facts page
+            return f'<a href="{esc(url)}">{inline(text)}</a>'
         return f'<a href="{esc(url)}" target="_blank" rel="noopener">{inline(text)}</a>'
     return re.sub(r"\x00(\d+)\x00", put, s)
 

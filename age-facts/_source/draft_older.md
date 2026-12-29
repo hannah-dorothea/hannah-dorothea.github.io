@@ -220,7 +220,7 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 - Your collarbones are the last bones in your body to finish growing. The inner ends, next to your breastbone, are often still joining up in your early to mid-20s.[^a20_cl]
     - In a German study of CT scans from 502 people aged 10 to 35, the inner end was first seen fully joined at age 21. The faint line where it joined had completely gone only from age 26.
 - Your bones are at their strongest some time in your 20s. Sources differ a little: some say the early 20s, others around 30.[^a20_bm]
-- Wisdom teeth usually come through between about 18 and 25, if they come at all. Some people never get any.[^a20_wt]
+- Wisdom teeth usually come through between about 17 and 21, though some arrive as late as 25, if they come at all. Some people never get any.[^a20_wt]
     - You can have up to four. They’re the last teeth to appear, right at the back of your mouth. A few people have more than four.
 - Your brain’s white matter, the wiring that links different areas, keeps growing right through your 20s. In a study of more than 120,000 brain scans, it peaked at about 29, on average.[^a20_wm]
     - Grey matter peaked much earlier, at about 6. You may have heard that the brain is “finished at 25”. There’s no single finishing age: different parts and measures mature at different times, and scientists find the end of adolescence hard to pin down.[^a20_25]
@@ -234,10 +234,6 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 In your 20s, your skeleton finishes growing. The last growth plates close, and your bones keep getting stronger until they reach their peak.[^a20_cl][^a20_bm]
 
 Your brain is still fine-tuning too. Its wiring keeps growing and getting more efficient, and some kinds of memory are at their sharpest.[^a20_wm][^a20_nm]
-
-### Animal facts
-
-- Sulphur-crested cockatoos have been known to live up to 80 years in captivity.[^a20_ck]
 
 ### Try this
 
@@ -259,7 +255,6 @@ This page is for fun. For health information at any age, visit:
 [^a20_25]: [Bethlehem et al. 2022, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC9021021/); [University of Cambridge: five ages of the human brain](https://www.cam.ac.uk/stories/five-ages-human-brain)
 [^a20_nm]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/); [Germine, Duchaine & Nakayama 2011, Cognition](https://pubmed.ncbi.nlm.nih.gov/21130422/)
 [^a20_sun]: [NASA: Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
-[^a20_ck]: [Australian Museum: sulphur-crested cockatoo](https://australian.museum/learn/animals/birds/sulphur-crested-cockatoo/)
 
 ## Your 30s
 
@@ -291,11 +286,10 @@ Some skills are at their best around now, like learning new faces and holding in
 ### Animal facts
 
 - Elephants go through six sets of big back teeth in their lifetime. At around 30, an African elephant starts using its sixth and final set.[^a30_el]
-- Migaloo, a white humpback whale, was first officially spotted off Byron Bay in 1991. Scientists think he was born around 1989, which would make him about 37 now.[^a30_mg]
+- Migaloo, a white humpback whale, was first officially spotted off Byron Bay in 1991. Scientists think he was born around 1989.[^a30_mg]
 
 ### Try this
 
-- *Find your blind spot.* Draw an X on a card, and an O a hand’s width to its right. Close your left eye, look at the X with your right eye, and slowly move the card closer or further away. At one distance, the O disappears. That’s where the nerve leaves your eye, a spot with no light-sensing cells. Your brain fills in the gap.[^a30_bs]
 - *Count your full moons.* Multiply your age by 12.4 to work out roughly how many full moons there have been since you were born.[^a30_mn]
 
 ### Want to know more?
@@ -313,7 +307,6 @@ This page is for fun. For health information at any age, visit:
 [^a30_mn]: [NASA: Moon fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html)
 [^a30_el]: [Stansfield 2015, PLOS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC4430523/)
 [^a30_mg]: [Southern Cross University: Migaloo spotted, 2018](https://www.scu.edu.au/news/2018/migaloo-the-famous-white-whale-spotted-for-the-first-time-this-season.php)
-[^a30_bs]: [University of Colorado Boulder: blind spot demonstration](https://physicslabs.colorado.edu/demos/optics/the-eye/the-eye/blind-spot/)
 
 ## Your 40s
 
@@ -337,7 +330,7 @@ This page is for fun. For health information at any age, visit:
 
 In your 40s, many people notice their eyes changing, as the lens slowly stiffens and close-up focus moves further away.[^a40_pr] For many women, the 40s also bring the first changes of perimenopause.[^a40_pm]
 
-Some skills keep growing. Reading emotions is at its best, and knowledge-based skills like vocabulary are still climbing.[^a40_em][^a40_hg]
+Some skills keep growing. Reading emotions is at its best, and knowledge-based skills like vocabulary are still climbing.[^a40_hg]
 
 ### Animal facts
 
@@ -378,7 +371,7 @@ This page is for fun. For health information at any age, visit:
 - The “50-50-50 rule”, that half of people are half grey by 50, turns out to be a myth. In a worldwide study, only 6 to 23% of 50-year-olds had that much grey.[^a50_gr]
     - The study looked at 4,192 people. Between 45 and 65, about three in four had some grey hair. On average, people of Asian and African descent went grey later.
 - Hair goes grey when the stem cells that make its colour stop doing their job. In mice, researchers found these cells get stranded in the wrong part of the hair root.[^a50_st]
-- Your vocabulary is probably still growing. Older standard tests put the peak at around 50, and a much bigger online study found it later still, in the late 60s.[^a50_vc]
+- Your vocabulary is probably still growing. Older test data put the peak in the late 40s or around 50, and a much bigger online study found it later still, in the late 60s or early 70s.[^a50_vc]
     - Other skills based on knowledge, like general knowledge and arithmetic, also peaked later than speed and memory.
 - By your 50th birthday, you’ve travelled about 47 billion km around the Sun.[^a50_sun]
 
@@ -391,7 +384,7 @@ Some things keep growing, like your ears and your vocabulary.[^a50_er][^a50_vc]
 ### Animal facts
 
 - Female killer whales usually stop having calves in their 30s or 40s, but can live for many decades after that. In a long-term study, these older females often led their family group to salmon, especially in years when salmon was scarce.[^a50_ow]
-    - Apart from humans, only killer whales and short-finned pilot whales are known to have such a long life after their breeding years end.
+    - Apart from humans, only a handful of toothed whales are known to have such a long life after their breeding years end: killer whales, short-finned pilot whales, false killer whales, belugas and narwhals.
 
 ### Try this
 
@@ -411,7 +404,7 @@ This page is for fun. For health information at any age, visit:
 [^a50_st]: [Sun et al. 2023, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC10132989/)
 [^a50_vc]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/)
 [^a50_sun]: [NASA: Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
-[^a50_ow]: [University of Exeter: menopause in killer whales, 2017](https://news-archive.exeter.ac.uk/2017/january/title_563253_en.html); [Brent et al. 2015, Current Biology](https://pubmed.ncbi.nlm.nih.gov/25754636/)
+[^a50_ow]: [University of Exeter: menopause in killer whales, 2017](https://news-archive.exeter.ac.uk/2017/january/title_563253_en.html); [Brent et al. 2015, Current Biology](https://pubmed.ncbi.nlm.nih.gov/25754636/); [Ellis et al. 2024, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC10954554/)
 
 ## Your 60s
 
@@ -422,7 +415,7 @@ This page is for fun. For health information at any age, visit:
 ### Fun facts
 
 - Your vocabulary may still be growing. In a big online study, vocabulary scores were highest in the late 60s or early 70s.[^a60_vo]
-    - Nearly 50,000 people took part. Older IQ-test data had put the vocabulary peak in the late 40s, but the newer, larger study found it much later. Different skills peak at very different ages, and some don’t peak until the 40s or later.
+    - Nearly 50,000 people took part. Older test data had put the vocabulary peak in the late 40s or around 50, but the newer, larger study found it much later. Different skills peak at very different ages, and some don’t peak until the 40s or later.
 - In a 10-year study of everyday feelings, emotional life became more positive and more stable with age. The researchers suggest it may not peak until well into a person’s 60s.[^a60_em]
     - People reported how they felt five times a day, for a week at a time, three times over 10 years. With age, feelings grew more positive, and more often a mix of good and bad together.
 - Many large surveys find that wellbeing rises again after about 50, in a U-shape across adult life.[^a60_u]
@@ -476,11 +469,11 @@ This page is for fun. For health information at any age, visit:
 
 ### Fun facts
 
-- In many studies, older adults notice and remember more of the positive than the negative. Researchers call this the “positivity effect”.[^a70_po]
+- In many studies, people in their 70s and beyond notice and remember more of the positive than the negative. Researchers call this the “positivity effect”.[^a70_po]
     - Shown a mix of happy, neutral and unpleasant pictures, older adults tend to remember a larger share of the happy ones than younger adults do. Researchers think it comes from caring more about how you feel, and steering attention to match.
 - In a Michigan study, people aged 60 to 90 reasoned more wisely about conflicts than younger adults.[^a70_wr]
     - People read stories about disagreements and said how they thought each one would unfold. Older people were more likely to consider other points of view, look for compromise, and admit what they couldn’t know.
-- Older adults tend to have larger ears. In a study of 843 people aged 4 to 73, ear size was bigger in older age groups.[^a70_ea]
+- Your ears are probably bigger than they were. In a study of 843 people aged 4 to 73, ear size was bigger in older age groups.[^a70_ea]
     - The same study found that, with age, ears also become a little narrower compared with their length.
 - In a one-week Scottish Gaelic course, learners aged 18 to 78 got better at switching attention. Age made no difference.[^a70_la]
     - Nine months later, everyone who had kept practising for 5 hours or more a week was still better than at the start.
@@ -524,9 +517,9 @@ This page is for fun. For health information at any age, visit:
 
 ### Fun facts
 
-- Older adults’ minds wander less than younger adults’. In a week-long study of daily life, older adults also said their thoughts were more pleasant, interesting and clear.[^a80_mw]
+- Your mind may wander less than it did when you were young. In a week-long study of daily life, people over 60 also said their thoughts were more pleasant, interesting and clear.[^a80_mw]
     - Young adults said their wandering thoughts were more dreamlike, strange and racing.
-- Older adults tend to remember most from the years between about 10 and 30. It’s also where most people’s favourite music, films and books come from.[^a80_rb]
+- You probably remember most from the years between about 10 and 30. It’s also where most people’s favourite music, films and books come from.[^a80_rb]
     - In tests ten years apart, older adults were better at quiz questions about films, sport and news from those years than from other times in their lives.
 - Your skeleton is still being rebuilt. The body keeps breaking down old bone and building new bone, so each bone is rebuilt from scratch about every decade.[^a80_bo]
 - In a study of people aged 60 to 90, learning digital photography for about 15 hours a week for 3 months improved memory.[^a80_ph]
@@ -546,8 +539,7 @@ Memories from your teens and twenties are often the most vivid, and that’s whe
 
 ### Try this
 
-- *Your bump songs.* Write down five favourite songs and the year each came out. See how many land between when you were 10 and 30.[^a80_rb]
-- *Laps of the Sun.* Multiply your age by 940 million km. That’s roughly how far you’ve travelled round the Sun.[^a80_su]
+- *Your soundtrack years.* Write down five favourite songs and the year each came out. See how many land between when you were 10 and 30.[^a80_rb]
 
 ### Want to know more?
 
@@ -572,8 +564,8 @@ This page is for fun. For health information at any age, visit:
 ### Fun facts
 
 - The very centre of your eye lens was made around the time you were born, and it has stayed with you, unchanged, ever since.[^a90_le]
-    - Scientists can work out a person’s birth year from it, using traces of carbon left in the air by nuclear bomb tests in the mid-1900s. Until this study, tooth enamel was the only part of the body known to last a whole life like this.
-- At 90, you’ve been round the Sun about 84.6 billion km. At 100, it’s nearly 94 billion km.[^a90_su]
+    - Scientists can work out a person’s birth year from it, using a rise in a type of carbon in the air in the 1950s and 60s. Until this study, tooth enamel was the only part of the body known to last a whole life like this.
+- By 90, you’ve travelled about 84.6 billion km round the Sun. At 100, it’s about 94 billion km.[^a90_su]
 - In a 10-year study of people aged 18 to 94, everyday feelings grew more positive and more stable with age.[^a90_em]
 - Memories from your teens and twenties are often the clearest of all, even decades later.[^a90_rb]
 
@@ -592,7 +584,6 @@ Memories from early adulthood often stay especially vivid.[^a90_rb] And everyday
 ### Try this
 
 - *Laps of the Sun.* Multiply your age by 940 million km to see how far you’ve travelled round the Sun.[^a90_su]
-- *Find your blind spot.* Draw two dots about 10 cm apart. Close your right eye and look at the right dot. Move the paper until the left dot disappears.[^a90_bs]
 
 ### Want to know more?
 
@@ -609,4 +600,3 @@ This page is for fun. For health information at any age, visit:
 [^a90_gs]: [Nielsen et al. 2016, Science](https://pubmed.ncbi.nlm.nih.gov/27516602/)
 [^a90_jo]: [Guinness World Records: Jonathan the tortoise](https://www.guinnessworldrecords.com/news/icons/jonathan-the-tortoise-the-oldest-terrestrial-animal.html); [AP via WFSB, 14 December 2026](https://www.wfsb.com/2026/12/14/jonathan-tortoise-worlds-oldest-living-land-animal-has-reached-new-birthday-milestone/?outputType=amp)
 [^a90_lf]: [California Academy of Sciences, 2023](https://docent.calacademy.org/press/releases/california-academy-of-sciences-reveals-age-of-world’s-oldest-living-aquarium-fish)
-[^a90_bs]: [Better Health Channel: eyes explained](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/eyes)

@@ -66,10 +66,12 @@
         // A number on its own: offer months, and years too for small numbers
         const n = parseFloat(parts[0][1]);
         const half = n % 1 !== 0;               // "2.5" most likely means years
+        const monthPage = pages.some(p => p.months === n);
         if (half && n <= 7) forMonths(n * 12, add);
-        if (n > 36 && !half) forMonths(n * 12, add);  // "45" most likely means years
-        forMonths(n, add);
-        if (!half && n >= 1 && n <= 36) forMonths(n * 12, add);
+        // "45" or "16" most likely means years, unless there's a page for that many months
+        if (!half && n >= 8 && !monthPage) forMonths(n * 12, add);
+        if (!half && n <= 36) forMonths(n, add);
+        if (!half && n >= 1 && (n <= 7 || monthPage)) forMonths(n * 12, add);
         for (const p of pages) if (p.months < 24 && String(p.months).startsWith(parts[0][1])) add(p, "");
       } else {
         let m = 0;
@@ -83,9 +85,10 @@
     }
 
     // Words, e.g. "newborn", "toddler", "before"
+    const asWords = raw.replace(/^(in )?(my|your|our|their) /, "").replace("+", " and beyond").trim();
     if (!out.length) for (const a of CF_AGES) {
       const words = (a.label + " " + a.slug.replace(/-/g, " ") + " " + (a.words || "")).toLowerCase();
-      if (words.includes(raw)) add(a, "");
+      if (words.includes(asWords) || words.split(" ").includes(asWords.replace(/s$/, ""))) add(a, "");
     }
     return out.slice(0, 7);
   }

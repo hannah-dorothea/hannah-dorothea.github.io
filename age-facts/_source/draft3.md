@@ -8,7 +8,7 @@
 
 ### Fun facts
 
-- At 34 weeks, babies turn their heads to follow three dots of light arranged like a face, but not the same dots upside down.[^bb1]
+- At 34 weeks, babies turn their heads to follow three dots of light arranged like a face, and follow them more than the same dots upside down.[^bb1]
   - Researchers shone three dots of red light through the belly: two on top, like eyes, and one below, like a mouth. Babies turned their heads to follow the face-like pattern more often than the upside-down one. A liking for faces seems to start before birth. (The researchers ask: please don’t shine bright lights at your bump.)
 - Flavours from the mother’s food reach the baby. Babies whose mothers drank carrot juice late in pregnancy pulled fewer faces at carrot cereal later on.[^bb2]
   - In the study, some mothers drank carrot juice for several weeks near the end of pregnancy, and others drank water. Months later, their babies tried cereal made with carrot juice. The carrot-juice babies made fewer unhappy faces. Babies swallow the fluid around them, which carries flavours from food.
@@ -275,12 +275,12 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
   - Older babies learn to see you coming, and start laughing just before you pop out. Peekaboo is a little lesson in things that disappear and come back.
 - From about 3 months, babies look longer, as if surprised, when a hidden toy fails to reappear.[^m3_4]
   - Researchers debate exactly what this means. But it suggests babies have some idea that hidden things still exist, long before they can search for them.
-- Babies everywhere love baby talk. In a study of babies from 16 countries, every group preferred it, and they liked it best in their own language.[^m3_5]
+- Babies everywhere love baby talk. In a study of babies from 16 countries, babies everywhere preferred it, even though every recording was in American English.[^m3_5]
   - The study was run in dozens of labs at once. Babies listened longer to the sing-song, high-pitched way adults talk to babies, even in recordings of American English. Baby talk seems to say: “This speech is for you!”
 
 ### About this age
 
-At 3 months, a baby is becoming wonderfully social. Smiles turn into chuckles, and many babies quickly learn which silly things make you laugh.[^m3_1] They prefer the sing-song way adults talk to babies, in any language.[^m3_5]
+At 3 months, a baby is becoming wonderfully social. Smiles turn into chuckles, and many babies quickly learn which silly things make you laugh.[^m3_1] They prefer the sing-song way adults talk to babies.[^m3_5]
 
 Their thinking is growing fast too. Babies already seem to expect hidden things to still exist,[^m3_4] and their eyes are now following things much more smoothly.[^m3_6] Colour vision is nearly grown up: by 3 to 4 months it works much like an adult’s.[^m3_7]
 
@@ -346,7 +346,7 @@ Several newborn reflexes are fading as the thinking parts of the brain take over
 ### Animal facts
 
 - Polar bear cubs are born weighing about 600 g. By 3 months, they weigh 10 to 12 kg: about 20 times their birth weight in 12 weeks. They leave the den at 3 to 4 months, so a polar bear’s “4 months” is their first look at the world.[^17]
-- Mother rabbits feed their babies about once a day, for about 3 minutes. The babies wake up and get ready shortly before she arrives.[^18] They stay with her until about 8 weeks, and smaller breeds can have babies of their own from 3 to 5 months. So a 4-month-old rabbit might already be a parent.[^22]
+- Mother rabbits feed their babies about once a day, for about 3 minutes. The babies wake up and get ready shortly before she arrives.[^18] They stay with her until about 8 weeks, and smaller breeds can have babies of their own from 3 to 5 months. So a rabbit only a few months older than your baby might already be a parent.[^22]
 - Baby platypuses drink milk from two patches of fur on their mother’s tummy.[^m4y_5]
 
 ### Try this
@@ -652,7 +652,7 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 - Many babies now understand simple words like “no” and gestures like waving goodbye.[^m9_4]
     - They may also turn when they hear their name, or look for a familiar person or toy when you name it.
 - The side front teeth often arrive around now, after the two middle ones. Every child’s timing is different.[^m9_5]
-    - In Australian health guidance, the lower side front teeth usually arrive somewhere between about 10 and 16 months, so “around now” covers a wide range.
+    - In Australian health guidance, the top side front teeth usually arrive somewhere between about 9 and 13 months, and the bottom ones between about 10 and 16 months, so “around now” covers a wide range.
 
 ### About this age
 
@@ -767,7 +767,7 @@ Play is how babies learn. They look at, shake, bang, throw, drop and poke things
 
 ### Animal facts
 
-- Meerkat helpers teach pups to hunt step by step. First they bring the pups dead prey, then injured prey, then live prey. They even remove the sting from scorpions before handing them over.[^m11_5]
+- Meerkat helpers teach pups to hunt step by step. First they bring the pups food that can’t move, then food that’s been slowed down, then live prey. They even remove the sting from scorpions before handing them over.[^m11_5]
 
 ### Try this
 
@@ -855,11 +855,11 @@ Happy first birthday! This page celebrates your child, and it isn’t a checklis
 
 - Toddlers are natural helpers. Drop a peg and reach for it, and many will pick it up for you, without being asked.[^m15_1]
     - In the experiment, 14-month-olds helped with simple problems, like a grown-up reaching for something they’d dropped. They helped without being asked and without any reward. They seemed to understand what the grown-up was trying to do.
-- Copycats are made: babies whose mothers copied them more at 14 months copied more themselves at 18 months.[^m15_2]
+- Copycats are made: toddlers whose mothers copied them more at 14 months copied more themselves at 18 months.[^m15_2]
     - The researchers followed mothers and babies over time. The more a mother copied her baby at 14 months, the better that baby was at copying at 18 months. Copying seems to be learned, at least partly, by being copied.
 - The soft spot on top of the head closes somewhere between about 7 and 19 months. About half have closed by 14 months.[^m15_3]
     - It’s called the anterior fontanelle. The bones around it keep growing for years, giving the brain room to grow.
-- Babies may grow in bursts: up to 2.5 cm in one go, then days or weeks with no growth at all.[^m15_4]
+- Little ones may grow in bursts: up to 2.5 cm in one go, then days or weeks with no growth at all.[^m15_4]
     - In the study, researchers measured babies very often, some every day. Not every scientist agrees that growth really happens in sudden jumps, so it’s still being debated.
 
 ### About this age
@@ -1085,16 +1085,16 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
 
 At 2½, many children are learning lots of new words, and they may start using sentences of three words or more.[^m30_5] They often understand more words than they can say. They enjoy pretend play like tea parties and dress-ups, and they may be getting better at taking turns.[^m30_5]
 
-Feelings are still big, and tantrums are common, because children can’t always put strong feelings into words yet.[^m30_5] Children learning two or more languages, such as Auslan and English, may mix their languages in one sentence. That’s a normal part of learning more than one language.[^m30_6] In one study of 5 and 6 year olds who spoke English and Mandarin, the children who switched languages more were no weaker in either language.[^m30_7]
+Feelings are still big, and tantrums are common, because children can’t always put strong feelings into words yet.[^m30_5] Children learning two or more languages, such as Auslan and English, may mix their languages in one sentence. That’s a normal part of learning more than one language.[^m30_6] In one study of 5- and 6-year-olds who spoke English and Mandarin, the children who switched languages more were no weaker in either language.[^m30_7]
 
 ### Animal facts
 
-- Laughing kookaburra parents often get help from their older children. Young kookaburras from the previous one or two years stay on as “helpers”, and every bird in the group shares the parenting. So a kookaburra only 1 or 2 years old may already be helping to raise its baby brothers and sisters.[^m30_7]
+- Laughing kookaburra parents often get help from their older children. Young kookaburras from the previous one or two years stay on as “helpers”, and every bird in the group shares the parenting. So a kookaburra only 1 or 2 years old may already be helping to raise its baby brothers and sisters.[^m30_kb]
 
 ### Try this
 
 - *Tiny tastes.* Offer one tiny taste of the same new vegetable every day for a week or so, with no pressure to eat more.[^m30_4]
-- *Question count.* For one meal, keep a tally of their questions. Are they asking “what?” or “why?”.[^m30_1]
+- *Question count.* For one meal, keep a tally of their questions. Are they asking “what?” or “why?”[^m30_1]
 - *Knee kick.* Sit them on a high chair or bench with their legs dangling. Gently tap just below the kneecap with the side of your hand. Find the right spot and the leg kicks all by itself. The message only travels to the spinal cord and back, so the leg kicks before the brain gets the news.[^m30_kk]
 
 ### Further reading
@@ -1108,14 +1108,14 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
 - [Pregnancy, Birth and Baby: development milestones, 3 years](https://www.pregnancybirthbaby.org.au/children/growth-and-development/development-milestones-3-years)
 - [Raising Children Network: 2 to 3 years](https://raisingchildren.net.au/toddlers/development/development-tracker-1-3-years/2-3-years)
 
-[^m30_1]: [Frazier, Gelman & Wellman 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2784636/)
+[^m30_1]: [Chouinard 2007, Monographs of the Society for Research in Child Development](https://pubmed.ncbi.nlm.nih.gov/17394580/); [Frazier, Gelman & Wellman 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2784636/)
 [^m30_2]: [Hustad et al. 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9132140/); [Intelligibility in Context Scale growth curves, 2023](https://pubmed.ncbi.nlm.nih.gov/37390405/)
 [^m30_3]: [Dovey et al. 2008, review](https://pubmed.ncbi.nlm.nih.gov/17997196/)
 [^m30_4]: [Wardle et al. 2003](https://pubmed.ncbi.nlm.nih.gov/12571670/)
 [^m30_5]: [Raising Children Network: 2 to 3 years](https://raisingchildren.net.au/toddlers/development/development-tracker-1-3-years/2-3-years)
 [^m30_6]: [Raising Children Network: benefits of bilingualism](https://raisingchildren.net.au/babies/connecting-communicating/bilingualism-multilingualism/bilingualism); [I-LABS: milestones in bilingual language development](https://modules.ilabs.uw.edu/module/bilingual-language-development/milestones-in-bilingual-language-acquisition)
 [^m30_7]: [Yow et al. 2018, Bilingualism: Language and Cognition](https://www.cambridge.org/core/journals/bilingualism-language-and-cognition/article/codeswitching-as-a-marker-of-linguistic-competence-in-bilingual-children/DE93C61F10B151AD5EC248E8D0EB5006)
-[^m30_7]: [Australian Museum: laughing kookaburra](https://australian.museum/learn/animals/birds/laughing-kookaburra/)
+[^m30_kb]: [Australian Museum: laughing kookaburra](https://australian.museum/learn/animals/birds/laughing-kookaburra/)
 [^m30_kk]: [KidsHealth: reflexes](https://kidshealth.org/en/parents/reflexes.html); [Frontiers for Young Minds: reflexes](https://kids.frontiersin.org/articles/10.3389/frym.2017.00010)
 
 ## 3 years
@@ -1279,7 +1279,7 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
 [^m4y_4]: [Raising Children Network: 4 to 5 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/4-5-years)
 [^m4y_5]: [Australian Museum: platypus](https://australian.museum/learn/animals/mammals/platypus/)
 [^m4y_an1]: [PBS Nature: gorilla fact sheet](https://www.pbs.org/wnet/nature/blog/gorilla-fact-sheet); [Dian Fossey Gorilla Fund: gorilla night routines](https://gorillafund.org/gorilla-night-routines/)
-[^m4y_ly]: [Evans & Lee 2013, Developmental Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3788848/)
+[^m4y_ly]: [Wilson, Smith & Ross 2003, Social Development](https://doi.org/10.1111/1467-9507.00220); [Evans & Lee 2013, Developmental Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3788848/)
 [^m4y_sw]: [Royal Life Saving Society Australia: when is the right time to learn to swim?](https://www.royallifesaving.com.au/about/news-and-updates/news/When-is-the-right-time-for-children-to-learn-to-swim); [Pregnancy, Birth and Baby: babies and swimming](https://www.pregnancybirthbaby.org.au/parenting-and-family/family-safety/babies-and-swimming)
 
 ## 4½ years
@@ -1338,8 +1338,8 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 
 ### Fun facts
 
-- By 5, nearly a third of a child’s questions are asking for an explanation.[^m5y_1]
-    - The same study found that children care about the answers. After a real explanation, children were more likely to agree or ask a follow-up question. After a non-answer, they were more likely to ask again or offer their own explanation.
+- By 5, nearly a third of a child’s questions are asking for an explanation.[^m5y_q]
+    - Another study found that children care about the answers.[^m5y_1] After a real explanation, children were more likely to agree or ask a follow-up question. After a non-answer, they were more likely to ask again or offer their own explanation.
 - Teach a 4- or 5-year-old a brand new fact, and they may tell you they’ve always known it.[^m5y_2]
     - In the study, children learned new facts about animals. Soon afterwards, many said they’d known them for a long time, and that other children would know them too. In a version with new colour words, 5-year-olds were better than 4-year-olds at telling new words from ones they’d always known.
 - By age 5, the brain is often said to be about 90% of adult size.[^m5y_4]
@@ -1375,6 +1375,7 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 - [Pregnancy, Birth and Baby: development milestones, 5 years](https://www.pregnancybirthbaby.org.au/children/growth-and-development/development-milestones-5-years)
 - [Raising Children Network: 5 to 6 years](https://raisingchildren.net.au/school-age/development/development-tracker/5-6-years)
 
+[^m5y_q]: [Chouinard 2007, Monographs of the Society for Research in Child Development](https://pubmed.ncbi.nlm.nih.gov/17394580/)
 [^m5y_1]: [Frazier, Gelman & Wellman 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2784636/)
 [^m5y_2]: [Taylor, Esbensen & Bennett 1994](https://pubmed.ncbi.nlm.nih.gov/7859544/)
 [^m5y_3]: [Zelazo 2006, Nature Protocols](https://pubmed.ncbi.nlm.nih.gov/17406248/)
@@ -1386,7 +1387,7 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 
 ## Older children (5 to 7)
 
-**Intro:** A bonus section for the big kids.
+**Intro:** Wobbly teeth, backwards letters and big new ideas.
 
 **Drawing:** two glasses of water side by side, a short wide one and a tall thin one, with the water poured from one to the other shown by a curved arrow. A speech bubble from the tall glass says “more?”. **Caption:** Pour the same water into a taller glass, and younger children are sure there’s more. By about 6 or 7, most know it’s the same.[^m57_1]
 
@@ -1401,7 +1402,7 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 - Knock knees, often first noticed at around 2 or 3, usually straighten out by about 8.[^m57_5]
 - Children’s growth seems to speed up and slow down with the seasons. It all evens out over the year.[^m57_9]
     - People have noticed this since at least the 1880s. In a 2016 study, 760 Danish children aged 8 to 11 grew taller fastest from January to April, Denmark’s late winter and spring. No one is quite sure why.
-- Lots of 5 and 6 year olds write some numbers and letters backwards, especially ones that face left, like 3, 7, J and Z.[^m57_mw]
+- Lots of 5- and 6-year-olds write some numbers and letters backwards, especially ones that face left, like 3, 7, J and Z.[^m57_mw]
     - Our brains are built to treat a thing and its mirror image as the same: a cup is a cup whichever way the handle points. Letters and numbers are one of the few things where the direction matters, so children have to learn to switch that habit off.
 - Learning to read changes the brain. A small patch at the back of the left side starts to specialise in written words.[^m57_rd]
     - The study compared adults who learned to read as children, adults who learned later, and adults who never had the chance to learn. Most of the changes happened even in people who learned to read as adults.
