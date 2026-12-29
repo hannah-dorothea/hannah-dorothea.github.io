@@ -464,7 +464,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Only about 1 in 20 babies is born on their due date. About 2 in 3 are born within a week either side.[^pw40_2]
     - Babies are “full term” anywhere from 37 to 42 weeks. The due date is a best guess at the middle.
 - The 40-week due date comes from a German doctor, Franz Naegele, who lived from 1778 to 1851. His rule: add 9 months and 7 days to the first day of your last period.[^pw40_8]
-    - An Australian review in 2021 says the rule is a good guide, not a definite date, because pregnancies naturally vary in length.
+    - An [Australian review in 2021](https://pubmed.ncbi.nlm.nih.gov/33079400/) says the rule is a good guide, not a definite date, because pregnancies naturally vary in length.
 - Forty weeks is 280 days. That’s about 9½ trips of the Moon through all its phases, from new Moon to new Moon.[^pw40_9]
 - Nobody knows exactly what starts labour. It’s most likely a mix of signals from both mother and baby.[^pw40_3]
 - Your baby’s skull bones are still soft and can overlap a little, so the head can squeeze through at birth. That’s why a newborn’s head can look a bit pointed at first.[^pw40_4]
