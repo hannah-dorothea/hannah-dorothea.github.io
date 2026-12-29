@@ -10,9 +10,9 @@
 
 - At 34 weeks, babies turn their heads to follow three dots of light arranged like a face, but not the same dots upside down.[^bb1]
   - Researchers shone three dots of red light through the belly: two on top, like eyes, and one below, like a mouth. Babies turned their heads to follow the face-like pattern more often than the upside-down one. A liking for faces seems to start before birth. (The researchers ask: please don’t shine bright lights at your bump.)
-- Flavours from the birth parent’s food reach the baby. Babies whose mothers drank carrot juice late in pregnancy pulled fewer faces at carrot cereal later on.[^bb2]
+- Flavours from the mother’s food reach the baby. Babies whose mothers drank carrot juice late in pregnancy pulled fewer faces at carrot cereal later on.[^bb2]
   - In the study, some mothers drank carrot juice for several weeks near the end of pregnancy, and others drank water. Months later, their babies tried cereal made with carrot juice. The carrot-juice babies made fewer unhappy faces. Babies swallow the fluid around them, which carries flavours from food.
-- In late pregnancy, a baby’s heart rate changes when they hear their birth parent’s voice.[^bb3]
+- In late pregnancy, a baby’s heart rate changes when they hear their mother’s voice.[^bb3]
   - That’s how researchers know babies are listening. Within hours of birth, newborns already prefer that familiar voice to others.
 - Most of a baby’s sleep before birth is dream (REM) sleep.[^bb4]
   - REM sleep is the stage when the eyes flicker and the brain is busy. It stays high after birth, which is why newborns twitch and smile in their sleep. By age 3, only about a fifth of sleep is REM.
@@ -21,7 +21,7 @@
 
 ### About this age
 
-Before birth, a baby’s senses switch on one by one. In the last months of pregnancy, they can hear: their heart rate changes when their birth parent speaks.[^bb3] They can taste too, because flavours from food reach the fluid they swallow.[^bb2] They can even turn towards a face-like pattern of light.[^bb1]
+Before birth, a baby’s senses switch on one by one. In the last months of pregnancy, they can hear: their heart rate changes when their mother speaks.[^bb3] They can taste too, because flavours from food reach the fluid they swallow.[^bb2] They can even turn towards a face-like pattern of light.[^bb1]
 
 Most of their sleep is dream (REM) sleep,[^bb4] and they are already practising reflexes they’ll use after birth, like the hip-wiggle reflex.[^bb5] All 20 baby teeth are forming in the gums, ready to appear months later.[^bb6]
 
@@ -80,7 +80,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
   - The idea is often repeated, even in textbooks. Researchers who looked into it found no good evidence for it. Babies swallow very quickly between breaths.
 - A newborn’s eardrum is already adult size. It just lies almost flat.[^nb8]
   - The tube that drains the middle ear lies almost flat too: about 10° in a newborn, compared with 30° to 40° in adults. That’s one reason little children get fluid behind the ears so often.
-- Newborns already know the voice they heard in the womb, and the smell of the person who gave birth to them.[^nb9]
+- Newborns already know their mother’s voice and smell.[^nb9]
   - In a famous 1980 study, newborns learned to suck on a special dummy in a certain rhythm to hear a recording of their mother’s voice instead of another woman’s. Newborns also learn their mother’s unique smell, which helps them find a first feed.
 - Newborn skin has some lovely names. Tiny white spots on the nose are milia, and the same spots on the roof of the mouth are called Epstein pearls.[^nb10]
   - About half of all newborns have milia, and they mostly disappear by 4 weeks. A pink “salmon patch” birthmark has two nicknames: a “stork bite” on the back of the neck, and an “angel’s kiss” on the eyelids or forehead.
