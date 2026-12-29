@@ -2,7 +2,7 @@
 
 **Intro:** Big readers, big questions, and a pea in the wrist.
 
-**Drawing:** a simple outline of the bones of a hand and wrist, like an X-ray. The 8 small wrist bones are drawn as rounded shapes, with one small round bone on the little-finger side shaded in. Label on the shaded bone: “pisiform (‘pea-shaped’): shows up at about 8 to 12”. **Caption:** The last of the 8 wrist bones to show up on an X-ray is the pisiform. Its name means “pea-shaped”, and it usually appears somewhere between 8 and 12.[^a8_wr]
+**Drawing:** an open book with little words flying off the pages like birds. **Caption:** The average 8-year-old learns about 20 new words a day, mostly from reading or being read to.[^a8_wd]
 
 ### Fun facts
 
@@ -69,7 +69,7 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 
 **Intro:** Growing fast, from the hands and feet in.
 
-**Drawing:** a simple side view of a brain, with a curved arrow running from the back to the front. Label at the back: “tidying up starts here”. Label at the front: “planning and decisions: finished last”. **Caption:** In the teen years, the brain trims connections it doesn’t use and strengthens the ones it does. This starts at the back and finishes at the front, the part used for planning and decisions.[^a11_br]
+**Drawing:** an envelope flying on little wings, sealed with a gold star. **Caption:** In story-land, 11 is the age for big news, like a letter that changes everything.[^hb11_1]
 
 ### Fun facts
 
@@ -133,7 +133,7 @@ This page celebrates your child, and it isn’t a checklist. For information abo
 
 **Intro:** New voices, and plenty of sleep.
 
-**Drawing:** two rubber bands stretched across an open box, side by side. One is short and thin, labelled “shorter, thinner: higher note”. The other is longer and thicker, labelled “longer, thicker: lower note”. Little wavy lines show each one being plucked. **Caption:** Vocal cords work a bit like rubber bands. In puberty they grow longer and thicker, so they vibrate more slowly and make a lower sound.[^a14_vo]
+**Drawing:** musical notes walking down a staircase, from high to low. **Caption:** In puberty, the voice box grows, and many voices step down to lower notes.[^a14_vo]
 
 ### Fun facts
 
@@ -193,7 +193,7 @@ This page celebrates your teenager, and it isn’t a checklist. For information 
 
 **Intro:** Nearly grown, and still building.
 
-**Drawing:** two simple thighbones side by side. The left one, labelled “growing”, has a thin pale band across each end. The right one, labelled “grown”, has no band, just a faint line where it used to be. **Caption:** Long bones grow at growth plates, bands of cartilage near each end. When growth finishes, the plates close and turn to bone.[^a17_gp]
+**Drawing:** a tall wizard’s hat covered in stars. **Caption:** In the world of Harry Potter, witches and wizards come of age at 17.[^hb17_1]
 
 ### Fun facts
 
@@ -256,7 +256,7 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 
 **Intro:** Your skeleton is putting on its finishing touches.
 
-**Drawing:** a simple outline of the top of the chest: the breastbone down the middle and a collarbone on each side, reaching out to the shoulders. A small circle shows where the inner end of one collarbone meets the breastbone. Label: “last bit to finish growing”. **Caption:** The inner end of your collarbone, where it meets your breastbone, is the last part of your skeleton to finish growing.[^a20_cl]
+**Drawing:** a big old-fashioned key with 21 in its handle. **Caption:** In Australia, a 21st birthday used to come with a key, often signed by the party guests.[^hb20_4]
 
 ### Fun facts
 
@@ -319,7 +319,7 @@ This page is for fun. For health information at any age, visit:
 
 **Intro:** Your brain settles into its grown-up wiring.
 
-**Drawing:** two cards side by side. One shows a simple smiling face, the other a name tag that says “Sam”. Under the name tag: “names: best at about 22”. Under the face: “faces: best just after 30”. **Caption:** In huge online studies, memory for new names peaked in the early 20s. Memory for new faces kept improving until just after 30.[^a30_fc]
+**Drawing:** a round green door in a hill, with a present on the doorstep. **Caption:** Hobbits give presents to other people on their own birthdays.[^hb30_1]
 
 ### Fun facts
 
@@ -344,7 +344,7 @@ Some skills are at their best around now, like learning new faces and holding in
 
 ### Happy birthday!
 - If you were a hobbit, 33 would be your coming of age. Tolkien calls it “an important number”, and Frodo turns 33 at Bilbo’s famous party.[^hb30_1]
-    - Hobbits give presents to other people on their own birthdays. “It was not a bad system,” says Tolkien.
+- Hobbits give presents to other people on their own birthdays, not the other way round. “It was not a bad system,” says Tolkien.[^hb30_1]
 - J. R. R. Tolkien was 38 when the first spark of *The Hobbit* came to him, in the summer of 1930.[^hb30_2]
 - Banjo Paterson was 30 or 31 when he wrote the words to “Waltzing Matilda” at Dagworth Station near Winton, Queensland, in 1895. He put them to a tune Christina Macpherson played for the guests.[^hb30_3]
 - Jane Austen was 37 when *Pride and Prejudice* came out in January 1813. When her copy arrived, she called the book her “own darling Child”.[^hb30_4]
@@ -382,7 +382,7 @@ This page is for fun. For health information at any age, visit:
 
 **Intro:** Reading the small print, and reading people.
 
-**Drawing:** a side view of an eye. The lens inside is drawn as rings, like a cut onion, with the label “new layers added all your life”. In front of the eye, a hand holds a page at arm’s length, with a dotted line to the eye labelled “near point”. **Caption:** The lens in your eye adds new layers all your life. As it gets stiffer, focusing up close gets harder, usually from about 40.[^a40_ln][^a40_pr]
+**Drawing:** a ringed planet with 42 on it. **Caption:** In *The Hitchhiker’s Guide to the Galaxy*, 42 is the answer to life, the universe and everything.[^hb40_2]
 
 ### Fun facts
 
@@ -441,7 +441,7 @@ This page is for fun. For health information at any age, visit:
 
 **Intro:** Your ears are still growing. Really.
 
-**Drawing:** a side view of an ear with a clear ruler held beside it, from the top of the ear to the bottom of the lobe. Label: “about 0.2 mm longer each year”. **Caption:** In 1993, four GPs measured the ears of 206 patients. On average, ears were about 0.2 mm longer for every extra year of age.[^a50_er]
+**Drawing:** the opening notes of the Ode to Joy, with the word Freude. **Caption:** Beethoven was 53 when his Ninth Symphony, with its “Ode to Joy”, was first performed. These are the first notes of that tune.[^hb50_2]
 
 ### Fun facts
 
@@ -497,7 +497,7 @@ This page is for fun. For health information at any age, visit:
 
 **Intro:** A word-rich, steady decade, with an eclipse to look forward to.
 
-**Drawing:** a simple side view of an eye. Labels: “lens: slowly turns a little more yellow over the years”, “retina”, and “brain: adjusts, so white still looks white”. Beside the eye, a plain white sheet of paper with the label “still white”. **Caption:** The lens of the eye slowly turns a little more yellow with age. The brain adjusts, so white still looks white.[^a60_ln]
+**Drawing:** a big radio dish catching signals from the Moon, July 1969. **Caption:** In July 1969, TV pictures of the first Moon walk reached the world through Australian dishes at Parkes and Honeysuckle Creek.[^a60_ml]
 
 ### Fun facts
 
@@ -562,7 +562,7 @@ This page is for fun. For health information at any age, visit:
 
 **Intro:** Good at seeing the bright side, and at seeing both sides.
 
-**Drawing:** a Laysan albatross standing on sand, wings half open, with a band on one leg. Labels: “leg band: first put on in 1956” and “Midway Atoll, North Pacific”. **Caption:** Wisdom, a Laysan albatross, is at least 75 years old. In December 2026 she flew back to Midway Atoll for nesting season.[^a70_wi]
+**Drawing:** a vase of tulips and daisies. **Caption:** In many studies, older adults notice and remember more of the good things. Researchers call it the positivity effect.[^a70_po]
 
 ### Fun facts
 
@@ -616,7 +616,7 @@ This page is for fun. For health information at any age, visit:
 
 **Intro:** Clear thoughts, favourite songs and a skeleton that keeps renewing.
 
-**Drawing:** a simple line graph. The bottom axis is labelled “age when it happened”, from 0 to 80. The line rises into a hump between 10 and 30, labelled “the reminiscence bump: the most vivid memories, favourite songs, books and films”, then flattens out, then rises again at the right end, labelled “recent memories”. **Caption:** Ask older adults about their lives, and the most vivid memories often come from between about 10 and 30.[^a80_rb]
+**Drawing:** a gramophone with music notes floating out. **Caption:** Favourite songs often come from the years between about 10 and 30.[^a80_rb]
 
 ### Fun facts
 
@@ -668,7 +668,7 @@ This page is for fun. For health information at any age, visit:
 
 **Intro:** Nearly 100 laps of the Sun, and counting up.
 
-**Drawing:** the Sun in the middle with a looping spiral of Earth’s orbits around it, like a spring seen from above. Labels: “1 lap: about 940 million km” and “100 laps: about 94 billion km”. **Caption:** Each year, Earth travels about 940 million km round the Sun. By 100, that’s about 94 billion km.[^a90_su]
+**Drawing:** a birthday cake with three candles shaped like 1, 1, 1. **Caption:** Bilbo Baggins celebrated his eleventy-first birthday with a famous party.[^hb90_1]
 
 ### Fun facts
 
