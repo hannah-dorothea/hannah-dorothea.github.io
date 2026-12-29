@@ -60,7 +60,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 **Intro:** Your newborn has more bones than you do, a heart that changed its plumbing with the first breath, and a whole set of built-in reflexes.
 
-**Drawing:** a heart, with its four chambers labelled and a small flap between the two top chambers. **Caption:** Before birth, a little flap between the top two chambers lets blood skip the lungs. With the first breath, the pressure changes and the flap starts to close.[^nb6]
+**Drawing:** a heart, with its four chambers labelled and a small flap between the two top chambers. **Caption:** The heart has four rooms, called chambers. The two at the top collect blood coming in, and the two at the bottom pump it out.[^nb6]
 
 ### Fun facts
 
@@ -80,7 +80,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
   - The idea is often repeated, even in textbooks. Researchers who looked into it found no good evidence for it. Babies swallow very quickly between breaths.
 - A newborn’s eardrum is already adult size. It just lies almost flat.[^nb8]
   - The tube that drains the middle ear lies almost flat too: about 10° in a newborn, compared with 30° to 40° in adults. That’s one reason little children get fluid behind the ears so often.
-- Newborns already know their mother’s voice and smell.[^nb9]
+- Newborns already know the voice they heard in the womb, and the smell of the person who gave birth to them.[^nb9]
   - In a famous 1980 study, newborns learned to suck on a special dummy in a certain rhythm to hear a recording of their mother’s voice instead of another woman’s. Newborns also learn their mother’s unique smell, which helps them find a first feed.
 - Newborn skin has some lovely names. Tiny white spots on the nose are milia, and the same spots on the roof of the mouth are called Epstein pearls.[^nb10]
   - About half of all newborns have milia, and they mostly disappear by 4 weeks. A pink “salmon patch” birthmark has two nicknames: a “stork bite” on the back of the neck, and an “angel’s kiss” on the eyelids or forehead.
@@ -924,7 +924,7 @@ Words and signs are starting to join up,[^m18_1] and many toddlers have a sudden
 
 ### Try this
 
-- *Mirror dot.* While wiping their face, secretly put a small sticker on their nose, then show them a mirror. Some touch their own nose; some go shy; some just admire the baby in the mirror.[^m18_4]
+- *Mirror dot.* While wiping their face, secretly put a small sticker on their nose, then show them a mirror. Some touch their own nose; some go shy; some just admire the baby in the mirror. Use a sticker too big to swallow, and stay close.[^m18_4]
 - *Yucky crackers, yummy broccoli.* Taste both. Make a “yuck” face at the crackers and a “yum” face at the broccoli, then ask for some. Younger toddlers tend to hand you crackers (who wouldn’t?). From about 18 months, many give you the broccoli.[^m18_8]
 
 ### Further reading
@@ -1026,11 +1026,13 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
 
 At 2, children are often talking in short phrases and asking lots of questions.[^m2y_6] Their brain is about 80% of adult size,[^m2y_1] and their body is changing shape: babyish bowed legs are straightening out.[^m2y_2] Appetites swing up and down, which is normal.[^m2y_3]
 
-All 20 baby teeth have usually arrived, or are nearly there.[^m2y_5] And by now, almost all the special fetal haemoglobin they were born with has been replaced by the adult kind.[^m2y_7]
+All 20 baby teeth have usually arrived, or are nearly there.[^m2y_5]
+
+The blood has changed too. Haemoglobin is the part of red blood cells that carries oxygen. Babies are born with mostly “fetal” haemoglobin, which is good at grabbing oxygen from the placenta. After birth, the body slowly swaps it for the adult kind. By age 2, almost all of it has been replaced.[^m2y_7]
 
 ### Animal facts
 
-- A Tasmanian devil mother carries her young in a pouch that opens towards her back legs for about 4 months. Then she leaves them in a den, often a hollow log, until they’re weaned at 5 to 6 months. By age 2, devils are fully grown.[^m2y_8]
+- A Tasmanian devil mother carries her young in a pouch that opens towards her back legs for about 4 months. Then she leaves them in a den, often a hollow log, until they’re weaned at 5 to 6 months. Devils are grown up, and ready to have babies of their own, in their second year.[^m2y_8]
 
 ### Try this
 
@@ -1075,7 +1077,7 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
 
 At 2½, many children are learning lots of new words, and they may start using sentences of three words or more.[^m30_5] They often understand more words than they can say. They enjoy pretend play like tea parties and dress-ups, and they may be getting better at taking turns.[^m30_5]
 
-Feelings are still big, and tantrums are common, because children can’t always put strong feelings into words yet.[^m30_5] Children learning two or more languages, such as Auslan and English, may mix their languages in one sentence. That’s a normal part of learning more than one language.[^m30_6]
+Feelings are still big, and tantrums are common, because children can’t always put strong feelings into words yet.[^m30_5] Children learning two or more languages, such as Auslan and English, may mix their languages in one sentence. That’s a normal part of learning more than one language.[^m30_6] In one study of 5 and 6 year olds who spoke English and Mandarin, the children who switched languages more were no weaker in either language.[^m30_7]
 
 ### Animal facts
 
@@ -1102,7 +1104,8 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m30_3]: [Dovey et al. 2008, review](https://pubmed.ncbi.nlm.nih.gov/17997196/)
 [^m30_4]: [Wardle et al. 2003](https://pubmed.ncbi.nlm.nih.gov/12571670/)
 [^m30_5]: [Raising Children Network: 2 to 3 years](https://raisingchildren.net.au/toddlers/development/development-tracker-1-3-years/2-3-years)
-[^m30_6]: [I-LABS: milestones in bilingual language development](https://modules.ilabs.uw.edu/module/bilingual-language-development/milestones-in-bilingual-language-acquisition)
+[^m30_6]: [Raising Children Network: benefits of bilingualism](https://raisingchildren.net.au/babies/connecting-communicating/bilingualism-multilingualism/bilingualism); [I-LABS: milestones in bilingual language development](https://modules.ilabs.uw.edu/module/bilingual-language-development/milestones-in-bilingual-language-acquisition)
+[^m30_7]: [Yow et al. 2018, Bilingualism: Language and Cognition](https://www.cambridge.org/core/journals/bilingualism-language-and-cognition/article/codeswitching-as-a-marker-of-linguistic-competence-in-bilingual-children/DE93C61F10B151AD5EC248E8D0EB5006)
 [^m30_7]: [Australian Museum: laughing kookaburra](https://australian.museum/learn/animals/birds/laughing-kookaburra/)
 
 ## 3 years
@@ -1257,7 +1260,7 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
 
 ### Fun facts
 
-- At about age 5, the brain uses around two-thirds of the energy the body burns at rest. No wonder snacks vanish.[^m54_1]
+- Around ages 4 to 5, the brain uses about two-thirds of the energy the body burns at rest. No wonder snacks vanish.[^m54_1]
     - Researchers combined brain scans to work out how much energy the brain uses at each age. It peaks in early childhood, at about the same age body growth is slowest. The researchers think the body may slow its growth to free up energy for the busy, growing brain.
 - Flat feet are normal in little children. Most develop an arch by age 6.[^m54_2]
     - Most children under 3 have flat feet. Arches usually appear on their own as children grow, and arch supports don’t help an arch form. See a doctor if feet are painful or stiff, or one foot is different from the other.
@@ -1272,7 +1275,7 @@ They may know the names of letters and numbers, count to 10, and talk about thei
 
 ### Try this
 
-- *Footprints.* Wet their feet and walk them across dry paving or a dark towel. Look at the shapes together, and try again in a year.[^m54_2]
+- *Footprints.* Wet their feet and walk them across dry paving or a sheet of brown paper. Look at the shapes together, and try again in a year.[^m54_2]
 - *Which one is real?* Ask what would happen if a machine could make a perfect copy of their favourite toy. Which one would they want to keep?[^m54_3]
 
 ### Further reading
