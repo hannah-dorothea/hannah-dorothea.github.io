@@ -35,8 +35,9 @@
   const dayMonth = new Intl.DateTimeFormat("en-AU", { day: "numeric", month: "short", timeZone: "UTC" });
   const short = new Intl.DateTimeFormat("en-AU", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
   const parse = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) : null; };
-  const now = new Date();
-  const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  let today = 0;
+  const setToday = () => { const n = new Date(); today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()); };
+  setToday();
   const plus = (t, days) => t + days * DAY;
   const weeksDays = (d) => `${Math.floor(d / 7)} week${Math.floor(d / 7) === 1 ? "" : "s"}` + (d % 7 ? ` and ${d % 7} day${d % 7 === 1 ? "" : "s"}` : "");
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -111,5 +112,7 @@
   $("dd-date").addEventListener("input", update);
   $("dd-date").addEventListener("change", update);
   $("dd-cycle").addEventListener("input", update);
+  // A page left open past midnight catches up when you come back to it
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) { const before = today; setToday(); if (today !== before) update(); } });
   update();
 })();
