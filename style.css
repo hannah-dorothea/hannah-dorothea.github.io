@@ -269,3 +269,25 @@ button:disabled { opacity: 0.45; cursor: default; }
   width: 100vw; height: 100vh; aspect-ratio: auto; border-radius: 0; box-shadow: none;
 }
 .pond-box:fullscreen .game-overlay, .pond-box:-webkit-full-screen .game-overlay { border-radius: 0; }
+
+/* Find the letter (balloon game) */
+@font-face { font-family: "School Letters"; src: url("games/find-the-letter/school-letters.woff2") format("woff2"); font-display: block; }
+.balloon-box #game { background: #8fd3f4; touch-action: none; aspect-ratio: 16 / 10; }
+@media (max-width: 600px) { .balloon-box #game { aspect-ratio: 3 / 4; } }   /* taller on phones */
+.balloon-again {
+  position: absolute; top: 0.6rem; right: 0.6rem; width: 3.6rem; height: 3.6rem; padding: 0;
+  border-radius: 50%; border: 3px solid #fff; background: #ff9f1c; font-size: 1.7rem; line-height: 1;
+  box-shadow: 0 3px 0 #d97706, 0 4px 12px rgba(0, 0, 0, 0.15); cursor: pointer;
+}
+.balloon-again[hidden] { display: none; }
+.balloon-overlay { background: rgba(255, 253, 246, 0.85); }
+.balloon-overlay h2 { font-size: 2.2rem; color: #e8475f; }
+.game-overlay button.balloon-play { background: #e8475f; box-shadow: 0 4px 0 #b02a3f, 0 6px 16px rgba(0, 0, 0, 0.15); }
+.game-overlay button.balloon-play:hover { background: #f26b80; }
+.balloon-found { font-family: "School Letters", system-ui, sans-serif; font-size: 1.8rem; letter-spacing: 0.25em; max-width: 22rem; }
+.credit { font-size: 0.85rem; color: var(--muted); }
+.balloon-box:fullscreen, .balloon-box:-webkit-full-screen { background: #8fd3f4; margin: 0; }
+.balloon-box:fullscreen #game, .balloon-box:-webkit-full-screen #game {
+  width: 100vw; height: 100vh; aspect-ratio: auto; border-radius: 0; box-shadow: none;
+}
+.balloon-box:fullscreen .game-overlay, .balloon-box:-webkit-full-screen .game-overlay { border-radius: 0; }
