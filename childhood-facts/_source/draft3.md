@@ -592,7 +592,7 @@ Happy 7 months! This page celebrates your baby, and it isn’t a checklist. For 
 - Babies of 4 and 6 months could tell English from French just by watching silent videos of people talking. By 8 months, only babies growing up with both languages still could.[^m8_3]
     - The researchers turned off the sound, so babies had only lip and face movements to go on. Babies growing up bilingual kept the skill, perhaps because they need it to keep their two languages apart.
 - Many babies choose a favourite comfort object, like a blanket or soft toy, between about 8 and 12 months.[^m8_4]
-    - It’s not a sign of insecurity: it’s a healthy way for babies to comfort themselves. Comfort objects are more common in some places than others, so it’s fine if your baby never picks one.
+    - It’s not a sign of insecurity. In one study, toddlers with a favourite blanket were just as securely attached to their mothers as toddlers without one.[^m8_4b] Plenty of babies never pick one, and that’s fine too.
 - Around 8 to 9 months, babbling can start to sound like real chatting, with ups and downs like a sentence. Some people call it the “jargon” phase.[^m8_5]
     - It can sound like your baby is telling you a long, serious story in a language you don’t quite speak.
 - Babies who see signing every day may make their first sign anywhere from about 8 to 16 months.[^m8_6]
@@ -626,7 +626,8 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m8_1]: [Saffran, Aslin & Newport 1996, Science](https://pubmed.ncbi.nlm.nih.gov/8943209/)
 [^m8_2]: [Xu & Garcia 2008, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278207/)
 [^m8_3]: [Weikum et al. 2007, Science](https://pubmed.ncbi.nlm.nih.gov/17525331/)
-[^m8_4]: [HealthyChildren (AAP): transitional objects](https://www.healthychildren.org/English/ages-stages/baby/pages/Transitional-Objects.aspx); [Encyclopedia.com: security objects](https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/security-objects)
+[^m8_4]: [HealthyChildren (AAP): transitional objects](https://www.healthychildren.org/English/ages-stages/baby/pages/Transitional-Objects.aspx)
+[^m8_4b]: [Donate-Bartfield & Passman 2004, Journal of Family Psychology](https://pubmed.ncbi.nlm.nih.gov/15382970/)
 [^m8_5]: [Raising Children Network: language 3 to 12 months](https://raisingchildren.net.au/babies/development/language-development/language-3-12-months)
 [^m8_6]: [Deaf Children Australia: early signing](https://www.deafchildrenaustralia.org.au/news/early-signing-hints-links-and-more)
 [^m8_7]: [Raising Children Network: 7 to 8 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/7-8-months); [Simply Psychology: object permanence](https://www.simplypsychology.org/object-permanence.html)
@@ -912,8 +913,8 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
     - Bilingual adults mix languages too. It’s a sign of skill, not confusion.
 - Signing toddlers often have a sudden “sign spurt” at around 16 to 19 months, just like the word spurt in spoken language.[^m18_3]
     - In one study of deaf children learning British Sign Language at home, new signs suddenly came much faster at around this age.
-- Strong attachment to a favourite blanket or soft toy is most common at around 18 to 24 months.[^m18_7]
-    - It stays common until about 3 years, then slowly fades. Children with a comfort object aren’t more anxious than other children.
+- About 6 in 10 children in surveys in the US and the Netherlands had a favourite cuddly toy or blanket at some point before school age.[^m18_7]
+    - Children want it most at bedtime, when they’re tired or unwell, at stressful moments, and on long trips away from home. Many need it with them even when their parents are right there.
 
 ### About this age
 
@@ -948,7 +949,7 @@ Happy 18 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m18_4]: [Simply Psychology: theory of mind](https://www.simplypsychology.org/theory-of-mind.html); [Broesch et al. 2011](https://henrich.fas.harvard.edu/publications/cultural-variations-childrens-mirror-self-recognition) (it differs between cultures)
 [^m18_5]: [DeLoache et al. 2004, press release](https://www.eurekalert.org/news-releases/789242); [Ishibashi & Moriguchi 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5440577)
 [^m18_6]: [Potegal, Kosorok & Davidson 2003](https://pubmed.ncbi.nlm.nih.gov/12806226/)
-[^m18_7]: [Encyclopedia.com: security objects](https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/security-objects)
+[^m18_7]: [van IJzendoorn et al. 1983, Child Psychiatry and Human Development](https://hdl.handle.net/1887/1369)
 [^m18_8]: [Gopnik 2010](https://gwern.net/doc/psychology/2010-gopnik.pdf); [Doan et al. 2015](https://www.pure.ed.ac.uk/ws/portalfiles/portal/19662577/Doan_Denison_ET_AL_2015_Learning_to_reason_about_desires_An_infant_training_study.pdf)
 [^m18_9]: [Plotnik, de Waal & Reiss 2006, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/)
 [^m18_10]: [Australian Museum: eastern grey kangaroo](https://australian.museum/learn/animals/mammals/eastern-grey-kangaroo/)
@@ -963,8 +964,8 @@ Happy 18 months! This page celebrates your toddler, and it isn’t a checklist. 
 
 - Hungry 19-month-olds will still hand a dropped snack back to a stranger.[^m21_1]
     - In the study, a grown-up “accidentally” dropped a piece of fruit and reached for it. Many toddlers handed it over, even when their snack had been delayed, so they were hungry and wanted the food themselves. Their experiences at home seemed to make a difference to how often they shared.
-- Comfort objects are more common in some places than others. In one set of studies, about 1 in 3 children in Rome had one, but only about 1 in 20 in rural Italy.[^m21_2]
-    - In another comparison, about 18% of children in Korea had a strong attachment to a blanket, compared with 34% of Korean-born children living in the USA. Habits and family life seem to make a big difference.
+- Comfort objects are much less common in cultures where a grown-up is close by all the time, even at night.[^m21_2]
+    - Studies in Italy and Korea found big differences between families living in different ways, for example in the city and the countryside. One idea is that a teddy stands in for a grown-up who isn’t within reach. Having one and not having one are both normal.
 - Children growing up with signing often have their first 50 signs somewhere between 19 and 24 months.[^m21_3]
     - Spoken vocabulary grows at a similar pace. Children learning two languages may have fewer words in each one, but about the same number, or more, when you count both.
 - The pointy canine teeth often arrive around 18 months, a while after the first molars.[^m21_4]
@@ -998,7 +999,7 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
 - [Raising Children Network: 18 to 24 months](https://raisingchildren.net.au/toddlers/development/development-tracker-1-3-years/18-24-months)
 
 [^m21_1]: [Barragan, Brooks & Meltzoff 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7000707/)
-[^m21_2]: [Encyclopedia.com: security objects](https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/security-objects)
+[^m21_2]: [van IJzendoorn et al. 1983, Child Psychiatry and Human Development](https://hdl.handle.net/1887/1369); [Hong & Townes 1976](https://pubmed.ncbi.nlm.nih.gov/1254847/); [Gaddini 1970](https://pubmed.ncbi.nlm.nih.gov/5482392/)
 [^m21_3]: [Deaf Children Australia: early signing](https://www.deafchildrenaustralia.org.au/news/early-signing-hints-links-and-more); [Byers-Heinlein & Lew-Williams 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC6168212)
 [^m21_4]: [Better Health Channel (Victorian Government): teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children); [NHS: teething](https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/)
 [^m21_5]: [DeLoache et al. 2004, press release](https://www.eurekalert.org/news-releases/789242)
@@ -1134,6 +1135,8 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - REM sleep is the stage when the eyes flicker and the brain is busy. The share of REM sleep keeps falling through early childhood.
 - A newborn’s eyeball is about 16 mm long. By 3, it’s about 22 mm, a third longer.[^m3y_5]
     - “Long” here means front to back. An adult eye is about 22 to 25 mm long, so by 3 the eye has done most of its growing.[^m3y_5b] These numbers come from a review of 27 studies measuring more than 6,000 eyes. Eyes grow fastest before birth: at 12 weeks of pregnancy, the eyeball is only about 5 mm long.
+- At a doctor’s check-up, 3-year-olds who loved a particular blanket were just as calm holding it as having their mother with them. Having both didn’t help any more than one.[^m3y_bl]
+    - In the study, 64 children had four routine check-up procedures with their mother, their blanket, both, or neither. Children with no comfort at all were the most upset, so the researchers suggest children shouldn’t be examined without one.
 
 ### About this age
 
@@ -1171,6 +1174,7 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
 [^m3y_6]: [Raising Children Network: 3 to 4 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/3-4-years)
 [^m3y_7]: [Australian Museum: short-beaked echidna](https://australian.museum/learn/animals/mammals/short-beaked-echidna/)
 [^m3y_an1]: [NOAA Fisheries: common bottlenose dolphin](https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin)
+[^m3y_bl]: [Ybarra, Passman & Eisenberg 2000, Journal of Consulting and Clinical Psychology](https://pubmed.ncbi.nlm.nih.gov/10780133/)
 
 ## 3½ years
 
