@@ -54,9 +54,9 @@ ANALYTICS = """  <!-- Cloudflare Web Analytics (cookieless) --><script type="mod
 
 FOOTER = """    <footer class="cf-footer">
       <p>Everyone is different. Ages here are rough ranges, and nobody has to match them. If you’re ever worried about your health or a child’s, ask your GP or child health nurse.</p>
-      <p>This site was built, researched and written using AI. I suggested, reviewed and discussed the site with Claude, an Anthropic AI, and the results are what you see here. If you see anything to improve or a fun fact to add, a suggestion form is coming soon.</p>
+      <p>This site was built, researched and written using AI. I suggested, reviewed and discussed the site with Claude, an Anthropic AI, and the results are what you see here. If you see anything to improve or a fun fact to add, please use the <a href="https://docs.google.com/forms/d/e/1FAIpQLScCBcIS5ZM4pGHP1wpFrYk399BYSPVj2jU-VJv3HWZnp8UwdA/viewform" target="_blank" rel="noopener">suggestion form</a>.</p>
       <p>This is a personal project, made for fun. It isn’t medical advice and isn’t connected to any employer or government agency.</p>
-      <p>Visits to this page are counted, without cookies. Nothing you type or choose here is saved or sent anywhere.</p>
+      <p>Visits to this page are counted, without cookies. Nothing you type or choose on this page is saved or sent anywhere. If you use the suggestion form, your answers are stored by Google Forms, and only I can see them.</p>
     </footer>"""
 
 DRAWINGS_DIR = Path(__file__).parent / "drawings"
