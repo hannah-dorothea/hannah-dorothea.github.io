@@ -37,8 +37,11 @@ OLD_SLUGS = {a[0] for a in AGES[:OLD_COUNT]}
 WEEKS = {}
 if any("pregnan" in Path(x).name for x in extra_paths):
     preg = [(f"{w}-weeks-pregnant", f"{w} weeks pregnant", f"{w} weeks pregnant", -1) for w in range(8, 41, 4)]
-    AGES[1:1] = preg
+    # The week pages replace the old "Before birth" page; its address forwards to 8 weeks
+    AGES = [a for a in AGES if a[0] != "before-birth"]
+    AGES[0:0] = preg
     WEEKS = {a[0]: int(a[0].split("-")[0]) for a in preg}
+MOVED = {"before-birth": "8-weeks-pregnant"} if WEEKS else {}
 # Extra words the age box understands
 WORDS = {"newborn": "baby", "1-month": "baby", "12-months": "toddler", "15-months": "toddler",
          "18-months": "toddler", "21-months": "toddler", "3-years": "preschool preschooler",
@@ -353,11 +356,12 @@ landing()
 def redirects():
     """Old /childhood-facts/ addresses forward to the same page under /age-facts/."""
     old = out_dir.resolve().parent / "childhood-facts"
-    for sub in [""] + ["ages/"] + [f"{a[0]}/" for a in AGES if a[0] in OLD_SLUGS]:
+    for sub in [""] + ["ages/"] + [f"{s}/" for s in sorted(OLD_SLUGS) if s in MOVED or any(a[0] == s for a in AGES)]:
         d = old / sub
         d.mkdir(parents=True, exist_ok=True)
-        new_rel = ("../" * (sub.count("/") + 1)) + "age-facts/" + sub
-        new_abs = "https://hannah-dorothea.github.io/age-facts/" + sub
+        target = f"{MOVED[sub[:-1]]}/" if sub[:-1] in MOVED else sub
+        new_rel = ("../" * (sub.count("/") + 1)) + "age-facts/" + target
+        new_abs = "https://hannah-dorothea.github.io/age-facts/" + target
         (d / "index.html").write_text(f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -378,3 +382,29 @@ def redirects():
 
 redirects()
 print("built", len(AGES), "age pages; new-style:", ", ".join(v3) or "none")
+
+
+def moved_pages():
+    """Pages that were merged into others forward to their new home."""
+    for old_slug, new_slug in MOVED.items():
+        d = out_dir / old_slug
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>This page has moved · Age Facts</title>
+  <link rel="canonical" href="https://hannah-dorothea.github.io/age-facts/{new_slug}/">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url=../{new_slug}/">
+  <script>location.replace("../{new_slug}/" + location.hash);</script>
+</head>
+<body>
+  <p>The facts from this page are now on the pregnancy pages. <a href="../{new_slug}/">Go to 8 weeks pregnant</a>.</p>
+{ANALYTICS}
+</body>
+</html>
+""", encoding="utf-8")
+
+
+moved_pages()

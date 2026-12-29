@@ -15,8 +15,7 @@
 - Your baby’s heart is speeding up. By about 9 to 10 weeks, it beats about 170 to 180 times a minute, two to three times as fast as yours.[^pw8_4]
     - It slows down again later in pregnancy, to about 130 beats a minute by birth.
 - Around 8 to 10 weeks, the word for your baby changes from “embryo” to “fetus”. Fetus comes from Latin, and it means “offspring”.[^pw8_5]
-- Many languages have a gentle way to say “pregnant”. In German, a mother-to-be is *in guter Hoffnung*: “in good hope”. In Mandarin, one way to say it is 有喜 (*yǒuxǐ*): “to have happiness”.[^pw8_9]
-    - German also says *in anderen Umständen*, “in other circumstances”. Old English had its own word, *bearnēacen*, which means “child-enlarged”. The English word “pregnant” comes from Latin, and probably means “before birth”.
+- At 4 weeks of pregnancy, your baby was only about 2 mm long, the size of a poppy seed. Since then, they’ve grown through a sesame seed, a lentil and a blueberry, all the way to a raspberry.[^pw8_9]
 
 ### About this age
 
@@ -35,6 +34,11 @@ Your uterus has grown to about the size of a tennis ball, and for many mothers t
 - *Feel the beat.* Find your pulse on your wrist and count it for one minute. Then try tapping two to three times as fast. That’s about how fast your baby’s heart will soon be beating.[^pw8_4]
 - *Raspberry check.* Next time you’re at the shops, pick up a raspberry and hold it in your palm. That’s about how big your baby is this week. Pregnancy, Birth and Baby has a fruit for every week, from a poppy seed at 4 weeks to a watermelon at 40.[^pw8_10]
 
+### Further reading
+
+- ***Up the Duff*** by Kaz Cooke (first published 1999, updated many times). An Australian classic: a week-by-week guide to pregnancy, with cartoons and lots of jokes. It’s simple, practical and funny. Look for the newest edition. [Goodreads](https://www.goodreads.com/book/show/618745) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=up%20the%20duff%20kaz%20cooke)
+- ***What’s Going On in There?*** by Lise Eliot (1999). A neuroscientist explains how a baby’s brain and senses develop, from conception to age 5, one sense at a time. It’s detailed and thorough. It was published in 1999, so some research has moved on since. [Goodreads](https://www.goodreads.com/book/show/145102) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=what%27s%20going%20on%20in%20there%20lise%20eliot)
+
 ### Looking for milestones?
 
 This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
@@ -50,7 +54,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw8_6]: [MSD Veterinary Manual (Australian edition): reproduction in cats](https://www.msdvetmanual.com/en-au/cat-owners/reproductive-disorders-of-cats/management-of-reproduction-of-cats)
 [^pw8_8]: [Smithsonian’s National Zoo: morning sickness and eating for two](https://nationalzoo.si.edu/node/10231)
 [^pw8_sd]: [Australian Museum: common seadragon](https://australian.museum/learn/animals/fishes/weedy-seadragon-phyllopteryx-taeniolatus/)
-[^pw8_9]: [DWDS (German dictionary): Hoffnung](https://www.dwds.de/wb/Hoffnung); [DWDS: Umstand](https://www.dwds.de/wb/Umstand); [Wiktionary: 有喜](https://en.wiktionary.org/wiki/%E6%9C%89%E5%96%9C); [Wiktionary: pregnant](https://en.wiktionary.org/wiki/pregnant)
+[^pw8_9]: [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic); [NHS Best Start in Life: week 4](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-4/)
 [^pw8_10]: [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
 
 ## 12 weeks pregnant
@@ -295,6 +299,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby can open their eyes and is learning to blink.[^pw28_5]
 - Your baby knows familiar voices, including yours, and may jump at a loud noise.[^pw28_6]
 - Your baby may still get the hiccups. They’re caused by the diaphragm tightening, and they’re perfectly normal.[^pw28_6]
+- Flavours from your food reach your baby. In one study, babies whose mothers drank carrot juice in late pregnancy pulled fewer faces at carrot-flavoured cereal months later.[^pw28_cj]
+    - Some mothers drank carrot juice for several weeks near the end of pregnancy, and others drank water. Babies swallow the fluid around them, which carries flavours from food.
 
 ### About this age
 
@@ -328,6 +334,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw28_8]: [Taronga Zoo: pygmy hippopotamus](https://www.taronga.org.au/wildlife-and-conservation/animals/detail/pygmy-hippopotamus)
 [^pw28_9]: [Raising Children Network: 28 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/28-weeks)
 [^pw28_10]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
+[^pw28_cj]: [Mennella et al. 2001, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/11389286/)
 
 ## 32 weeks pregnant
 
@@ -347,8 +354,10 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - In a Finnish study, mothers played a recording of the made-up word from 29 weeks until birth, about 60 times in all. After birth, recordings of the babies’ brainwaves showed they reacted more strongly to that word, and to small changes in how it was said, than babies who hadn’t heard it.
 - Inside the womb, voices sound muffled, a bit like hearing someone through a wall. The ups and downs of speech come through clearly, but many of the sounds that make up words don’t.[^pw32_5]
 - Your baby’s eyes can now focus.[^pw32_6]
-- Your feet may be growing too! In one study, mothers’ feet got a little longer and flatter during their first pregnancy, and stayed that way.[^pw32_9]
-    - Researchers in the US measured the feet of 49 women early in pregnancy and again about 5 months after birth. Pregnancy hormones help the body’s ligaments relax and stretch, which may be part of the reason.
+- Most of your baby’s sleep is dream (REM) sleep.[^pw32_rem]
+    - REM sleep is the stage when the eyes flicker and the brain is busy. It stays high after birth, which is why newborns twitch and smile in their sleep. By age 3, only about a fifth of sleep is REM.
+- The hip-wiggle reflex is already there by 32 weeks.[^pw32_hip]
+    - After birth, stroke down one side of your baby’s back and their hip swings towards your finger (try it on the [Newborn page](../newborn/)). Doctors think this wiggle may help babies wriggle into position for birth.
 
 ### About this age
 
@@ -381,10 +390,11 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw32_6]: [NHS Best Start in Life: week 30](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-30/); [NHS Best Start in Life: week 32](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-32/); [NHS Best Start in Life: week 33](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-33/)
 [^pw32_7]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf)
 [^pw32_8]: [Colombelli-Négrel et al. 2012, Current Biology (Flinders University)](https://pubmed.ncbi.nlm.nih.gov/23142041/)
-[^pw32_9]: [Segal et al. 2013, American Journal of Physical Medicine & Rehabilitation](https://pubmed.ncbi.nlm.nih.gov/23117270/); [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16)
 [^pw32_10]: [Raising Children Network: 32 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/32-weeks)
 [^pw32_kg]: [Australian Museum: red kangaroo](https://australian.museum/learn/animals/mammals/red-kangaroo/)
 [^pw32_11]: [Taronga Zoo: chimpanzee](https://www.taronga.org.au/wildlife-and-conservation/animals/detail/chimpanzee)
+[^pw32_rem]: [REM sleep review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9602694/); [Pregnancy, Birth and Baby: sleep patterns](https://www.pregnancybirthbaby.org.au/babies/sleep-and-settling/sleep-patterns-for-babies)
+[^pw32_hip]: [StatPearls: Primitive reflexes](https://www.ncbi.nlm.nih.gov/books/NBK554606/)
 
 ## 36 weeks pregnant
 
@@ -402,6 +412,10 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - The soft, fine hair called lanugo is mostly gone by now, though some babies are born with patches of it.[^pw36_5]
 - Your baby is trying out faces like frowns and smiles. They’re still random, not signs of feelings.[^pw36_6]
 - By around 36 weeks, a baby has the same four states as a newborn: quiet sleep, dream (REM) sleep, quiet awake, and active awake.[^pw36_7]
+- At 34 weeks, babies turned their heads to follow three dots of light shaped like a face more often than the same dots upside down.[^pw36_fc]
+    - Researchers shone three dots of red light through the belly: two on top, like eyes, and one below, like a mouth. A liking for faces seems to start before birth. (The researchers ask: please don’t shine bright lights at your bump.)
+- Your baby’s heart rate changes when they hear your voice.[^pw36_vo]
+    - That’s how researchers know babies are listening. Within hours of birth, newborns already prefer their mother’s voice to others.
 
 ### About this age
 
@@ -435,6 +449,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw36_9]: [Taronga Zoo: gorilla](https://www.taronga.org.au/wildlife-and-conservation/animals/detail/gorilla); [Smithsonian’s National Zoo: morning sickness and eating for two](https://nationalzoo.si.edu/node/10231)
 [^pw36_10]: [NHS Best Start in Life: week 34](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-34/)
 [^pw36_11]: [Raising Children Network: 36 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/36-weeks)
+[^pw36_fc]: [Reid et al. 2017, Current Biology](https://doi.org/10.1016/j.cub.2017.05.044); [Lancaster University news](https://www.lancaster.ac.uk/sci-tech/about-us/news/archive/2017/jun/babies-preference-for-faces-begins-before-birth-/index.php)
+[^pw36_vo]: [Voegtline et al. 2013, near-term fetal response to maternal voice](https://pmc.ncbi.nlm.nih.gov/articles/PMC3858412); [Ullal-Gupta et al. 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3759965)
 
 ## 40 weeks pregnant
 
@@ -454,8 +470,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby’s skull bones are still soft and can overlap a little, so the head can squeeze through at birth. That’s why a newborn’s head can look a bit pointed at first.[^pw40_4]
 - Your baby already knows the sounds of your language.[^pw40_10]
     - In a study in Sweden and the US, babies just hours old reacted differently to vowel sounds from their own language and from a foreign one. They sucked more on a dummy to hear the unfamiliar vowels, as if those were new and interesting.
-- A little of your baby may stay with you. During pregnancy, some of your baby’s cells cross into your body, and some can stay for many years.[^pw40_11]
-    - In a US study, scientists found cells from sons in their mothers’ blood, in one case 27 years after the son was born.
+- A little of your baby may stay with you. During pregnancy, some of your baby’s cells cross into your body, and some can stay for decades.[^pw40_11]
+    - Scientists call this microchimerism. It works both ways: some of your cells cross into your baby too. Baby cells have been found in many parts of mothers’ bodies, and researchers are studying what they do there. One idea is that they may help with things like healing wounds. The first study to show they last, in 1996, found cells from sons in their mothers’ blood up to 27 years after birth.
 - Your baby’s first poo is waiting. It’s sticky and dark green, and it’s made of everything they’ve swallowed in the womb, including fluid and fine hair.[^pw40_5]
 - Some babies are born covered in white, creamy vernix, and for others it’s mostly gone. Babies born after their due date often have dry, peeling skin, which comes off by itself after a few days.[^pw40_6]
 
@@ -468,6 +484,7 @@ Your baby has been practising for this for months: swallowing, sucking, breathin
 ### Animal facts
 
 - Cows are pregnant for about 283 days, about 40 weeks, almost exactly as long as people.[^pw40_7]
+- Elephants are pregnant for about 22 months, the longest of any mammal.[^pw40_el]
 
 ### Try this
 
@@ -491,5 +508,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw40_8]: [Lawson 2021, Australian and New Zealand Journal of Obstetrics and Gynaecology](https://pubmed.ncbi.nlm.nih.gov/33079400/)
 [^pw40_9]: [NASA: Moon phases](https://science.nasa.gov/moon/moon-phases/); [Lawson 2021, Australian and New Zealand Journal of Obstetrics and Gynaecology](https://pubmed.ncbi.nlm.nih.gov/33079400/)
 [^pw40_10]: [Moon, Lagercrantz & Kuhl 2013, Acta Paediatrica](https://pubmed.ncbi.nlm.nih.gov/23173548/)
-[^pw40_11]: [Bianchi et al. 1996, PNAS](https://pubmed.ncbi.nlm.nih.gov/8570620/)
+[^pw40_11]: [Cómitre-Mariano et al. 2022, iScience (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8762399/); [Fjeldstad et al. 2020, Obstetric Medicine (review, University of Oslo)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7543167/); [Boddy et al. 2015, BioEssays (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/); [Bianchi et al. 1996, PNAS](https://pubmed.ncbi.nlm.nih.gov/8570620/)
 [^pw40_12]: [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks)
+[^pw40_el]: [San Diego Zoo Wildlife Alliance](https://sandiegozoowildlifealliance.org/story-hub/zoonooz/you-herd-right)
