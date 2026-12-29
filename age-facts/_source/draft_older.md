@@ -465,6 +465,8 @@ Some things keep growing, like your ears and your vocabulary.[^a50_er][^a50_vc]
 ### Happy birthday!
 - Bilbo Baggins spent his 51st birthday on the great adventure of *The Hobbit*, arriving by barrel at Lake-town. Years later he joked: “I was only fifty-one then, and birthdays did not seem so important.”[^hb50_1]
 - Beethoven was 53 when his Ninth Symphony, with its “Ode to Joy”, was first performed in Vienna on 7 May 1824. The words are by the German poet Friedrich Schiller.[^hb50_2]
+- Richard Adams was in his 50s when his first novel, *Watership Down*, came out in 1972. It began as stories he told his two daughters on long car trips.[^hb50_4]
+- Bryce Courtenay was in his 50s when his first novel, *The Power of One*, came out in 1989. Before that, he spent more than 30 years in advertising in Sydney.[^hb50_5]
 
 ### Animal facts
 
@@ -492,6 +494,8 @@ This page is for fun. For health information at any age, visit:
 [^a50_ow]: [University of Exeter: menopause in killer whales, 2017](https://news-archive.exeter.ac.uk/2017/january/title_563253_en.html); [Brent et al. 2015, Current Biology](https://pubmed.ncbi.nlm.nih.gov/25754636/); [Ellis et al. 2024, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC10954554/)
 [^hb50_1]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
 [^hb50_2]: [Beethoven-Haus Bonn: BTHVN 2024](https://www.beethoven.de/en/g/bthvn2024); [Beethoven-Haus Bonn: Timeline, Beethoven in Bonn](https://www.beethoven.de/en/g/Zeittafel-Beethoven-in-Bonn)
+[^hb50_4]: [Penguin UK: Richard Adams and Watership Down](https://www.penguin.co.uk/articles/2020/05/richard-adams-watership-down)
+[^hb50_5]: [ABC News: Bryce Courtenay, Australia’s master storyteller](https://www.abc.net.au/news/2012-11-23/bryce-courtenay/4388240)
 
 ## Your 60s
 
@@ -584,7 +588,8 @@ In your 70s, research finds a mind that leans towards the positive,[^a70_po] and
 Your body is still changing in small, normal ways. Ears keep slowly changing shape,[^a70_ea] and your brain can still learn new skills, including new languages.[^a70_la]
 
 ### Happy birthday!
-- Giuseppe Verdi was 79 when his comic opera *Falstaff* opened at La Scala in Milan on 9 February 1893. After a long career of dramatic operas, he ended with a comedy.[^hb70_1]
+- Giuseppe Verdi was 73 when his opera *Otello* opened at La Scala in 1887. Playing cello in the orchestra that night was a young Arturo Toscanini, who became one of the world’s most famous conductors.[^hb70_3]
+- Six years later, at 79, Verdi saw his comic opera *Falstaff* open at La Scala in Milan on 9 February 1893. After a long career of dramatic operas, he ended with a comedy.[^hb70_1]
 - Grandma Moses began painting in earnest in her late 70s. By 80 she had her first solo exhibition, and her cheerful farm scenes became famous across America.[^hb70_2]
 
 ### Animal facts
@@ -611,6 +616,7 @@ This page is for fun. For health information at any age, visit:
 [^a70_wi]: [US Fish and Wildlife Service: Wisdom is back, December 2026](https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge)
 [^hb70_1]: [YourClassical, Composers Datebook: Verdi's Falstaff](https://yourclassical.org/episode/2003/02/09/verdis-falstaff)
 [^hb70_2]: [Smithsonian American Art Museum: Grandma Moses, A Good Day's Work](https://americanart.si.edu/exhibitions/grandma-moses)
+[^hb70_3]: [YourClassical, Composers Datebook: Verdi’s Otello premieres](https://www.yourclassical.org/episode/2023/02/05/verdis-otello-premieres)
 
 ## Your 80s
 

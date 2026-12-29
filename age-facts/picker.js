@@ -51,9 +51,20 @@
     const add = (age, why) => { if (age && !out.some(o => o.age === age)) out.push({ age, why }); };
 
     // Pregnancy, whichever way it's typed
-    if (/pregnan|\bbump\b|unborn|before birth|trimester|expecting/.test(raw)) {
-      add(beforeBirth, "");
-      return out;
+    if (/pregnan|\bbump\b|unborn|before birth|trimester|expecting|\bweeks? pregnant/.test(raw)) {
+      const weekPages = CF_AGES.filter(a => a.weeks);
+      const n = raw.match(/(\d+)/);
+      if (n && weekPages.length) {
+        // "20 weeks pregnant" → the nearest pregnancy page
+        const w = parseInt(n[1], 10);
+        let best = weekPages[0];
+        for (const p of weekPages) if (Math.abs(p.weeks - w) < Math.abs(best.weeks - w)) best = p;
+        add(best, best.weeks === w ? "" : "nearest page");
+      } else {
+        add(beforeBirth, "");
+        weekPages.forEach(p => add(p, ""));
+      }
+      return out.slice(0, 7);
     }
 
     const t = tidy(raw);

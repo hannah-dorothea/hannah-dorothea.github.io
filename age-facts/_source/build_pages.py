@@ -32,6 +32,13 @@ for slug, title, start, end in [
         ("your-80s", "Your 80s", 80, 90), ("90-and-beyond", "90 and beyond", 90, 200)]:
     AGES.append((slug, title, title, start * 12))
     SPANS[slug] = (start * 12, end * 12 - 1)
+OLD_SLUGS = {a[0] for a in AGES[:OLD_COUNT]}
+# Pregnancy pages, one every 4 weeks, go just after "Before birth" (only once their draft is given)
+WEEKS = {}
+if any("pregnan" in Path(x).name for x in extra_paths):
+    preg = [(f"{w}-weeks-pregnant", f"{w} weeks pregnant", f"{w} weeks pregnant", -1) for w in range(8, 41, 4)]
+    AGES[1:1] = preg
+    WEEKS = {a[0]: int(a[0].split("-")[0]) for a in preg}
 # Extra words the age box understands
 WORDS = {"newborn": "baby", "1-month": "baby", "12-months": "toddler", "15-months": "toddler",
          "18-months": "toddler", "21-months": "toddler", "3-years": "preschool preschooler",
@@ -215,7 +222,9 @@ def tail():
 def age_page(i):
     slug, title, label, _ = AGES[i]
     heading = "Newborn" if title.startswith("Newborn") else ("5 to 7 years" if title.startswith("Older") else title)
-    if i < OLD_COUNT:
+    if slug in WEEKS:
+        desc = f"Fun, sourced facts about your baby at {heading}: what’s growing, what they can hear and do, plus things to try."
+    elif slug in OLD_SLUGS:
         desc = f"Fun, sourced facts about children at {heading.lower()}: the science of what’s going on, plus gentle games to try."
     else:
         when = ("in " if heading.startswith("Your") else "at ") + heading.lower()
@@ -279,9 +288,16 @@ def age_page(i):
 
 
 def directory():
-    groups = [("Before and just after birth", AGES[0:2]), ("First year", AGES[2:13]),
-              ("Second year", AGES[13:17]), ("2 to 7 years", AGES[17:OLD_COUNT]),
-              ("8 to 19 years", AGES[OLD_COUNT:OLD_COUNT + 4]), ("Adults", AGES[OLD_COUNT + 4:])]
+    by = {a[0]: a for a in AGES}
+    def pick(*slugs):
+        return [by[x] for x in slugs if x in by]
+    first_year = ["newborn", "1-month"] + [f"{m}-months" for m in range(2, 12)]
+    groups = [("Before birth", pick("before-birth", *WEEKS)), ("First year", pick(*first_year)),
+              ("Second year", pick("12-months", "15-months", "18-months", "21-months")),
+              ("2 to 7 years", pick("2-years", "2-and-a-half-years", "3-years", "3-and-a-half-years", "4-years",
+                                    "4-and-a-half-years", "5-years", "5-to-7-years")),
+              ("8 to 19 years", pick("8-to-10-years", "11-to-13-years", "14-to-16-years", "17-to-19-years")),
+              ("Adults", [a for a in AGES if a[0].startswith("your-") or a[0] == "90-and-beyond"])]
     out = [head("All ages · Age Facts", "Every age in Age Facts, from before birth to 90 and beyond.", 2)]
     out.append('    <a class="back" href="../">← Age Facts</a>\n    <h1>All ages</h1>')
     for name, ages in groups:
@@ -301,6 +317,8 @@ def landing():
             d["span"] = SPANS[s]
         if s in WORDS:
             d["words"] = WORDS[s]
+        if s in WEEKS:
+            d["weeks"] = WEEKS[s]
         data.append(d)
     out = [head("Age Facts", "Fun, sourced facts about every age, from before birth to 90 and beyond: bones, brains, senses and silly science.", 1).replace('href="childhood.css"', 'href="childhood.css"')]
     out.append("""    <a class="back" href="../">← Hannah Dorothea</a>
@@ -335,7 +353,7 @@ landing()
 def redirects():
     """Old /childhood-facts/ addresses forward to the same page under /age-facts/."""
     old = out_dir.resolve().parent / "childhood-facts"
-    for sub in [""] + ["ages/"] + [f"{a[0]}/" for a in AGES[:OLD_COUNT]]:
+    for sub in [""] + ["ages/"] + [f"{a[0]}/" for a in AGES if a[0] in OLD_SLUGS]:
         d = old / sub
         d.mkdir(parents=True, exist_ok=True)
         new_rel = ("../" * (sub.count("/") + 1)) + "age-facts/" + sub
