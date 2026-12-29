@@ -107,6 +107,8 @@ def parse_v3(path):
         m = re.search(r"\*\*Caption:\*\*\s*(.+)", body)
         if m:
             page["caption"] = m.group(1).strip()
+        m = re.search(r"^\*\*Drawing goes after:\*\*\s*(.+)", body, flags=re.M)
+        page["figure_after"] = m.group(1).strip() if m else None
         for part in re.split(r"^### ", body, flags=re.M)[1:]:
             name, _, content = part.partition("\n")
             items, paras = [], []
@@ -196,12 +198,17 @@ def age_page(i):
         svg = DRAWINGS_DIR / f"{slug}.svg"
         figure = svg.exists()
         parts = sorted(p["parts"], key=lambda q: q["name"] != "Fun facts")  # cards first
+        def fig():
+            return f'    <figure class="cf-figure">{svg.read_text(encoding="utf-8")}<figcaption>{render(p["caption"], notes)}</figcaption></figure>'
         for part in parts:
             name = part["name"]
-            if name != "Fun facts" and figure:
-                out.append(f'    <figure class="cf-figure">{svg.read_text(encoding="utf-8")}<figcaption>{render(p["caption"], notes)}</figcaption></figure>')
+            if name in ("Animal babies", "Animal fact", "Animal facts"):
+                name = "Animal fact" if len(part["items"]) == 1 else "Animal facts"
+            if name != "Fun facts" and figure and not p["figure_after"]:
+                out.append(fig())
                 figure = False
-            out.append(f'    <h2 class="cf-h">{esc(name)}</h2>')
+            anchor = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+            out.append(f'    <h2 class="cf-h" id="{anchor}">{esc(name)}</h2>')
             for para in part["paras"]:
                 out.append(f'    <p>{render(para, notes)}</p>')
             if part["items"]:
@@ -214,6 +221,11 @@ def age_page(i):
                         li += f'<details><summary>More</summary>{more}</details>'
                     lis.append(f"<li>{li}</li>")
                 out.append(f'    <ul class="{cls}">' + "".join(lis) + "</ul>")
+            if figure and p["figure_after"] == part["name"]:
+                out.append(fig())
+                figure = False
+        if figure:                       # drawing not placed yet
+            out.append(fig())
         out.append("    " + notes.html())
     else:
         p = v2.get(title, {"intro": "", "facts": [], "tries": []})
@@ -257,9 +269,9 @@ def landing():
 
     <form class="cf-picker" id="picker" autocomplete="off">
       <label for="age-input">Your child’s age</label>
-      <p class="small" id="age-help">Type a number followed by months or years, like 7 months or 3 years. Numbers written as words (like “seven”) don’t work.</p>
+      <p class="small" id="age-help">For example: 7 months, 3 years, 6 weeks or pregnant.</p>
       <div class="cf-combo">
-        <input id="age-input" name="cf-age-lookup" type="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="age-list" aria-describedby="age-help" placeholder="A number, then months or years">
+        <input id="age-input" name="cf-age-lookup" type="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="age-list" aria-describedby="age-help" placeholder="Your child’s age">
         <ul id="age-list" role="listbox" hidden></ul>
       </div>
       <button type="submit" id="age-go" disabled>Go</button>

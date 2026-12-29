@@ -25,7 +25,7 @@ Before birth, a baby’s senses switch on one by one. In the last months of preg
 
 Most of their sleep is dream (REM) sleep,[^bb4] and they are already practising reflexes they’ll use after birth, like the hip-wiggle reflex.[^bb5] All 20 baby teeth are forming in the gums, ready to appear months later.[^bb6]
 
-### Animal babies
+### Animal facts
 
 - Elephants are pregnant for about 22 months, the longest of any mammal.[^bb7]
 - In a saltwater crocodile nest, the temperature decides whether the babies are boys or girls. At about 32 °C, most are male; cooler or warmer nests make more females. When the babies are ready, they chirp to call their mother, who carries them to the water in her mouth.[^bb8]
@@ -37,8 +37,8 @@ Most of their sleep is dream (REM) sleep,[^bb4] and they are already practising 
 
 ### Further reading
 
-- ***Up the Duff*** by Kaz Cooke (first published 1999, updated many times). An Australian classic: a week-by-week guide to pregnancy, with cartoons and lots of jokes. Readers love how simple, practical and funny it is. Some find the humour tries too hard, and older editions are out of date, so look for the newest one. [Goodreads](https://www.goodreads.com/book/show/618745) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=up%20the%20duff%20kaz%20cooke)
-- ***What’s Going On in There?*** by Lise Eliot (1999). A neuroscientist explains how a baby’s brain and senses develop, from conception to age 5, one sense at a time. Readers call it fascinating and detailed. Some find it long and dense, and it’s now dated in places. [Goodreads](https://www.goodreads.com/book/show/145102) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=what%27s%20going%20on%20in%20there%20lise%20eliot)
+- ***Up the Duff*** by Kaz Cooke (first published 1999, updated many times). An Australian classic: a week-by-week guide to pregnancy, with cartoons and lots of jokes. It’s simple, practical and funny. Look for the newest edition. [Goodreads](https://www.goodreads.com/book/show/618745) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=up%20the%20duff%20kaz%20cooke)
+- ***What’s Going On in There?*** by Lise Eliot (1999). A neuroscientist explains how a baby’s brain and senses develop, from conception to age 5, one sense at a time. It’s detailed and thorough. It was published in 1999, so some research has moved on since. [Goodreads](https://www.goodreads.com/book/show/145102) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=what%27s%20going%20on%20in%20there%20lise%20eliot)
 
 ### Looking for milestones?
 
@@ -93,7 +93,7 @@ A newborn is built for the first big job: getting used to air. With the first br
 
 The skeleton is still mostly soft. There are about 275 to 300 bones and bone pieces,[^nb2] and the skull is made of separate plates with soft spots between them, so the head can squeeze through at birth.[^nb13] Newborns see best at about 20 to 30 cm, roughly the distance to your face during a feed.[^nb14] In Australia, all newborns are offered a free, quick hearing test, usually in the first days.[^nb15]
 
-### Animal babies
+### Animal facts
 
 - A giraffe calf is born by falling more than 2 metres onto the ground, because its mother gives birth standing up. Within minutes, it’s trying to stand.[^nb16]
 - A newborn kangaroo weighs less than 1 gram. It climbs into its mother’s pouch all by itself, then stays there for months.[^nb17]
@@ -107,8 +107,8 @@ The skeleton is still mostly soft. There are about 275 to 300 bones and bone pie
 
 ### Further reading
 
-- ***Baby Love*** by Robin Barker (first published 1994, updated many times). A midwife and child health nurse’s practical guide to the first year, much loved in Australia. Parents say it’s reassuring and easy to dip into: look up whatever odd thing your baby is doing, and find out it’s normal. Older editions are out of date on safe sleep, so look for the newest Australian edition. [Goodreads](https://www.goodreads.com/book/show/378530) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=baby%20love%20robin%20barker)
-- ***There Are Moms Way Worse Than You*** by Glenn Boozan (2022). A funny picture book for grown-ups about animal mothers with very questionable parenting. Readers find it hilarious and reassuring, and it’s a popular gift for new parents. A few find the jokes too dark. There’s a dads version too. [Goodreads](https://www.goodreads.com/book/show/58506211) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=there%20are%20moms%20way%20worse%20than%20you)
+- ***Baby Love*** by Robin Barker (first published 1994, updated many times). A midwife and child health nurse’s practical guide to the first year, much loved in Australia. It’s easy to dip into: look up whatever odd thing your baby is doing, and often find out it’s normal. Look for the newest Australian edition, which follows current safe sleep advice. [Goodreads](https://www.goodreads.com/book/show/378530) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=baby%20love%20robin%20barker)
+- ***There Are Moms Way Worse Than You*** by Glenn Boozan (2022). A funny picture book for grown-ups about animal mothers with very questionable parenting. It’s a popular gift for new parents, and there’s a dads version too. [Goodreads](https://www.goodreads.com/book/show/58506211) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=there%20are%20moms%20way%20worse%20than%20you)
 
 ### Looking for milestones?
 
@@ -166,7 +166,7 @@ At 1 month, babies are very short-sighted, seeing best at about 20 to 30 cm.[^m1
 
 Many newborn reflexes are still going strong, such as gripping a finger and fanning the toes.[^m1_8] Real tears are on their way,[^m1_5] and sleep is still light, with lots of active (REM) sleep, which is important for brain development.[^m1_9]
 
-### Animal babies
+### Animal facts
 
 - Dolphin and killer whale mothers and their calves barely sleep in the usual way for the whole first month after birth.[^m1_10]
 - Hooded seal mothers feed their pups for only 3 to 5 days, the shortest of any mammal. The pups are born weighing about 20 kg.[^m1_11]
@@ -177,7 +177,7 @@ Many newborn reflexes are still going strong, such as gripping a finger and fann
 
 ### Further reading
 
-- ***Cribsheet*** by Emily Oster (2019). An economist looks at the research behind the big early decisions, like feeding, sleep and childcare, from birth to preschool. Many readers find it calming: often the evidence is weaker than the arguments online, so you can choose what suits your family. Others feel it’s inconclusive, or that the author’s own choices show through. [Goodreads](https://www.goodreads.com/book/show/40121328) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=cribsheet%20emily%20oster)
+- ***Cribsheet*** by Emily Oster (2019). An economist looks at the research behind the big early decisions, like feeding, sleep and childcare, from birth to preschool. Its main message is calming: often the evidence is weaker than the arguments online, so families can choose what suits them. [Goodreads](https://www.goodreads.com/book/show/40121328) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=cribsheet%20emily%20oster)
 
 ### Looking for milestones?
 
@@ -227,7 +227,7 @@ At 2 months, a baby’s senses are starting to work together. Eyes are beginning
 
 The body is changing quietly too. The soft spot at the back of the skull is usually closing,[^m2_4] the stepping reflex is fading,[^m2_5] and the blood is switching from the fetal kind of haemoglobin to the adult kind.[^m2_7]
 
-### Animal babies
+### Animal facts
 
 - Giant panda cubs are born with their eyes closed. They start to open at about 6 weeks and are fully open at around 8 weeks.[^m2_8]
 - Baby echidnas, called puggles, live in their mother’s pouch for about 2 months, until their spines start to grow. Then she leaves them in a burrow and pops back every 3 to 6 days to feed them.[^m2_9]
@@ -238,7 +238,7 @@ The body is changing quietly too. The soft spot at the back of the skull is usua
 
 ### Further reading
 
-- ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. Readers like the clear explanations of how baby experiments work. Some find it slow in places, and it’s more about ideas than practical tips. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
+- ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. It has clear explanations of how baby experiments work. It has a slower pace and is more about ideas than practical tips. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
 
 ### Looking for milestones?
 
@@ -283,7 +283,7 @@ At 3 months, a baby is becoming wonderfully social. Smiles turn into chuckles, a
 
 Their thinking is growing fast too. Babies already seem to expect hidden things to still exist,[^m3_4] and their eyes are now following things much more smoothly.[^m3_6] Colour vision is nearly grown up: by 3 to 4 months it works much like an adult’s.[^m3_7]
 
-### Animal babies
+### Animal facts
 
 - Emperor penguin dads keep the egg warm on their feet, under a fold of skin, through the Antarctic winter. By the time the chick hatches, the dad hasn’t eaten for about 4 months, apart from a little snow.[^m3_8]
 
@@ -293,7 +293,7 @@ Their thinking is growing fast too. Babies already seem to expect hidden things 
 
 ### Further reading
 
-- ***Brain Rules for Baby*** by John Medina (2010). A molecular biologist sums up research on pregnancy and the first five years, from relationships to sleep to emotions. Many readers love the punchy, research-based style. Others find it oversimplifies, and some felt its section on breastfeeding was judgemental. [Goodreads](https://www.goodreads.com/book/show/8445273) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=brain%20rules%20for%20baby%20medina)
+- ***Brain Rules for Baby*** by John Medina (2010). A molecular biologist sums up research on pregnancy and the first five years, from relationships to sleep to emotions. It’s written in a short, punchy style, with each chapter built around research findings. [Goodreads](https://www.goodreads.com/book/show/8445273) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=brain%20rules%20for%20baby%20medina)
 
 ### Looking for milestones?
 
@@ -342,10 +342,11 @@ The senses are maturing quickly. Colour vision now works much like an adult’s,
 
 Several newborn reflexes are fading as the thinking parts of the brain take over: the rooting reflex is usually gone by about 4 months,[^7] and the hip-wiggle (Galant) reflex by 4 to 6 months.[^8] Babble is picking up consonants,[^9] and the extra crying of the early weeks usually settles at around 12 to 16 weeks.[^10]
 
-### Animal babies
+### Animal facts
 
 - Polar bear cubs are born weighing about 600 g. By 3 months, they weigh 10 to 12 kg: about 20 times their birth weight in 12 weeks. They leave the den at 3 to 4 months, so a polar bear’s “4 months” is their first look at the world.[^17]
 - Mother rabbits feed their babies about once a day, for about 3 minutes. The babies wake up and get ready shortly before she arrives.[^18] They stay with her until about 8 weeks, and smaller breeds can have babies of their own from 3 to 5 months. So a 4-month-old rabbit might already be a parent.[^22]
+- Baby platypuses drink milk from two patches of fur on their mother’s tummy.[^m4y_5]
 
 ### Try this
 
@@ -354,7 +355,7 @@ Several newborn reflexes are fading as the thinking parts of the brain take over
 
 ### Further reading
 
-- ***The Scientist in the Crib*** by Alison Gopnik, Andrew Meltzoff and Patricia Kuhl (1999). Three baby scientists explain what babies know and how they learn, from faces to language. Their big idea: babies learn like little scientists, and adults are built to teach them. Readers enjoy the humour and the research. Some parents wanted more practical advice, and a few found one chapter repetitive. [Read an excerpt (University of Washington)](https://ilabs.uw.edu/scientist-crib-excerpt/) · [Goodreads](https://www.goodreads.com/book/show/27667) *\[Draft: more books per age to come.\]*
+- ***The Scientist in the Crib*** by Alison Gopnik, Andrew Meltzoff and Patricia Kuhl (1999). Three baby scientists explain what babies know and how they learn, from faces to language. Their big idea: babies learn like little scientists, and adults are built to teach them. It’s funny as well as research-based, and more about how babies think than practical tips. [Read an excerpt (University of Washington)](https://ilabs.uw.edu/scientist-crib-excerpt/) · [Goodreads](https://www.goodreads.com/book/show/27667) *\[Draft: more books per age to come.\]*
 
 ### Looking for milestones?
 
@@ -432,7 +433,7 @@ At 5 months, many babies are reaching, grabbing and rolling, and finding their f
 
 Sound is a big part of their world. They pick out their own name,[^m5_1] they wiggle to music,[^m5_3] and their babble is full of new sounds. Several newborn reflexes, like the hand grip and the fencing pose, are fading as the baby takes control.[^m5_4][^m5_5]
 
-### Animal babies
+### Animal facts
 
 - A koala joey spends its first months tucked inside its mother’s pouch. At about 22 weeks, around 5 months, its eyes open and it starts to peep out.[^m5_7]
 
@@ -443,7 +444,7 @@ Sound is a big part of their world. They pick out their own name,[^m5_1] they wi
 
 ### Further reading
 
-- ***Kidwrangling*** by Kaz Cooke (2003, updated since). The follow-up to *Up the Duff*: an Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. Readers love that it’s practical, reassuring and easy to dip into, a section at a time. Some find the humour dated or tacky, and newer editions are best for up-to-date health advice. [Goodreads](https://www.goodreads.com/book/show/3344743) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=kidwrangling%20kaz%20cooke)
+- ***Kidwrangling*** by Kaz Cooke (2003, updated since). The follow-up to *Up the Duff*: an Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Goodreads](https://www.goodreads.com/book/show/3344743) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=kidwrangling%20kaz%20cooke)
 
 ### Looking for milestones?
 
@@ -468,7 +469,7 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ### Fun facts
 
-- At 6 months, babies in one study already knew “Mommy” and “Daddy”: they looked at a video of the right parent when they heard the word.[^m6_1]
+- At 6 months, babies in one US study already knew “Mommy” and “Daddy”: they looked at a video of the right parent when they heard the word.[^m6_1]
     - They didn’t look at the video of another man or woman, so the words seemed to mean *their* mum and dad. In a later study, 6-month-olds also linked the words “hand” and “feet” to pictures of hands and feet.
 - From about 6 months, babies understand some everyday words, like the names of foods and body parts.[^m6_2]
     - Parents named one of two pictures while their baby sat on their lap, and an eye tracker recorded where the baby looked. Babies from 6 to 9 months looked at the named picture. Nobody had taught them these words in the lab: they had picked them up from everyday life.
@@ -487,9 +488,10 @@ Around 6 months, many babies are ready to start solid food. Australian advice is
 
 Language is quietly racing ahead. Babies babble in syllables,[^m6_4] and they understand more than they can say, including some everyday words.[^m6_2] Their brain is also tuning in to the faces and sounds around them.[^m6_3] Many babies are learning to sit, which they may manage without support anywhere from about 4 to 9 months.[^m6_8]
 
-### Animal babies
+### Animal facts
 
 - Baby greater sac-winged bats babble, just like human babies. Their babble shares features with ours, including repeated syllables a bit like “ba ba ba”, and a pup may babble for up to 40 minutes at a time.[^m6_9]
+- Emu dads do all the egg sitting. For about eight weeks, the father hardly moves and doesn’t eat or drink. The chicks can walk soon after hatching, and dad stays with them for five to seven months. He may even adopt chicks from other families.[^m54_5]
 
 ### Try this
 
@@ -498,7 +500,7 @@ Language is quietly racing ahead. Babies babble in syllables,[^m6_4] and they un
 
 ### Further reading
 
-- ***Memory Speaks*** by Julie Sedivy (2021). A linguist who left Czechoslovakia as a small child and grew up speaking English writes about losing her first language and trying to reclaim it. She mixes memoir with research on how children learn and lose languages. Readers who grew up between languages find it moving and very relatable. Some find it slow or academic, more science than memoir. [Goodreads](https://www.goodreads.com/book/show/56988247) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=memory%20speaks%20sedivy)
+- ***Memory Speaks*** by Julie Sedivy (2021). A linguist who left Czechoslovakia as a small child and grew up speaking English writes about losing her first language and trying to reclaim it. She mixes memoir with research on how children learn and lose languages. [Goodreads](https://www.goodreads.com/book/show/56988247) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=memory%20speaks%20sedivy)
 
 ### Looking for milestones?
 
@@ -543,7 +545,7 @@ At 7 months, babies are on the move in all sorts of ways: rolling, sitting, shuf
 
 Their memory and feelings are growing. Many babies get upset when a favourite person leaves, which is called separation anxiety. It’s a normal sign that they know who their special people are.[^m7_5] Their babble is getting more varied too, with voices or hands.[^m7_3]
 
-### Animal babies
+### Animal facts
 
 - From about 22 to 30 weeks, around 5 to 7 months, a koala joey starts eating “pap”, a special kind of droppings from its mother. It helps the joey’s tummy get ready to digest gum leaves.[^m7_7]
 
@@ -553,7 +555,7 @@ Their memory and feelings are growing. Many babies get upset when a favourite pe
 
 ### Further reading
 
-- ***The Gardener and the Carpenter*** by Alison Gopnik (2016). A child psychologist argues that “parenting” as a job of shaping a child into a particular adult doesn’t work well. Instead, she suggests being like a gardener: making a safe, rich space where children can explore and grow in their own way. Many readers find it thought-provoking and freeing, and full of research about how children learn. Others feel the main idea could have been a long article, or wanted more practical advice. [Goodreads](https://www.goodreads.com/book/show/28595855) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=gardener%20and%20the%20carpenter%20gopnik)
+- ***The Gardener and the Carpenter*** by Alison Gopnik (2016). A child psychologist argues that “parenting” as a job of shaping a child into a particular adult doesn’t work well. Instead, she suggests being like a gardener: making a safe, rich space where children can explore and grow in their own way. It’s thought-provoking and focused on ideas about parenting rather than practical advice, with lots of research on how children learn. [Goodreads](https://www.goodreads.com/book/show/28595855) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=gardener%20and%20the%20carpenter%20gopnik)
 
 ### Looking for milestones?
 
@@ -598,7 +600,7 @@ At 8 months, babies are learning to find things that have been hidden. They look
 
 They’re also working out how language is built: where words start and stop,[^m8_1] and which sounds and faces belong to the languages around them.[^m8_3] Their babble starts to have the tune of real speech.[^m8_5]
 
-### Animal babies
+### Animal facts
 
 - Baby elephants sometimes suck their trunks. Researchers think it may be for comfort.[^m8_9]
 
@@ -608,7 +610,7 @@ They’re also working out how language is built: where words start and stop,[^m
 
 ### Further reading
 
-- ***NurtureShock*** by Po Bronson and Ashley Merryman (2009). Two journalists look at research that challenges common ideas about raising children, with chapters on praise, sleep, siblings and how babies learn to talk. Readers find it eye-opening and easy to read. Some feel it overstates what single studies show, and it’s now more than 15 years old. [Goodreads](https://www.goodreads.com/book/show/6496815) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=nurtureshock)
+- ***NurtureShock*** by Po Bronson and Ashley Merryman (2009). Two journalists look at research that challenges common ideas about raising children, with chapters on praise, sleep, siblings and how babies learn to talk. It’s written for a general audience, and was published in 2009, so some research has moved on since. [Goodreads](https://www.goodreads.com/book/show/6496815) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=nurtureshock)
 
 ### Looking for milestones?
 
@@ -652,7 +654,7 @@ Around 9 months, many babies are crawling, pulling up to stand, and maybe walkin
 
 Babies this age are also strong social learners. They copy what they see, even a day later,[^m9_3] they tease,[^m9_2] and they learn language best from people who talk with them.[^m9_1] Worry about strangers or being apart from you is common now, and it’s a typical part of development.[^m9_6]
 
-### Animal babies
+### Animal facts
 
 - A young eastern grey kangaroo leaves its mother’s pouch at around 9 months, but it isn’t fully independent until it’s about 18 months old.[^m9_7]
 
@@ -663,7 +665,7 @@ Babies this age are also strong social learners. They copy what they see, even a
 
 ### Further reading
 
-- ***The Scientist in the Crib*** by Alison Gopnik, Andrew Meltzoff and Patricia Kuhl (1999). Written by three baby scientists, including the researcher behind the Mandarin study on this page and the one behind the copying study. They explain what babies know and how they learn, from faces to language. Readers enjoy the humour and the research. Some parents wanted more practical advice. [Read an excerpt (University of Washington)](https://ilabs.uw.edu/scientist-crib-excerpt/) · [Goodreads](https://www.goodreads.com/book/show/27667)
+- ***The Scientist in the Crib*** by Alison Gopnik, Andrew Meltzoff and Patricia Kuhl (1999). Written by three baby scientists, including the researcher behind the Mandarin study on this page and the one behind the copying study. They explain what babies know and how they learn, from faces to language. It’s funny as well as research-based, and more about how babies think than practical tips. [Read an excerpt (University of Washington)](https://ilabs.uw.edu/scientist-crib-excerpt/) · [Goodreads](https://www.goodreads.com/book/show/27667)
 
 ### Looking for milestones?
 
@@ -706,7 +708,7 @@ At 10 months, babies are very interested in conversations. They babble and copy 
 
 They love finding hidden toys, looking at picture books and bouncing to music.[^m10_5] They like it when you show them how things work, like putting a lid on a container, and they may stand alone for a few seconds.[^m10_5]
 
-### Animal babies
+### Animal facts
 
 - Baby blue-tongue lizards are born live, not from eggs, and look after themselves straight after birth.[^m10_6]
 
@@ -716,7 +718,7 @@ They love finding hidden toys, looking at picture books and bouncing to music.[^
 
 ### Further reading
 
-- ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. Readers like the clear explanations of how baby experiments work. Some find it slow in places, and it’s more about ideas than practical tips. Some of the research on babies and morality is being looked at again, as this page explains. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
+- ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. It has clear explanations of how baby experiments work. It has a slower pace and is more about ideas than practical tips. Some of the research on babies and morality is being looked at again, as this page explains. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
 
 ### Looking for milestones?
 
@@ -757,7 +759,7 @@ At 11 months, babies communicate in many ways: pointing, nodding, waving, grunti
 
 Play is how babies learn. They look at, shake, bang, throw, drop and poke things,[^m11_4] and they pay special attention to things that surprise them.[^m11_1]
 
-### Animal babies
+### Animal facts
 
 - Meerkat helpers teach pups to hunt step by step. First they bring the pups dead prey, then injured prey, then live prey. They even remove the sting from scorpions before handing them over.[^m11_5]
 
@@ -768,7 +770,7 @@ Play is how babies learn. They look at, shake, bang, throw, drop and poke things
 
 ### Further reading
 
-- ***What’s Going On in There?*** by Lise Eliot (1999). A neuroscientist explains how a baby’s brain and senses develop, from conception to age 5, one sense at a time. Readers call it fascinating and detailed. Some find it long and dense, and it’s now dated in places. [Goodreads](https://www.goodreads.com/book/show/145102) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=what%27s%20going%20on%20in%20there%20lise%20eliot)
+- ***What’s Going On in There?*** by Lise Eliot (1999). A neuroscientist explains how a baby’s brain and senses develop, from conception to age 5, one sense at a time. It’s detailed and thorough. It was published in 1999, so some research has moved on since. [Goodreads](https://www.goodreads.com/book/show/145102) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=what%27s%20going%20on%20in%20there%20lise%20eliot)
 
 ### Looking for milestones?
 
@@ -809,7 +811,7 @@ At 12 months, many babies are standing, cruising along the furniture or taking f
 
 From 12 months, cow’s milk can be a drink. Too much can crowd out iron-rich food, so the Royal Children’s Hospital suggests less than 500 mL a day.[^m12_7] Many babies are saying a word or two, or signing, and understanding many more.[^m12_3]
 
-### Animal babies
+### Animal facts
 
 - Koala joeys stay with their mothers for about a year. From 12 months onwards, they head off to find a home of their own.[^m12_8]
 
@@ -819,7 +821,7 @@ From 12 months, cow’s milk can be a drink. Too much can crowd out iron-rich fo
 
 ### Further reading
 
-- ***Cribsheet*** by Emily Oster (2019). An economist looks at the research behind the big early decisions, like feeding, sleep, childcare and toilet training, from birth to preschool. Many readers find it calming: often the evidence is weaker than the arguments online, so you can choose what suits your family. Others feel it’s inconclusive, or that the author’s own choices show through. [Goodreads](https://www.goodreads.com/book/show/40121328) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=cribsheet%20emily%20oster)
+- ***Cribsheet*** by Emily Oster (2019). An economist looks at the research behind the big early decisions, like feeding, sleep, childcare and toilet training, from birth to preschool. Its main message is calming: often the evidence is weaker than the arguments online, so families can choose what suits them. [Goodreads](https://www.goodreads.com/book/show/40121328) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=cribsheet%20emily%20oster)
 
 ### Looking for milestones?
 
@@ -860,7 +862,7 @@ At 15 months, many toddlers are walking, or getting close, and they love to expl
 
 Words are building up slowly, with understanding racing ahead of talking.[^m15_6] The skull is nearly closed over, as the soft spot on top fills in.[^m15_3]
 
-### Animal babies
+### Animal facts
 
 - A baby bare-nosed wombat grows in its mother’s pouch for 6 to 10 months. Then it stays close to her for another 8 to 10 months before heading off on its own.[^m15_7]
 
@@ -871,7 +873,7 @@ Words are building up slowly, with understanding racing ahead of talking.[^m15_6
 
 ### Further reading
 
-- ***Brain Rules for Baby*** by John Medina (2010). A molecular biologist sums up research on pregnancy and the first five years, from relationships to sleep to emotions. Many readers love the punchy, research-based style. Others find it oversimplifies, and some felt its section on breastfeeding was judgemental. [Goodreads](https://www.goodreads.com/book/show/8445273) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=brain%20rules%20for%20baby%20medina)
+- ***Brain Rules for Baby*** by John Medina (2010). A molecular biologist sums up research on pregnancy and the first five years, from relationships to sleep to emotions. It’s written in a short, punchy style, with each chapter built around research findings. [Goodreads](https://www.goodreads.com/book/show/8445273) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=brain%20rules%20for%20baby%20medina)
 
 ### Looking for milestones?
 
@@ -898,7 +900,7 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
 
 - Toddlers sometimes try, quite seriously, to sit in a doll-sized chair or climb into a toy car. Scientists call these “scale errors”.[^m18_5]
     - The study began when the researchers’ own toddlers tried to climb into a toy car, a miniature room and a doll’s cot. In the lab, many children aged 18 to 30 months seriously tried to slide down tiny slides and squeeze into tiny cars. The researchers think the part of the brain that recognises things (“a chair!”) and the part that guides movement aren’t talking to each other perfectly yet.
-- Most tantrums last 30 seconds to a minute. Anger peaks right at the start and then fades, while wanting comfort slowly builds, so the end is often cuddle time.[^m18_6]
+- The most common tantrum lasts just 30 seconds to a minute. Anger peaks right at the start and then fades, while wanting comfort slowly builds, so the end is often cuddle time.[^m18_6]
     - Researchers analysed parents’ detailed descriptions of tantrums by 335 children aged 18 months to 5 years. Three in four tantrums were over within 5 minutes. Anger came early; crying and reaching for comfort came later. So the end of a tantrum is often the moment a child most wants a cuddle.
 - Many toddlers start putting two words or signs together, like “more milk” or “want milk”.[^m18_1]
     - Two-word phrases often start somewhere around 18 months to 2 years. The range is wide.
@@ -915,7 +917,7 @@ At 18 months, a sense of self is arriving. Many children start to recognise them
 
 Words and signs are starting to join up,[^m18_1] and many toddlers have a sudden burst of new words or signs.[^m18_3] Toddlers also start to understand that other people can want different things from them.[^m18_8]
 
-### Animal babies
+### Animal facts
 
 - In 2006, an Asian elephant named Happy passed the mirror test. She touched a mark on her head that she could only see in a mirror. She was one of three elephants tested.[^m18_9]
 - A young eastern grey kangaroo becomes independent at about 18 months.[^m18_10]
@@ -927,7 +929,7 @@ Words and signs are starting to join up,[^m18_1] and many toddlers have a sudden
 
 ### Further reading
 
-- ***The Whole-Brain Child*** by Daniel Siegel and Tina Payne Bryson (2011). A psychiatrist and a parenting educator explain twelve strategies for big feelings and tantrums, using simple pictures of the brain, like the “upstairs” and “downstairs” brain. Many parents find it practical and calming, and the brain pictures easy to remember. Others feel the brain science is oversimplified, especially the “left brain, right brain” idea, and some wanted more concrete tips. [Goodreads](https://www.goodreads.com/book/show/10353369) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=whole-brain%20child)
+- ***The Whole-Brain Child*** by Daniel Siegel and Tina Payne Bryson (2011). A psychiatrist and a parenting educator explain twelve strategies for big feelings and tantrums, using simple pictures of the brain, like the “upstairs” and “downstairs” brain. The brain pictures are simplified on purpose, to be easy to remember in the moment. [Goodreads](https://www.goodreads.com/book/show/10353369) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=whole-brain%20child)
 
 ### Looking for milestones?
 
@@ -962,7 +964,7 @@ Happy 18 months! This page celebrates your toddler, and it isn’t a checklist. 
 - Children growing up with signing often have their first 50 signs somewhere between 19 and 24 months.[^m21_3]
     - Spoken vocabulary grows at a similar pace. Children learning two languages may have fewer words in each one, but about the same number, or more, when you count both.
 - The pointy canine teeth often arrive around 18 months, a while after the first molars.[^m21_4]
-    - In Australian health guidance, the canines usually arrive somewhere between about 16 and 23 months.
+    - The canines usually arrive somewhere between about 16 and 23 months.
 - While sitting on a small mat, a toddler asked to pass it over may tug at it without getting off first.[^m21_6]
     - It takes time to understand that your own body can be in the way. In one study of children aged 18 to 26 months, every child made at least one mistake like this, and the mistakes got rarer with age.
 
@@ -972,7 +974,7 @@ At 21 months, toddlers are busy learning how the world fits together, including 
 
 They’re also kind. Many toddlers this age help and share, even when it costs them something.[^m21_1] Lots of children have a favourite comfort object now, and lots don’t: both are normal.[^m21_2]
 
-### Animal babies
+### Animal facts
 
 - Southern cassowary dads do all the parenting. The mother lays the eggs and leaves, and the father keeps them warm and raises the striped yellow-and-black chicks.[^m21_7]
 
@@ -982,7 +984,7 @@ They’re also kind. Many toddlers this age help and share, even when it costs t
 
 ### Further reading
 
-- ***Kidwrangling*** by Kaz Cooke (2003, updated since). An Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. Readers love that it’s practical, reassuring and easy to dip into, a section at a time. Some find the humour dated or tacky, and newer editions are best for up-to-date health advice. [Goodreads](https://www.goodreads.com/book/show/3344743) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=kidwrangling%20kaz%20cooke)
+- ***Kidwrangling*** by Kaz Cooke (2003, updated since). An Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Goodreads](https://www.goodreads.com/book/show/3344743) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=kidwrangling%20kaz%20cooke)
 
 ### Looking for milestones?
 
@@ -1015,7 +1017,7 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
     - A big meal is usually followed by a small one. One paediatrician’s advice: think about what they’ve eaten over 2 or 3 days, not one.
 - By age 2, the brain is about 80% of adult size.[^m2y_1]
     - At birth it’s about a third of adult size. Much of the growth is in the connections between brain cells.
-- All the baby teeth have usually arrived by about 2 to 3 years.[^m2y_5]
+- All the baby teeth have usually arrived by about 3 years.[^m2y_5]
     - That’s 20 teeth. Adults have 32, which start growing under the baby teeth long before they come through.
 - When children ask “why?”, they really want to know. Given a real explanation, they tend to agree or ask a follow-up question. Given a non-answer, they ask again, or offer their own explanation.[^m2y_6]
     - Researchers looked at everyday conversations with children aged 2 to 4, and ran a lab study with 3- to 5-year-olds. Children reacted differently depending on whether they got a real explanation, which suggests they’re actively hunting for one.
@@ -1026,9 +1028,9 @@ At 2, children are often talking in short phrases and asking lots of questions.[
 
 All 20 baby teeth have usually arrived, or are nearly there.[^m2y_5] And by now, almost all the special fetal haemoglobin they were born with has been replaced by the adult kind.[^m2y_7]
 
-### Animal babies
+### Animal facts
 
-- A Tasmanian devil mother carries her young in a pouch that opens towards her back legs for about 4 months. Then she leaves them in a den, often a hollow log, until they’re weaned at 5 to 6 months. Devils are grown up in their second year.[^m2y_8]
+- A Tasmanian devil mother carries her young in a pouch that opens towards her back legs for about 4 months. Then she leaves them in a den, often a hollow log, until they’re weaned at 5 to 6 months. By age 2, devils are fully grown.[^m2y_8]
 
 ### Try this
 
@@ -1036,7 +1038,7 @@ All 20 baby teeth have usually arrived, or are nearly there.[^m2y_5] And by now,
 
 ### Further reading
 
-- ***How to Talk So Little Kids Will Listen*** by Joanna Faber and Julie King (2017). A practical guide for life with children aged 2 to 7, from the daughter of one of the authors of the classic *How to Talk So Kids Will Listen*. It’s full of real stories and tools, like acknowledging feelings, being playful and giving choices. Many parents say the ideas worked straight away and changed how they talk at home. Some find the suggested phrases unnatural, or feel it gives children too much say. [Goodreads](https://www.goodreads.com/book/show/29430725) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20talk%20so%20little%20kids%20will%20listen)
+- ***How to Talk So Little Kids Will Listen*** by Joanna Faber and Julie King (2017). A practical guide for life with children aged 2 to 7, from the daughter of one of the authors of the classic *How to Talk So Kids Will Listen*. It’s full of real stories and tools, like acknowledging feelings, being playful and giving choices. [Goodreads](https://www.goodreads.com/book/show/29430725) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20talk%20so%20little%20kids%20will%20listen)
 
 ### Looking for milestones?
 
@@ -1073,11 +1075,11 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
 
 At 2½, many children are learning lots of new words, and they may start using sentences of three words or more.[^m30_5] They often understand more words than they can say. They enjoy pretend play like tea parties and dress-ups, and they may be getting better at taking turns.[^m30_5]
 
-Feelings are still big, and tantrums are common, because children can’t always put strong feelings into words yet.[^m30_5] Children learning two or more languages, or Auslan and English, may mix their languages in one sentence. That’s a normal part of learning more than one language.[^m30_6]
+Feelings are still big, and tantrums are common, because children can’t always put strong feelings into words yet.[^m30_5] Children learning two or more languages, such as Auslan and English, may mix their languages in one sentence. That’s a normal part of learning more than one language.[^m30_6]
 
-### Animal babies
+### Animal facts
 
-- Laughing kookaburra parents often get help from their older children. Young kookaburras from the previous one or two years stay on as “helpers”, and every bird in the group shares the parenting.[^m30_7]
+- Laughing kookaburra parents often get help from their older children. Young kookaburras from the previous one or two years stay on as “helpers”, and every bird in the group shares the parenting. So a kookaburra only 1 or 2 years old may already be helping to raise its baby brothers and sisters.[^m30_7]
 
 ### Try this
 
@@ -1086,7 +1088,7 @@ Feelings are still big, and tantrums are common, because children can’t always
 
 ### Further reading
 
-- ***How to Talk So Little Kids Will Listen*** by Joanna Faber and Julie King (2017). A practical guide for life with children aged 2 to 7, from the daughter of one of the authors of the classic *How to Talk So Kids Will Listen*. It’s full of real stories and tools, like acknowledging feelings, being playful and giving choices. Many parents say the ideas worked straight away and changed how they talk at home. Some find the suggested phrases unnatural, or feel it gives children too much say. [Goodreads](https://www.goodreads.com/book/show/29430725) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20talk%20so%20little%20kids%20will%20listen)
+- ***How to Talk So Little Kids Will Listen*** by Joanna Faber and Julie King (2017). A practical guide for life with children aged 2 to 7, from the daughter of one of the authors of the classic *How to Talk So Kids Will Listen*. It’s full of real stories and tools, like acknowledging feelings, being playful and giving choices. [Goodreads](https://www.goodreads.com/book/show/29430725) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20talk%20so%20little%20kids%20will%20listen)
 
 ### Looking for milestones?
 
@@ -1116,7 +1118,7 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
 - Show a child how to open a box, with a pointless extra tap on the lid first, and they’ll often copy the tap too. Chimpanzees skip it.[^m3y_2]
     - Scientists call this “over-imitation”. Children seem to assume that every step a grown-up does on purpose must matter. That helps them learn quickly how unfamiliar things work, even if it means copying a few silly steps along the way.
 - Most 3-year-olds can’t switch from sorting cards by colour to sorting by shape, even when they can tell you the new rule. Most 5-year-olds can.[^m3y_3]
-    - It’s called the card sorting game. Children sort cards with, say, red rabbits and blue boats, first by colour and then by shape. Switching takes self-control and flexible thinking, which grow a lot in the preschool years.
+    - It’s called the card sorting game. Children sort cards with, say, red rabbits and blue boats, first by colour and then by shape. Switching takes self-control and flexible thinking, which grow a lot in the preschool years. You can play it at home with Uno cards, using colour and number instead of colour and shape.
 - By age 3, only about a fifth of sleep is dream (REM) sleep, down from most of it before birth.[^m3y_4]
     - REM sleep is the stage when the eyes flicker and the brain is busy. The share of REM sleep keeps falling through early childhood.
 - A newborn’s eyeball is about 16 mm long. By 3, it’s about 22 mm, a third longer.[^m3y_5]
@@ -1128,19 +1130,15 @@ At 3, many children use sentences of three to five words or more, and can have s
 
 Pretend play is getting richer, with tea parties, imaginary friends and trying out roles like doctor or parent.[^m3y_6] Children are more interested in playing with other children, and they’re starting to understand “mine” and “yours”.[^m3y_6]
 
-### Animal babies
-
-- A baby echidna hatches from an egg after about 10 days. It lives in its mother’s pouch for two or three months, until its spines grow and it gets too prickly. Then she moves it to a burrow and keeps feeding it milk for about six more months.[^m3y_7]
-
 ### Try this
 
 - *Can I see you?* When they cover their eyes to hide, ask if you can see them.[^m3y_1]
-- *The extra tap.* Before opening a jar, tap the lid twice for no reason, then hand it over.[^m3y_2]
-- *Colour game, shape game.* Make cards with red rabbits and blue boats. Sort by colour a few times, then say “now the shape game!”[^m3y_3]
+- *The extra tap.* Before opening a box, tap the lid twice for no reason, then hand it over.[^m3y_2]
+- *Colour game, number game.* Put out two Uno cards as the “piles”, say a red 3 and a blue 7. Hand over cards like a blue 3 or a red 7, and sort by colour a few times. Then say “now the number game!” and see what happens.[^m3y_3]
 
 ### Further reading
 
-- ***The Gardener and the Carpenter*** by Alison Gopnik (2016). A child psychologist argues that “parenting” as a job of shaping a child into a particular adult doesn’t work well. Instead, she suggests being like a gardener: making a safe, rich space where children can explore and grow in their own way. Many readers find it thought-provoking and freeing, and full of research about how children learn. Others feel the main idea could have been a long article, or wanted more practical advice. [Goodreads](https://www.goodreads.com/book/show/28595855) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=gardener%20and%20the%20carpenter%20gopnik)
+- ***The Gardener and the Carpenter*** by Alison Gopnik (2016). A child psychologist argues that “parenting” as a job of shaping a child into a particular adult doesn’t work well. Instead, she suggests being like a gardener: making a safe, rich space where children can explore and grow in their own way. It’s thought-provoking and focused on ideas about parenting rather than practical advice, with lots of research on how children learn. [Goodreads](https://www.goodreads.com/book/show/28595855) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=gardener%20and%20the%20carpenter%20gopnik)
 
 ### Looking for milestones?
 
@@ -1163,14 +1161,14 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
 
 **Drawing:** the puppet story. On the left, a basket; on the right, a box with a ball inside. A teddy walks away in the background, with a dotted arrow showing the ball moved from the basket to the box. A label asks “where will Teddy look?”. **Caption:** Younger children often say “the box”, where the ball really is. Somewhere around 4, many say “the basket”, where Teddy thinks it is.[^m42_1]
 
+**Drawing goes after:** Try this
+
 ### Fun facts
 
 - Around age 4 (anywhere from 3 to 5), children start to understand that someone else can believe something that isn’t true.[^m42_1]
-    - This is called understanding “false belief”. A big review pulled together 178 studies of it. In every country studied, children went from mostly getting it wrong to mostly getting it right during the preschool years, though the age varied a little between countries.
+    - This is a big part of what scientists call “theory of mind”: understanding that other people have their own thoughts, wishes and beliefs, which can be different from yours. Understanding “false belief” is one piece of it. A big review pulled together 178 studies of it. In every country studied, children went from mostly getting it wrong to mostly getting it right during the preschool years, though the age varied a little between countries.
 - By about 4, many children love tricking people and telling you about it: “Mum thought I was asleep!”[^m42_2]
     - A trick only works if you know someone else can believe something that isn’t true. At the same time, children start to worry about being tricked themselves.
-- Children seem to grow a little faster in spring, and put on weight more in autumn. It all evens out over the year.[^m42_3]
-    - Scientists first described this in the 1880s, and modern studies have found it too. A 2016 study of 760 Danish children found they grew taller fastest from January to April, the Danish late winter and spring. No one is quite sure why, but daylight might have something to do with it.
 
 ### About this age
 
@@ -1178,7 +1176,7 @@ At 3½, many children are fascinated by the world and ask a lot of questions.[^m
 
 Children are starting to understand other people’s minds: what someone else knows, wants or believes.[^m42_1] They care about how other people act and show kindness to others.[^m42_2]
 
-### Animal babies
+### Animal facts
 
 - Western scrub-jays hide food to eat later. If another jay was watching, jays that have stolen food themselves come back once the watcher has gone, and move it somewhere new. Jays that have never stolen don’t bother.[^m42_4]
 
@@ -1188,7 +1186,7 @@ Children are starting to understand other people’s minds: what someone else kn
 
 ### Further reading
 
-- ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. Readers like the clear explanations of how baby experiments work. Some find it slow in places, and it’s more about ideas than practical tips. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
+- ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. It has clear explanations of how baby experiments work. It has a slower pace and is more about ideas than practical tips. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
 
 ### Looking for milestones?
 
@@ -1199,7 +1197,6 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
 
 [^m42_1]: [Wellman et al. 2001](https://pubmed.ncbi.nlm.nih.gov/11405571/); [Simply Psychology: theory of mind](https://www.simplypsychology.org/theory-of-mind.html)
 [^m42_2]: [Raising Children Network: 3 to 4 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/3-4-years)
-[^m42_3]: [Dalskov et al. 2016, Pediatric Research](https://pubmed.ncbi.nlm.nih.gov/26488554/); [daylight study 2013](https://pubmed.ncbi.nlm.nih.gov/23374591/); [Malling-Hansen in the Glasgow Herald, 1886](https://www.malling-hansen.org/periods-in-the-growth-of-children/glasgow-herald-1886.html)
 [^m42_4]: [Clayton, Dally & Emery 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2346514/)
 [^m42_5]: [Simply Psychology: theory of mind](https://www.simplypsychology.org/theory-of-mind.html); [Wellman et al. 2001](https://pubmed.ncbi.nlm.nih.gov/11405571/)
 
@@ -1213,22 +1210,22 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
 
 - Kneecaps start slowly turning from cartilage into bone at about 3 to 6 years.[^m4y_1]
     - Bone starts in several small spots inside the kneecap. They grow and join up, and the kneecap isn’t completely bone until the teenage years.
-- For dinosaur fans: dinosaurs had no kneecaps. Birds, their descendants, do.[^m4y_2]
-    - Bony kneecaps seem to have evolved separately at least three times: in birds, in lizards and in mammals. Turtles and crocodiles don’t have them.
-- Most marsupials don’t have a bony kneecap either.[^m4y_2]
-    - Almost all placental mammals, like us, have kneecaps. Among marsupials, only a few species do.
 - In one study of music students, 63% of Mandarin speakers had perfect pitch, compared with 7% of English-speaking Americans.[^m4y_3]
-    - Perfect pitch means being able to name a note just by hearing it. The study played 36 notes to 88 Mandarin-speaking music students in China and 155 English-speaking music students in the US. In both groups, students who started music lessons before age 6 were more likely to have perfect pitch. In Mandarin, the pitch of a word changes its meaning, and the researcher thinks that early practice with pitch may help.
+    - Perfect pitch means being able to name a note just by hearing it. The study played 36 notes to 88 Mandarin-speaking music students in China and 155 English-speaking music students in the US. In both groups, students who started music lessons before age 6 were more likely to have perfect pitch. In Mandarin, the pitch of a word changes its meaning. The researcher thinks that children who learn early to link pitches with meanings, as tone-language speakers do from babyhood, may find it easier to learn the names of musical notes too.
 
 ### About this age
 
 At 4, many children know hundreds of words and use sentences of five or six words or more.[^m4y_4] They love telling stories, asking questions and saying words that rhyme, and many have a growing sense of humour.[^m4y_4]
 
-Make-believe play is a big part of life, and children are learning the difference between fantasy and reality.[^m4y_4] Underneath, bones are still growing and changing, including the kneecaps.[^m4y_1]
+Make-believe play is a big part of life, and children are learning the difference between fantasy and reality.[^m4y_4] Underneath, bones are still growing and changing.[^m4y_1]
 
-### Animal babies
+### Animal facts
 
-- Baby platypuses drink milk from two patches of fur on their mother’s tummy.[^m4y_5]
+- For dinosaur fans: dinosaurs had no kneecaps. Birds, their descendants, do.[^m4y_2]
+    - Bony kneecaps seem to have evolved separately at least three times: in birds, in lizards and in mammals. Turtles and crocodiles don’t have them.
+- Most marsupials don’t have a bony kneecap either.[^m4y_2]
+    - Almost all placental mammals, like us, have kneecaps. Among marsupials, only a few species do.
+
 
 ### Try this
 
@@ -1237,7 +1234,7 @@ Make-believe play is a big part of life, and children are learning the differenc
 
 ### Further reading
 
-- ***Memory Speaks*** by Julie Sedivy (2021). A linguist who left Czechoslovakia as a small child and grew up speaking English writes about losing her first language and trying to reclaim it. She mixes memoir with research on how children learn and lose languages. Readers who grew up between languages find it moving and very relatable. Some find it slow or academic, more science than memoir. [Goodreads](https://www.goodreads.com/book/show/56988247) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=memory%20speaks%20sedivy)
+- ***Memory Speaks*** by Julie Sedivy (2021). A linguist who left Czechoslovakia as a small child and grew up speaking English writes about losing her first language and trying to reclaim it. She mixes memoir with research on how children learn and lose languages. [Goodreads](https://www.goodreads.com/book/show/56988247) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=memory%20speaks%20sedivy)
 
 ### Looking for milestones?
 
@@ -1264,7 +1261,7 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
     - Researchers combined brain scans to work out how much energy the brain uses at each age. It peaks in early childhood, at about the same age body growth is slowest. The researchers think the body may slow its growth to free up energy for the busy, growing brain.
 - Flat feet are normal in little children. Most develop an arch by age 6.[^m54_2]
     - Most children under 3 have flat feet. Arches usually appear on their own as children grow, and arch supports don’t help an arch form. See a doctor if feet are painful or stiff, or one foot is different from the other.
-- Children don’t want a perfect copy of their favourite toy. They want the real one.[^m54_3]
+- Children are happy to have their toys copied, except the one they cuddle at bedtime.[^m54_3]
     - Researchers showed children aged 3 to 6 a “copying machine” that seemed to make exact copies of objects (it was really a magic trick). Children were happy with copies of ordinary toys. But when it came to the special toy or blanket they took to bed, a quarter refused to have it copied at all, and most of the others wanted the original back.
 
 ### About this age
@@ -1273,10 +1270,6 @@ At 4½, many children love make-believe, singing, dancing and acting, and enjoy 
 
 They may know the names of letters and numbers, count to 10, and talk about their ideas.[^m54_4] Some feel nervous about starting school, which is very normal.[^m54_4]
 
-### Animal babies
-
-- Emu dads do all the egg sitting. For about eight weeks, the father hardly moves and doesn’t eat or drink. The chicks can walk soon after hatching, and dad stays with them for five to seven months. He may even adopt chicks from other families.[^m54_5]
-
 ### Try this
 
 - *Footprints.* Wet their feet and walk them across dry paving or a dark towel. Look at the shapes together, and try again in a year.[^m54_2]
@@ -1284,7 +1277,7 @@ They may know the names of letters and numbers, count to 10, and talk about thei
 
 ### Further reading
 
-- ***Kidwrangling*** by Kaz Cooke (2003, updated since). The follow-up to *Up the Duff*: an Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. Readers love that it’s practical, reassuring and easy to dip into, a section at a time. Some find the humour dated or tacky, and newer editions are best for up-to-date health advice. [Goodreads](https://www.goodreads.com/book/show/3344743) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=kidwrangling%20kaz%20cooke)
+- ***Kidwrangling*** by Kaz Cooke (2003, updated since). The follow-up to *Up the Duff*: an Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Goodreads](https://www.goodreads.com/book/show/3344743) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=kidwrangling%20kaz%20cooke)
 
 ### Looking for milestones?
 
@@ -1314,7 +1307,7 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 - By age 5, the brain is often said to be about 90% of adult size.[^m5y_4]
     - Figures vary with how the brain is measured. One MRI study puts 90% nearer age 9.
 - Most 5-year-olds can switch from the colour game to the shape game without a hitch.[^m5y_3]
-    - If you played the card game at 3, this is a fun one to repeat.
+    - If you played the [card game at 3](../3-years/#try-this), this is a fun one to repeat.
 
 ### About this age
 
@@ -1322,18 +1315,18 @@ At 5, many children speak clearly, use longer sentences and follow instructions 
 
 Many children start school around now. Friendships matter more and more, and children are getting better at seeing other people’s points of view.[^m5y_6]
 
-### Animal babies
+### Animal facts
 
 - Bottlenose dolphins each have their own signature whistle, a bit like a name. Mother dolphins whistle in a higher, more sing-song way when their calf is with them, a bit like the way many people talk to babies.[^m5y_7]
 
 ### Try this
 
-- *Colour game, round two.* If you played the colour-and-shape card game at 3, play it again and see what’s changed.[^m5y_3]
+- *Colour game, round two.* If you played the [Uno card game at 3](../3-years/#try-this), play it again and see what’s changed.[^m5y_3]
 - *When did you learn that?* Teach them a surprising animal fact. The next day, ask how long they’ve known it.[^m5y_2]
 
 ### Further reading
 
-- ***How to Talk So Kids Will Listen & Listen So Kids Will Talk*** by Adele Faber and Elaine Mazlish (1980, revised since). A classic guide to everyday communication with children: acknowledging feelings, inviting cooperation, praising in a helpful way and solving problems together. Many parents say it calmed their home and still re-read it. Some find it dated in places, or say it has little that’s new if you already parent this way. [Goodreads](https://www.goodreads.com/book/show/769016) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20talk%20so%20kids%20will%20listen%20faber%20mazlish)
+- ***How to Talk So Kids Will Listen & Listen So Kids Will Talk*** by Adele Faber and Elaine Mazlish (1980, revised since). A classic guide to everyday communication with children: acknowledging feelings, inviting cooperation, praising in a helpful way and solving problems together. It’s full of cartoons and real conversations showing what to say, and what to try instead. [Goodreads](https://www.goodreads.com/book/show/769016) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20talk%20so%20kids%20will%20listen%20faber%20mazlish)
 
 ### Looking for milestones?
 
@@ -1365,6 +1358,8 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 - Kneecaps keep turning to bone right through childhood, and aren’t finished until the teens.[^m57_3]
 - Many bones are still in pieces joined by cartilage. They keep fusing until the late teens or twenties, which is how a baby’s 300 or so bones become an adult’s 206.[^m57_4]
 - Knock knees, often first noticed at around 2 or 3, usually straighten out by about 8.[^m57_5]
+- Children’s growth seems to speed up and slow down with the seasons. It all evens out over the year.[^m57_9]
+    - People have noticed this since at least the 1880s. In a 2016 study, 760 Danish children aged 8 to 11 grew taller fastest from January to April, Denmark’s late winter and spring. No one is quite sure why.
 
 ### About this age
 
@@ -1372,7 +1367,7 @@ Between 5 and 7, play becomes more complex, with big pretend games, shared goals
 
 Thinking is changing too. Children start to understand cause and effect, and may run their own experiments to see how things work.[^m57_7] Many love jokes and riddles.[^m57_6]
 
-### Animal babies
+### Animal facts
 
 - Young Sumatran orangutans may keep drinking their mother’s milk for more than eight years, longer than any other wild animal.[^m57_8]
 
@@ -1383,7 +1378,7 @@ Thinking is changing too. Children start to understand cause and effect, and may
 
 ### Further reading
 
-- ***NurtureShock*** by Po Bronson and Ashley Merryman (2009). Two journalists look at research that challenges common ideas about raising children, with chapters on praise, sleep, siblings and how babies learn to talk. Readers find it eye-opening and easy to read. Some feel it overstates what single studies show, and it’s now more than 15 years old. [Goodreads](https://www.goodreads.com/book/show/6496815) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=nurtureshock)
+- ***NurtureShock*** by Po Bronson and Ashley Merryman (2009). Two journalists look at research that challenges common ideas about raising children, with chapters on praise, sleep, siblings and how babies learn to talk. It’s written for a general audience, and was published in 2009, so some research has moved on since. [Goodreads](https://www.goodreads.com/book/show/6496815) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=nurtureshock)
 
 ### Looking for milestones?
 
@@ -1401,3 +1396,4 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 [^m57_6]: [Raising Children Network: 5 to 6 years](https://raisingchildren.net.au/school-age/development/development-tracker/5-6-years)
 [^m57_7]: [Raising Children Network: 6 to 8 years](https://raisingchildren.net.au/school-age/development/development-tracker/6-8-years)
 [^m57_8]: [The Conversation: the lengthy childhood of orangutans](https://theconversation.com/the-lengthy-childhood-of-endangered-orangutans-is-written-in-their-teeth-77564)
+[^m57_9]: [Dalskov et al. 2016, Pediatric Research](https://pubmed.ncbi.nlm.nih.gov/26488554/); [Malling-Hansen in the Glasgow Herald, 1886](https://www.malling-hansen.org/periods-in-the-growth-of-children/glasgow-herald-1886.html)

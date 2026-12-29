@@ -5,7 +5,7 @@
 <path d="M70 200 L330 200"/>
 </g>
 <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
-<text x="200" y="22" text-anchor="middle" font-size="13">questions that ask for an explanation</text>
+<text x="200" y="22" text-anchor="middle" font-size="13">Questions that ask for an explanation</text>
 <text x="140" y="172" text-anchor="middle">4 in 100</text>
 <text x="260" y="42" text-anchor="middle">30 in 100</text>
 <text x="140" y="220" text-anchor="middle">2 to 2½ years</text>

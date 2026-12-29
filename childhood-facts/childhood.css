@@ -94,3 +94,6 @@ details p { margin: 0.35rem 0 0; font-size: 0.95rem; }
   .cf-figure figcaption { padding: 0 1rem; }
   .cf-drawing text { font-size: 13px; }
 }
+
+/* Bigger tap target for footnote numbers, without changing line spacing */
+.cite a { padding: 0.45em 0.3em; margin: -0.45em -0.15em; }
