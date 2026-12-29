@@ -86,6 +86,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
   - About half of all newborns have milia, and they mostly disappear by 4 weeks. A pink “salmon patch” birthmark has two nicknames: a “stork bite” on the back of the neck, and an “angel’s kiss” on the eyelids or forehead.
 - Some sugars in breast milk aren’t food for the baby at all. They feed the friendly bacteria in the baby’s gut instead.[^nb11]
   - The baby can’t digest these sugars. They travel down to the gut, where they feed helpful *Bifidobacterium* bacteria.
+- Stroke a newborn’s cheek and they turn towards your finger, looking for a feed. At first they search with a little head shake, turning towards the touch and away again in smaller and smaller swings.[^nb19]
 
 ### About this age
 
@@ -481,6 +482,8 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
     - First teeth often arrive around 6 months. Some babies start before 4 months, some after 12, and a few are born with one. The order is more predictable than the timing: the lower front teeth usually come first.
 - The startle reflex, where a baby flings out their arms at a sudden noise, has usually faded by about 6 months.[^m6_6]
     - It’s called the Moro reflex. As it fades, babies are less likely to startle themselves awake.
+- Babies are born with their own supply of iron, built up in the womb. It runs low at about 6 months, around the time many babies are ready for solid food.[^m6_ir]
+- Until about 4 to 6 months, babies have a “tongue-thrust” reflex: put something on their tongue and it gets pushed straight back out.[^m6_ir]
 
 ### About this age
 
@@ -519,6 +522,7 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m6_8]: [WHO Motor Development Study: windows of achievement (table)](https://cdn.who.int/media/docs/default-source/child-growth/child-growth-standards/indicators/motor-development-milestones/mm_windows_table.pdf)
 [^m6_9]: [NPR, 2021: bats love to babble, just like humans](https://www.npr.org/2021/08/19/1029343443/bats-love-to-babble-just-like-humans)
 [^m6_10]: [Pregnancy, Birth and Baby: 6 months old](https://www.pregnancybirthbaby.org.au/babies/growth-and-development/babys-growth-and-development-6-months-old)
+[^m6_ir]: [Pregnancy, Birth and Baby: introducing solid food](https://www.pregnancybirthbaby.org.au/babies/feeding-and-nutrition/introducing-solid-food)
 
 ## 7 months
 
@@ -1010,15 +1014,15 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
 ### Fun facts
 
 - Two-year-olds played more with a live hamster, fish, snake and tarantula (safely in cages) than with fancy toys.[^m2y_4]
-    - In the first study, 38 toddlers of about 2 played in a room with 14 attractive toys, like fire trucks and a ball, and two caged animals: a hamster and a fish. They interacted with the animals more than with the toys. A second study added a snake and a tarantula.
+    - In the first study, 38 toddlers of about 2 played in a room with 14 attractive toys, like fire trucks and a ball, and two caged animals: a hamster and a fish. They interacted with the animals more than with the toys. A second study added a snake and a tarantula. The children were a little more careful with those two. When parents joined in, they played with the animals more than with the toys, too.
 - Legs go on a journey: bowed as babies, straight at about 2, knock-kneed at about 3, and straight again by about 8.[^m2y_2]
     - Bowed legs can make a new walker look like a little cowboy. Both bowed legs and knock knees usually sort themselves out. If one leg looks very different from the other, ask your GP.
 - How much a toddler eats swings wildly from meal to meal, but their daily total stays fairly steady.[^m2y_3]
     - A big meal is usually followed by a small one. One paediatrician’s advice: think about what they’ve eaten over 2 or 3 days, not one.
 - By age 2, the brain is about 80% of adult size.[^m2y_1]
-    - At birth it’s about a third of adult size. Much of the growth is in the connections between brain cells.
+    - At birth it’s about a third of adult size. Much of the growth is in the connections between brain cells, and in myelin, the fatty coating that helps messages travel fast. By the end of the second year, the brain’s myelin has a grown-up pattern, although it keeps adding more well into adulthood.
 - All the baby teeth have usually arrived by about 3 years.[^m2y_5]
-    - That’s 20 teeth. Adults have 32, which start growing under the baby teeth long before they come through.
+    - That’s 20 teeth. Adults have 32. Some of those adult teeth are already growing, hidden in the jaw, at birth.
 - When children ask “why?”, they really want to know. Given a real explanation, they tend to agree or ask a follow-up question. Given a non-answer, they ask again, or offer their own explanation.[^m2y_6]
     - Researchers looked at everyday conversations with children aged 2 to 4, and ran a lab study with 3- to 5-year-olds. Children reacted differently depending on whether they got a real explanation, which suggests they’re actively hunting for one.
 
@@ -1129,7 +1133,7 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
 - By age 3, only about a fifth of sleep is dream (REM) sleep, down from most of it before birth.[^m3y_4]
     - REM sleep is the stage when the eyes flicker and the brain is busy. The share of REM sleep keeps falling through early childhood.
 - A newborn’s eyeball is about 16 mm long. By 3, it’s about 22 mm, a third longer.[^m3y_5]
-    - These numbers come from a review of 27 studies measuring more than 6,000 eyes. Eyes grow fastest before birth: at 12 weeks of pregnancy, the eyeball is only about 5 mm long.
+    - “Long” here means front to back. An adult eye is about 22 to 25 mm long, so by 3 the eye has done most of its growing.[^m3y_5b] These numbers come from a review of 27 studies measuring more than 6,000 eyes. Eyes grow fastest before birth: at 12 weeks of pregnancy, the eyeball is only about 5 mm long.
 
 ### About this age
 
@@ -1163,6 +1167,7 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
 [^m3y_3]: [Zelazo 2006, Nature Protocols](https://pubmed.ncbi.nlm.nih.gov/17406248/)
 [^m3y_4]: [REM sleep review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9602694/)
 [^m3y_5]: [Groot et al. 2022, meta-analysis of eye length](https://pubmed.ncbi.nlm.nih.gov/34116120/)
+[^m3y_5b]: [Bekerman et al. 2014, Journal of Ophthalmology](https://pmc.ncbi.nlm.nih.gov/articles/PMC4238270/)
 [^m3y_6]: [Raising Children Network: 3 to 4 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/3-4-years)
 [^m3y_7]: [Australian Museum: short-beaked echidna](https://australian.museum/learn/animals/mammals/short-beaked-echidna/)
 [^m3y_an1]: [NOAA Fisheries: common bottlenose dolphin](https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin)
@@ -1327,7 +1332,7 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 - Teach a 4- or 5-year-old a brand new fact, and they may tell you they’ve always known it.[^m5y_2]
     - In the study, children learned new facts about animals. Soon afterwards, many said they’d known them for a long time, and that other children would know them too. In a version with new colour words, 5-year-olds were better than 4-year-olds at telling new words from ones they’d always known.
 - By age 5, the brain is often said to be about 90% of adult size.[^m5y_4]
-    - Figures vary with how the brain is measured. One MRI study puts 90% nearer age 9.
+    - Figures vary with how the brain is measured. Different studies put the 90% mark anywhere from about 5 to 9 years.
 - Most 5-year-olds can switch from the colour game to the shape game without a hitch.[^m5y_3]
     - If you played the [card game at 3](../3-years/#try-this), this is a fun one to repeat.
 
