@@ -716,7 +716,7 @@ They love finding hidden toys, looking at picture books and bouncing to music.[^
 
 ### Animal facts
 
-- Baby blue-tongue lizards are born live, not from eggs, and look after themselves straight after birth.[^m10_6]
+- A baby bare-nosed wombat grows in its mother’s pouch for 6 to 10 months. So at 10 months, some wombat joeys are just climbing out for good.[^m10_6]
 
 ### Try this
 
@@ -738,7 +738,7 @@ Happy 10 months! This page celebrates your baby, and it isn’t a checklist. For
 [^m10_3]: [Caselli, Lieberman & Pyers 2020](https://sites.bu.edu/lavalab/files/2020/05/Caselli-Lieberman-Pyers-2020.pdf)
 [^m10_4]: [Woolfe et al. 2010](https://openaccess.city.ac.uk/id/eprint/2218/); [Raising Children Network: 10 to 11 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/10-11-months)
 [^m10_5]: [Raising Children Network: 10 to 11 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/10-11-months)
-[^m10_6]: [Australian Museum: blotched blue-tongue lizard](https://australian.museum/learn/animals/reptiles/blotched-blue-tongue-lizard/)
+[^m10_6]: [Australian Museum: bare-nosed wombat](https://australian.museum/learn/animals/mammals/bare-nosed-wombat/)
 
 ## 11 months
 
@@ -870,7 +870,7 @@ Words are building up slowly, with understanding racing ahead of talking.[^m15_6
 
 ### Animal facts
 
-- A baby bare-nosed wombat grows in its mother’s pouch for 6 to 10 months. Then it stays close to her for another 8 to 10 months before heading off on its own.[^m15_7]
+- Once a young bare-nosed wombat leaves the pouch, it stays close to its mother for another 8 to 10 months before heading off on its own.[^m15_7]
 
 ### Try this
 
@@ -894,7 +894,7 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m15_4]: [Lampl et al. 1992, Science](https://pubmed.ncbi.nlm.nih.gov/1439787/)
 [^m15_5]: [Raising Children Network: 12 to 15 months](https://raisingchildren.net.au/toddlers/development/development-tracker-1-3-years/12-15-months)
 [^m15_6]: [Raising Children Network: language 0 to 8](https://raisingchildren.net.au/babies/development/language-development/language-development-0-8)
-[^m15_7]: [Australian Museum: bare-nosed wombat](https://australian.museum/learn/animals/mammals/common-wombat/)
+[^m15_7]: [Australian Museum: bare-nosed wombat](https://australian.museum/learn/animals/mammals/bare-nosed-wombat/)
 
 ## 18 months
 

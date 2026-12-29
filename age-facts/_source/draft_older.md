@@ -413,7 +413,7 @@ This page is for fun. For health information at any age, visit:
 
 ## Your 60s
 
-**Intro:** A word-rich, steady decade, with a comet to look forward to.
+**Intro:** A word-rich, steady decade, with an eclipse to look forward to.
 
 **Drawing:** a simple side view of an eye. Labels: “lens: slowly turns a little more yellow over the years”, “retina”, and “brain: adjusts, so white still looks white”. Beside the eye, a plain white sheet of paper with the label “still white”. **Caption:** The lens of the eye slowly turns a little more yellow with age. The brain adjusts, so white still looks white.[^a60_ln]
 
@@ -430,8 +430,7 @@ This page is for fun. For health information at any age, visit:
 - After middle age, the body clock gradually shifts earlier. Sleep hormones are released earlier in the day, so many people feel sleepy sooner and wake earlier.[^a60_sl]
     - Most adults in their 60s still need about the same sleep as other adults, around 7 to 8 hours a night.
 - In a small study, adults aged 60 to 85 who had never played music took 6 months of piano lessons. They got better at some thinking tests compared with a group who didn’t.[^a60_pi]
-- Halley’s Comet was last seen in 1986, and it’s due back in 2061.[^a60_hc]
-    - It goes round the Sun about every 76 years. Dust it leaves behind makes two meteor showers every year: the Eta Aquarids in May and the Orionids in October. So you can see tiny bits of Halley’s Comet any year.
+- Most people in their 60s now were young children in July 1969, when about 600 million people watched the first Moon walk on TV. The pictures reached the world through two Australian dishes, Honeysuckle Creek near Canberra and Parkes in New South Wales, and NASA’s Goldstone station in California.[^a60_ml]
 
 ### About this age
 
@@ -446,7 +445,7 @@ Your senses keep changing gently, as they have all your life. Eyes, ears and sle
 ### Try this
 
 - *Find your blind spot.* Draw two dots about 10 cm apart on paper. Close your right eye and look at the right dot. Move the paper closer and further away until the left dot disappears. Your brain usually fills in the gap.[^a60_bs]
-- *Catch a bit of Halley.* Look out for the Orionid meteor shower in October or the Eta Aquarids in May. Those shooting stars are dust from Halley’s Comet.[^a60_hc]
+- *Eclipse day.* On 22 July 2028, a total solar eclipse crosses Australia, from the Kimberley to Sydney. Sydney’s last total eclipse was in 1857, and the next one is in 2858. Only ever look at the Sun through proper eclipse glasses.[^a60_ec]
 
 ### Want to know more?
 
@@ -462,7 +461,8 @@ This page is for fun. For health information at any age, visit:
 [^a60_ln]: [Pokorny, Smith & Lutze 1987, Applied Optics](https://pubmed.ncbi.nlm.nih.gov/20454339/); [Werner & Schefrin 1993, JOSA A](https://pubmed.ncbi.nlm.nih.gov/8350147/)
 [^a60_sl]: [Sleep Health Foundation: ageing and sleep](https://www.sleephealthfoundation.org.au/sleep-topics/ageing-sleep)
 [^a60_pi]: [Bugos et al. 2007, Aging & Mental Health](https://pubmed.ncbi.nlm.nih.gov/17612811/)
-[^a60_hc]: [NASA: 1P/Halley](https://science.nasa.gov/solar-system/comets/1p-halley/)
+[^a60_ml]: [CSIRO: live from the Moon](https://apollo11.csiro.au/the-australian-connection/live-from-the-moon/)
+[^a60_ec]: [Astronomical Society of Australia: eclipse Australia 2028](https://eclipse.asa.astronomy.org.au/eclipse-australia-2028/); [NASA: total solar eclipses visible from Sydney](https://eclipse.gsfc.nasa.gov/SEcirc/SEcircAU/SydneyAUS3.html)
 [^a60_el]: [McComb et al. 2011, Proceedings of the Royal Society B](https://pmc.ncbi.nlm.nih.gov/articles/PMC3169024/); [McComb et al. 2001, Science](https://pubmed.ncbi.nlm.nih.gov/11313492/)
 [^a60_bs]: [Better Health Channel: eyes explained](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/eyes)
 
@@ -526,7 +526,7 @@ This page is for fun. For health information at any age, visit:
     - Young adults said their wandering thoughts were more dreamlike, strange and racing.
 - You probably remember most from the years between about 10 and 30. It’s also where most people’s favourite music, films and books come from.[^a80_rb]
     - In tests ten years apart, older adults were better at quiz questions about films, sport and news from those years than from other times in their lives.
-- Your skeleton is still being rebuilt. The body keeps breaking down old bone and building new bone, so each bone is rebuilt from scratch about every decade.[^a80_bo]
+- Your skeleton is constantly being rebuilt. The body keeps breaking down old bone and building new bone, so each bone is rebuilt from scratch about every decade.[^a80_bo]
 - In a study of people aged 60 to 90, learning digital photography for about 15 hours a week for 3 months improved memory.[^a80_ph]
     - Learning to quilt helped too. Social activities without new learning helped less than the researchers expected.
 - At 80, you’ve been round the Sun 80 times, travelling about 75 billion km.[^a80_su]
