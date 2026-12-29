@@ -445,7 +445,7 @@ Sound is a big part of their world. They pick out their own name,[^m5_1] they wi
 
 ### Further reading
 
-- ***Kidwrangling*** by Kaz Cooke (2003, updated since). The follow-up to *Up the Duff*: an Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Goodreads](https://www.goodreads.com/book/show/3344743) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=kidwrangling%20kaz%20cooke)
+- ***Babies & Toddlers*** by Kaz Cooke (Penguin, 2018; earlier editions were called *Kidwrangling*). The follow-up to *Up the Duff*: an Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Penguin](https://www.penguin.com.au/books/babies-and-toddlers-9780143788607) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=babies%20toddlers%20kaz%20cooke)
 
 ### Looking for milestones?
 
@@ -990,7 +990,7 @@ They’re also kind. Many toddlers this age help and share, even when it costs t
 
 ### Further reading
 
-- ***Kidwrangling*** by Kaz Cooke (2003, updated since). An Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Goodreads](https://www.goodreads.com/book/show/3344743) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=kidwrangling%20kaz%20cooke)
+- ***Babies & Toddlers*** by Kaz Cooke (Penguin, 2018; earlier editions were called *Kidwrangling*). An Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Penguin](https://www.penguin.com.au/books/babies-and-toddlers-9780143788607) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=babies%20toddlers%20kaz%20cooke)
 
 ### Looking for milestones?
 
@@ -1314,7 +1314,7 @@ They may know the names of letters and numbers, count to 10, and talk about thei
 
 ### Further reading
 
-- ***Kidwrangling*** by Kaz Cooke (2003, updated since). The follow-up to *Up the Duff*: an Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Goodreads](https://www.goodreads.com/book/show/3344743) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=kidwrangling%20kaz%20cooke)
+- ***Babies & Toddlers*** by Kaz Cooke (Penguin, 2018; earlier editions were called *Kidwrangling*). The follow-up to *Up the Duff*: an Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Penguin](https://www.penguin.com.au/books/babies-and-toddlers-9780143788607) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=babies%20toddlers%20kaz%20cooke)
 
 ### Looking for milestones?
 
@@ -1425,7 +1425,7 @@ Children aged 5 to 13 need about 9 to 11 hours of sleep a night, according to Au
 
 ### Further reading
 
-- ***NurtureShock*** by Po Bronson and Ashley Merryman (2009). Two journalists look at research that challenges common ideas about raising children, with chapters on praise, sleep, siblings and how babies learn to talk. It’s written for a general audience, and was published in 2009, so some research has moved on since. [Goodreads](https://www.goodreads.com/book/show/6496815) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=nurtureshock)
+- ***First Year at School: Essential Tips for Parents and Carers*** by Early Childhood Australia and the Australian Primary Principals Association. A short Australian guide to starting school: the year before, choosing a school, getting to know teachers, and helping children with friendships and independence. [Early Childhood Australia](https://www.earlychildhoodaustralia.org.au/shop/product/first-year-at-school-essential-tips-for-parents-and-carers/) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=first%20year%20at%20school%20essential%20tips)
 
 ### Looking for milestones?
 
