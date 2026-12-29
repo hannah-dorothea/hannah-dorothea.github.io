@@ -1387,12 +1387,18 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 - Knock knees, often first noticed at around 2 or 3, usually straighten out by about 8.[^m57_5]
 - Children’s growth seems to speed up and slow down with the seasons. It all evens out over the year.[^m57_9]
     - People have noticed this since at least the 1880s. In a 2016 study, 760 Danish children aged 8 to 11 grew taller fastest from January to April, Denmark’s late winter and spring. No one is quite sure why.
+- Lots of 5 and 6 year olds write some numbers and letters backwards, especially ones that face left, like 3, 7, J and Z.[^m57_mw]
+    - Our brains are built to treat a thing and its mirror image as the same: a cup is a cup whichever way the handle points. Letters and numbers are one of the few things where the direction matters, so children have to learn to switch that habit off.
+- Learning to read changes the brain. A small patch at the back of the left side starts to specialise in written words.[^m57_rd]
+    - The study compared adults who learned to read as children, adults who learned later, and adults who never had the chance to learn. Most of the changes happened even in people who learned to read as adults.
 
 ### About this age
 
 Between 5 and 7, play becomes more complex, with big pretend games, shared goals and rules (and sometimes accusations of cheating).[^m57_6] Children are getting better at seeing other people’s points of view, which helps with friendships.[^m57_6]
 
 Thinking is changing too. Children start to understand cause and effect, and may run their own experiments to see how things work.[^m57_7] Many love jokes and riddles.[^m57_6]
+
+Children aged 5 to 13 need about 9 to 11 hours of sleep a night, according to Australian guidelines.[^m57_sl]
 
 ### Animal facts
 
@@ -1424,3 +1430,6 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 [^m57_7]: [Raising Children Network: 6 to 8 years](https://raisingchildren.net.au/school-age/development/development-tracker/6-8-years)
 [^m57_8]: [The Conversation: the lengthy childhood of orangutans](https://theconversation.com/the-lengthy-childhood-of-endangered-orangutans-is-written-in-their-teeth-77564)
 [^m57_9]: [Dalskov et al. 2016, Pediatric Research](https://pubmed.ncbi.nlm.nih.gov/26488554/); [Malling-Hansen in the Glasgow Herald, 1886](https://www.malling-hansen.org/periods-in-the-growth-of-children/glasgow-herald-1886.html)
+[^m57_mw]: [Fischer 2025, Cortex](https://pubmed.ncbi.nlm.nih.gov/39613563/)
+[^m57_rd]: [Dehaene et al. 2010, Science](https://pubmed.ncbi.nlm.nih.gov/21071632/)
+[^m57_sl]: [Australian Government Department of Health: physical activity and sleep, 5 to 17 years](https://www.health.gov.au/topics/physical-activity-and-exercise/physical-activity-and-exercise-guidelines-for-all-australians/recommendations-for-children-and-young-people-5-to-17-years)
