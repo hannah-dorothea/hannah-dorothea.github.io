@@ -503,7 +503,7 @@ Language is quietly racing ahead. Babies babble in syllables,[^m6_4] and they un
 
 ### Further reading
 
-- ***Memory Speaks*** by Julie Sedivy (2021). A linguist who left Czechoslovakia as a small child and grew up speaking English writes about losing her first language and trying to reclaim it. She mixes memoir with research on how children learn and lose languages. [Goodreads](https://www.goodreads.com/book/show/56988247) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=memory%20speaks%20sedivy)
+- ***Memory Speaks*** by Julie Sedivy (2021). A linguist who left Czechoslovakia as a small child and grew up speaking English writes about losing her first language and trying to reclaim it. She mixes memoir with research on how children learn and lose languages, and on how families and communities keep heritage languages alive, including “language nests”, where young children are surrounded by a language every day. [Goodreads](https://www.goodreads.com/book/show/56988247) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=memory%20speaks%20sedivy)
 
 ### Looking for milestones?
 
@@ -1254,7 +1254,7 @@ Make-believe play is a big part of life, and children are learning the differenc
 
 ### Further reading
 
-- ***Memory Speaks*** by Julie Sedivy (2021). A linguist who left Czechoslovakia as a small child and grew up speaking English writes about losing her first language and trying to reclaim it. She mixes memoir with research on how children learn and lose languages. [Goodreads](https://www.goodreads.com/book/show/56988247) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=memory%20speaks%20sedivy)
+- ***Memory Speaks*** by Julie Sedivy (2021). A linguist who left Czechoslovakia as a small child and grew up speaking English writes about losing her first language and trying to reclaim it. She mixes memoir with research on how children learn and lose languages, and on how families and communities keep heritage languages alive, including “language nests”, where young children are surrounded by a language every day. [Goodreads](https://www.goodreads.com/book/show/56988247) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=memory%20speaks%20sedivy)
 
 ### Looking for milestones?
 
