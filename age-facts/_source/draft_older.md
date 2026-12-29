@@ -25,6 +25,14 @@ By 8, many children can tell a story with plenty of energy, follow a simple reci
 
 Children aged 5 to 13 need about 9 to 11 hours of sleep a night, according to Australian guidelines.[^a8_sl] For some, the first changes of puberty begin in these years. Anywhere from 8 to 14 is a normal start.[^a8_pu]
 
+### Happy birthday!
+- Pippi Longstocking began as a birthday present. In 1944 Astrid Lindgren wrote down the Pippi stories as a gift for her daughter Karin’s 10th birthday.[^hb8_1]
+    - The book came out the following year and Pippi has been lifting horses ever since.
+- *Ramona Quimby, Age 8* has the age right there in the title. In the book, Ramona starts third grade at a new school.[^hb8_2]
+- Mozart wrote his first symphony when he was 8, during a family stay in London in 1764. His big sister Nannerl helped copy out the parts.[^hb8_3]
+- In *Through the Looking-Glass*, Humpty Dumpty works out that there are 364 days a year for “un-birthday presents”, and only one for birthday presents. So happy un-birthday, too![^hb8_4]
+    - Alice tells him she is “seven and a half exactly”, so she is just a little younger than you.
+
 ### Animal facts
 
 - Wandering albatrosses usually raise their first chick at about 7 to 10 years old. In a long study of albatrosses on the Crozet Islands, in the southern Indian Ocean, females started at about 7½ to 9 and males at about 9 to 10.[^a8_al]
@@ -52,6 +60,10 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 [^a8_pu]: [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
 [^a8_al]: [Agreement on the Conservation of Albatrosses and Petrels: age of first breeding in wandering albatrosses (summary of Rouby et al., Journal of Animal Ecology)](https://acap.aq/latest-news/what-controls-age-of-first-breeding-in-wandering-albatrosses)
 [^a8_bs]: [Neuroscience for Kids, University of Washington: the blind spot](https://staff.washington.edu/chudler/chvision.html)
+[^hb8_1]: [Astrid Lindgren Company: Pippi Longstocking](https://www.astridlindgren.com/en/characters/pippi-longstocking)
+[^hb8_2]: [Kirkus Reviews: Ramona Quimby, Age 8 (Morrow, 1981)](https://kirkusreviews.com/book-reviews/beverly-cleary/ramona-quimby-age-8/print)
+[^hb8_3]: [Australian Chamber Orchestra: Symphonic revolution](https://aco.com.au/news/2023-may/symphonic-revolution)
+[^hb8_4]: [Lewis Carroll, Through the Looking-Glass, ch. VI "Humpty Dumpty" (Project Gutenberg)](https://www.gutenberg.org/ebooks/12)
 
 ## 11 to 13 years
 
@@ -79,6 +91,13 @@ Puberty starts when the brain signals the body to begin releasing new hormones. 
 
 Young people are busy working out who they are. Many try out new styles, music, interests and friendship groups, and want more independence and responsibility.[^a11_se] Friends become more important, but families still matter a lot.[^a11_se]
 
+### Happy birthday!
+- In story-land, 11 is the age for big news. Harry Potter finds out he is a wizard on his eleventh birthday, when Hagrid bursts in with his Hogwarts letter.[^hb11_1]
+- *Anne of Green Gables* is 11 when she arrives at Green Gables. “I’m eleven years old,” she says, even though the Cuthberts had asked for a boy.[^hb11_2]
+- In *Seven Little Australians*, bold, brave Judy is 13. Ethel Turner’s 1894 book is set in Sydney and is still in print.[^hb11_3]
+- The great cellist Pablo Casals was 13 when he came across Bach’s six Cello Suites. He went on to make them famous all over the world.[^hb11_4]
+    - Cellists still play these suites today, and many learn them at your age.
+
 ### Animal facts
 
 - Young male African elephants leave their mother’s family herd at around 10 to 15. Many join “bachelor herds”, where older males act as role models. Male elephants keep growing for most of their lives.[^a11_el]
@@ -105,6 +124,10 @@ This page celebrates your child, and it isn’t a checklist. For information abo
 [^a11_se]: [Raising Children Network: social and emotional changes, 9 to 15 years](https://raisingchildren.net.au/pre-teens/development/social-emotional-development/social-emotional-changes-9-15-years)
 [^a11_el]: [San Diego Zoo Wildlife Alliance: African elephant bachelor herds](https://sandiegozoowildlifealliance.org/story-hub/2026/african-elephant-bachelor-herds)
 [^a11_as]: [Chen et al. 2018, Journal of the Chinese Medical Association](https://pubmed.ncbi.nlm.nih.gov/29395942/); [Quanjer et al. 2014, European Respiratory Journal](https://pubmed.ncbi.nlm.nih.gov/25063245/)
+[^hb11_1]: [Harry Potter (official site): Harry Potter and the Philosopher's Stone](https://www.harrypotter.com/features/harry-potter-and-the-philosophers-stone-en-gb)
+[^hb11_2]: [L. M. Montgomery, Anne of Green Gables, ch. VI "Marilla Makes Up Her Mind" (Project Gutenberg)](https://www.gutenberg.org/ebooks/45)
+[^hb11_3]: [Ethel Turner, Seven Little Australians, ch. I (Project Gutenberg)](https://www.gutenberg.org/ebooks/4731)
+[^hb11_4]: [Pau Casals Museum: Biography](https://paucasals.org/en/biography)
 
 ## 14 to 16 years
 
@@ -131,6 +154,12 @@ Australian guidelines suggest 8 to 10 hours of sleep a night for young people ag
 
 As the brain develops, many teenagers get better at planning, solving problems and making decisions, and at reading other people’s feelings.[^a14_br][^a14_se] Strong feelings and changing moods are a normal part of learning to manage emotions in a grown-up way.[^a14_se]
 
+### Happy birthday!
+- In *Little Women*, Jo March is 15 and her big sister Meg is 16. Jo is the one who wants to be a writer.[^hb14_1]
+- Felix Mendelssohn was 16 when he finished his joyful Octet for strings in 1825. Musicians still call it one of the most amazing teenage pieces ever written.[^hb14_2]
+- Paul McCartney said he wrote the tune for “When I’m Sixty-Four” when he was “still 16”. Imagining yourself at 64 is a very 16-year-old thing to do.[^hb14_3]
+- In *Seven Little Australians*, Pip is 14 and Meg, the eldest, is “only sixteen”.[^hb14_4]
+
 ### Animal facts
 
 - Male gorillas get their silver backs when they’re fully grown, usually at about 15 years old in the wild. The silver is short white hair, and it isn’t a sign of old age.[^a14_go]
@@ -155,6 +184,10 @@ This page celebrates your teenager, and it isn’t a checklist. For information 
 [^a14_br]: [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
 [^a14_se]: [Raising Children Network: social and emotional changes, 9 to 15 years](https://raisingchildren.net.au/pre-teens/development/social-emotional-development/social-emotional-changes-9-15-years)
 [^a14_go]: [Berggorilla & Regenwald Direkthilfe: what is a silverback?](https://www.berggorilla.org/en/gorillas/general/facts/what-is-a-silverback/)
+[^hb14_1]: [Louisa May Alcott, Little Women, ch. 1 "Playing Pilgrims" (Project Gutenberg)](https://www.gutenberg.org/ebooks/514)
+[^hb14_2]: [Hollywood Bowl: Mendelssohn, Octet](https://www.hollywoodbowl.com/musicdb/pieces/2509/octet)
+[^hb14_3]: [Rolling Stone Australia: How Paul McCartney's dad inspired "When I'm Sixty-Four"](https://au.rollingstone.com/music/music-news/beatles-sgt-pepper-at-50-how-paul-mccartneys-dad-inspired-when-im-sixty-four-1787)
+[^hb14_4]: [Ethel Turner, Seven Little Australians, ch. I (Project Gutenberg)](https://www.gutenberg.org/ebooks/4731)
 
 ## 17 to 19 years
 
@@ -179,6 +212,12 @@ This page celebrates your teenager, and it isn’t a checklist. For information 
 The front of the brain, used for planning, solving problems and thinking ahead, is the last part to be remodelled. Those changes keep going into the mid-20s.[^a17_br] It’s a time of trying new things, taking on more responsibility and working out what to do next.[^a17_in]
 
 Height growth is usually finished or nearly finished, but bones are still getting stronger.[^a17_ht][^a17_bm] Many young people go to bed and wake up later than they did as children.[^a17_sl]
+
+### Happy birthday!
+- In the world of Harry Potter, 17 is the big one: witches and wizards come of age and can finally use magic outside school.[^hb17_1]
+- At 17, Mendelssohn wrote his overture to *A Midsummer Night’s Dream*. It still sounds like fairies dancing.[^hb17_2]
+- Mary Shelley was 18 when she began writing *Frankenstein*, on a stormy summer by Lake Geneva in 1816. It started as a friendly ghost-story contest.[^hb17_3]
+- Dorothea Mackellar was 19 and homesick in England when she wrote the first draft of “My Country”. That’s the poem with “I love a sunburnt country”.[^hb17_4]
 
 ### Animal facts
 
@@ -208,6 +247,10 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 [^a17_in]: [Raising Children Network: independence, pre-teens and teenagers](https://raisingchildren.net.au/teens/development/developing-independence/independence-in-teens)
 [^a17_sl]: [Raising Children Network: sleep, teenagers](https://raisingchildren.net.au/teens/healthy-lifestyle/sleep/sleep-teens)
 [^a17_or]: [Whale Watch Western Australia: how do orca dorsal fins grow?](https://whalewatchwesternaustralia.com/?p=6830); [US National Park Service, Kenai Fjords: orca](https://www.nps.gov/kefj/learn/nature/orca.htm)
+[^hb17_1]: [Harry Potter (official site): Some rules about magic it's important to bear in mind](https://www.harrypotter.com/features/some-rules-about-magic-its-important-to-bear-in-mind)
+[^hb17_2]: [Bournemouth Symphony Orchestra: Mendelssohn, A Midsummer Night's Dream](https://www.bhso.org.uk/work/mendelssohn-a-midsummer-nights-dream/)
+[^hb17_3]: [Shelley-Godwin Archive: Charles E. Robinson, Introduction to The Frankenstein Notebooks](https://shelleygodwinarchive.org/contents/frankenstein/the-frankenstein-notebooks-introduction/)
+[^hb17_4]: [Dorothea Mackellar Memorial Society: The poetry of Dorothea Mackellar](https://dorothea.com.au/the-poetry-of-dorothea-mackellar/)
 
 ## Your 20s
 
@@ -235,6 +278,13 @@ In your 20s, your skeleton finishes growing. The last growth plates close, and y
 
 Your brain is still fine-tuning too. Its wiring keeps growing and getting more efficient, and some kinds of memory are at their sharpest.[^a20_wm][^a20_nm]
 
+### Happy birthday!
+- Hobbits have a name for your decade: the “tweens”, “the irresponsible twenties between childhood and coming of age at thirty-three”. Enjoy them![^hb20_1]
+    - Frodo is still in his tweens when he moves in with Bilbo, and they share a birthday, 22 September.
+- In *Pride and Prejudice*, when nosy Lady Catherine demands to know her age, Elizabeth Bennet answers: “I am not one-and-twenty.”[^hb20_2]
+- In *The Pirates of Penzance*, Frederic was born on 29 February. So when he turns 21, he has only had five birthdays, “and a little bit over”![^hb20_3]
+- In Australia, a 21st birthday used to come with a key. When 21 was the legal age of adulthood, a “key to the family home” was the traditional gift. Many were homemade and signed by party guests.[^hb20_4]
+
 ### Animal facts
 
 - Bowhead whales are grown up at about 25 years old, when they’re about 11 to 14 metres long. Scientists think they can live for more than 200 years.[^a20_bw]
@@ -260,6 +310,10 @@ This page is for fun. For health information at any age, visit:
 [^a20_nm]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/); [Germine, Duchaine & Nakayama 2011, Cognition](https://pubmed.ncbi.nlm.nih.gov/21130422/)
 [^a20_sun]: [NASA: Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
 [^a20_bw]: [NOAA Fisheries: bowhead whale](https://www.fisheries.noaa.gov/species/bowhead-whale)
+[^hb20_1]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
+[^hb20_2]: [Jane Austen, Pride and Prejudice, ch. XXIX (Project Gutenberg)](https://www.gutenberg.org/ebooks/1342)
+[^hb20_3]: [W. S. Gilbert, The Pirates of Penzance, Act II, in The Complete Plays of Gilbert and Sullivan (Project Gutenberg)](https://www.gutenberg.org/ebooks/808)
+[^hb20_4]: [Storyplace: Unlocking adulthood](https://storyplace.org.au/?p=11761); [Australian War Memorial: Handmade 21st key](https://www.awm.gov.au/collection/C239987)
 
 ## Your 30s
 
@@ -288,6 +342,13 @@ In your 30s, your bones and brain are in a steady, grown-up phase. Your skeleton
 
 Some skills are at their best around now, like learning new faces and holding information in mind.[^a30_fc][^a30_wm]
 
+### Happy birthday!
+- If you were a hobbit, 33 would be your coming of age. Tolkien calls it “an important number”, and Frodo turns 33 at Bilbo’s famous party.[^hb30_1]
+    - Hobbits give presents to other people on their own birthdays. “It was not a bad system,” says Tolkien.
+- J. R. R. Tolkien was 38 when the first spark of *The Hobbit* came to him, in the summer of 1930.[^hb30_2]
+- Banjo Paterson was 30 or 31 when he wrote the words to “Waltzing Matilda” at Dagworth Station near Winton, Queensland, in 1895. He put them to a tune Christina Macpherson played for the guests.[^hb30_3]
+- Jane Austen was 37 when *Pride and Prejudice* came out in January 1813. When her copy arrived, she called the book her “own darling Child”.[^hb30_4]
+
 ### Animal facts
 
 - Elephants go through six sets of big back teeth in their lifetime. At around 30, an African elephant starts using its sixth and final set.[^a30_el]
@@ -312,6 +373,10 @@ This page is for fun. For health information at any age, visit:
 [^a30_mn]: [NASA: Moon fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html)
 [^a30_el]: [Stansfield 2015, PLOS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC4430523/)
 [^a30_mg]: [Southern Cross University: Migaloo spotted, 2018](https://www.scu.edu.au/news/2018/migaloo-the-famous-white-whale-spotted-for-the-first-time-this-season.php)
+[^hb30_1]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
+[^hb30_2]: [Tolkien Estate: John D. Rateliff on The Hobbit](https://www.tolkienestate.com/writing/john-d-rateliff-the-hobbit/); [Tolkien Estate: Biography](https://www.tolkienestate.com/life/biography/)
+[^hb30_3]: [State Library of Queensland: Waltzing Matilda / Thou Bonnie Wood of Craigielea](https://www.slq.qld.gov.au/blog/waltzing-matildathou-bonnie-wood-craigielea); [National Library of Australia: A national identity](https://www.library.gov.au/documenting-federation/national-identity); [Australian Dictionary of Biography: Andrew Barton (Banjo) Paterson](https://adb.anu.edu.au/biography/paterson-andrew-barton-banjo-7972)
+[^hb30_4]: [Jane Austen's House: How First Impressions became Pride and Prejudice](https://janeaustens.house/online-exhibition/the-making-of-pride-and-prejudice/the-making-of-pride-and-prejudice-3/); [Hampshire Cultural Trust: About Jane Austen](https://www.hampshireculture.org.uk/jane-austen-200/about-jane-austen)
 
 ## Your 40s
 
@@ -337,6 +402,13 @@ In your 40s, many people notice their eyes changing, as the lens slowly stiffens
 
 Some skills keep growing. Reading emotions is at its best, and knowledge-based skills like vocabulary are still climbing.[^a40_hg]
 
+### Happy birthday!
+- “Life begins at forty” became a saying thanks to Walter B. Pitkin’s 1932 bestseller of that name. He predicted: “Tomorrow it will be an axiom.”[^hb40_1]
+- In *The Hitchhiker’s Guide to the Galaxy*, 42 is the answer to life, the universe and everything. Douglas Adams said it was just a number that sounded funny.[^hb40_2]
+    - Lewis Carroll liked 42 too. In *Alice’s Adventures in Wonderland*, the King reads out “Rule Forty-two”: all persons more than a mile high must leave the court.
+- Tolkien was 45 when *The Hobbit* was published on 21 September 1937. It was an immediate success.[^hb40_3]
+- May Gibbs was 41 when *Snugglepot and Cuddlepie* came out in 1918. Australian children have loved her gumnut babies ever since.[^hb40_4]
+
 ### Animal facts
 
 - It takes a female green turtle 30 to 40 years to grow up. Most come back to nest on the same beach, and their eggs are about the size of ping-pong balls.[^a40_gt]
@@ -360,6 +432,10 @@ This page is for fun. For health information at any age, visit:
 [^a40_pm]: [Jean Hailes: about menopause](https://www.jeanhailes.org.au/health-a-z/menopause/about-menopause); [Healthdirect: perimenopause](https://www.healthdirect.gov.au/conditions/female-health/perimenopause)
 [^a40_gt]: [Queensland Government: green turtle](https://www.qld.gov.au/environment/plants-animals/animals/discovering-wildlife/marine-wildlife/turtles/species/green-turtle)
 [^a40_np]: [Monash University: accommodation and the near point](https://ilearn.med.monash.edu/physiology/vision/accommodation); [Hashemi et al. 2019, near points in university students](https://pmc.ncbi.nlm.nih.gov/articles/PMC6815340/)
+[^hb40_1]: [The Phrase Finder: Life begins at forty](https://www.phrases.org.uk/meanings/life-begins-at-forty.html)
+[^hb40_2]: [Penguin UK: 42 facts about The Hitchhiker's Guide to the Galaxy](https://www.penguin.co.uk/articles/2020/july/hitchhikers-guide-galaxy-douglas-adams-42-facts); [Lewis Carroll, Alice's Adventures in Wonderland, ch. XII "Alice's Evidence" (Project Gutenberg)](https://www.gutenberg.org/ebooks/11)
+[^hb40_3]: [Tolkien Estate: John D. Rateliff on The Hobbit](https://www.tolkienestate.com/writing/john-d-rateliff-the-hobbit/); [Tolkien Estate: Biography](https://www.tolkienestate.com/life/biography/)
+[^hb40_4]: [The Australian Women's Register: Gibbs, Cecilia May](https://womenaustralia.info/leaders/biogs/WLE0691b.htm)
 
 ## Your 50s
 
@@ -386,6 +462,10 @@ In your 50s, many women go through menopause, a natural change when periods stop
 
 Some things keep growing, like your ears and your vocabulary.[^a50_er][^a50_vc]
 
+### Happy birthday!
+- Bilbo Baggins spent his 51st birthday on the great adventure of *The Hobbit*, arriving by barrel at Lake-town. Years later he joked: “I was only fifty-one then, and birthdays did not seem so important.”[^hb50_1]
+- Beethoven was 53 when his Ninth Symphony, with its “Ode to Joy”, was first performed in Vienna on 7 May 1824. The words are by the German poet Friedrich Schiller.[^hb50_2]
+
 ### Animal facts
 
 - Female killer whales usually stop having calves in their 30s or 40s, but can live for many decades after that. In a long-term study, these older females often led their family group to salmon, especially in years when salmon was scarce.[^a50_ow]
@@ -410,6 +490,8 @@ This page is for fun. For health information at any age, visit:
 [^a50_vc]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/)
 [^a50_sun]: [NASA: Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
 [^a50_ow]: [University of Exeter: menopause in killer whales, 2017](https://news-archive.exeter.ac.uk/2017/january/title_563253_en.html); [Brent et al. 2015, Current Biology](https://pubmed.ncbi.nlm.nih.gov/25754636/); [Ellis et al. 2024, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC10954554/)
+[^hb50_1]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
+[^hb50_2]: [Beethoven-Haus Bonn: BTHVN 2024](https://www.beethoven.de/en/g/bthvn2024); [Beethoven-Haus Bonn: Timeline, Beethoven in Bonn](https://www.beethoven.de/en/g/Zeittafel-Beethoven-in-Bonn)
 
 ## Your 60s
 
@@ -438,6 +520,12 @@ In your 60s, knowledge built up over a lifetime is close to its peak. Vocabulary
 
 Your senses keep changing gently, as they have all your life. Eyes, ears and sleep patterns all shift, and these changes are normal and common.[^a60_ln][^a60_sl]
 
+### Happy birthday!
+- Paul McCartney’s dad, Jim, turned 64 in July 1966. A few months later The Beatles recorded “When I’m Sixty-Four”.[^hb60_1]
+- Laura Ingalls Wilder was 65 when her first book, *Little House in the Big Woods*, was published in 1932.[^hb60_2]
+- Goethe was about 60 when he began writing his life story, *Dichtung und Wahrheit*. It opens with his birth in Frankfurt, “mittags mit dem Glockenschlag zwölf” (at the stroke of noon).[^hb60_3]
+- Tolkien was 62 when *The Fellowship of the Ring*, the first part of *The Lord of the Rings*, came out on 29 July 1954.[^hb60_4]
+
 ### Animal facts
 
 - In a study in Kenya, elephant families led by the oldest matriarchs, aged 60 and over, were best at telling how dangerous a lion was from its roar. They listened longer and bunched their families together when they heard a male lion.[^a60_el]
@@ -465,6 +553,10 @@ This page is for fun. For health information at any age, visit:
 [^a60_ec]: [Astronomical Society of Australia: eclipse Australia 2028](https://eclipse.asa.astronomy.org.au/eclipse-australia-2028/); [NASA: total solar eclipses visible from Sydney](https://eclipse.gsfc.nasa.gov/SEcirc/SEcircAU/SydneyAUS3.html)
 [^a60_el]: [McComb et al. 2011, Proceedings of the Royal Society B](https://pmc.ncbi.nlm.nih.gov/articles/PMC3169024/); [McComb et al. 2001, Science](https://pubmed.ncbi.nlm.nih.gov/11313492/)
 [^a60_bs]: [Better Health Channel: eyes explained](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/eyes)
+[^hb60_1]: [Rolling Stone Australia: How Paul McCartney's dad inspired "When I'm Sixty-Four"](https://au.rollingstone.com/music/music-news/beatles-sgt-pepper-at-50-how-paul-mccartneys-dad-inspired-when-im-sixty-four-1787)
+[^hb60_2]: [PBS American Masters: 8 interesting facts about Laura Ingalls Wilder](https://www.pbs.org/wnet/americanmasters/8-interesting-facts-about-laura-ingalls-wilder/16581/)
+[^hb60_3]: [Eine Kindheitserinnerung aus »Dichtung und Wahrheit« (Project Gutenberg, introduction)](https://www.gutenberg.org/ebooks/29946)
+[^hb60_4]: [Gottesman Libraries, Teachers College, Columbia University: Today in history, Tolkien publishes The Fellowship of the Ring](https://library.tc.columbia.edu/blog/content/2021/july/24605---today-in-history-tolkien-publishes-the-fellowship-of-the-ring.php); [Tolkien Estate: Biography](https://www.tolkienestate.com/life/biography/)
 
 ## Your 70s
 
@@ -491,6 +583,10 @@ In your 70s, research finds a mind that leans towards the positive,[^a70_po] and
 
 Your body is still changing in small, normal ways. Ears keep slowly changing shape,[^a70_ea] and your brain can still learn new skills, including new languages.[^a70_la]
 
+### Happy birthday!
+- Giuseppe Verdi was 79 when his comic opera *Falstaff* opened at La Scala in Milan on 9 February 1893. After a long career of dramatic operas, he ended with a comedy.[^hb70_1]
+- Grandma Moses began painting in earnest in her late 70s. By 80 she had her first solo exhibition, and her cheerful farm scenes became famous across America.[^hb70_2]
+
 ### Animal facts
 
 - A Laysan albatross called Wisdom is at least 75 years old. She was first banded in 1956, and in December 2026 she returned to Midway Atoll for nesting season. Staff estimate she has raised as many as 30 chicks.[^a70_wi]
@@ -513,6 +609,8 @@ This page is for fun. For health information at any age, visit:
 [^a70_la]: [Bak et al. 2016, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/27120179/)
 [^a70_fm]: [NASA Moon fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html)
 [^a70_wi]: [US Fish and Wildlife Service: Wisdom is back, December 2026](https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge)
+[^hb70_1]: [YourClassical, Composers Datebook: Verdi's Falstaff](https://yourclassical.org/episode/2003/02/09/verdis-falstaff)
+[^hb70_2]: [Smithsonian American Art Museum: Grandma Moses, A Good Day's Work](https://americanart.si.edu/exhibitions/grandma-moses)
 
 ## Your 80s
 
@@ -538,6 +636,10 @@ In your 80s, your brain and body are still renewing and learning. Bones are rebu
 
 Memories from your teens and twenties are often the most vivid, and that’s where many favourite songs come from too.[^a80_rb]
 
+### Happy birthday!
+- Goethe was 81 when he finished *Faust, Part Two*, in the summer of 1831. He had been working on Faust, on and off, for about 60 years.[^hb80_1]
+- Albert Facey was about 86 when his memoir *A Fortunate Life* was published in 1981. He had taught himself to read and write, and sent in his handwritten story at his children’s urging. It became an Australian classic.[^hb80_2]
+
 ### Animal facts
 
 - Sulphur-crested cockatoos have been known to live up to 80 years in captivity. In the wild, young birds stay with their parents all year round, and families can stay together for a long time.[^a80_co]
@@ -559,6 +661,8 @@ This page is for fun. For health information at any age, visit:
 [^a80_ph]: [Park et al. 2014, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4154531/)
 [^a80_su]: [NASA Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
 [^a80_co]: [Australian Museum: sulphur-crested cockatoo](https://australian.museum/learn/animals/birds/sulphur-crested-cockatoo/)
+[^hb80_1]: [Binghamton University Libraries: Faust, der Tragödie zweiter Teil (vollendet im Sommer 1831)](https://omeka.binghamton.edu/omeka/items/show/1661); [Eine Kindheitserinnerung aus »Dichtung und Wahrheit« (Project Gutenberg), for Goethe's birth date](https://www.gutenberg.org/ebooks/29946)
+[^hb80_2]: [Fremantle Press: A.B. Facey](https://fremantlepress.com.au/contributor/a-b-facey/)
 
 ## 90 and beyond
 
@@ -579,6 +683,13 @@ This page is for fun. For health information at any age, visit:
 At 90 and beyond, some parts of you are as old as you are, like the centre of your eye lens,[^a90_le] while others, like bone, are still being renewed.[^a90_bo]
 
 Memories from early adulthood often stay especially vivid.[^a90_rb] And everyday feelings tend to be more stable than in younger years.[^a90_em]
+
+### Happy birthday!
+- Bilbo Baggins threw his famous party for his eleventy-first (111th) birthday. His speech included: “I don’t know half of you half as well as I should like.”[^hb90_1]
+    - Tolkien adds that “at ninety he was much the same as at fifty.”
+- The cellist Pablo Casals was 94 when he played the Catalan folk song “The Song of the Birds” for a great hall full of people in New York in 1971.[^hb90_2]
+- In Australia, you can receive a birthday message from the King and the Governor-General for your 100th birthday, your 105th, and every birthday after that.[^hb90_3]
+- In the Shire, 111 is “a very respectable age for a hobbit”. The Old Took reached 130![^hb90_4]
 
 ### Animal facts
 
@@ -605,3 +716,7 @@ This page is for fun. For health information at any age, visit:
 [^a90_gs]: [Nielsen et al. 2016, Science](https://pubmed.ncbi.nlm.nih.gov/27516602/)
 [^a90_jo]: [Guinness World Records: Jonathan the tortoise](https://www.guinnessworldrecords.com/news/icons/jonathan-the-tortoise-the-oldest-terrestrial-animal.html); [AP via WFSB, 14 December 2026](https://www.wfsb.com/2026/12/14/jonathan-tortoise-worlds-oldest-living-land-animal-has-reached-new-birthday-milestone/?outputType=amp)
 [^a90_lf]: [California Academy of Sciences, 2023](https://docent.calacademy.org/press/releases/california-academy-of-sciences-reveals-age-of-world’s-oldest-living-aquarium-fish)
+[^hb90_1]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
+[^hb90_2]: [Pau Casals Museum: Pablo Casals and the United Nations](https://paucasals.org/en/pablo-casals-and-the-united-nations)
+[^hb90_3]: [Governor-General of Australia: Receiving an anniversary message](https://www.gg.gov.au/about-governor-general/receiving-anniversary-message-governor-general)
+[^hb90_4]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
