@@ -50,6 +50,8 @@
 .dd-table tr.has-ms td:last-child { color: var(--text); }
 .dd-table tr.now { background: #fff1c2; }
 .dd-now { display: inline-block; font-size: 0.7rem; background: var(--gold); color: #23281f; border-radius: 999px; padding: 0 0.45rem; margin-left: 0.2rem; }
+.dd-more { padding-left: 1.1rem; }
+.dd-more li { margin: 0.4rem 0; }
 .dd-sources { font-size: 0.85rem; padding-left: 1.3rem; }
 .dd-sources li { margin: 0.25rem 0; }
 sup a { text-decoration: none; font-size: 0.75em; }
