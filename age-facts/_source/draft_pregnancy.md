@@ -456,7 +456,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Only about 1 in 20 babies is born on their due date. About 2 in 3 are born within a week either side.[^pw40_2]
     - Babies are “full term” anywhere from 37 to 42 weeks. The due date is a best guess at the middle.
 - The 40-week due date comes from a German doctor, Franz Naegele, who lived from 1778 to 1851. His rule: add 9 months and 7 days to the first day of your last period.[^pw40_8]
-    - An [Australian review in 2021](https://pubmed.ncbi.nlm.nih.gov/33079400/) says the rule is a good guide, not a definite date, because pregnancies naturally vary in length.
+    - An [Australian review in 2021](https://pubmed.ncbi.nlm.nih.gov/33079400/) says the rule is a good guide, not a definite date, because pregnancies naturally vary in length. In a Swedish study of more than 400,000 births, the most common length of pregnancy was 283 days, 3 days after the due date.[^pw40_sw] To work out your own dates, try the [due date calculator](../../tools/due-date-calculator/).
 - Forty weeks is 280 days. That’s about 9½ trips of the Moon through all its phases, from new Moon to new Moon.[^pw40_9]
 - Nobody knows exactly what starts labour. It’s most likely a mix of signals from both mother and baby.[^pw40_3]
 - Your baby’s skull bones are still soft and can overlap a little, so the head can squeeze through at birth. That’s why a newborn’s head can look a bit pointed at first.[^pw40_4]
@@ -501,3 +501,4 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw40_10]: [Moon, Lagercrantz & Kuhl 2013, Acta Paediatrica](https://pubmed.ncbi.nlm.nih.gov/23173548/)
 [^pw40_11]: [Cómitre-Mariano et al. 2022, iScience (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8762399/); [Fjeldstad et al. 2020, Obstetric Medicine (review, University of Oslo)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7543167/); [Boddy et al. 2015, BioEssays (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/); [Bianchi et al. 1996, PNAS](https://pubmed.ncbi.nlm.nih.gov/8570620/)
 [^pw40_12]: [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks)
+[^pw40_sw]: [Bergsjø et al. 1990, Acta Obstetricia et Gynecologica Scandinavica](https://pubmed.ncbi.nlm.nih.gov/2220340/)

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Due date calculator · Hannah Dorothea</title>
+  <meta name="description" content="Work out a due date from the first day of your last period, the conception date or a known due date, with a week-by-week calendar and when babies usually arrive.">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="due-date.css">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="../../">← Hannah Dorothea</a>
+    <h1>Due date calculator</h1>
+    <p class="lead">Work out your due date, see how far along you are, and get a week-by-week calendar of your pregnancy. It’s a best guess: very few babies arrive exactly on the day.</p>
+
+    <form id="dd-form" class="dd-form" onsubmit="return false">
+      <fieldset class="dd-from">
+        <legend>I know…</legend>
+        <label><input type="radio" name="from" value="lmp" checked> the first day of my last period</label>
+        <label><input type="radio" name="from" value="conception"> the conception date</label>
+        <label><input type="radio" name="from" value="due"> my due date</label>
+      </fieldset>
+      <div class="dd-row">
+        <label for="dd-date" id="dd-date-label">First day of your last period</label>
+        <input type="date" id="dd-date" required>
+      </div>
+      <div class="dd-row" id="dd-cycle-row">
+        <label for="dd-cycle">Usual cycle length</label>
+        <span class="dd-cycle"><input type="number" id="dd-cycle" min="20" max="45" value="28" inputmode="numeric"> days</span>
+        <span class="dd-hint">Most calculators assume 28 days. If your cycle is usually longer or shorter, the due date moves by the difference.</span>
+      </div>
+    </form>
+
+    <p id="dd-message" class="dd-message" role="status" aria-live="polite"></p>
+
+    <section id="dd-results" class="dd-results" hidden>
+      <div class="dd-big">
+        <span class="dd-big-label">Your due date</span>
+        <span id="dd-due" class="dd-big-date"></span>
+        <span id="dd-due-note" class="dd-big-note"></span>
+      </div>
+
+      <div id="dd-today" class="dd-today"></div>
+
+      <div class="dd-timeline" aria-hidden="true">
+        <div class="dd-bar">
+          <span class="dd-tri t1" style="width: calc(13 / 43 * 100%)"></span>
+          <span class="dd-tri t2" style="width: calc(15 / 43 * 100%)"></span>
+          <span class="dd-tri t3" style="width: calc(15 / 43 * 100%)"></span>
+          <span class="dd-term" style="left: calc(37 / 43 * 100%); width: calc(5 / 43 * 100%)"></span>
+          <span id="dd-marker" class="dd-marker"></span>
+        </div>
+        <div class="dd-ticks">
+          <span style="left: 0">0</span><span style="left: calc(13 / 43 * 100%)">13</span><span style="left: calc(28 / 43 * 100%)">28</span><span style="left: calc(37 / 43 * 100%)">37</span><span style="left: calc(42 / 43 * 100%)">42</span>
+        </div>
+        <div class="dd-key"><span class="k1">First trimester</span><span class="k2">Second</span><span class="k3">Third</span><span class="kt">Full term</span></div>
+      </div>
+
+      <h2>When might your baby arrive?</h2>
+      <ul class="dd-arrive">
+        <li><b>Full term</b> is anywhere from 37 to 42 weeks: <span id="dd-term"></span>.<sup><a href="#s-term">1</a></sup></li>
+        <li><b>About 2 in 3 babies</b> who arrive on their own come within a week of the due date: <span id="dd-week"></span>.<sup><a href="#s-aus">2</a></sup></li>
+        <li><b>Only about 1 in 20</b> arrive on the due date itself.<sup><a href="#s-aus">2</a></sup></li>
+        <li><b>Slightly later is common.</b> In a Swedish study of more than 400,000 births, the most common length of pregnancy was 283 days, 3 days after the due date. For you, that’s <span id="dd-mode"></span>.<sup><a href="#s-swe">3</a></sup></li>
+      </ul>
+
+      <h2>Week by week</h2>
+      <p class="small">Weeks are counted from the first day of your last period, so your baby is about 2 weeks younger than the week number.<sup><a href="#s-bh">4</a></sup> Sizes are fruit comparisons from Pregnancy, Birth and Baby, “for fun purposes only”.<sup><a href="#s-fruit">5</a></sup></p>
+      <div class="dd-table-wrap">
+        <table class="dd-table">
+          <thead><tr><th scope="col">Week</th><th scope="col">Starts</th><th scope="col">Size of</th><th scope="col">Milestones</th></tr></thead>
+          <tbody id="dd-weeks"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <h2 class="dd-how-h">How it works</h2>
+    <p>The calculator uses Naegele’s rule, from the German doctor Franz Naegele (1778 to 1851): the due date is 280 days, or 40 weeks, after the first day of your last period.<sup><a href="#s-naegele">6</a></sup> Conception usually happens about 2 weeks after that, so from a conception date it adds 266 days.<sup><a href="#s-bh">4</a></sup> It’s a good guide, not a definite date, because pregnancies naturally vary in length.<sup><a href="#s-naegele">6</a></sup></p>
+    <p>Your midwife or doctor may give you a different due date, often from an ultrasound scan. Theirs is the one to go by.</p>
+    <p>For fun facts about your baby at each stage, see <a href="../../age-facts/8-weeks-pregnant/">Age Facts: pregnancy</a>.</p>
+
+    <h2 class="dd-src-h">Sources</h2>
+    <ol class="dd-sources">
+      <li id="s-term"><a href="https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks" target="_blank" rel="noopener">Raising Children Network: 40 weeks pregnant</a></li>
+      <li id="s-aus"><a href="https://pubmed.ncbi.nlm.nih.gov/23932061/" target="_blank" rel="noopener">Khambalia et al. 2013, International Journal of Gynecology &amp; Obstetrics (University of Sydney): 18,708 births in Australia</a></li>
+      <li id="s-swe"><a href="https://pubmed.ncbi.nlm.nih.gov/2220340/" target="_blank" rel="noopener">Bergsjø et al. 1990, Acta Obstetricia et Gynecologica Scandinavica: 427,581 births in Sweden</a></li>
+      <li id="s-bh"><a href="https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week" target="_blank" rel="noopener">Better Health Channel (Victorian Government): pregnancy week by week</a></li>
+      <li id="s-fruit"><a href="https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic" target="_blank" rel="noopener">Pregnancy, Birth and Baby: how big is your baby?</a></li>
+      <li id="s-naegele"><a href="https://pubmed.ncbi.nlm.nih.gov/33079400/" target="_blank" rel="noopener">Lawson 2021, Australian and New Zealand Journal of Obstetrics and Gynaecology: Naegele’s rule and the length of pregnancy</a></li>
+      <li id="s-cycle"><a href="https://www.nhs.uk/pregnancy/finding-out/due-date-calculator/" target="_blank" rel="noopener">NHS: due date calculator</a> (adjusting for cycle length)</li>
+    </ol>
+    <p class="small">Milestones in the calendar link to the Age Facts pages, where each one has its own sources.</p>
+
+    <p class="small dd-fine">Everything is worked out in your browser. Nothing you enter is saved or sent anywhere. Visits to this page are counted, without cookies. This is a personal project, made for fun. It isn’t medical advice and isn’t connected to any employer or government agency.</p>
+
+    <footer class="signoff">
+      <a href="../../">
+        <img src="../../assets/sunflower-photo.jpg" alt="" width="56" height="56">
+        <span>Hannah Dorothea</span>
+      </a>
+    </footer>
+  </main>
+  <script src="due-date.js"></script>
+  <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c4aeeeaa9c0b43aea60f724ebf2b6980"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

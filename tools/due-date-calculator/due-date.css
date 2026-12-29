@@ -1,0 +1,62 @@
+/* Due date calculator: uses the site colours from style.css */
+.dd-form { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem 1.2rem; margin: 1.5rem 0 1rem; }
+.dd-from { border: 0; margin: 0 0 1rem; padding: 0; }
+.dd-from legend { font-weight: 600; margin-bottom: 0.4rem; }
+.dd-from label { display: block; padding: 0.3rem 0; cursor: pointer; }
+.dd-from input { accent-color: var(--accent); margin-right: 0.45rem; }
+.dd-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.8rem; margin-top: 0.8rem; }
+.dd-row > label { font-weight: 600; flex-basis: 100%; }
+.dd-row input[type="date"], .dd-cycle input { font: inherit; padding: 0.45rem 0.6rem; border: 1px solid #cfc6aa; border-radius: 8px; background: #fff; color: var(--text); }
+.dd-cycle input { width: 4.5rem; }
+.dd-hint { flex-basis: 100%; font-size: 0.85rem; color: var(--muted); }
+.dd-row[hidden] { display: none; }
+.dd-message { color: #a3362c; min-height: 1em; }
+
+.dd-big { display: flex; flex-direction: column; align-items: flex-start; border-left: 5px solid var(--gold); padding: 0.3rem 0 0.3rem 1rem; margin: 0.5rem 0 1.2rem; }
+.dd-big-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; }
+.dd-big-date { font-family: var(--serif); font-size: 1.7rem; font-weight: 600; line-height: 1.25; }
+.dd-big-note { color: var(--muted); }
+.dd-today p { margin: 0.3rem 0; }
+.dd-today[hidden] { display: none; }
+
+.dd-timeline { margin: 1.4rem 0 0.5rem; }
+.dd-bar { position: relative; display: flex; height: 16px; border-radius: 8px; overflow: visible; }
+.dd-tri { height: 100%; }
+.dd-tri.t1 { background: #e9dfc0; border-radius: 8px 0 0 8px; }
+.dd-tri.t2 { background: #d9e6cf; }
+.dd-tri.t3 { background: #bcd5b2; border-radius: 0 8px 8px 0; }
+.dd-term { position: absolute; top: -4px; height: 24px; border: 2px dashed var(--accent); border-radius: 6px; box-sizing: border-box; }
+.dd-marker { position: absolute; top: -9px; width: 4px; height: 34px; margin-left: -2px; background: var(--gold); border-radius: 2px; box-shadow: 0 0 0 2px var(--bg); }
+.dd-marker[hidden] { display: none; }
+.dd-ticks { position: relative; height: 1.3rem; font-size: 0.75rem; color: var(--muted); margin-top: 0.35rem; }
+.dd-ticks span { position: absolute; transform: translateX(-50%); }
+.dd-ticks span:first-child { transform: none; }
+.dd-key { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: 0.8rem; color: var(--muted); }
+.dd-key span::before { content: ""; display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 3px; margin-right: 0.3rem; vertical-align: -0.1rem; }
+.dd-key .k1::before { background: #e9dfc0; }
+.dd-key .k2::before { background: #d9e6cf; }
+.dd-key .k3::before { background: #bcd5b2; }
+.dd-key .kt::before { border: 2px dashed var(--accent); box-sizing: border-box; }
+
+.dd-arrive { padding-left: 1.1rem; }
+.dd-arrive li { margin: 0.45rem 0; }
+.dd-table-wrap { overflow-x: auto; margin: 0.8rem 0 1.5rem; }
+.dd-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.dd-table th, .dd-table td { text-align: left; vertical-align: top; padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--line); }
+.dd-table thead th { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
+.dd-table tbody th { font-weight: 700; white-space: nowrap; }
+.dd-table td:nth-child(2) { white-space: nowrap; }
+.dd-table td:nth-child(4) { min-width: 7rem; }
+.dd-table tr.has-ms td:last-child { color: var(--text); }
+.dd-table tr.now { background: #fff1c2; }
+.dd-now { display: inline-block; font-size: 0.7rem; background: var(--gold); color: #23281f; border-radius: 999px; padding: 0 0.45rem; margin-left: 0.2rem; }
+.dd-sources { font-size: 0.85rem; padding-left: 1.3rem; }
+.dd-sources li { margin: 0.25rem 0; }
+sup a { text-decoration: none; font-size: 0.75em; }
+.dd-fine { margin-top: 2rem; }
+@media (max-width: 480px) {
+  .dd-table { font-size: 0.85rem; }
+  .dd-table th, .dd-table td { padding: 0.4rem 0.25rem; }
+  .dd-now { display: block; width: fit-content; margin: 0.2rem 0 0; }
+  .dd-table td:nth-child(2) { white-space: normal; min-width: 3.4rem; }
+}
