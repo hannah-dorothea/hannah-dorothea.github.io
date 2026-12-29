@@ -487,7 +487,7 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ### About this age
 
-Around 6 months, many babies are ready to start solid food. Australian advice is to start at around 6 months, when your baby shows signs they’re ready, and not before 4 months.[^m6_7] The iron a baby stores before birth is running low by about 6 months, so iron-rich foods are among the first to offer. Common allergy foods, like well-cooked egg and smooth peanut butter, are best included in the first year.[^m6_7]
+Around 6 months, many babies are ready to start solid food. Australian advice is to start at around 6 months, when your baby shows signs they’re ready, and not before 4 months.[^m6_7] The iron a baby stores before birth is running low by about 6 months, so iron-rich foods are among the first to offer. Common allergy foods, like well-cooked egg and smooth peanut butter, are best included in the first year.[^m6_7] Baby swimming lessons, where you and your baby learn together, can start from about 6 months.[^m6_sw]
 
 Language is quietly racing ahead. Babies babble in syllables,[^m6_4] and they understand more than they can say, including some everyday words.[^m6_2] Their brain is also tuning in to the faces and sounds around them.[^m6_3] Many babies are learning to sit, which they may manage without support anywhere from about 4 to 9 months.[^m6_8]
 
@@ -523,6 +523,7 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m6_9]: [NPR, 2021: bats love to babble, just like humans](https://www.npr.org/2021/08/19/1029343443/bats-love-to-babble-just-like-humans)
 [^m6_10]: [Pregnancy, Birth and Baby: 6 months old](https://www.pregnancybirthbaby.org.au/babies/growth-and-development/babys-growth-and-development-6-months-old)
 [^m6_ir]: [Pregnancy, Birth and Baby: introducing solid food](https://www.pregnancybirthbaby.org.au/babies/feeding-and-nutrition/introducing-solid-food)
+[^m6_sw]: [Pregnancy, Birth and Baby: babies and swimming](https://www.pregnancybirthbaby.org.au/parenting-and-family/family-safety/babies-and-swimming)
 
 ## 7 months
 
@@ -1137,6 +1138,8 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - “Long” here means front to back. An adult eye is about 22 to 25 mm long, so by 3 the eye has done most of its growing.[^m3y_5b] These numbers come from a review of 27 studies measuring more than 6,000 eyes. Eyes grow fastest before birth: at 12 weeks of pregnancy, the eyeball is only about 5 mm long.
 - At a doctor’s check-up, 3-year-olds who loved a particular blanket were just as calm holding it as having their mother with them. Having both didn’t help any more than one.[^m3y_bl]
     - In the study, 64 children had four routine check-up procedures with their mother, their blanket, both, or neither. Children with no comfort at all were the most upset, so the researchers suggest children shouldn’t be examined without one.
+- Nearly a third of young children develop an extremely intense interest in one thing, such as trains, trucks, dinosaurs or tea sets.[^m3y_in]
+    - In these studies, boys were more likely than girls to have one. The researchers point out that toys like dinosaur models and bug-collecting kits are often marketed to boys, and that parents’ expectations may play a part too.
 
 ### About this age
 
@@ -1175,6 +1178,7 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
 [^m3y_7]: [Australian Museum: short-beaked echidna](https://australian.museum/learn/animals/mammals/short-beaked-echidna/)
 [^m3y_an1]: [NOAA Fisheries: common bottlenose dolphin](https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin)
 [^m3y_bl]: [Ybarra, Passman & Eisenberg 2000, Journal of Consulting and Clinical Psychology](https://pubmed.ncbi.nlm.nih.gov/10780133/)
+[^m3y_in]: [DeLoache, Simcock & Macari 2007, Developmental Psychology](https://pubmed.ncbi.nlm.nih.gov/18020834/); [Alexander et al. 2008, Cognitive Development](https://www3.nd.edu/~kkelley/publications/articles/Alexander_Johnson_Leibham_Kelley_CD_2008.pdf)
 
 ## 3½ years
 
@@ -1235,6 +1239,8 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - Perfect pitch means being able to name a note just by hearing it. The study played 36 notes to 88 Mandarin-speaking music students in China and 155 English-speaking music students in the US. In both groups, students who started music lessons before age 6 were more likely to have perfect pitch. In Mandarin, the pitch of a word changes its meaning. The researcher thinks that children who learn early to link pitches with meanings, as tone-language speakers do from babyhood, may find it easier to learn the names of musical notes too.
 - Most 4-year-olds have started telling the odd fib. In one study of children at home, 94% of 4-year-olds told at least one lie. To lie, you need to understand that other people don’t know what you know, so psychologists see it as a sign of a growing mind.[^m4y_ly]
     - In “don’t peek” experiments, a child is left alone with a hidden toy and asked not to look. Most peek. Asked about it later, many say they didn’t, but younger children often give themselves away by naming the toy.
+- Whether swimming lessons start at 2, 3 or 4, children tend to gain water confidence and basic swimming skills at about 4, and swim freestyle at about 5½.[^m4y_sw]
+    - Swimming often, in lessons or just for fun, helps children do better in lessons. Floaties can give a false sense of how safe a child is in the water, so a grown-up still needs to stay within reach.
 
 ### About this age
 
@@ -1274,6 +1280,7 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
 [^m4y_5]: [Australian Museum: platypus](https://australian.museum/learn/animals/mammals/platypus/)
 [^m4y_an1]: [PBS Nature: gorilla fact sheet](https://www.pbs.org/wnet/nature/blog/gorilla-fact-sheet); [Dian Fossey Gorilla Fund: gorilla night routines](https://gorillafund.org/gorilla-night-routines/)
 [^m4y_ly]: [Evans & Lee 2013, Developmental Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3788848/)
+[^m4y_sw]: [Royal Life Saving Society Australia: when is the right time to learn to swim?](https://www.royallifesaving.com.au/about/news-and-updates/news/When-is-the-right-time-for-children-to-learn-to-swim); [Pregnancy, Birth and Baby: babies and swimming](https://www.pregnancybirthbaby.org.au/parenting-and-family/family-safety/babies-and-swimming)
 
 ## 4½ years
 
@@ -1339,6 +1346,8 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - Figures vary with how the brain is measured. Different studies put the 90% mark anywhere from about 5 to 9 years.
 - Most 5-year-olds can switch from the colour game to the shape game without a hitch.[^m5y_3]
     - If you played the [card game at 3](../3-years/#try-this), this is a fun one to repeat.
+- Big passions for topics like dinosaurs or horses often fade once school starts. Researchers think it’s partly because there’s less free time, and so many new things to be interested in.[^m5y_in]
+    - In a study of 211 four-year-olds, children were more likely to keep up an interest when their families had time for free play and enjoyed learning things together.
 
 ### About this age
 
@@ -1373,6 +1382,7 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 [^m5y_5]: [Raising Children Network: 4 to 5 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/4-5-years)
 [^m5y_6]: [Raising Children Network: 5 to 6 years](https://raisingchildren.net.au/school-age/development/development-tracker/5-6-years)
 [^m5y_7]: [Sayigh et al. 2023, PNAS](https://pubmed.ncbi.nlm.nih.gov/37364108/); [King & Janik 2013, PNAS](https://pubmed.ncbi.nlm.nih.gov/23878217/)
+[^m5y_in]: [Alexander et al. 2008, Cognitive Development](https://www3.nd.edu/~kkelley/publications/articles/Alexander_Johnson_Leibham_Kelley_CD_2008.pdf); [Johnson et al. 2004, Cognitive Development](https://groups.psych.northwestern.edu/biothought/articles/johnson%202004.pdf)
 
 ## Older children (5 to 7)
 
