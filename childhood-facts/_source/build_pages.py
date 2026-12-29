@@ -169,6 +169,13 @@ def head(title, desc, depth):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)} · Hannah Dorothea</title>
   <meta name="description" content="{esc(desc)}">
+  <meta property="og:title" content="{esc(title)}">
+  <meta property="og:description" content="{esc(desc)}">
+  <meta property="og:image" content="https://hannah-dorothea.github.io/childhood-facts/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="{up}style.css">
   <link rel="stylesheet" href="{'../' * (depth - 1)}childhood.css">
   <link rel="icon" href="{up}favicon.svg" type="image/svg+xml">
