@@ -18,6 +18,8 @@
 - From about age 2 or 3 until puberty, children grow on average about 5 cm a year.[^a8_gr]
 - By a 10th birthday, a person has travelled about 9.4 billion km around the Sun.[^a8_sun]
     - Earth moves along its orbit at about 30 km every second, which adds up to about 940 million km a year.
+- Sirius, the brightest star in the night sky, is 8.6 light-years away. The light you see from it tonight set off when an 8½-year-old was born.[^sp25]
+    - Sirius has a tiny companion star, a white dwarf, too faint to see without a big telescope.
 
 ### About this age
 
@@ -64,6 +66,7 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 [^hb8_2]: [Kirkus Reviews: Ramona Quimby, Age 8 (Morrow, 1981)](https://kirkusreviews.com/book-reviews/beverly-cleary/ramona-quimby-age-8/print)
 [^hb8_3]: [Australian Chamber Orchestra: Symphonic revolution](https://aco.com.au/news/2023-may/symphonic-revolution)
 [^hb8_4]: [Lewis Carroll, Through the Looking-Glass, ch. VI "Humpty Dumpty" (Project Gutenberg)](https://www.gutenberg.org/ebooks/12)
+[^sp25]: [NASA Hubble: the Dog Star, Sirius, and its tiny companion](https://science.nasa.gov/asset/hubble/the-dog-star-sirius-and-its-tiny-companion/)
 
 ## 11 to 13 years
 
@@ -84,6 +87,8 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 - The body clock moves later. The brain starts releasing melatonin, the “sleepy” hormone, later at night than it did in childhood.[^a11_sl]
     - Sleep researchers think teenagers don’t need much less sleep than younger children, even though they usually get less.
 - The second adult molars, sometimes called “12-year molars”, usually come through between 11 and 13.[^a11_te]
+- Happy Jupiter birthday! Jupiter takes almost 12 Earth years to go round the Sun, so a first “Jupiter birthday” is at about 11 years 10 months.[^sp26]
+    - Jupiter is the biggest planet. Each Jupiter year is 4,331 Earth days.
 
 ### About this age
 
@@ -128,6 +133,7 @@ This page celebrates your child, and it isn’t a checklist. For information abo
 [^hb11_2]: [L. M. Montgomery, Anne of Green Gables, ch. VI "Marilla Makes Up Her Mind" (Project Gutenberg)](https://www.gutenberg.org/ebooks/45)
 [^hb11_3]: [Ethel Turner, Seven Little Australians, ch. I (Project Gutenberg)](https://www.gutenberg.org/ebooks/4731)
 [^hb11_4]: [Pau Casals Museum: Biography](https://paucasals.org/en/biography)
+[^sp26]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 14 to 16 years
 
@@ -147,6 +153,7 @@ This page celebrates your child, and it isn’t a checklist. For information abo
 - Bones grow longer at growth plates, made of rubbery cartilage near the ends of long bones like the thighbone. They usually close near the end of puberty, and then that bone stops getting longer.[^a14_gp]
     - KidsHealth gives about 13 to 15 for many girls and 15 to 17 for many boys, but it varies, and different bones finish at different times.
 - Most teenagers need 8 to 10 hours of sleep a night. Some need as little as 7, and some as much as 11.[^a14_sl]
+- Astronauts on long missions grow up to 3% taller in space, because their spines stretch out without gravity squashing them. They go back to their usual height when they come home.[^sp27]
 
 ### About this age
 
@@ -188,6 +195,7 @@ This page celebrates your teenager, and it isn’t a checklist. For information 
 [^hb14_2]: [Hollywood Bowl: Mendelssohn, Octet](https://www.hollywoodbowl.com/musicdb/pieces/2509/octet)
 [^hb14_3]: [Rolling Stone Australia: How Paul McCartney's dad inspired "When I'm Sixty-Four"](https://au.rollingstone.com/music/music-news/beatles-sgt-pepper-at-50-how-paul-mccartneys-dad-inspired-when-im-sixty-four-1787)
 [^hb14_4]: [Ethel Turner, Seven Little Australians, ch. I (Project Gutenberg)](https://www.gutenberg.org/ebooks/4731)
+[^sp27]: [NASA: spinal ultrasound investigation](https://www.nasa.gov/image-article/spinal-ultrasound-investigation/)
 
 ## 17 to 19 years
 
@@ -206,6 +214,7 @@ This page celebrates your teenager, and it isn’t a checklist. For information 
     - In a study combining over 120,000 brain scans, total white matter was greatest, on average, at about 29.
 - Different thinking skills are at their best at different ages. In a study of nearly 50,000 people, speed at a quick symbol-matching puzzle was best in the late teens, memory for lists around the 20s and 30s, and vocabulary much later.[^a17_hg]
 - By an 18th birthday, a person has travelled about 17 billion km around the Sun.[^a17_sun]
+- Altair, a bright star, is 16.7 light-years away. The light you see from it tonight set off when you were a baby.[^sp28]
 
 ### About this age
 
@@ -251,6 +260,7 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 [^hb17_2]: [Bournemouth Symphony Orchestra: Mendelssohn, A Midsummer Night's Dream](https://www.bhso.org.uk/work/mendelssohn-a-midsummer-nights-dream/)
 [^hb17_3]: [Shelley-Godwin Archive: Charles E. Robinson, Introduction to The Frankenstein Notebooks](https://shelleygodwinarchive.org/contents/frankenstein/the-frankenstein-notebooks-introduction/); [Mary Shelley’s 1831 introduction to Frankenstein (Project Gutenberg)](https://www.gutenberg.org/ebooks/42324)
 [^hb17_4]: [Dorothea Mackellar Memorial Society: The poetry of Dorothea Mackellar](https://dorothea.com.au/the-poetry-of-dorothea-mackellar/)
+[^sp28]: [Canadian Space Agency: Altair](https://asc-csa.gc.ca/eng/multimedia/search/image/17424)
 
 ## Your 20s
 
@@ -271,6 +281,7 @@ This page celebrates you, and it isn’t a checklist. For information about deve
     - Both findings come from huge online studies. Tens of thousands of people did memory tests on a research website, so researchers could compare every single year of age.
 - By your 25th birthday, you’ve travelled about 23.5 billion km around the Sun.[^a20_sun]
     - Earth moves around the Sun at about 30 km every second. One lap is about 940 million km.
+- Your first Saturn birthday comes at about 29 years 5 months. Saturn takes 10,747 Earth days to go round the Sun once.[^sp29]
 
 ### About this age
 
@@ -314,6 +325,7 @@ This page is for fun. For health information at any age, visit:
 [^hb20_2]: [Jane Austen, Pride and Prejudice, ch. XXIX (Project Gutenberg)](https://www.gutenberg.org/ebooks/1342)
 [^hb20_3]: [W. S. Gilbert, The Pirates of Penzance, Act II, in The Complete Plays of Gilbert and Sullivan (Project Gutenberg)](https://www.gutenberg.org/ebooks/808)
 [^hb20_4]: [Storyplace: Unlocking adulthood](https://storyplace.org.au/?p=11761); [Australian War Memorial: Handmade 21st key](https://www.awm.gov.au/collection/C239987)
+[^sp29]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## Your 30s
 
@@ -335,6 +347,7 @@ This page is for fun. For health information at any age, visit:
     - More than 10,000 people aged 10 to 69 took part. Vocabulary kept improving well after that.
 - By your 35th birthday, there have been about 433 full moons since you were born.[^a30_mn]
     - From one full moon to the next takes about 29.5 days, so there are about 12.4 full moons a year.
+- Charlie Duke walked on the Moon at 36, the youngest person ever to do so. He left a photo of his family there, signed: “This is the family of Astronaut Duke from Planet Earth. Landed on the Moon, April 1972.”[^sp30]
 
 ### About this age
 
@@ -377,6 +390,7 @@ This page is for fun. For health information at any age, visit:
 [^hb30_2]: [Tolkien Estate: John D. Rateliff on The Hobbit](https://www.tolkienestate.com/writing/john-d-rateliff-the-hobbit/); [Tolkien Estate: Biography](https://www.tolkienestate.com/life/biography/)
 [^hb30_3]: [State Library of Queensland: Waltzing Matilda / Thou Bonnie Wood of Craigielea](https://www.slq.qld.gov.au/blog/waltzing-matildathou-bonnie-wood-craigielea); [National Library of Australia: A national identity](https://www.library.gov.au/documenting-federation/national-identity); [Australian Dictionary of Biography: Andrew Barton (Banjo) Paterson](https://adb.anu.edu.au/biography/paterson-andrew-barton-banjo-7972)
 [^hb30_4]: [Jane Austen's House: How First Impressions became Pride and Prejudice](https://janeaustens.house/online-exhibition/the-making-of-pride-and-prejudice/the-making-of-pride-and-prejudice-3/); [Hampshire Cultural Trust: About Jane Austen](https://www.hampshireculture.org.uk/jane-austen-200/about-jane-austen)
+[^sp30]: [NASA: Charles M. Duke Jr.](https://www.nasa.gov/former-astronaut-charles-m-duke-jr/); [NASA: Apollo 16 summary](https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_16a_Summary.htm)
 
 ## Your 40s
 
@@ -395,6 +409,7 @@ This page is for fun. For health information at any age, visit:
     - Skills built on what you’ve learned, like vocabulary, general knowledge and arithmetic, peaked later than speed and short-term memory.
 - Perimenopause, the lead-up to menopause, usually begins in the 40s.[^a40_pm]
     - Periods start to change, and some women notice other changes too. It usually lasts about 4 to 8 years, but it can be shorter or longer.
+- The star TRAPPIST-1 is about 40 light-years away and has seven rocky planets. The light reaching us from it now set off around when today’s 40-year-olds were born.[^sp31]
 
 ### About this age
 
@@ -436,6 +451,7 @@ This page is for fun. For health information at any age, visit:
 [^hb40_2]: [Penguin UK: 42 facts about The Hitchhiker's Guide to the Galaxy](https://www.penguin.co.uk/articles/2020/july/hitchhikers-guide-galaxy-douglas-adams-42-facts); [Lewis Carroll, Alice's Adventures in Wonderland, ch. XII "Alice's Evidence" (Project Gutenberg)](https://www.gutenberg.org/ebooks/11)
 [^hb40_3]: [Tolkien Estate: John D. Rateliff on The Hobbit](https://www.tolkienestate.com/writing/john-d-rateliff-the-hobbit/); [Tolkien Estate: Biography](https://www.tolkienestate.com/life/biography/)
 [^hb40_4]: [The Australian Women's Register: Gibbs, Cecilia May](https://womenaustralia.info/leaders/biogs/WLE0691b.htm); [State Library of NSW: May Gibbs, published author](https://www.sl.nsw.gov.au/stories/may-gibbs/published-author)
+[^sp31]: [NASA: TRAPPIST-1](https://science.nasa.gov/exoplanets/trappist1/)
 
 ## Your 50s
 
@@ -455,6 +471,7 @@ This page is for fun. For health information at any age, visit:
 - Your vocabulary is probably still growing. Older test data put the peak in the late 40s or around 50, and a much bigger online study found it later still, in the late 60s or early 70s.[^a50_vc]
     - Other skills based on knowledge, like general knowledge and arithmetic, also peaked later than speed and memory.
 - By your 50th birthday, you’ve travelled about 47 billion km around the Sun.[^a50_sun]
+- Sirius, the brightest star in the night sky, is really two stars. They circle each other once every 50 years, so by your 50th birthday they’ve done one full lap since you were born.[^sp32]
 
 ### About this age
 
@@ -496,6 +513,7 @@ This page is for fun. For health information at any age, visit:
 [^hb50_2]: [Beethoven-Haus Bonn: BTHVN 2024](https://www.beethoven.de/en/g/bthvn2024); [Beethoven-Haus Bonn: Timeline, Beethoven in Bonn](https://www.beethoven.de/en/g/Zeittafel-Beethoven-in-Bonn)
 [^hb50_4]: [Penguin UK: Richard Adams and Watership Down](https://www.penguin.co.uk/articles/2020/05/richard-adams-watership-down)
 [^hb50_5]: [ABC News: Bryce Courtenay, Australia’s master storyteller](https://www.abc.net.au/news/2012-11-23/bryce-courtenay/4388240)
+[^sp32]: [NASA Hubble: the Dog Star, Sirius, and its tiny companion](https://science.nasa.gov/asset/hubble/the-dog-star-sirius-and-its-tiny-companion/)
 
 ## Your 60s
 
@@ -516,7 +534,8 @@ This page is for fun. For health information at any age, visit:
 - After middle age, the body clock gradually shifts earlier. Sleep hormones are released earlier in the day, so many people feel sleepy sooner and wake earlier.[^a60_sl]
     - Most adults in their 60s still need about the same sleep as other adults, around 7 to 8 hours a night.
 - In a small study, adults aged 60 to 85 who had never played music took 6 months of piano lessons. They got better at some thinking tests compared with a group who didn’t.[^a60_pi]
-- Most people in their 60s now were young children in July 1969, when about 600 million people watched the first Moon walk on TV. The pictures reached the world through two Australian dishes, Honeysuckle Creek near Canberra and Parkes in New South Wales, and NASA’s Goldstone station in California.[^a60_ml]
+- Many people in their 60s now were children in July 1969, when about 600 million people watched the first Moon walk on TV. The pictures reached the world through two Australian dishes, Honeysuckle Creek near Canberra and Parkes in New South Wales, and NASA’s Goldstone station in California.[^a60_ml]
+- Aldebaran, a bright orange star, is about 65 light-years away. Its light reaching you tonight set off around when you were born, if you’re 65.[^sp33]
 
 ### About this age
 
@@ -561,6 +580,7 @@ This page is for fun. For health information at any age, visit:
 [^hb60_2]: [PBS American Masters: 8 interesting facts about Laura Ingalls Wilder](https://www.pbs.org/wnet/americanmasters/8-interesting-facts-about-laura-ingalls-wilder/16581/)
 [^hb60_3]: [Goethe, Dichtung und Wahrheit, Erster Teil, Erstes Buch (zeno.org)](https://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Autobiographisches/Aus+meinem+Leben.+Dichtung+und+Wahrheit/Erster+Teil/Erstes+Buch); [Sigmund Freud, Eine Kindheitserinnerung aus »Dichtung und Wahrheit« (1917), Project Gutenberg](https://www.gutenberg.org/ebooks/29946)
 [^hb60_4]: [Gottesman Libraries, Teachers College, Columbia University: Today in history, Tolkien publishes The Fellowship of the Ring](https://library.tc.columbia.edu/blog/content/2021/july/24605---today-in-history-tolkien-publishes-the-fellowship-of-the-ring.php); [Tolkien Estate: Biography](https://www.tolkienestate.com/life/biography/)
+[^sp33]: [NASA: when dwarfs meet giants](https://science.nasa.gov/universe/stories/quick-reads/when-dwarfs-meet-giants-and-other-true-cosmic-fairy-tales/)
 
 ## Your 70s
 
@@ -580,6 +600,8 @@ This page is for fun. For health information at any age, visit:
     - Nine months later, everyone who had kept practising for 5 hours or more a week was still better than at the start.
 - By 70, you’ve seen about 866 full moons.[^a70_fm]
     - A full moon comes round about every 29.5 days, so there are about 12.4 a year.
+- Halley’s Comet comes round about every 76 years, so a 76th birthday is one Halley lap. It was last seen in 1986 and is due back in 2061.[^sp34]
+    - Each May and October, Earth passes through its dust and we see meteor showers.
 
 ### About this age
 
@@ -617,6 +639,7 @@ This page is for fun. For health information at any age, visit:
 [^hb70_1]: [YourClassical, Composers Datebook: Verdi's Falstaff](https://yourclassical.org/episode/2003/02/09/verdis-falstaff)
 [^hb70_2]: [Smithsonian American Art Museum: Grandma Moses, A Good Day's Work](https://americanart.si.edu/exhibitions/grandma-moses)
 [^hb70_3]: [YourClassical, Composers Datebook: Verdi’s Otello premieres](https://www.yourclassical.org/episode/2026/02/05/composers-datebook-guiseppe-verdi)
+[^sp34]: [NASA: Comet Halley](https://science.nasa.gov/solar-system/comets/1p-halley/)
 
 ## Your 80s
 
@@ -635,6 +658,7 @@ This page is for fun. For health information at any age, visit:
     - Doing both photography and quilting helped too. Quilting alone showed a smaller improvement that wasn’t clear-cut. Social activities without new learning helped less than the researchers expected.
 - At 80, you’ve been round the Sun 80 times, travelling about 75 billion km.[^a80_su]
     - Earth travels about 940 million km in each lap.
+- Happy Uranus birthday! Uranus takes 30,589 Earth days to go round the Sun, so a first “Uranus birthday” is at about 83¾.[^sp35]
 
 ### About this age
 
@@ -669,6 +693,7 @@ This page is for fun. For health information at any age, visit:
 [^a80_co]: [Australian Museum: sulphur-crested cockatoo](https://australian.museum/learn/animals/birds/sulphur-crested-cockatoo/)
 [^hb80_1]: [Binghamton University Libraries: Faust, der Tragödie zweiter Teil (vollendet im Sommer 1831)](https://omeka.binghamton.edu/omeka/items/show/1661); [Goethe, Dichtung und Wahrheit (zeno.org), for his birth date](https://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Autobiographisches/Aus+meinem+Leben.+Dichtung+und+Wahrheit/Erster+Teil/Erstes+Buch); [Faust, Part 1, introduction (Project Gutenberg)](https://www.gutenberg.org/ebooks/3023)
 [^hb80_2]: [Fremantle Press: A.B. Facey](https://fremantlepress.com.au/contributor/a-b-facey/)
+[^sp35]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 90 and beyond
 
@@ -683,6 +708,7 @@ This page is for fun. For health information at any age, visit:
 - By 90, you’ve travelled about 84.6 billion km round the Sun. At 100, it’s about 94 billion km.[^a90_su]
 - In a 10-year study of people aged 18 to 94, everyday feelings grew more positive with age until the mid-60s. Even in the oldest people, they stayed more positive than in young adults.[^a90_em]
 - Memories from your teens and twenties are often the clearest of all, even decades later.[^a90_rb]
+- In May 2024, Ed Dwight flew to space at 90 years and 253 days old, becoming the oldest person to do so. He had been a pilot, and later became a sculptor.[^sp36]
 
 ### About this age
 
@@ -726,3 +752,4 @@ This page is for fun. For health information at any age, visit:
 [^hb90_2]: [Pau Casals Museum: Pablo Casals and the United Nations](https://paucasals.org/en/pablo-casals-and-the-united-nations)
 [^hb90_3]: [Governor-General of Australia: Receiving an anniversary message](https://www.gg.gov.au/about-governor-general/receiving-anniversary-message-governor-general)
 [^hb90_4]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
+[^sp36]: [Guinness World Records: oldest person in space (male)](https://www.guinnessworldrecords.com/world-records/oldest-astronaut-male); [NBC News: Ed Dwight](https://www.nbcnews.com/science/space/ed-dwight-americas-first-black-astronaut-candidate-becomes-oldest-pers-rcna153008)

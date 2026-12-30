@@ -87,6 +87,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Some sugars in breast milk aren’t food for the baby at all. They feed the friendly bacteria in the baby’s gut instead.[^nb11]
   - The baby can’t digest these sugars. They travel down to the gut, where they feed helpful *Bifidobacterium* bacteria.
 - Stroke a newborn’s cheek and they turn towards your finger, looking for a feed. At first they search with a little head shake, turning towards the touch and away again in smaller and smaller swings.[^nb19]
+- Radio messages take about a day to reach Voyager 1, the farthest spacecraft from Earth. In November 2026 it became the first human-made thing to reach one “light-day” away, about 26 billion km.[^sp1]
+    - Voyager 1 launched in 1977 and is still sending messages home.
 
 ### About this age
 
@@ -139,6 +141,7 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
 [^nb19]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx)
 [^nb20]: [StatPearls: Primitive reflexes](https://www.ncbi.nlm.nih.gov/books/NBK554606/); [MedlinePlus: infant reflexes](https://medlineplus.gov/ency/article/003292.htm)
 [^nb21]: [MedlinePlus: Babinski reflex](https://medlineplus.gov/ency/article/003294.htm)
+[^sp1]: [NASA: where are Voyager 1 and 2 now?](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)
 
 ## 1 month
 
@@ -160,6 +163,7 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
   - Newborns do make some tears, just fewer. In one study, tear production went up within the first 2 to 4 weeks.
 - Babies prefer breathing through their nose, but they aren’t stuck with it. With a blocked nose, babies in one study switched to mouth breathing after about 8 seconds.[^m1_6]
   - It was a small study of 19 babies, and older or awake babies switched faster. A stuffy nose is still uncomfortable, so a blocked nose that makes feeding hard is worth a chat with your GP.
+- At about 1 month, your baby has seen the Moon go through all its phases once. From one new Moon to the next takes 29.5 days.[^sp2]
 
 ### About this age
 
@@ -198,6 +202,7 @@ Happy 1 month! This page celebrates your baby, and it isn’t a checklist. For d
 [^m1_9]: [Pregnancy, Birth and Baby: sleep patterns](https://www.pregnancybirthbaby.org.au/babies/sleep-and-settling/sleep-patterns-for-babies)
 [^m1_10]: [Lyamin et al. 2005, Nature (UCLA summary)](https://teams.semel.ucla.edu/sleep-research/publication/animal-behaviour-continuous-activity-cetaceans-after-birth)
 [^m1_11]: [Guinness World Records: shortest lactation period](https://www.guinnessworldrecords.com/world-records/shortest-lactation-period)
+[^sp2]: [NASA: Moon phases](https://science.nasa.gov/moon/moon-phases/)
 
 ## 2 months
 
@@ -221,6 +226,8 @@ Happy 1 month! This page celebrates your baby, and it isn’t a checklist. For d
   - Newborns can turn towards a sound, slowly. Then many go through a quiet patch, before starting again later, much faster. Scientists think the brain is reorganising how it works out where sounds come from.
 - Babies are born with lots of a special “fetal” haemoglobin, built for getting oxygen from the placenta. Once they’re breathing air there’s plenty of oxygen, so the body takes a little break from making red blood cells.[^m2_7]
   - The level gently dips around 2 to 3 months. That’s normal, and doctors have a name for it: the “physiologic nadir”. Then it climbs again.
+- By 2 months, a baby has travelled farther round the Sun than the whole distance from Earth to the Sun: about 157 million km.[^sp3]
+    - Earth carries us about 2.6 million km a day. The Sun is about 150 million km away.
 
 ### About this age
 
@@ -258,6 +265,7 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m2_8]: [Smithsonian’s National Zoo: panda cub at six weeks](https://nationalzoo.si.edu/animals/news/pandastory-six-weeks-old)
 [^m2_9]: [Natural History Museum: ten reasons to love echidnas](https://www.nhm.ac.uk/discover/ten-reasons-to-love-echidnas.html); [NSW Government: echidnas](https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/land-mammals/echidnas)
 [^m2_10]: [Raising Children Network: turn-taking and talking games](https://raisingchildren.net.au/guides/activity-guides/thinking-and-brain-games/turn-taking-talking-games-for-babies-toddlers)
+[^sp3]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/); [NASA: Sun facts](https://science.nasa.gov/sun/facts/)
 
 ## 3 months
 
@@ -277,6 +285,8 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
   - Researchers debate exactly what this means. But it suggests babies have some idea that hidden things still exist, long before they can search for them.
 - Babies everywhere love baby talk. In a study of babies from 16 countries, babies everywhere preferred it, even though every recording was in American English.[^m3_5]
   - The study was run in dozens of labs at once. Babies listened longer to the sing-song, high-pitched way adults talk to babies, even in recordings of American English. Baby talk seems to say: “This speech is for you!”
+- Happy Mercury birthday! Mercury goes round the Sun every 88 days, so a baby has their first “Mercury birthday” just before 3 months.[^sp4]
+    - Mercury is the smallest planet and the closest to the Sun.
 
 ### About this age
 
@@ -312,6 +322,7 @@ Happy 3 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m3_7]: [Skelton et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9314692/)
 [^m3_8]: [Australian Antarctic Program: emperor penguin breeding cycle](https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/)
 [^m3_9]: [Raising Children Network: turn-taking and talking games](https://raisingchildren.net.au/guides/activity-guides/thinking-and-brain-games/turn-taking-talking-games-for-babies-toddlers)
+[^sp4]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 
 ## 4 months
@@ -334,6 +345,7 @@ Happy 3 months! This page celebrates your baby, and it isn’t a checklist. For 
   - First come coos, the soft vowel sounds like “ooh” and “aah”. Then consonants join in. Repeated syllables like “bababa” usually follow at around 6 months, and babies hearing two languages start at about the same age.
 - The rooting reflex is saying goodbye.[^16]
   - Newborns turn towards a touch on the cheek, looking for a feed. By about 4 months, most babies no longer do this automatically. They turn because they want to.
+- At 4 months, Earth has carried your baby a third of the way round the Sun, about 310 million km.[^sp5]
 
 ### About this age
 
@@ -408,6 +420,7 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^21]: [Qiu, Mori & Miller 2015, “Diffusion tensor imaging for understanding brain development in early life”, Annual Review of Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC4474038/)
 
 [^22]: [RSPCA (UK): pregnant rabbits](https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/health/pregnancy)
+[^sp5]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 5 months
 
@@ -427,6 +440,8 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
     - Newborns grip anything placed in their palm. As the thinking parts of the brain take over, babies start reaching and grabbing because they want to.
 - The “fencing” pose usually fades at about 5 to 7 months.[^m5_5]
     - When a young baby turns their head to one side, the arm on that side stretches out and the other arm bends, like a fencer. Doctors call it the tonic neck reflex.
+- In 5 months, astronauts on the space station have watched about 2,400 sunrises.[^sp6]
+    - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day.
 
 ### About this age
 
@@ -461,6 +476,7 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m5_5]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx)
 [^m5_6]: [Raising Children Network: 4 to 5 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/4-5-months)
 [^m5_7]: [Australian Koala Foundation: koala life cycle](https://savethekoala.com/about-koalas/life-cycle-koala/)
+[^sp6]: [NASA: space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/)
 
 ## 6 months
 
@@ -484,6 +500,8 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
     - It’s called the Moro reflex. As it fades, babies are less likely to startle themselves awake.
 - Babies are born with their own supply of iron, built up in the womb. It runs low at about 6 months, around the time many babies are ready for solid food.[^m6_ir]
 - Until about 4 to 6 months, babies have a “tongue-thrust” reflex: put something on their tongue and it gets pushed straight back out.[^m6_ir]
+- Half a lap! At 6 months, Earth is on the far side of the Sun from where it was on your baby’s birthday.[^sp7]
+    - Mercury has already been round twice: its second “birthday” came at about 5¾ months.
 
 ### About this age
 
@@ -524,6 +542,7 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m6_10]: [Pregnancy, Birth and Baby: 6 months old](https://www.pregnancybirthbaby.org.au/babies/growth-and-development/babys-growth-and-development-6-months-old)
 [^m6_ir]: [Pregnancy, Birth and Baby: introducing solid food](https://www.pregnancybirthbaby.org.au/babies/feeding-and-nutrition/introducing-solid-food)
 [^m6_sw]: [Pregnancy, Birth and Baby: babies and swimming](https://www.pregnancybirthbaby.org.au/parenting-and-family/family-safety/babies-and-swimming)
+[^sp7]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 7 months
 
@@ -543,6 +562,7 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
     - So if you’re wondering what colour your baby’s eyes will be, it’s worth waiting until after their first birthday.
 - Around now, a baby’s imagination comes alive, and they get better at remembering favourite people, toys and books.[^m7_5]
     - Around the same age, many babies start to get upset when a favourite person leaves the room.
+- A Venus birthday is coming up. Venus takes 224.7 days to go round the Sun, so a baby’s first “Venus birthday” is at about 7½ months.[^sp8]
 
 ### About this age
 
@@ -577,6 +597,7 @@ Happy 7 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m7_6]: [Raising Children Network: 7 to 8 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/7-8-months)
 [^m7_7]: [Australian Koala Foundation: koala life cycle](https://savethekoala.com/about-koalas/life-cycle-koala/)
 [^m7_8]: [Raising Children Network: how communication develops](https://raisingchildren.net.au/babies/connecting-communicating/communicating/talking-with-babies-toddlers)
+[^sp8]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 8 months
 
@@ -598,6 +619,8 @@ Happy 7 months! This page celebrates your baby, and it isn’t a checklist. For 
     - It can sound like your baby is telling you a long, serious story in a language you don’t quite speak.
 - Babies who see signing every day may make their first sign anywhere from about 8 to 16 months.[^m8_6]
     - In Australia, that might be Auslan. Babies usually understand many more signs, or words, than they can make.
+- Since your baby was born, the Moon has drifted about 2½ cm farther from Earth.[^sp9]
+    - It moves away about 3.8 cm a year. Scientists measure this by bouncing lasers off mirrors that Apollo astronauts left on the Moon.
 
 ### About this age
 
@@ -634,6 +657,7 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m8_7]: [Raising Children Network: 7 to 8 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/7-8-months); [Simply Psychology: object permanence](https://www.simplypsychology.org/object-permanence.html)
 [^m8_8]: [Raising Children Network: 8 to 9 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/8-9-months)
 [^m8_9]: [ElephantVoices: trunk-sucking](https://www.elephantvoices.org/the-elephant-ethogram/trunk-sucking)
+[^sp9]: [NASA Goddard: measuring the Moon’s distance](https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html)
 
 ## 9 months
 
@@ -653,6 +677,8 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
     - They may also turn when they hear their name, or look for a familiar person or toy when you name it.
 - The side front teeth often arrive around now, after the two middle ones. Every child’s timing is different.[^m9_5]
     - In Australian health guidance, the top side front teeth usually arrive somewhere between about 9 and 13 months, and the bottom ones between about 10 and 16 months, so “around now” covers a wide range.
+- A 9-month-old has had three Mercury birthdays. The third was at about 8¾ months.[^sp10]
+    - A year on Mercury is just 88 days.
 
 ### About this age
 
@@ -688,6 +714,7 @@ Happy 9 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m9_6]: [Raising Children Network: 8 to 9 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/8-9-months)
 [^m9_7]: [Australian Museum: eastern grey kangaroo](https://australian.museum/learn/animals/mammals/eastern-grey-kangaroo/)
 [^m9_8]: [Raising Children Network: turn-taking and talking games](https://raisingchildren.net.au/guides/activity-guides/thinking-and-brain-games/turn-taking-talking-games-for-babies-toddlers)
+[^sp10]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 10 months
 
@@ -707,6 +734,8 @@ Happy 9 months! This page celebrates your baby, and it isn’t a checklist. For 
     - At this age, many babies respond to simple instructions, like crawling to you when you say “come here” and hold out your arms.
 - Many babies are less wary of strangers than they were a month or two ago.[^m10_5]
     - Worry about strangers often peaks a little earlier, then eases. Every baby is different.
+- In 10 months, the whole Solar System has travelled about 5 billion km around the Milky Way.[^sp11]
+    - Even at about 720,000 km an hour, one lap of the galaxy takes about 230 million years.
 
 ### About this age
 
@@ -739,6 +768,7 @@ Happy 10 months! This page celebrates your baby, and it isn’t a checklist. For
 [^m10_4]: [Woolfe et al. 2010](https://openaccess.city.ac.uk/id/eprint/2218/); [Raising Children Network: 10 to 11 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/10-11-months)
 [^m10_5]: [Raising Children Network: 10 to 11 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/10-11-months)
 [^m10_6]: [Australian Museum: bare-nosed wombat](https://australian.museum/learn/animals/mammals/bare-nosed-wombat/)
+[^sp11]: [NASA: Sun facts](https://science.nasa.gov/sun/facts/)
 
 ## 11 months
 
@@ -758,6 +788,7 @@ Happy 10 months! This page celebrates your baby, and it isn’t a checklist. For
     - At around 11 to 12 months, many babies point at something and then look at you, as if to say: “Look at that!” They also look at what you point to.
 - Pretend play may start around now, like pretending to drink from an empty cup.[^m11_4]
     - It’s one of the first signs of imagination: using an object as if it were something else.
+- By 11 months, your baby is halfway to their first Mars birthday. A year on Mars is 687 Earth days.[^sp12]
 
 ### About this age
 
@@ -791,6 +822,7 @@ Happy 11 months! This page celebrates your baby, and it isn’t a checklist. For
 [^m11_4]: [Raising Children Network: 11 to 12 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/11-12-months)
 [^m11_5]: [University of Cambridge: wild meerkats school their young](https://www.cam.ac.uk/research/news/wild-meerkats-school-their-young)
 [^m11_6]: [Caselli, Lieberman & Pyers 2020](https://sites.bu.edu/lavalab/files/2020/05/Caselli-Lieberman-Pyers-2020.pdf); [Auslan Signbank](https://www.auslan.org.au/)
+[^sp12]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 12 months
 
@@ -810,6 +842,7 @@ Happy 11 months! This page celebrates your baby, and it isn’t a checklist. For
     - Just like spoken first words, early signs are for the people and things that matter most to a baby.
 - The toe-fan reflex usually fades somewhere between 1 and 2 years.[^m12_4]
     - Stroke the sole of a baby’s foot and their big toe points up while the others fan out. When it fades, the toes curl down instead, like an adult’s.
+- One lap of the Sun: about 940 million km. In the same time, a baby has also had four Mercury birthdays and one Venus birthday.[^sp13]
 
 ### About this age
 
@@ -844,6 +877,7 @@ Happy first birthday! This page celebrates your child, and it isn’t a checklis
 [^m12_6]: [Radiopaedia: ossification centres of the wrist](https://radiopaedia.org/articles/ossification-centres-of-the-wrist)
 [^m12_7]: [Royal Children’s Hospital Melbourne: iron deficiency](https://www.rch.org.au/clinicalguide/guideline_index/iron_deficiency/)
 [^m12_8]: [Australian Koala Foundation: koala life cycle](https://savethekoala.com/about-koalas/life-cycle-koala/)
+[^sp13]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 15 months
 
@@ -861,6 +895,7 @@ Happy first birthday! This page celebrates your child, and it isn’t a checklis
     - It’s called the anterior fontanelle. The bones around it keep growing for years, giving the brain room to grow.
 - Little ones may grow in bursts: up to 2.5 cm in one go, then days or weeks with no growth at all.[^m15_4]
     - In the study, researchers measured babies very often, some every day. Not every scientist agrees that growth really happens in sudden jumps, so it’s still being debated.
+- Around now come a fifth Mercury birthday, at about 14½ months, and a second Venus birthday, at about 14¾ months.[^sp14]
 
 ### About this age
 
@@ -895,6 +930,7 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m15_5]: [Raising Children Network: 12 to 15 months](https://raisingchildren.net.au/toddlers/development/development-tracker-1-3-years/12-15-months)
 [^m15_6]: [Raising Children Network: language 0 to 8](https://raisingchildren.net.au/babies/development/language-development/language-development-0-8)
 [^m15_7]: [Australian Museum: bare-nosed wombat](https://australian.museum/learn/animals/mammals/bare-nosed-wombat/)
+[^sp14]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 18 months
 
@@ -916,6 +952,8 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
     - In one study of deaf children learning British Sign Language at home, new signs suddenly came much faster at around this age.
 - About 6 in 10 preschoolers in surveys in the US and the Netherlands had a favourite cuddly toy or blanket.[^m18_7]
     - Children want it most at bedtime, when they’re tired or unwell, at stressful moments, and on long trips away from home. Many need it with them even when their parents are right there.
+- An 18-month-old has seen about 18 full moons, and the Moon is now almost 6 cm farther away than on the day they were born.[^sp15]
+    - The Moon drifts about 3.8 cm farther from Earth every year.
 
 ### About this age
 
@@ -954,6 +992,7 @@ Happy 18 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m18_8]: [Gopnik 2010](https://gwern.net/doc/psychology/2010-gopnik.pdf); [Doan et al. 2015](https://www.pure.ed.ac.uk/ws/portalfiles/portal/19662577/Doan_Denison_ET_AL_2015_Learning_to_reason_about_desires_An_infant_training_study.pdf)
 [^m18_9]: [Plotnik, de Waal & Reiss 2006, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/)
 [^m18_10]: [Australian Museum: eastern grey kangaroo](https://australian.museum/learn/animals/mammals/eastern-grey-kangaroo/)
+[^sp15]: [NASA: Moon phases](https://science.nasa.gov/moon/moon-phases/); [NASA Goddard: measuring the Moon’s distance](https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html)
 
 ## 21 months
 
@@ -973,6 +1012,8 @@ Happy 18 months! This page celebrates your toddler, and it isn’t a checklist. 
     - The canines usually arrive somewhere between about 16 and 23 months.
 - While sitting on a small mat, a toddler asked to pass it over may tug at it without getting off first.[^m21_6]
     - It takes time to understand that your own body can be in the way. In one study of children aged 18 to 26 months, every child made at least one mistake like this, and the mistakes got rarer with age.
+- A Mars birthday is coming! A year on Mars lasts 687 Earth days, so the first “Mars birthday” is at about 22½ months.[^sp16]
+    - Mars is the red planet. Its year is nearly twice as long as ours.
 
 ### About this age
 
@@ -1006,6 +1047,7 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m21_5]: [DeLoache et al. 2004, press release](https://www.eurekalert.org/news-releases/789242)
 [^m21_6]: [Brownell et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC3351035)
 [^m21_7]: [Australian Museum: southern cassowary](https://australian.museum/learn/animals/birds/southern-cassowary/)
+[^sp16]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 2 years
 
@@ -1027,6 +1069,8 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
     - That’s 20 teeth. Adults have 32. Some of those adult teeth are already growing, hidden in the jaw, at birth.
 - When children ask “why?”, they really want to know. Given a real explanation, they tend to agree or ask a follow-up question. Given a non-answer, they ask again, or offer their own explanation.[^m2y_6]
     - Researchers looked at everyday conversations with children aged 2 to 4, and ran a lab study with 3- to 5-year-olds. Children reacted differently depending on whether they got a real explanation, which suggests they’re actively hunting for one.
+- Light that left Earth on your child’s birthday is now 2 light-years away: nearly halfway to the nearest star.[^sp17]
+    - The closest star after the Sun, Proxima Centauri, is about 4¼ light-years away. A light-year is about 9.5 million million km.
 
 ### About this age
 
@@ -1065,6 +1109,7 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
 [^m2y_7]: [MSD Manual Professional: perinatal anaemia](https://www.msdmanuals.com/professional/pediatrics/perinatal-hematologic-disorders/perinatal-anemia)
 [^m2y_8]: [Australian Museum: Tasmanian devil](https://australian.museum/learn/animals/mammals/tasmanian-devil/)
 [^m2y_bc]: [Raising Children Network: playing with balls](https://raisingchildren.net.au/guides/activity-guides/movement/playing-with-balls-activity); [Raising Children Network: development at 2 to 3 years](https://raisingchildren.net.au/toddlers/development/development-tracker-1-3-years/2-3-years)
+[^sp17]: [NASA Imagine the Universe: the nearest star](https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html)
 
 ## 2½ years
 
@@ -1080,6 +1125,7 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
     - Family members understand more because they know a child’s words and what they’re likely to be talking about. In one large study, parents rated how well different people understood their child, and the gap between family and strangers shrank as children grew. Clear speech keeps developing right through the primary school years.
 - Being wary of new foods is normal at this age. Scientists call it food neophobia.[^m30_3]
     - Tasting a new food again and again, without pressure, helps children come to like it. In one school study, children who were simply offered a taste of red capsicum every day for 8 days liked it more and ate more of it afterwards. Children promised a sticker for eating it didn’t change as much.[^m30_4]
+- Two space birthdays around now: a 10th Mercury birthday at about 2 years 5 months, and a 4th Venus birthday at about 2½.[^sp18]
 
 ### About this age
 
@@ -1117,6 +1163,7 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m30_7]: [Yow et al. 2018, Bilingualism: Language and Cognition](https://www.cambridge.org/core/journals/bilingualism-language-and-cognition/article/codeswitching-as-a-marker-of-linguistic-competence-in-bilingual-children/DE93C61F10B151AD5EC248E8D0EB5006)
 [^m30_kb]: [Australian Museum: laughing kookaburra](https://australian.museum/learn/animals/birds/laughing-kookaburra/)
 [^m30_kk]: [KidsHealth: reflexes](https://kidshealth.org/en/parents/reflexes.html); [Frontiers for Young Minds: reflexes](https://kids.frontiersin.org/articles/10.3389/frym.2017.00010)
+[^sp18]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 3 years
 
@@ -1140,6 +1187,8 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - In the study, 64 children had four routine check-up procedures with their mother, their blanket, both, or neither. Children with no comfort at all were the most upset, so the researchers suggest children shouldn’t be examined without one.
 - Nearly a third of young children develop an extremely intense interest in one thing, such as trains, trucks, dinosaurs or tea sets.[^m3y_in]
     - In these studies, boys were more likely than girls to have one. The researchers point out that toys like dinosaur models and bug-collecting kits are often marketed to boys, and that parents’ expectations may play a part too.
+- Since your child was born, the space station has circled Earth about 17,500 times.[^sp19]
+    - Astronauts on board see 16 sunrises and 16 sunsets every day.
 
 ### About this age
 
@@ -1179,6 +1228,7 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
 [^m3y_an1]: [NOAA Fisheries: common bottlenose dolphin](https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin)
 [^m3y_bl]: [Ybarra, Passman & Eisenberg 2000, Journal of Consulting and Clinical Psychology](https://pubmed.ncbi.nlm.nih.gov/10780133/)
 [^m3y_in]: [DeLoache, Simcock & Macari 2007, Developmental Psychology](https://pubmed.ncbi.nlm.nih.gov/18020834/); [Alexander et al. 2008, Cognitive Development](https://www3.nd.edu/~kkelley/publications/articles/Alexander_Johnson_Leibham_Kelley_CD_2008.pdf)
+[^sp19]: [NASA: space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/)
 
 ## 3½ years
 
@@ -1194,6 +1244,7 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
     - This is a big part of what scientists call “theory of mind”: understanding that other people have their own thoughts, wishes and beliefs, which can be different from yours. Understanding “false belief” is one piece of it. A big review pulled together 178 studies of it. In every country studied, children went from mostly getting it wrong to mostly getting it right during the preschool years, though the age varied a little between countries.
 - By about 4, many children love tricking people and telling you about it: “Mum thought I was asleep!”[^m42_2]
     - A trick only works if you know someone else can believe something that isn’t true. At the same time, children start to worry about being tricked themselves.
+- A second Mars birthday is coming, at about 3¾ years. A year on Mars is 687 Earth days.[^sp20]
 
 ### About this age
 
@@ -1224,6 +1275,7 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m42_2]: [Raising Children Network: 3 to 4 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/3-4-years)
 [^m42_4]: [Clayton, Dally & Emery 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2346514/)
 [^m42_5]: [Simply Psychology: theory of mind](https://www.simplypsychology.org/theory-of-mind.html); [Wellman et al. 2001](https://pubmed.ncbi.nlm.nih.gov/11405571/)
+[^sp20]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 4 years
 
@@ -1241,6 +1293,7 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - In “don’t peek” experiments, a child is left alone with a hidden toy and asked not to look. Most peek. Asked about it later, many say they didn’t, but younger children often give themselves away by naming the toy.
 - Whether swimming lessons start at 2, 3 or 4, children tend to gain water confidence and basic swimming skills at about 4, and swim freestyle at about 5½.[^m4y_sw]
     - Swimming often, in lessons or just for fun, helps children do better in lessons. Floaties can give a false sense of how safe a child is in the water, so a grown-up still needs to stay within reach.
+- Light from Proxima Centauri, the nearest star after the Sun, takes about 4¼ years to reach us. The light arriving tonight set off just before your child was born.[^sp21]
 
 ### About this age
 
@@ -1281,6 +1334,7 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
 [^m4y_an1]: [PBS Nature: gorilla fact sheet](https://www.pbs.org/wnet/nature/blog/gorilla-fact-sheet); [Dian Fossey Gorilla Fund: gorilla night routines](https://gorillafund.org/gorilla-night-routines/)
 [^m4y_ly]: [Wilson, Smith & Ross 2003, Social Development](https://doi.org/10.1111/1467-9507.00220); [Evans & Lee 2013, Developmental Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3788848/)
 [^m4y_sw]: [Royal Life Saving Society Australia: when is the right time to learn to swim?](https://www.royallifesaving.com.au/about/news-and-updates/news/When-is-the-right-time-for-children-to-learn-to-swim); [Pregnancy, Birth and Baby: babies and swimming](https://www.pregnancybirthbaby.org.au/parenting-and-family/family-safety/babies-and-swimming)
+[^sp21]: [NASA Imagine the Universe: the nearest star](https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html)
 
 ## 4½ years
 
@@ -1296,6 +1350,8 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
     - Most children under 3 have flat feet. Arches usually appear on their own as children grow, and arch supports don’t help an arch form. See a doctor if feet are painful or stiff, or one foot is different from the other.
 - Children are happy to have their toys copied, except the one they cuddle at bedtime.[^m54_3]
     - Researchers showed children aged 3 to 6 a “copying machine” that seemed to make exact copies of objects (it was really a magic trick). Children were happy with copies of ordinary toys. But when it came to the special toy or blanket they took to bed, a quarter refused to have it copied at all, and most of the others wanted the original back.
+- Alpha Centauri looks like one star, but it’s really two stars close together. Their light takes about 4⅓ years to reach us, so tonight’s starlight set off around the time your child was born.[^sp22]
+    - A third, small star in the same family, Proxima Centauri, is the nearest star to the Sun.
 
 ### About this age
 
@@ -1329,6 +1385,7 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m54_4]: [Raising Children Network: 4 to 5 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/4-5-years)
 [^m54_5]: [Australian Museum: emu](https://australian.museum/learn/animals/birds/emu/)
 [^m54_an1]: [National Geographic: chimpanzee](https://www.nationalgeographic.com/animals/mammals/facts/chimpanzee); [Stanton et al. 2017, Journal of Human Evolution](https://pmc.ncbi.nlm.nih.gov/articles/PMC5659293/)
+[^sp22]: [NASA Imagine the Universe: the nearest star](https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html)
 
 ## 5 years
 
@@ -1348,6 +1405,7 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - If you played the [card game at 3](../3-years/#try-this), this is a fun one to repeat.
 - Big passions for topics like dinosaurs or horses often fade once school starts. Researchers think it’s partly because there’s less free time, and so many new things to be interested in.[^m5y_in]
     - In a study of 211 four-year-olds, children were more likely to keep up an interest when their families had time for free play and enjoyed learning things together.
+- By a 5th birthday, a child has had about 20 Mercury birthdays. The 20th came at about 4 years 10 months.[^sp23]
 
 ### About this age
 
@@ -1384,6 +1442,7 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 [^m5y_6]: [Raising Children Network: 5 to 6 years](https://raisingchildren.net.au/school-age/development/development-tracker/5-6-years)
 [^m5y_7]: [Sayigh et al. 2023, PNAS](https://pubmed.ncbi.nlm.nih.gov/37364108/); [King & Janik 2013, PNAS](https://pubmed.ncbi.nlm.nih.gov/23878217/)
 [^m5y_in]: [Alexander et al. 2008, Cognitive Development](https://www3.nd.edu/~kkelley/publications/articles/Alexander_Johnson_Leibham_Kelley_CD_2008.pdf); [Johnson et al. 2004, Cognitive Development](https://groups.psych.northwestern.edu/biothought/articles/johnson%202004.pdf)
+[^sp23]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## Older children (5 to 7)
 
@@ -1406,6 +1465,7 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
     - Our brains are built to treat a thing and its mirror image as the same: a cup is a cup whichever way the handle points. Letters and numbers are one of the few things where the direction matters, so children have to learn to switch that habit off.
 - Learning to read changes the brain. A small patch at the back of the left side starts to specialise in written words.[^m57_rd]
     - The study compared adults who learned to read as children, adults who learned later, and adults who never had the chance to learn. Most of the changes happened even in people who learned to read as adults.
+- The two Voyager spacecraft each carry a golden record of sounds and greetings from Earth, in 55 languages. The English greeting says: “Hello from the children of planet Earth.”[^sp24]
 
 ### About this age
 
@@ -1448,3 +1508,4 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 [^m57_mw]: [Fischer 2025, Cortex](https://pubmed.ncbi.nlm.nih.gov/39613563/)
 [^m57_rd]: [Dehaene et al. 2010, Science](https://pubmed.ncbi.nlm.nih.gov/21071632/)
 [^m57_sl]: [Australian Government Department of Health: physical activity and sleep, 5 to 17 years](https://www.health.gov.au/topics/physical-activity-and-exercise/physical-activity-and-exercise-guidelines-for-all-australians/recommendations-for-children-and-young-people-5-to-17-years)
+[^sp24]: [NASA: Golden Record contents](https://science.nasa.gov/mission/voyager/golden-record-contents/); [NASA: Golden Record greetings](https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/)

@@ -16,6 +16,8 @@
     - It slows down again later in pregnancy, to about 130 beats a minute by birth.
 - Around 8 to 10 weeks, the word for your baby changes from “embryo” to “fetus”. Fetus comes from Latin, and it means “offspring”.[^pw8_5]
 - At 4 weeks of pregnancy, your baby was only about 2 mm long, the size of a poppy seed. Since then, they’ve grown through a sesame seed, a lentil and a blueberry, all the way to a raspberry.[^pw8_9]
+- In the 8 weeks since your pregnancy count began, Earth has carried you about 144 million km around the Sun. That’s almost the whole distance from Earth to the Sun.[^sp37]
+    - Earth travels about 2.6 million km a day on its lap round the Sun. The Sun is about 150 million km away.
 
 ### About this age
 
@@ -54,6 +56,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw8_sd]: [Australian Museum: common seadragon](https://australian.museum/learn/animals/fishes/weedy-seadragon-phyllopteryx-taeniolatus/)
 [^pw8_9]: [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic); [NHS Best Start in Life: week 4](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-4/)
 [^pw8_10]: [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+[^sp37]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/); [NASA: Sun facts](https://science.nasa.gov/sun/facts/)
 
 ## 12 weeks pregnant
 
@@ -73,6 +76,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Tiny fingernails are growing, and the fingers and toes are separating.[^pw12_4]
 - Left or right hand? Babies already prefer one hand from about 10 weeks.[^pw12_5]
     - In a study from Northern Ireland, researchers followed up children who had been seen sucking their thumb on a scan before birth. All 60 who sucked their right thumb grew up right-handed. Of the 15 who sucked their left thumb, 10 grew up left-handed.
+- Mercury, the fastest planet, takes 88 days to go round the Sun. At 12 weeks (84 days), it has almost finished a whole lap since your pregnancy count began.[^sp38]
 
 ### About this age
 
@@ -108,6 +112,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw12_9]: [Raising Children Network: 12 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/12-weeks)
 [^pw12_10]: [Wiktionary: trimester](https://en.wiktionary.org/wiki/trimester); [NHS Best Start in Life: week 12](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/); [Dictionary.com: trimester](https://www.dictionary.com/browse/trimester)
 [^pw12_11]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
+[^sp38]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 16 weeks pregnant
 
@@ -132,6 +137,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - A soft, fine hair called lanugo is growing all over your baby’s body. Most of it falls out before birth.[^pw16_7]
     - Lanugo comes from the Latin word for wool.
 - Your baby floats in about 180 ml of amniotic fluid, about three-quarters of a cup.[^pw16_13]
+- Since your baby was conceived, about 14 weeks ago, Mercury has gone all the way round the Sun. A year on Mercury is just 88 days.[^sp39]
 
 ### About this age
 
@@ -168,6 +174,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw16_12]: [Castiello et al. 2010, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/20949058/)
 [^pw16_13]: [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks)
 [^pw16_14]: [Wiktionary: quickening](https://en.wiktionary.org/wiki/quickening); [Wiktionary: quick](https://en.wiktionary.org/wiki/quick); [Dictionary.com: quick](https://www.dictionary.com/browse/quick)
+[^sp39]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 20 weeks pregnant
 
@@ -190,6 +197,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby’s bone marrow is starting to make blood cells.[^pw20_7]
 - If your baby is a girl, she already has eggs in her ovaries.[^pw20_7]
 - Your baby is building up brown fat, a special kind of fat that will help keep them warm after birth.[^pw20_7]
+- Halfway! Meanwhile, the whole Solar System has travelled about 2.4 billion km around the centre of our galaxy, the Milky Way.[^sp40]
+    - The Sun takes the planets round the galaxy at about 720,000 km an hour. Even so, one lap takes about 230 million years.
 
 ### About this age
 
@@ -226,6 +235,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw20_12]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy); [NHS Best Start in Life: week 15](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-15/)
 [^pw20_13]: [NHS Best Start in Life: week 20](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-20/); [Raising Children Network: 20 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/20-weeks)
 [^pw20_14]: [Raising Children Network: preparing children for a new baby](https://raisingchildren.net.au/pregnancy/preparing-for-a-baby/relationships/new-baby-preparing-children); [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
+[^sp40]: [NASA: Sun facts](https://science.nasa.gov/sun/facts/)
 
 ## 24 weeks pregnant
 
@@ -247,6 +257,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - The researchers filmed babies from 21 to 33 weeks with 4D ultrasound. When the mother talked, babies moved their arms and head less, as if they were listening. Older babies were more likely to respond by touching their own body, crossing their arms or yawning.
 - Faces are getting more complicated. In a small study that followed two babies, between 24 and 35 weeks, their face movements started to combine into recognisable expressions, like a “cry face” or a “laughter face”.[^pw24_5]
 - The taste buds are becoming more sensitive.[^pw24_3]
+- By 24 weeks, Earth has travelled almost halfway round the Sun since your pregnancy count began: about 430 million km.[^sp41]
 
 ### About this age
 
@@ -277,6 +288,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw24_ko]: [Australian Museum: koala](https://australian.museum/learn/animals/mammals/koala/)
 [^pw24_7]: [Raising Children Network: 24 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/24-weeks)
 [^pw24_8]: [Reissland et al. 2014, Developmental Psychobiology](https://pubmed.ncbi.nlm.nih.gov/24752616/)
+[^sp41]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 28 weeks pregnant
 
@@ -297,6 +309,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby may still get the hiccups. They’re caused by the diaphragm tightening, and they’re perfectly normal.[^pw28_6]
 - Flavours from your food reach your baby. In one study, babies whose mothers drank carrot juice in late pregnancy pulled fewer faces at carrot-flavoured cereal months later.[^pw28_cj]
     - Some mothers drank carrot juice for several weeks near the end of pregnancy, and others drank water. Babies swallow the fluid around them, which carries flavours from food.
+- In 28 weeks, astronauts on the space station have seen more than 3,000 sunrises.[^sp42]
+    - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day.
 
 ### About this age
 
@@ -331,6 +345,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw28_9]: [Raising Children Network: 28 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/28-weeks)
 [^pw28_10]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
 [^pw28_cj]: [Mennella et al. 2001, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/11389286/)
+[^sp42]: [NASA: space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/)
 
 ## 32 weeks pregnant
 
@@ -353,6 +368,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - REM sleep is the stage when the eyes flicker and the brain is busy. It stays high after birth, which is why newborns twitch and smile in their sleep. By age 3, only about a fifth of sleep is REM.
 - The hip-wiggle reflex is already there by 32 weeks.[^pw32_hip]
     - After birth, stroke down one side of your baby’s back and their hip swings towards your finger (try it on the [Newborn page](../newborn/)). Doctors think this wiggle may help babies wriggle into position for birth.
+- Happy Venus birthday! A year on Venus is 224.7 Earth days, and 32 weeks is 224 days. So since your pregnancy count began, Venus has gone once round the Sun.[^sp43]
 
 ### About this age
 
@@ -387,6 +403,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw32_11]: [Taronga Zoo: chimpanzee](https://www.taronga.org.au/wildlife-and-conservation/animals/detail/chimpanzee)
 [^pw32_rem]: [REM sleep review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9602694/); [Pregnancy, Birth and Baby: sleep patterns](https://www.pregnancybirthbaby.org.au/babies/sleep-and-settling/sleep-patterns-for-babies)
 [^pw32_hip]: [StatPearls: Primitive reflexes](https://www.ncbi.nlm.nih.gov/books/NBK554606/)
+[^sp43]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 36 weeks pregnant
 
@@ -408,6 +425,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - Researchers shone three dots of red light through the belly: two on top, like eyes, and one below, like a mouth. A liking for faces seems to start before birth. (The researchers ask: please don’t shine bright lights at your bump.)
 - In one study at 36 weeks, babies whose mother had been chatting went still for a few seconds when she started reading aloud, as if listening.[^pw36_vo]
     - That’s one way researchers know babies are listening. Within hours of birth, newborns already prefer their mother’s voice to others.
+- In 36 weeks, the space station has circled Earth about 4,000 times.[^sp44]
+    - Astronauts on board see a sunrise every 90 minutes, 16 a day.
 
 ### About this age
 
@@ -443,6 +462,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw36_11]: [Raising Children Network: 36 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/36-weeks)
 [^pw36_fc]: [Reid et al. 2017, Current Biology](https://doi.org/10.1016/j.cub.2017.05.044); [Lancaster University news](https://www.lancaster.ac.uk/sci-tech/about-us/news/archive/2017/jun/babies-preference-for-faces-begins-before-birth-/index.php)
 [^pw36_vo]: [Voegtline et al. 2013, near-term fetal response to maternal voice](https://pmc.ncbi.nlm.nih.gov/articles/PMC3858412); [Ullal-Gupta et al. 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3759965)
+[^sp44]: [NASA: space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/)
 
 ## 40 weeks pregnant
 
@@ -466,6 +486,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - Scientists call this microchimerism. It works both ways: some of your cells cross into your baby too. Baby cells have been found in many parts of mothers’ bodies, and researchers are studying what they do there. One idea is that they may help with things like healing wounds. A famous study in 1996 found cells from sons in their mothers’ blood up to 27 years after birth.
 - Your baby’s first poo is waiting. It’s sticky and dark green, and it’s made of everything they’ve swallowed in the womb, including fluid and fine hair.[^pw40_5]
 - Some babies are born covered in white, creamy vernix, and for others it’s mostly gone. Babies born after their due date often have dry, peeling skin, which comes off by itself after a few days.[^pw40_6]
+- Over a whole pregnancy, the Moon drifts about 3 cm farther from Earth.[^sp45]
+    - It moves away about 3.8 cm a year. Scientists measure this by bouncing lasers off mirrors that Apollo astronauts left on the Moon.
 
 ### About this age
 
@@ -502,3 +524,4 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw40_11]: [Cómitre-Mariano et al. 2022, iScience (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8762399/); [Fjeldstad et al. 2020, Obstetric Medicine (review, University of Oslo)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7543167/); [Boddy et al. 2015, BioEssays (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/); [Bianchi et al. 1996, PNAS](https://pubmed.ncbi.nlm.nih.gov/8570620/)
 [^pw40_12]: [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks)
 [^pw40_sw]: [Bergsjø et al. 1990, Acta Obstetricia et Gynecologica Scandinavica](https://pubmed.ncbi.nlm.nih.gov/2220340/)
+[^sp45]: [NASA Goddard: measuring the Moon’s distance](https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html)
