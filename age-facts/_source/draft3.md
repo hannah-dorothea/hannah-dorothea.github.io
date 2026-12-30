@@ -220,7 +220,7 @@ Happy 1 month! This page celebrates your baby, and it isn’t a checklist. For d
 - Around 2 months, many babies seem to stop turning towards sounds for a while.[^m2_6]
   - Newborns can turn towards a sound, slowly. Then many go through a quiet patch, before starting again later, much faster. Scientists think the brain is reorganising how it works out where sounds come from.
 - Babies are born with lots of a special “fetal” haemoglobin, built for getting oxygen from the placenta. Once they’re breathing air there’s plenty of oxygen, so the body takes a little break from making red blood cells.[^m2_7]
-  - The level gently dips around 2 to 3 months. That’s normal, and doctors have a name for it: the “physiologic nadir”. Then it climbs again. By age 2, less than 1% of a child’s haemoglobin is the fetal kind.
+  - The level gently dips around 2 to 3 months. That’s normal, and doctors have a name for it: the “physiologic nadir”. Then it climbs again.
 
 ### About this age
 
@@ -693,12 +693,12 @@ Happy 9 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 **Intro:** First words (or signs) are on the way, and so are some big questions for science.
 
-**Drawing:** a hill with a round character trying to climb it. A triangle behind it pushes it up the hill, labelled “helper”, and a square above it pushes it down, labelled “hinderer”. **Caption:** The “hill” puppet show. In a famous 2007 study, babies mostly reached for the helper afterwards. In 2025, a much bigger repeat of the study, with babies from five continents, found no preference.[^m10_1]
+**Drawing:** a hill with a round character trying to climb it. A triangle behind it pushes it up the hill, labelled “helper”, and a square above it pushes it down, labelled “hinderer”. **Caption:** The “hill” show. In a famous 2007 study, babies mostly reached for the helper afterwards. In 2025, a much bigger repeat of the study, with babies from five continents, found no preference.[^m10_1]
 
 ### Fun facts
 
-- Science changes its mind sometimes. In 2007, babies of 6 and 10 months preferred a puppet that helped another up a hill over one that pushed it down. In 2025, a repeat with over 1,000 babies didn’t find that.[^m10_1]
-    - The 2025 study was run by 37 labs on five continents, including the original researcher. When the babies chose a puppet, about half picked the helper, which is what you’d expect by chance. The researchers say the preference may be weaker than first thought, may not exist, or may develop later. That’s science working as it should.
+- Science changes its mind sometimes. In 2007, babies of 6 and 10 months preferred a character that helped another up a hill over one that pushed it down. In 2025, a repeat that tested over 1,000 babies didn’t find that.[^m10_1]
+    - The 2025 study was run by 37 labs on five continents, including the original researcher. When the babies chose a character, about half picked the helper, which is what you’d expect by chance. The researchers say the preference may be weaker than first thought, may not exist, or may develop later. That’s science working as it should.
 - Many children say a first word somewhere around 10 to 12 months. Children learning two or more languages get there at the same age.[^m10_2]
     - A first word might be “mama”, “dada”, or something that only your family recognises, like “ba” for ball. If it’s used the same way each time, it counts.
 - “Milk” is often one of the very first signs for babies who grow up signing, at around 10 months.[^m10_3]
@@ -750,8 +750,8 @@ Happy 10 months! This page celebrates your baby, and it isn’t a checklist. For
 
 - 11-month-olds test things that surprise them. After seeing a toy seem to pass through a wall, babies banged it. After seeing a toy seem to float in mid-air, they dropped it.[^m11_1]
     - The researchers used a hidden trick to make the toys seem to do impossible things. Babies who saw a surprise also learned more about that toy afterwards, like which sound it made. Surprise seems to tell babies: “Pay attention, there’s something to learn here!”
-- Children understand more signs and words than they can make, all the way through early childhood.[^m11_2]
-    - In one study of deaf children learning British Sign Language at home, children always understood more signs than they used.
+- Children understand more signs and words than they can make, all through the toddler years.[^m11_2]
+    - In one study of deaf children learning British Sign Language at home, children understood more signs than they used, at every age from 8 months to 3.
 - Signs that look like what they mean, such as “eat”, seem to be easier for young children to learn.[^m11_3]
     - In Auslan and other sign languages, some signs look a bit like the thing or action. Researchers studying British and American Sign Language found children tend to learn these signs earlier.
 - Babies point to show you things, not only to ask for them.[^m11_4]
@@ -912,9 +912,9 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
     - Two-word phrases often start somewhere around 18 months to 2 years. The range is wide.
 - Children learning two languages often mix them, like “more leche”. That’s expected, and a normal part of learning both.[^m18_2]
     - Bilingual adults mix languages too. It’s a sign of skill, not confusion.
-- Signing toddlers often have a sudden “sign spurt” at around 16 to 19 months, just like the word spurt in spoken language.[^m18_3]
+- Many signing toddlers (about half in one study) have a sudden “sign spurt” at around 16 to 19 months, just like the word spurt in spoken language.[^m18_3]
     - In one study of deaf children learning British Sign Language at home, new signs suddenly came much faster at around this age.
-- About 6 in 10 children in surveys in the US and the Netherlands had a favourite cuddly toy or blanket at some point before school age.[^m18_7]
+- About 6 in 10 preschoolers in surveys in the US and the Netherlands had a favourite cuddly toy or blanket.[^m18_7]
     - Children want it most at bedtime, when they’re tired or unwell, at stressful moments, and on long trips away from home. Many need it with them even when their parents are right there.
 
 ### About this age
@@ -1016,13 +1016,13 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
 ### Fun facts
 
 - Two-year-olds played more with a live hamster, fish, snake and tarantula (safely in cages) than with fancy toys.[^m2y_4]
-    - In the first study, 38 toddlers of about 2 played in a room with 14 attractive toys, like fire trucks and a ball, and two caged animals: a hamster and a fish. They interacted with the animals more than with the toys. A second study added a snake and a tarantula. The children were a little more careful with those two. When parents joined in, they played with the animals more than with the toys, too.
+    - In the first study, 38 children of about 2 played in a room with 14 attractive toys, like fire trucks and a ball, and two caged animals: a hamster and a fish. They interacted with the animals more than with the toys. A second study added a snake and a tarantula. The children were a little more careful with those two. When parents joined in, they played with the animals more than with the toys, too.
 - Legs go on a journey: bowed as babies, straight at about 2, knock-kneed at about 3, and straight again by about 8.[^m2y_2]
     - Bowed legs can make a new walker look like a little cowboy. Both bowed legs and knock knees usually sort themselves out. If one leg looks very different from the other, ask your GP.
-- How much a toddler eats swings wildly from meal to meal, but their daily total stays fairly steady.[^m2y_3]
-    - A big meal is usually followed by a small one. One paediatrician’s advice: think about what they’ve eaten over 2 or 3 days, not one.
+- How much a child eats swings wildly from meal to meal, but their daily total stays fairly steady.[^m2y_3]
+    - A big meal is usually followed by a small one.
 - By age 2, the brain is about 80% of adult size.[^m2y_1]
-    - At birth it’s about a third of adult size. Much of the growth is in the connections between brain cells, and in myelin, the fatty coating that helps messages travel fast. By the end of the second year, the brain’s myelin has a grown-up pattern, although it keeps adding more well into adulthood.
+    - Much of the growth is in the connections between brain cells, and in myelin, the fatty coating that helps messages travel fast. Myelin keeps being added well into adulthood.
 - All the baby teeth have usually arrived by about 3 years.[^m2y_5]
     - That’s 20 teeth. Adults have 32. Some of those adult teeth are already growing, hidden in the jaw, at birth.
 - When children ask “why?”, they really want to know. Given a real explanation, they tend to agree or ask a follow-up question. Given a non-answer, they ask again, or offer their own explanation.[^m2y_6]
@@ -1034,7 +1034,7 @@ At 2, children are often talking in short phrases and asking lots of questions.[
 
 All 20 baby teeth have usually arrived, or are nearly there.[^m2y_5]
 
-The blood has changed too. Haemoglobin is the part of red blood cells that carries oxygen. Babies are born with mostly “fetal” haemoglobin, which is good at grabbing oxygen from the placenta. After birth, the body slowly swaps it for the adult kind. By age 2, almost all of it has been replaced.[^m2y_7]
+The blood has changed too. Haemoglobin is the part of red blood cells that carries oxygen. Babies are born with mostly “fetal” haemoglobin, which is good at grabbing oxygen from the placenta. After birth, the body slowly swaps it for the adult kind.[^m2y_7]
 
 ### Animal facts
 
@@ -1236,7 +1236,7 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
 - Kneecaps start slowly turning from cartilage into bone at about 3 to 6 years.[^m4y_1]
     - Bone starts in several small spots inside the kneecap. They grow and join up, and the kneecap isn’t completely bone until the teenage years.
 - In one study of music students, 63% of Mandarin speakers had perfect pitch, compared with 7% of English-speaking Americans.[^m4y_3]
-    - Perfect pitch means being able to name a note just by hearing it. The study played 36 notes to 88 Mandarin-speaking music students in China and 155 English-speaking music students in the US. In both groups, students who started music lessons before age 6 were more likely to have perfect pitch. In Mandarin, the pitch of a word changes its meaning. The researcher thinks that children who learn early to link pitches with meanings, as tone-language speakers do from babyhood, may find it easier to learn the names of musical notes too.
+    - Perfect pitch means being able to name a note just by hearing it. The study played 36 notes to Mandarin-speaking music students in China and English-speaking music students in the US. In both groups, students who started music lessons before age 6 were more likely to have perfect pitch. In Mandarin, the pitch of a word changes its meaning. The researcher thinks that children who learn early to link pitches with meanings, as tone-language speakers do from babyhood, may find it easier to learn the names of musical notes too.
 - Most 4-year-olds have started telling the odd fib. In one study of children at home, 94% of 4-year-olds told at least one lie. To lie, you need to understand that other people don’t know what you know, so psychologists see it as a sign of a growing mind.[^m4y_ly]
     - In “don’t peek” experiments, a child is left alone with a hidden toy and asked not to look. Most peek. Asked about it later, many say they didn’t, but younger children often give themselves away by naming the toy.
 - Whether swimming lessons start at 2, 3 or 4, children tend to gain water confidence and basic swimming skills at about 4, and swim freestyle at about 5½.[^m4y_sw]
@@ -1328,7 +1328,7 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m54_3]: [University of Bristol: why children love their security blankets](https://www.bristol.ac.uk/news/2007/5335.html); [Hood & Bloom 2008, Cognition](https://pubmed.ncbi.nlm.nih.gov/17335793/)
 [^m54_4]: [Raising Children Network: 4 to 5 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/4-5-years)
 [^m54_5]: [Australian Museum: emu](https://australian.museum/learn/animals/birds/emu/)
-[^m54_an1]: [National Geographic: chimpanzee](https://www.nationalgeographic.com/animals/mammals/facts/chimpanzee); [Lonsdorf et al. 2017, American Journal of Primatology](https://pmc.ncbi.nlm.nih.gov/articles/PMC5659293/)
+[^m54_an1]: [National Geographic: chimpanzee](https://www.nationalgeographic.com/animals/mammals/facts/chimpanzee); [Stanton et al. 2017, Journal of Human Evolution](https://pmc.ncbi.nlm.nih.gov/articles/PMC5659293/)
 
 ## 5 years
 
@@ -1343,7 +1343,7 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 - Teach a 4- or 5-year-old a brand new fact, and they may tell you they’ve always known it.[^m5y_2]
     - In the study, children learned new facts about animals. Soon afterwards, many said they’d known them for a long time, and that other children would know them too. In a version with new colour words, 5-year-olds were better than 4-year-olds at telling new words from ones they’d always known.
 - By age 5, the brain is often said to be about 90% of adult size.[^m5y_4]
-    - Figures vary with how the brain is measured. Different studies put the 90% mark anywhere from about 5 to 9 years.
+    - Figures vary with how the brain is measured.
 - Most 5-year-olds can switch from the colour game to the shape game without a hitch.[^m5y_3]
     - If you played the [card game at 3](../3-years/#try-this), this is a fun one to repeat.
 - Big passions for topics like dinosaurs or horses often fade once school starts. Researchers think it’s partly because there’s less free time, and so many new things to be interested in.[^m5y_in]
