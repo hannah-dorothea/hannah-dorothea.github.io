@@ -674,7 +674,7 @@ This page is for fun. For health information at any age, visit:
 
 **Intro:** Nearly 100 laps of the Sun, and counting up.
 
-**Drawing:** a birthday cake with three candles shaped like 1, 1, 1. **Caption:** Bilbo Baggins celebrated his eleventy-first birthday with a famous party.[^hb90_1]
+**Drawing:** a round birthday cake in black lines, with three candles shaped like 1, 1, 1. **Caption:** Bilbo Baggins celebrated his eleventy-first birthday with a famous party.[^hb90_1]
 
 ### Fun facts
 

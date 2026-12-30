@@ -301,7 +301,7 @@ def directory():
                                     "4-and-a-half-years", "5-years", "5-to-7-years")),
               ("8 to 19 years", pick("8-to-10-years", "11-to-13-years", "14-to-16-years", "17-to-19-years")),
               ("Adults", [a for a in AGES if a[0].startswith("your-") or a[0] == "90-and-beyond"])]
-    out = [head("All ages · Age Facts", "Every age in Age Facts, from before birth to 90 and beyond.", 2)]
+    out = [head("All ages · Age Facts", "Every age in Age Facts, from 8 weeks pregnant to 90 and beyond.", 2)]
     out.append('    <a class="back" href="../">← Age Facts</a>\n    <h1>All ages</h1>')
     for name, ages in groups:
         lis = "".join(f'<li><a href="../{s}/">{esc(l)}</a>{"" if t in v3 else " <span class=cf-soon>older version</span>"}</li>' for s, t, l, _ in ages)
@@ -323,11 +323,11 @@ def landing():
         if s in WEEKS:
             d["weeks"] = WEEKS[s]
         data.append(d)
-    out = [head("Age Facts", "Fun, sourced facts about every age, from before birth to 90 and beyond: bones, brains, senses and silly science.", 1).replace('href="childhood.css"', 'href="childhood.css"')]
+    out = [head("Age Facts", "Fun, sourced facts about every age, from 8 weeks pregnant to 90 and beyond: bones, brains, senses and silly science.", 1).replace('href="childhood.css"', 'href="childhood.css"')]
     out.append("""    <a class="back" href="../">← Hannah Dorothea</a>
     <h1>Age Facts</h1>
     <p class="lead">Our bodies and brains are doing amazing things at every age, most of them invisible. Pick an age to read what’s going on in there: bones, brains and senses, plus silly facts, animal facts and things to try.</p>
-    <p class="small">Everyone grows and changes at their own pace, so these are fun facts, not checklists. Every fact links to its source. Pages go from before birth to 90 and beyond.</p>
+    <p class="small">Everyone grows and changes at their own pace, so these are fun facts, not checklists. Every fact links to its source. Pages go from 8 weeks pregnant to 90 and beyond.</p>
 
     <form class="cf-picker" id="picker" autocomplete="off">
       <label for="age-input">Pick an age</label>
@@ -340,6 +340,7 @@ def landing():
       <p class="small" id="age-hint" aria-live="polite"></p>
     </form>
     <p><a href="ages/">Or see all ages →</a></p>
+    <p class="small">Expecting a baby? The <a href="../tools/due-date-calculator/">due date calculator</a> shows how far along you are, week by week.</p>
 """)
     out.append(f"    <script>const CF_AGES = {json.dumps(data, ensure_ascii=False)};</script>\n    <script src=\"picker.js\"></script>")
     out.append(tail())
