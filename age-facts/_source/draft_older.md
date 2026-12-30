@@ -30,8 +30,8 @@ Children aged 5 to 13 need about 9 to 11 hours of sleep a night, according to Au
     - The book came out the following year and Pippi has been lifting horses ever since.
 - *Ramona Quimby, Age 8* has the age right there in the title. In the book, Ramona starts third grade at a new school.[^hb8_2]
 - Mozart wrote his first symphony when he was 8, during a family stay in London in 1764. His big sister Nannerl helped copy out the parts.[^hb8_3]
-- In *Through the Looking-Glass*, Humpty Dumpty works out that there are 364 days a year for “un-birthday presents”, and only one for birthday presents. So happy un-birthday, too![^hb8_4]
-    - Alice tells him she is “seven and a half exactly”, so she is just a little younger than you.
+- In *Through the Looking-Glass*, with Alice’s help, Humpty Dumpty works out that there are 364 days a year for “un-birthday presents”, and only one for birthday presents. So happy un-birthday, too![^hb8_4]
+    - Alice tells him she is “seven years and six months”, so she is just a little younger than you.
 
 ### Animal facts
 
@@ -96,7 +96,7 @@ Young people are busy working out who they are. Many try out new styles, music, 
 - *Anne of Green Gables* is 11 when she arrives at Green Gables. “I’m eleven years old,” she says, even though the Cuthberts had asked for a boy.[^hb11_2]
 - In *Seven Little Australians*, bold, brave Judy is 13. Ethel Turner’s 1894 book is set in Sydney and is still in print.[^hb11_3]
 - The great cellist Pablo Casals was 13 when he came across Bach’s six Cello Suites. He went on to make them famous all over the world.[^hb11_4]
-    - Cellists still play these suites today, and many learn them at your age.
+    - Cellists still play these suites today, and many learn them while still at school.
 
 ### Animal facts
 
@@ -156,7 +156,7 @@ As the brain develops, many teenagers get better at planning, solving problems a
 
 ### Happy birthday!
 - In *Little Women*, Jo March is 15 and her big sister Meg is 16. Jo is the one who wants to be a writer.[^hb14_1]
-- Felix Mendelssohn was 16 when he finished his joyful Octet for strings in 1825. Musicians still call it one of the most amazing teenage pieces ever written.[^hb14_2]
+- Felix Mendelssohn was 16 when he finished his joyful Octet for strings in 1825. It’s still loved for its sweep and sheer exhilaration.[^hb14_2]
 - Paul McCartney said he wrote the tune for “When I’m Sixty-Four” when he was “still 16”. Imagining yourself at 64 is a very 16-year-old thing to do.[^hb14_3]
 - In *Seven Little Australians*, Pip is 14 and Meg, the eldest, is “only sixteen”.[^hb14_4]
 
@@ -239,7 +239,7 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 [^a17_wt]: [Better Health Channel: teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children); [Better Health Channel: wisdom teeth](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/wisdom-teeth); [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
 [^a17_wr]: [Liversidge 2008, Annals of Human Biology](https://pubmed.ncbi.nlm.nih.gov/18568594/)
 [^a17_ht]: [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
-[^a17_bm]: [British Nutrition Foundation: bone and joint health](https://www.nutrition.org.uk/health-conditions/bone-and-joint-health/)
+[^a17_bm]: [British Nutrition Foundation: osteoporosis and nutrition](https://www.nutrition.org.uk/health-conditions/osteoporosis-and-nutrition/)
 [^a17_wm]: [Bethlehem et al. 2022, Nature: brain charts for the human lifespan](https://pmc.ncbi.nlm.nih.gov/articles/PMC9021021/)
 [^a17_hg]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/)
 [^a17_sun]: [NASA Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html) (distance worked out from Earth’s mean orbital speed, 29.78 km/s, over a year)
@@ -249,7 +249,7 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 [^a17_or]: [Whale Watch Western Australia: how do orca dorsal fins grow?](https://whalewatchwesternaustralia.com/?p=6830); [US National Park Service, Kenai Fjords: orca](https://www.nps.gov/kefj/learn/nature/orca.htm)
 [^hb17_1]: [Harry Potter (official site): Some rules about magic it's important to bear in mind](https://www.harrypotter.com/features/some-rules-about-magic-its-important-to-bear-in-mind)
 [^hb17_2]: [Bournemouth Symphony Orchestra: Mendelssohn, A Midsummer Night's Dream](https://www.bhso.org.uk/work/mendelssohn-a-midsummer-nights-dream/)
-[^hb17_3]: [Shelley-Godwin Archive: Charles E. Robinson, Introduction to The Frankenstein Notebooks](https://shelleygodwinarchive.org/contents/frankenstein/the-frankenstein-notebooks-introduction/)
+[^hb17_3]: [Shelley-Godwin Archive: Charles E. Robinson, Introduction to The Frankenstein Notebooks](https://shelleygodwinarchive.org/contents/frankenstein/the-frankenstein-notebooks-introduction/); [Mary Shelley’s 1831 introduction to Frankenstein (Project Gutenberg)](https://www.gutenberg.org/ebooks/42324)
 [^hb17_4]: [Dorothea Mackellar Memorial Society: The poetry of Dorothea Mackellar](https://dorothea.com.au/the-poetry-of-dorothea-mackellar/)
 
 ## Your 20s
@@ -393,8 +393,8 @@ This page is for fun. For health information at any age, visit:
     - In an online test, over 11,000 people looked at photos showing only the eyes and picked the word that matched the feeling. The peak was broader than for any other skill in the study.
 - Some thinking skills peak around the end of school, some in early adulthood, and some not until your 40s or later.[^a40_hg]
     - Skills built on what you’ve learned, like vocabulary, general knowledge and arithmetic, peaked later than speed and short-term memory.
-- Perimenopause, the lead-up to menopause, often starts in the 40s. In Australia, it usually begins at around 47.[^a40_pm]
-    - Periods start to change, and some women notice other changes too. On average, perimenopause lasts 4 to 6 years, but it can be shorter or longer.
+- Perimenopause, the lead-up to menopause, usually begins in the 40s.[^a40_pm]
+    - Periods start to change, and some women notice other changes too. It usually lasts about 4 to 8 years, but it can be shorter or longer.
 
 ### About this age
 
@@ -411,7 +411,7 @@ Some skills keep growing. Reading emotions is at its best, and knowledge-based s
 
 ### Animal facts
 
-- It takes a female green turtle 30 to 40 years to grow up. Most come back to nest on the same beach, and their eggs are about the size of ping-pong balls.[^a40_gt]
+- It takes a female green turtle 30 to 40 years to grow up. Most come back to nest in the same area, and their eggs are about the size of ping-pong balls.[^a40_gt]
 
 ### Try this
 
@@ -435,7 +435,7 @@ This page is for fun. For health information at any age, visit:
 [^hb40_1]: [The Phrase Finder: Life begins at forty](https://www.phrases.org.uk/meanings/life-begins-at-forty.html)
 [^hb40_2]: [Penguin UK: 42 facts about The Hitchhiker's Guide to the Galaxy](https://www.penguin.co.uk/articles/2020/july/hitchhikers-guide-galaxy-douglas-adams-42-facts); [Lewis Carroll, Alice's Adventures in Wonderland, ch. XII "Alice's Evidence" (Project Gutenberg)](https://www.gutenberg.org/ebooks/11)
 [^hb40_3]: [Tolkien Estate: John D. Rateliff on The Hobbit](https://www.tolkienestate.com/writing/john-d-rateliff-the-hobbit/); [Tolkien Estate: Biography](https://www.tolkienestate.com/life/biography/)
-[^hb40_4]: [The Australian Women's Register: Gibbs, Cecilia May](https://womenaustralia.info/leaders/biogs/WLE0691b.htm)
+[^hb40_4]: [The Australian Women's Register: Gibbs, Cecilia May](https://womenaustralia.info/leaders/biogs/WLE0691b.htm); [State Library of NSW: May Gibbs, published author](https://www.sl.nsw.gov.au/stories/may-gibbs/published-author)
 
 ## Your 50s
 
@@ -506,13 +506,13 @@ This page is for fun. For health information at any age, visit:
 ### Fun facts
 
 - Your vocabulary may still be growing. In a big online study, vocabulary scores were highest in the late 60s or early 70s.[^a60_vo]
-    - Nearly 50,000 people took part. Older test data had put the vocabulary peak in the late 40s or around 50, but the newer, larger study found it much later. Different skills peak at very different ages, and some don’t peak until the 40s or later.
+    - Over 10,000 people took the vocabulary test. Older test data had put the vocabulary peak in the late 40s or around 50, but the newer, larger study found it much later. Different skills peak at very different ages, and some don’t peak until the 40s or later.
 - In a 10-year study of everyday feelings, emotional life became more positive and more stable with age. The researchers suggest it may not peak until well into a person’s 60s.[^a60_em]
     - People reported how they felt five times a day, for a week at a time, three times over 10 years. With age, feelings grew more positive, and more often a mix of good and bad together.
 - Many large surveys find that wellbeing rises again after about 50, in a U-shape across adult life.[^a60_u]
     - In a 2008 US survey of over 340,000 people, stress fell steadily from the early 20s, and worry fell after middle age. Not every researcher agrees the U-shape is real for everyone. Some argue that studies following the same people over time give a more mixed picture.
 - The lens in your eye slowly turns a little more yellow with age, so it lets through a bit less blue light.[^a60_ln]
-    - Even so, in a study of 50 people aged 11 to 78, everyone saw the same light as pure white. The researchers think the visual system adjusts to keep colours steady.
+    - Even so, in a study of 50 people aged 11 to 78, the light that looked pure white was, on average, the same at every age. The researchers think the visual system adjusts to keep colours steady.
 - After middle age, the body clock gradually shifts earlier. Sleep hormones are released earlier in the day, so many people feel sleepy sooner and wake earlier.[^a60_sl]
     - Most adults in their 60s still need about the same sleep as other adults, around 7 to 8 hours a night.
 - In a small study, adults aged 60 to 85 who had never played music took 6 months of piano lessons. They got better at some thinking tests compared with a group who didn’t.[^a60_pi]
@@ -527,7 +527,7 @@ Your senses keep changing gently, as they have all your life. Eyes, ears and sle
 ### Happy birthday!
 - Paul McCartney’s dad, Jim, turned 64 in July 1966. A few months later The Beatles recorded “When I’m Sixty-Four”.[^hb60_1]
 - Laura Ingalls Wilder was 65 when her first book, *Little House in the Big Woods*, was published in 1932.[^hb60_2]
-- Goethe was about 60 when he began writing his life story, *Dichtung und Wahrheit*. It opens with his birth in Frankfurt, “mittags mit dem Glockenschlag zwölf” (at the stroke of noon).[^hb60_3]
+- Goethe was about 60 when he began writing his life story, *Dichtung und Wahrheit*. It opens with his birth in Frankfurt, “mittags mit dem Glockenschlage zwölf” (at the stroke of noon).[^hb60_3]
 - Tolkien was 62 when *The Fellowship of the Ring*, the first part of *The Lord of the Rings*, came out on 29 July 1954.[^hb60_4]
 
 ### Animal facts
@@ -559,7 +559,7 @@ This page is for fun. For health information at any age, visit:
 [^a60_bs]: [Better Health Channel: eyes explained](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/eyes)
 [^hb60_1]: [Rolling Stone Australia: How Paul McCartney's dad inspired "When I'm Sixty-Four"](https://au.rollingstone.com/music/music-news/beatles-sgt-pepper-at-50-how-paul-mccartneys-dad-inspired-when-im-sixty-four-1787)
 [^hb60_2]: [PBS American Masters: 8 interesting facts about Laura Ingalls Wilder](https://www.pbs.org/wnet/americanmasters/8-interesting-facts-about-laura-ingalls-wilder/16581/)
-[^hb60_3]: [Eine Kindheitserinnerung aus »Dichtung und Wahrheit« (Project Gutenberg, introduction)](https://www.gutenberg.org/ebooks/29946)
+[^hb60_3]: [Goethe, Dichtung und Wahrheit, Erster Teil, Erstes Buch (zeno.org)](https://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Autobiographisches/Aus+meinem+Leben.+Dichtung+und+Wahrheit/Erster+Teil/Erstes+Buch); [Sigmund Freud, Eine Kindheitserinnerung aus »Dichtung und Wahrheit« (1917), Project Gutenberg](https://www.gutenberg.org/ebooks/29946)
 [^hb60_4]: [Gottesman Libraries, Teachers College, Columbia University: Today in history, Tolkien publishes The Fellowship of the Ring](https://library.tc.columbia.edu/blog/content/2021/july/24605---today-in-history-tolkien-publishes-the-fellowship-of-the-ring.php); [Tolkien Estate: Biography](https://www.tolkienestate.com/life/biography/)
 
 ## Your 70s
@@ -570,7 +570,7 @@ This page is for fun. For health information at any age, visit:
 
 ### Fun facts
 
-- In many studies, people in their 70s and beyond notice and remember more of the positive than the negative. Researchers call this the “positivity effect”.[^a70_po]
+- In many studies, older adults notice and remember a larger share of the positive than younger adults do. Researchers call this the “positivity effect”.[^a70_po]
     - Shown a mix of happy, neutral and unpleasant pictures, older adults tend to remember a larger share of the happy ones than younger adults do. Researchers think it comes from caring more about how you feel, and steering attention to match.
 - In a Michigan study, people aged 60 to 90 reasoned more wisely about conflicts than younger adults.[^a70_wr]
     - People read stories about disagreements and said how they thought each one would unfold. Older people were more likely to consider other points of view, look for compromise, and admit what they couldn’t know.
@@ -616,7 +616,7 @@ This page is for fun. For health information at any age, visit:
 [^a70_wi]: [US Fish and Wildlife Service: Wisdom is back, December 2026](https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge)
 [^hb70_1]: [YourClassical, Composers Datebook: Verdi's Falstaff](https://yourclassical.org/episode/2003/02/09/verdis-falstaff)
 [^hb70_2]: [Smithsonian American Art Museum: Grandma Moses, A Good Day's Work](https://americanart.si.edu/exhibitions/grandma-moses)
-[^hb70_3]: [YourClassical, Composers Datebook: Verdi’s Otello premieres](https://www.yourclassical.org/episode/2023/02/05/verdis-otello-premieres)
+[^hb70_3]: [YourClassical, Composers Datebook: Verdi’s Otello premieres](https://www.yourclassical.org/episode/2026/02/05/composers-datebook-guiseppe-verdi)
 
 ## Your 80s
 
@@ -632,7 +632,7 @@ This page is for fun. For health information at any age, visit:
     - In tests ten years apart, older adults were better at quiz questions about films, sport and news from those years than from other times in their lives.
 - Your skeleton is constantly being rebuilt. The body keeps breaking down old bone and building new bone, so each bone is rebuilt from scratch about every decade.[^a80_bo]
 - In a study of people aged 60 to 90, learning digital photography for about 15 hours a week for 3 months improved memory.[^a80_ph]
-    - Learning to quilt helped too. Social activities without new learning helped less than the researchers expected.
+    - Doing both photography and quilting helped too. Quilting alone showed a smaller improvement that wasn’t clear-cut. Social activities without new learning helped less than the researchers expected.
 - At 80, you’ve been round the Sun 80 times, travelling about 75 billion km.[^a80_su]
     - Earth travels about 940 million km in each lap.
 
@@ -667,7 +667,7 @@ This page is for fun. For health information at any age, visit:
 [^a80_ph]: [Park et al. 2014, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4154531/)
 [^a80_su]: [NASA Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
 [^a80_co]: [Australian Museum: sulphur-crested cockatoo](https://australian.museum/learn/animals/birds/sulphur-crested-cockatoo/)
-[^hb80_1]: [Binghamton University Libraries: Faust, der Tragödie zweiter Teil (vollendet im Sommer 1831)](https://omeka.binghamton.edu/omeka/items/show/1661); [Eine Kindheitserinnerung aus »Dichtung und Wahrheit« (Project Gutenberg), for Goethe's birth date](https://www.gutenberg.org/ebooks/29946)
+[^hb80_1]: [Binghamton University Libraries: Faust, der Tragödie zweiter Teil (vollendet im Sommer 1831)](https://omeka.binghamton.edu/omeka/items/show/1661); [Goethe, Dichtung und Wahrheit (zeno.org), for his birth date](https://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Autobiographisches/Aus+meinem+Leben.+Dichtung+und+Wahrheit/Erster+Teil/Erstes+Buch); [Faust, Part 1, introduction (Project Gutenberg)](https://www.gutenberg.org/ebooks/3023)
 [^hb80_2]: [Fremantle Press: A.B. Facey](https://fremantlepress.com.au/contributor/a-b-facey/)
 
 ## 90 and beyond
@@ -681,7 +681,7 @@ This page is for fun. For health information at any age, visit:
 - The very centre of your eye lens was made around the time you were born, and it has stayed with you, unchanged, ever since.[^a90_le]
     - Scientists can work out a person’s birth year from it, using a rise in a type of carbon in the air in the 1950s and 60s. Until this study, tooth enamel was the only part of the body known to last a whole life like this.
 - By 90, you’ve travelled about 84.6 billion km round the Sun. At 100, it’s about 94 billion km.[^a90_su]
-- In a 10-year study of people aged 18 to 94, everyday feelings grew more positive and more stable with age.[^a90_em]
+- In a 10-year study of people aged 18 to 94, everyday feelings grew more positive with age until the mid-60s. Even in the oldest people, they stayed more positive than in young adults.[^a90_em]
 - Memories from your teens and twenties are often the clearest of all, even decades later.[^a90_rb]
 
 ### About this age
