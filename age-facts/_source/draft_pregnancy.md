@@ -63,7 +63,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 ### Fun facts
 
-- Your baby has almost doubled in size in the past 4 weeks, to about 5.4 to 6 cm from head to bottom, about the size of a plum. They now fill your whole uterus.[^pw12_1]
+- Your baby has grown fast: from about 1.6 cm at 8 weeks to about 5.4 to 6 cm now from head to bottom, about the size of a plum. They now fill your whole uterus.[^pw12_1]
 - Your baby’s chest rises and falls. They’re practising breathing movements, long before there’s any air to breathe.[^pw12_9]
 - Your baby drinks the fluid around them, then wees it back out. It’s good practice for the kidneys and gut.[^pw12_2]
     - The fluid around your baby is called amniotic fluid. Swallowing it helps the lungs, gut and muscles develop. By about 25 weeks, most of this fluid is your baby’s wee.
@@ -119,7 +119,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 - Your baby is about 11.5 cm from head to bottom and weighs about 110 grams, about the size of an avocado.[^pw16_2]
     - Your baby is about to have a growth spurt, and will roughly double in size over the next month.
-- Your baby pulls faces: frowns, squints, little smiles. For now they’re random, because the face muscles aren’t under control yet.[^pw16_3]
+- Your baby pulls faces: frowns and little smiles. For now they’re random, because the face muscles aren’t under control yet.[^pw16_3]
 - Your baby may have started sucking their thumb. It’s good practice for feeding after birth.[^pw16_11]
     - In a Belfast study, researchers watched babies on ultrasound from 15 weeks until birth. Most preferred to suck the thumb of their right hand, and kept the same preference all through pregnancy.
 - Your baby sometimes holds on to the umbilical cord.[^pw16_4]
@@ -145,7 +145,7 @@ Some mothers feel the first movements around now, especially if it isn’t their
 
 ### Try this
 
-- *Play what you love.* Listen to music you enjoy. Researchers suggest that when you enjoy the music, that matters more than the style: classical isn’t necessarily better. Skip very loud music, and there’s no need for speakers on your bump.[^pw16_10]
+- *Play what you love.* Listen to music you enjoy. One music researcher suggests that when you enjoy the music, that matters more than the style: classical isn’t necessarily better. Skip very loud music, and there’s no need for speakers on your bump.[^pw16_10]
 
 ### Looking for milestones?
 
@@ -245,7 +245,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - In a study at Durham University in England, 15 babies were scanned at 24, 28, 32 and 36 weeks. With each extra week, babies were more likely to open their mouth just before their hand arrived, as if they knew it was coming.
 - Your baby can tell when you touch your bump. In one study, babies moved their arms, head and mouth more when their mother stroked her belly.[^pw24_4]
     - The researchers filmed babies from 21 to 33 weeks with 4D ultrasound. When the mother talked, babies moved their arms and head less, as if they were listening. Older babies were more likely to respond by touching their own body, crossing their arms or yawning.
-- Faces are getting more complicated. Between 24 and 35 weeks, a baby’s face movements start to combine into recognisable expressions, like a “cry face” or a “laughter face”.[^pw24_5]
+- Faces are getting more complicated. In a small study that followed two babies, between 24 and 35 weeks, their face movements started to combine into recognisable expressions, like a “cry face” or a “laughter face”.[^pw24_5]
 - The taste buds are becoming more sensitive.[^pw24_3]
 
 ### About this age
@@ -399,14 +399,14 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby is about 47 cm long and weighs about 2.5 kg, about the size of a honeydew melon.[^pw36_1]
 - Your baby’s lungs are probably mature enough to breathe air, and they can already suck and digest milk.[^pw36_3]
 - Babies remember tunes they heard before birth. In one small study, newborns whose mothers watched the Australian soap *Neighbours* during pregnancy became calm and alert when they heard its theme tune.[^pw36_4]
-    - The study was done in Northern Ireland in the early 1990s. After birth, the newborns who knew the tune had a lower heart rate and moved less when it played. By about 3 weeks after birth, they seemed to have forgotten it. A newspaper report at the time said babies seemed most comforted by theme tunes they’d heard before birth.
+    - The study was done in Northern Ireland in the early 1990s. After birth, the newborns who knew the tune had a lower heart rate and moved less when it played. By about 3 weeks after birth, they seemed to have forgotten it. A magazine write-up of a TV documentary at the time said babies seemed most comforted by theme tunes they’d heard before birth.
 - When your baby’s head drops down into your pelvis, the drop has a lovely old name: “lightening”. It frees up space, so breathing may feel a little easier.[^pw36_10]
 - The soft, fine hair called lanugo is mostly gone by now, though some babies are born with patches of it.[^pw36_5]
 - Your baby is trying out faces like frowns and smiles. They’re still random, not signs of feelings.[^pw36_6]
 - By around 36 weeks, a baby shows four of the five states a newborn has: quiet sleep, dream (REM) sleep, quiet awake, and active awake. (The fifth is crying.)[^pw36_7]
 - At 34 weeks, babies turned their heads to follow three dots of light shaped like a face more often than the same dots upside down.[^pw36_fc]
     - Researchers shone three dots of red light through the belly: two on top, like eyes, and one below, like a mouth. A liking for faces seems to start before birth. (The researchers ask: please don’t shine bright lights at your bump.)
-- When your baby hears your voice, they tend to go still for a moment, as if listening.[^pw36_vo]
+- In one study at 36 weeks, babies whose mother had been chatting went still for a few seconds when she started reading aloud, as if listening.[^pw36_vo]
     - That’s one way researchers know babies are listening. Within hours of birth, newborns already prefer their mother’s voice to others.
 
 ### About this age
@@ -479,7 +479,7 @@ Your baby has been practising for this for months: swallowing, sucking, breathin
 
 ### Try this
 
-- *Birthday sweepstake.* Ask family and friends to guess your baby’s birthday. Only about 1 in 20 babies arrives on the due date, so the winner might be whoever guessed a different day.[^pw40_2]
+- *Birthday sweepstake.* Ask family and friends to guess your baby’s birthday. Only about 1 in 20 babies arrives on the due date, so it’s worth guessing a day other than the due date![^pw40_2]
 - *Moon birthday.* On the day your baby is born, look at the Moon and note its shape. About 29½ days later, it will look the same again: your baby’s first “Moon birthday”.[^pw40_9]
 
 ### Looking for milestones?

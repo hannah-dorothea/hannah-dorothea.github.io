@@ -69,17 +69,17 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Newborns have about 275 to 300 bones. Adults have 206.[^nb2]
   - No bones go missing. Many bones start as several pieces joined by cartilage: the skull plates, the hip bones, the base of the spine. As children grow, the pieces harden and fuse, mostly by the late teens or twenties.
 - Babies do have kneecaps. They’re just soft cartilage for now, so they don’t show on an X-ray.[^nb3]
-  - Kneecaps start turning into bone at about 3 to 6 years, and aren’t finished until the teens.
+  - Kneecaps start turning into bone at about 3 to 5 years, and reach their final grown-up shape in the late teens.
 - Newborns see some colour. In one study, about 3 in 4 newborns could pick out a big patch of red, but only about 1 in 7 could pick out blue.[^nb4]
-  - Babies were shown a coloured patch on a grey background. About 74% noticed red, 36% green, 25% yellow and 14% blue. Black, white and bold contrast are easiest of all, so black-and-white books are a lovely choice. Colour vision develops fast: by 3 to 4 months it works much like an adult’s.
+  - Babies were shown a coloured patch on a grey background. About 74% noticed red, 36% green, 25% yellow and 14% blue. Black, white and bold contrast are easiest of all, so black-and-white books are a lovely choice. Colour vision develops fast: by about 3 months, babies can see the full range of colours, though less vividly than adults.
 - Not every baby is born with blue eyes. In one hospital study, most had brown eyes at birth.[^nb5]
   - In a study of 192 babies at a US hospital, 63% had brown eyes at birth. Australian health sites say most babies start with blue or grey eyes. It probably depends on the families studied. Eye colour can keep changing until about 12 months.
 - Before birth, a little flap in the heart lets blood skip the lungs. With the first breath, the pressure changes and the flap starts to close.[^nb6]
   - Before birth, oxygen comes from the placenta, so the lungs don’t need much blood. The first breaths open up the lungs, and the change in pressure pushes the flap shut, a bit like a door closing in a draught.
 - Myth-buster: babies don’t breathe and swallow at the same time. They take turns, like the rest of us.[^nb7]
   - The idea is often repeated, even in textbooks. Researchers who looked into it found no good evidence for it. Babies swallow very quickly between breaths.
-- A newborn’s eardrum is already adult size. It just lies almost flat.[^nb8]
-  - The tube that drains the middle ear lies almost flat too: about 10° in a newborn, compared with 30° to 40° in adults. That’s one reason little children get fluid behind the ears so often.
+- The tube that drains a newborn’s middle ear lies almost flat.[^nb8]
+  - It sits at about 10° in a newborn, compared with 30° to 40° in adults. That’s one reason little children get fluid behind the ears so often.
 - Newborns already know their mother’s voice and smell.[^nb9]
   - In a famous 1980 study, newborns learned to suck on a special dummy in a certain rhythm to hear a recording of their mother’s voice instead of another woman’s. Newborns also learn their mother’s unique smell, which helps them find a first feed.
 - Newborn skin has some lovely names. Tiny white spots on the nose are milia, and the same spots on the roof of the mouth are called Epstein pearls.[^nb10]
@@ -96,7 +96,7 @@ The skeleton is still mostly soft. There are about 275 to 300 bones and bone pie
 
 ### Animal facts
 
-- A giraffe calf is born by falling more than 2 metres onto the ground, because its mother gives birth standing up. Within minutes, it’s trying to stand.[^nb16]
+- A giraffe calf is born by falling more than 2 metres onto the ground, because its mother gives birth standing up. Soon after, it’s up on its wobbly legs.[^nb16]
 - A newborn kangaroo weighs less than 1 gram. It climbs into its mother’s pouch all by itself, then stays there for months.[^nb17]
 - Australian brush-turkey chicks hatch inside a mound of leaves, dig their way out, and are on their own from then on. They can fly a few hours after hatching.[^nb18]
 
@@ -120,12 +120,12 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
 
 [^nb1]: [Mampe et al. 2009, Current Biology](https://pure.mpg.de/pubman/item/item_725001_4)
 [^nb2]: [Cleveland Clinic](https://health.clevelandclinic.org/how-many-bones-does-a-baby-have); [UNSW Embryology](https://embryology.med.unsw.edu.au/embryology/index.php/Musculoskeletal_System_-_Bone_Development_Timeline)
-[^nb3]: [Healthline](https://www.healthline.com/health/do-babies-have-kneecaps); [Genetics of the patella, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6461774/)
+[^nb3]: [Ogden 1984, Skeletal Radiology](https://pubmed.ncbi.nlm.nih.gov/6729496/); [Healthline](https://www.healthline.com/health/do-babies-have-kneecaps); [Genetics of the patella, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6461774/)
 [^nb4]: [Adams, Courage & Mercer 1994, Vision Research](https://pubmed.ncbi.nlm.nih.gov/7941376/); [Raising Children Network: newborn, 0 to 1 month](https://raisingchildren.net.au/newborns/development/development-tracker/0-1-month); [Skelton et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9314692/)
 [^nb5]: [Ludwig et al. 2016, Stanford](https://stanfordhealthcare.org/publications/403/403980.html); [Pregnancy, Birth and Baby: newborn head to toe](https://www.pregnancybirthbaby.org.au/babies/health-and-wellbeing/your-newborn-babys-health-head-to-toe)
 [^nb6]: [StatPearls: Physiology, Newborn](https://www.ncbi.nlm.nih.gov/books/NBK499951/)
 [^nb7]: [Vilensky et al. 2022, Clinical Anatomy](https://pubmed.ncbi.nlm.nih.gov/34636089/)
-[^nb8]: [Ear canal review](https://pmc.ncbi.nlm.nih.gov/articles/PMC3161967/); [Eustachian tube in children, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9395912/)
+[^nb8]: [Eustachian tube in children, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9395912/)
 [^nb9]: [DeCasper & Fifer 1980, Science](https://pubmed.ncbi.nlm.nih.gov/7375928/); [Winberg & Porter 1998, Acta Paediatrica](https://pubmed.ncbi.nlm.nih.gov/9510439/)
 [^nb10]: [DermNet: skin conditions in newborn babies](https://dermnetnz.org/topics/skin-conditions-in-newborn-babies); [DermNet: naevus simplex](https://dermnetnz.org/topics/naevus-simplex)
 [^nb11]: [Garrido, Dallas & Mills 2013, Microbiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC4083661/)
@@ -150,8 +150,8 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
 
 - A young baby’s eyes follow things in little jumps, a bit like a walking chicken, which holds its head still and then jerks it forward.[^m1_2]
   - Each little jump is called a saccade. Young babies often need several small jumps to reach something an adult’s eyes would reach in one. Smooth following takes over between about 6 weeks and 3 months.
-- Newborns can turn towards a sound, in slow motion: it can take them 10 seconds![^m1_3]
-  - When researchers played sounds to one side, many newborns slowly turned towards them. Around 2 months, many babies seem to stop bothering for a while, then start again later, much faster.
+- Newborns can turn towards a sound, in slow motion: in one study, the turn took about 5 seconds from start to finish![^m1_3]
+  - When researchers played sounds to one side, many newborns slowly turned towards them. Between about 1 and 3 months, babies turn towards sounds less often for a while, then start again by 4 to 5 months.
 - By about 1 month, babies know a carer’s voice, even from another room.[^m1_1]
   - They may calm, go still or turn when they hear it. Familiar voices are among the first things babies learn.
 - Blow gently on a baby’s face and they briefly hold their breath. Doctors call this the diving reflex.[^m1_4]
@@ -189,7 +189,7 @@ Happy 1 month! This page celebrates your baby, and it isn’t a checklist. For d
 
 [^m1_1]: [HealthyChildren (AAP): hearing and making sounds](https://www.healthychildren.org/English/ages-stages/baby/Pages/Hearing-and-Making-Sounds.aspx)
 [^m1_2]: [Aslin & Salapatek 1975](https://link.springer.com/article/10.3758/BF03203214); [Strand-Brodd et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3123744); chickens: [Necker 2007](https://www.reinhold-necker.de/Head%20bobbing%20print.pdf)
-[^m1_3]: [HealthyChildren (AAP)](https://www.healthychildren.org/English/ages-stages/baby/Pages/Hearing-and-Making-Sounds.aspx); [Clifton et al. 1981](https://pubmed.ncbi.nlm.nih.gov/7285655/)
+[^m1_3]: [Muir & Field 1979](https://pubmed.ncbi.nlm.nih.gov/487883/); [Muir, Clifton & Clarkson 1989](https://pubmed.ncbi.nlm.nih.gov/2486495/)
 [^m1_4]: [Pedroso et al. 2012, Journal of Child Neurology](https://pubmed.ncbi.nlm.nih.gov/21881008/)
 [^m1_5]: [Tear production study, 2002](https://pubmed.ncbi.nlm.nih.gov/12036663/)
 [^m1_6]: [Rodenstein et al. 1985, “Infants are not obligatory nasal breathers”](https://pubmed.ncbi.nlm.nih.gov/3977172/)
@@ -217,7 +217,7 @@ Happy 1 month! This page celebrates your baby, and it isn’t a checklist. For d
   - The bigger soft spot on top closes much later, somewhere between about 7 and 19 months. The soft spots let the head squeeze through at birth and give the brain room to grow.
 - The “stepping” reflex, where a baby held upright seems to walk, usually fades by about 2 months.[^m2_5]
   - Hold a newborn upright with their feet on a flat surface and they may lift one foot, then the other. It disappears long before real walking, which starts somewhere between about 8 and 18 months.
-- Around 2 months, many babies seem to stop turning towards sounds for a while.[^m2_6]
+- Between about 1 and 3 months, many babies turn towards sounds less often for a while.[^m2_6]
   - Newborns can turn towards a sound, slowly. Then many go through a quiet patch, before starting again later, much faster. Scientists think the brain is reorganising how it works out where sounds come from.
 - Babies are born with lots of a special “fetal” haemoglobin, built for getting oxygen from the placenta. Once they’re breathing air there’s plenty of oxygen, so the body takes a little break from making red blood cells.[^m2_7]
   - The level gently dips around 2 to 3 months. That’s normal, and doctors have a name for it: the “physiologic nadir”. Then it climbs again.
@@ -253,7 +253,7 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m2_3]: [Strand-Brodd et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3123744); [AboutKidsHealth: vision in the first year](https://www.aboutkidshealth.ca/vision-in-the-first-year)
 [^m2_4]: [MedlinePlus: cranial sutures](https://medlineplus.gov/ency/article/002320.htm); [AAFP 2003](https://www.aafp.org/pubs/afp/issues/2003/0615/p2547.html)
 [^m2_5]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx); [WHO motor development milestones](https://www.who.int/tools/child-growth-standards/standards/motor-development-milestones)
-[^m2_6]: [Clifton et al. 1981](https://pubmed.ncbi.nlm.nih.gov/7285655/); [HealthyChildren (AAP)](https://www.healthychildren.org/English/ages-stages/baby/Pages/Hearing-and-Making-Sounds.aspx)
+[^m2_6]: [Muir, Clifton & Clarkson 1989](https://pubmed.ncbi.nlm.nih.gov/2486495/)
 [^m2_7]: [MSD Manual Professional: perinatal anaemia](https://www.msdmanuals.com/professional/pediatrics/perinatal-hematologic-disorders/perinatal-anemia)
 [^m2_8]: [Smithsonian’s National Zoo: panda cub at six weeks](https://nationalzoo.si.edu/animals/news/pandastory-six-weeks-old)
 [^m2_9]: [Natural History Museum: ten reasons to love echidnas](https://www.nhm.ac.uk/discover/ten-reasons-to-love-echidnas.html); [NSW Government: echidnas](https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/land-mammals/echidnas)
@@ -267,8 +267,8 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ### Fun facts
 
-- Babies can be cheeky. They clown around for laughs from about 3 months.[^m3_1]
-  - In studies of babies’ humour, even young babies repeated silly faces, noises and actions that had made someone laugh. Teasing comes a bit later, from about 9 months.
+- From about 3 months, babies’ funny faces and noises can make you laugh, even though they don’t mean to yet.[^m3_1]
+  - Over the next months, they learn to do it on purpose and become little clowns. Teasing comes a bit later, from about 9 months.
 - Navajo (Diné) families celebrate a baby’s first laugh with a party, hosted by whoever got the first giggle.[^m3_2]
   - Diné writer Jaclyn Roessel explains that whoever makes the baby laugh first hosts the celebration. Her tip: don’t tickle a Navajo baby unless you’re ready to make dinner for the whole family.
 - In peekaboo, babies under about 6 months are truly surprised every time you come back.[^m3_3]
@@ -282,7 +282,7 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 At 3 months, a baby is becoming wonderfully social. Smiles turn into chuckles, and many babies quickly learn which silly things make you laugh.[^m3_1] They prefer the sing-song way adults talk to babies.[^m3_5]
 
-Their thinking is growing fast too. Babies already seem to expect hidden things to still exist,[^m3_4] and their eyes are now following things much more smoothly.[^m3_6] Colour vision is nearly grown up: by 3 to 4 months it works much like an adult’s.[^m3_7]
+Their thinking is growing fast too. Babies already seem to expect hidden things to still exist,[^m3_4] and their eyes are now following things much more smoothly.[^m3_6] By about 3 months, they can see the full range of colours, though less vividly than adults.[^m3_7]
 
 ### Animal facts
 
@@ -330,7 +330,7 @@ Happy 3 months! This page celebrates your baby, and it isn’t a checklist. For 
   - It often starts at about 4 to 7 months. The hand movements are built from the same handshapes and movements as real signs, but they don’t mean anything yet, just like “bababa”.
 - Babies start to like salty tastes at about 4 months.[^14]
   - Newborns don’t seem to notice salt at all. A liking for it appears at around 4 to 6 months, probably as the taste system matures. Their food still doesn’t need added salt.
-- Babies start adding consonants to their babble, like “muh-muh” and “bah-bah”.[^11]
+- Babies start adding consonants to their babble, sounds like “muh” and “bah”.[^11]
   - First come coos, the soft vowel sounds like “ooh” and “aah”. Then consonants join in. Repeated syllables like “bababa” usually follow at around 6 months, and babies hearing two languages start at about the same age.
 - The rooting reflex is saying goodbye.[^16]
   - Newborns turn towards a touch on the cheek, looking for a feed. By about 4 months, most babies no longer do this automatically. They turn because they want to.
@@ -339,14 +339,14 @@ Happy 3 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 At 4 months, a baby is in the middle of the fastest brain growth of their life. A newborn’s brain is about a third of adult size; by the first birthday it’s nearly three-quarters.[^2] Body growth, meanwhile, is slowing down a little from the rush of the early weeks.[^3]
 
-The senses are maturing quickly. Colour vision now works much like an adult’s,[^4] although eyes can still cross for a moment when looking closely at something, which is natural in the first few months.[^5] Many babies have discovered their own hands, and spend a long time staring at them and playing with their fingers.[^6]
+The senses are maturing quickly. They can see the full range of colours, though less vividly than adults,[^4] and eyes can still cross for a moment when looking closely at something, which is natural in the first few months.[^5] Many babies have discovered their own hands, and spend a long time staring at them and playing with their fingers.[^6]
 
 Several newborn reflexes are fading as the thinking parts of the brain take over: the rooting reflex is usually gone by about 4 months,[^7] and the hip-wiggle (Galant) reflex by 4 to 6 months.[^8] Babble is picking up consonants,[^9] and the extra crying of the early weeks usually settles at around 12 to 16 weeks.[^10]
 
 ### Animal facts
 
 - Polar bear cubs are born weighing about 600 g. By 3 months, they weigh 10 to 12 kg: about 20 times their birth weight in 12 weeks. They leave the den at 3 to 4 months, so a polar bear’s “4 months” is their first look at the world.[^17]
-- Mother rabbits feed their babies about once a day, for about 3 minutes. The babies wake up and get ready shortly before she arrives.[^18] They stay with her until about 8 weeks, and smaller breeds can have babies of their own from 3 to 5 months. So a rabbit only a few months older than your baby might already be a parent.[^22]
+- Mother rabbits feed their babies about once a day, for about 3 minutes. The babies wake up and get ready shortly before she arrives.[^18] They stay with her until about 8 weeks, and smaller breeds can have babies of their own from 3 to 5 months. So a rabbit not much older than your baby might already be a parent.[^22]
 - Baby platypuses drink milk from two patches of fur on their mother’s tummy.[^m4y_5]
 
 ### Try this
@@ -419,7 +419,7 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 - Babies know the sound of their own name by about 4½ months, long before they know what a name is.[^m5_1]
     - Researchers played babies recordings of their own name and of other names. The babies listened longer to their own, even when the other name had the same rhythm, like two names that both sound “DUM-da”. It’s one of the very first words babies pick out.
-- Babies can find things funny all by themselves. In one study, more than half laughed at a parent wearing a squishy red clown nose by 5 to 6 months, even when the grown-ups kept a straight face.[^m5_2]
+- Babies can find things funny all by themselves. In one study, babies of about 5 months laughed when a researcher popped a squishy red foam ball on their own nose, even when the grown-ups kept a straight face.[^m5_2]
     - Because the grown-ups stayed serious, the babies weren’t just copying a laugh. They seemed to notice for themselves that something was silly.
 - Babies boogie more to music and drumbeats than to talking. They don’t keep time with it, though.[^m5_3]
     - In the study, 120 babies from 5 months to 2 years heard music, drumbeats and speech. They moved rhythmically much more to music and drumbeats, and faster music got somewhat faster wiggles. Babies whose movements matched the music better also looked happier.
@@ -480,7 +480,7 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
     - Babbling isn’t random. It’s practice for the sounds and rhythms of speech, and babies’ babble slowly starts to sound like the language around them.
 - Teeth don’t come in a neat row. The back teeth called first molars usually arrive before the pointy canines next to the front teeth.[^m6_5]
     - First teeth often arrive around 6 months. Some babies start before 4 months, some after 12, and a few are born with one. The order is more predictable than the timing: the lower front teeth usually come first.
-- The startle reflex, where a baby flings out their arms at a sudden noise, has usually faded by about 6 months.[^m6_6]
+- The startle reflex, where a baby flings out their arms at a sudden noise, usually fades somewhere between about 2 and 6 months.[^m6_6]
     - It’s called the Moro reflex. As it fades, babies are less likely to startle themselves awake.
 - Babies are born with their own supply of iron, built up in the womb. It runs low at about 6 months, around the time many babies are ready for solid food.[^m6_ir]
 - Until about 4 to 6 months, babies have a “tongue-thrust” reflex: put something on their tongue and it gets pushed straight back out.[^m6_ir]
@@ -1438,7 +1438,7 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 
 [^m57_1]: [Simply Psychology: conservation](https://www.simplypsychology.org/conservation.html)
 [^m57_2]: [Better Health Channel: teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children)
-[^m57_3]: [Genetics of the patella, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6461774/)
+[^m57_3]: [Ogden 1984, Skeletal Radiology](https://pubmed.ncbi.nlm.nih.gov/6729496/); [Genetics of the patella, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6461774/)
 [^m57_4]: [UNSW Embryology](https://embryology.med.unsw.edu.au/embryology/index.php/Musculoskeletal_System_-_Bone_Development_Timeline); [Rutgers textbook](https://openpub.libraries.rutgers.edu/developmentacrossthelifespan/?p=396)
 [^m57_5]: [Pregnancy, Birth and Baby: bow legs and knock knees](https://www.pregnancybirthbaby.org.au/children/health-and-wellbeing/bow-legs-and-knock-knees-in-children)
 [^m57_6]: [Raising Children Network: 5 to 6 years](https://raisingchildren.net.au/school-age/development/development-tracker/5-6-years)
