@@ -320,7 +320,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby’s heart beats about 140 times a minute. Your own heart beats about 80 to 85 times a minute.[^pw28_2]
     - A baby’s heart is so small that it can’t pump much blood with each beat, so it makes up for it by beating faster. By birth, it slows to about 130 beats a minute.
 - The tiny bones of the middle ear are already almost adult size.[^pw28_3]
-    - There are three of them, called the hammer, the anvil and the stirrup. They pass sound from the eardrum to the inner ear. They’re ready early because hearing starts before birth: the inner ear reaches its adult size at about 23 weeks, and babies can hear by about 26 weeks.[^pw28_11]
+    - There are three of them, called the hammer, the anvil and the stirrup. They pass sound from the eardrum to the inner ear.
 - Your baby is practising breathing, using the fluid around them instead of air. These practice breaths increase most between about 26 and 32 weeks.[^pw28_4]
 - Your baby can open their eyes and is learning to blink.[^pw28_5]
 - Your baby knows familiar voices, including yours, and may jump at a loud noise.[^pw28_6]
@@ -365,7 +365,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw28_cj]: [Mennella et al. 2001, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/11389286/)
 [^sp42]: [NASA: space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/)
 [^sp42b]: [NASA JPL: Perseverance rover launches to Mars](https://www.jpl.nasa.gov/videos/nasas-perseverance-rover-launches-to-mars/); [NASA JPL: touchdown! Perseverance safely lands on the Red Planet](https://www.jpl.nasa.gov/news/touchdown-nasas-mars-perseverance-rover-safely-lands-on-red-planet/)
-[^pw28_11]: [StatPearls (US National Library of Medicine): embryology, ear](https://www.ncbi.nlm.nih.gov/books/NBK557588/); [Takanashi et al. 2013, Annals of Anatomy](https://pubmed.ncbi.nlm.nih.gov/23706648/)
 
 ## 32 weeks pregnant
 
@@ -433,32 +432,32 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 ## 36 weeks pregnant
 
-**Intro:** Curled up tight, nearly ready, and already humming along to the soundtrack of your life.
+**Intro:** Curled up tight, nearly ready, and already learning the soundtrack of your life.
 
-**Drawing:** a radio playing a tune. **Caption:** Babies can remember a tune they heard often before birth.[^pw36_4]
+**Drawing:** an old-fashioned radio playing a tune. **Caption:** Babies can remember a tune they heard often before birth.[^pw36_4]
 
 ### Fun facts
 
-- Your baby is about 47 cm long and weighs about 2.5 kg, about the size of a honeydew melon.[^pw36_1]
-- Your baby’s lungs are probably mature enough to breathe air, and they can already suck and digest milk.[^pw36_3]
+- Your baby is probably about 47 cm long and weighs about 2.5 kg, about the size of a honeydew melon.[^pw36_1]
 - Babies remember tunes they heard before birth. In one small study, newborns whose mothers watched the Australian soap *Neighbours* during pregnancy became calm and alert when they heard its theme tune.[^pw36_4]
     - The study was done in Northern Ireland in the early 1990s. After birth, the newborns who knew the tune had a lower heart rate and moved less when it played. By about 3 weeks after birth, they seemed to have forgotten it. A magazine write-up of a TV documentary at the time said babies seemed most comforted by theme tunes they’d heard before birth.
-- When your baby’s head drops down into your pelvis, the drop has a lovely old name: “lightening”. It frees up space, so breathing may feel a little easier.[^pw36_10]
+- Your baby’s head may drop down into your pelvis in the next few weeks.[^pw36_10]
+    - In a first pregnancy, this often happens about 2 to 4 weeks before birth. In later pregnancies, it may not happen until labour starts. Until now, your uterus has been pressing up on your stomach and your diaphragm, the muscle under your lungs. When your baby drops, that pressure eases, so breathing and eating may feel easier. The catch: more pressure on your bladder, so you may need to wee more often.[^pw36_12]
+    - This drop is sometimes called lightening, from “lighten”, to make lighter. Its earliest known use in print is in a midwifery textbook from 1876, which says the change is “familiar to all childbearing women, to whom it is known as ‘the lightening’”. So women were already calling it that by then.[^pw36_13]
 - The soft, fine hair called lanugo is mostly gone by now, though some babies are born with patches of it.[^pw36_5]
 - Your baby is trying out faces like frowns and smiles. They’re still random, not signs of feelings.[^pw36_6]
 - By around 36 weeks, a baby shows four of the five states a newborn has: quiet sleep, dream (REM) sleep, quiet awake, and active awake. (The fifth is crying.)[^pw36_7]
 - At 34 weeks, babies turned their heads to follow three dots of light shaped like a face more often than the same dots upside down.[^pw36_fc]
     - Researchers shone three dots of red light through the belly: two on top, like eyes, and one below, like a mouth. A liking for faces seems to start before birth. (The researchers ask: please don’t shine bright lights at your bump.)
-- In one study at 36 weeks, babies whose mother had been chatting went still for a few seconds when she started reading aloud, as if listening.[^pw36_vo]
-    - That’s one way researchers know babies are listening. Within hours of birth, newborns already prefer their mother’s voice to others.
-- In 36 weeks, the space station has circled Earth about 4,000 times.[^sp44]
-    - Astronauts on board see a sunrise every 90 minutes, 16 a day.
+- In one study at 36 weeks, babies whose mother had been chatting went still for about 10 seconds when she started reading aloud, as if listening.[^pw36_vo]
+    - In the study, 69 mothers each read a short, ordinary passage aloud. If a mother had been awake and chatting beforehand, her baby went still and their heart rate dipped a little: the same “what’s that?” response we show when something catches our attention. If she had been resting quietly beforehand, her baby’s heart rate went up and they moved more instead, as if her voice had woken them. That’s one way researchers know babies are listening. Within hours of birth, newborns already prefer their mother’s voice to others.
+- NASA’s Curiosity rover took 254 days, about 36 weeks, to fly from Earth to Mars. It launched on 26 November 2011 and landed on 6 August 2012.[^sp44]
 
 ### About this age
 
-Your baby is fully developed and tightly curled up, ready to be born. In a first pregnancy, the head often moves down into the pelvis around now. This is called engagement, and you might feel your bump drop a little.[^pw36_2] Your baby’s head is now more in proportion with their body,[^pw36_11] and they’re getting chubbier, which will help them keep warm after birth.[^pw36_8] Your uterus reaches all the way up to your ribcage.[^pw36_2]
+Your baby is fully developed and tightly curled up, ready to be born. In a first pregnancy, the head often moves down into the pelvis around now. This is called engagement, and you might feel your bump drop a little.[^pw36_2] Your baby’s head is now more in proportion with their body,[^pw36_11] and they’re getting chubbier, which will help them keep warm after birth.[^pw36_8] Your uterus reaches all the way up to your ribcage, so there isn’t much room left.[^pw36_2]
 
-There isn’t much room left, but your baby should keep moving right up until birth.[^pw36_2] If their movements ever change, contact your midwife or doctor straight away.[^pw36_2]
+Even so, your baby should keep moving right up until birth.[^pw36_2] If their movements ever change, contact your midwife or doctor straight away.[^pw36_2]
 
 ### Animal facts
 
@@ -477,7 +476,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 [^pw36_1]: [NHS Best Start in Life: week 36](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-36/); [Raising Children Network: 36 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/36-weeks); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
 [^pw36_2]: [Pregnancy, Birth and Baby: pregnancy at week 36](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-36); [NHS Best Start in Life: week 34](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-34/)
-[^pw36_3]: [NHS Best Start in Life: week 36](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-36/)
 [^pw36_4]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf) (describes Hepper 1991); [Tes, 1994: early music](https://www.tes.com/magazine/archive/early-music); [Hepper 2005, The Psychologist](https://bps.org.uk/psychologist/unravelling-our-beginnings)
 [^pw36_5]: [NHS Best Start in Life: week 38](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-38/)
 [^pw36_6]: [NHS Best Start in Life: week 37](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-37/)
@@ -488,7 +486,9 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw36_11]: [Raising Children Network: 36 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/36-weeks)
 [^pw36_fc]: [Reid et al. 2017, Current Biology](https://doi.org/10.1016/j.cub.2017.05.044); [Lancaster University news](https://www.lancaster.ac.uk/sci-tech/about-us/news/archive/2017/jun/babies-preference-for-faces-begins-before-birth-/index.php)
 [^pw36_vo]: [Voegtline et al. 2013, near-term fetal response to maternal voice](https://pmc.ncbi.nlm.nih.gov/articles/PMC3858412); [Ullal-Gupta et al. 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3759965)
-[^sp44]: [NASA: space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/)
+[^sp44]: [NASA: Curiosity celebrates 10 years on Mars](https://www.nasa.gov/history/curiosity-celebrates-10-years-on-mars); [NASA JPL: Mars Science Laboratory landing press kit](https://www.jpl.nasa.gov/news/press_kits/MSLLanding.pdf)
+[^pw36_12]: [HealthLinkBC (British Columbia Government): pregnancy, dropping (lightening)](https://www.healthlinkbc.ca/healthwise/pregnancy-dropping-lightening); [MyHealth Alberta (Alberta Government): pregnancy, dropping (lightening)](https://myhealth.alberta.ca/Health/Pages/conditions.aspx?hwid=aa88159)
+[^pw36_13]: [Merriam-Webster Medical Dictionary: lightening](https://www.merriam-webster.com/medical/lightening); [Oxford English Dictionary entry for “lightening”, quoting Playfair 1876, as posted on the American Dialect Society mailing list](https://listserv.linguistlist.org/pipermail/ads-l/2023-May/163553.html)
 
 ## 40 weeks pregnant
 
