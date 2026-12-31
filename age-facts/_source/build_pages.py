@@ -137,6 +137,8 @@ def parse_v3(path):
         m = re.search(r"\*\*Caption:\*\*\s*(.+)", body)
         if m:
             page["caption"] = m.group(1).strip()
+        m = re.search(r"\*\*Caption 2:\*\*\s*(.+)", body)   # optional second drawing: drawings/<slug>-2.svg
+        page["caption2"] = m.group(1).strip() if m else ""
         m = re.search(r"^\*\*Drawing goes after:\*\*\s*(.+)", body, flags=re.M)
         page["figure_after"] = m.group(1).strip() if m else None
         for part in re.split(r"^### ", body, flags=re.M)[1:]:
@@ -244,6 +246,11 @@ def age_page(i):
         parts = sorted(p["parts"], key=lambda q: q["name"] != "Fun facts")  # cards first
         def fig():
             return f'    <figure class="cf-figure">{svg.read_text(encoding="utf-8")}<figcaption>{render(p["caption"], notes)}</figcaption></figure>'
+        _fig1 = fig
+        svg2 = DRAWINGS_DIR / f"{slug}-2.svg"
+        if svg2.exists() and p.get("caption2"):
+            def fig():
+                return _fig1() + "\n" + f'    <figure class="cf-figure">{svg2.read_text(encoding="utf-8")}<figcaption>{render(p["caption2"], notes)}</figcaption></figure>'
         for part in parts:
             name = part["name"]
             if name in ("Animal babies", "Animal fact", "Animal facts"):

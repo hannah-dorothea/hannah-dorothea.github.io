@@ -249,7 +249,7 @@ The body is changing quickly too. The soft spot at the back of the skull is usua
 
 ### Further reading
 
-- ***The Discontented Little Baby Book*** by Pamela Douglas (revised edition, 2021). A GP and the founder of the Possums programme writes about feeding, sleep and crying in the early months, and about looking after yourself too. It reads more like a flowing conversation than a reference book sorted by topic, so it may suit reading from start to finish. [University of Queensland Press](https://www.uqp.com.au/books/the-discontented-little-baby-book-revised-edition) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=discontented%20little%20baby%20book)
+- ***The Discontented Little Baby Book*** by Pamela Douglas (revised edition, 2021). A GP and the founder of the Possums programme writes about feeding, sleep and crying in the early months, and about looking after yourself too. It reads more like a conversation than a reference book. [University of Queensland Press](https://www.uqp.com.au/books/the-discontented-little-baby-book-revised-edition) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=discontented%20little%20baby%20book)
 - ***There Are Moms Way Worse Than You*** by Glenn Boozan (2022). A funny picture book for grown-ups about animal mothers with very questionable parenting. It’s a popular gift for new parents, and there’s a dads version too. [Goodreads](https://www.goodreads.com/book/show/58506211) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=there%20are%20moms%20way%20worse%20than%20you)
 - ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. It has clear explanations of how baby experiments work. It has a slower pace and is more about ideas than practical tips. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
 
@@ -473,6 +473,8 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 **Drawing:** a mother koala on a branch, with her joey peeping out of her pouch. **Caption:** At about 5 months, a koala joey’s eyes open and it starts to peep out of its mother’s pouch.[^m5_7]
 
+**Caption 2:** By about 5 months, an emperor penguin chick is nearly as big as its parents, and its real waterproof feathers are starting to grow through the fluff.[^m5_8]
+
 ### Fun facts
 
 - Babies know the sound of their own name by about 4½ months, long before they know what a name is.[^m5_1]
@@ -481,6 +483,8 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
     - Because the grown-ups stayed serious, the babies weren’t just copying a laugh. They seemed to notice for themselves that something was silly.
 - Babies boogie more to music and drumbeats than to talking. They don’t keep time with it, though.[^m5_3]
     - In the study, 120 babies from 5 months to 2 years heard music, drumbeats and speech. They moved rhythmically much more to music and drumbeats, and faster music got somewhat faster wiggles. Babies whose movements matched the music better also smiled more.[^m5_3]
+    - Babies can feel a beat before they can keep it. In a 2005 study, 7-month-olds were bounced to a rhythm, either on every second beat (like a march) or every third (like a waltz). Afterwards, they preferred listening to the version that matched their bouncing.[^m5_3d]
+    - In a 2025 study of 79 babies, 12-month-olds rocked, swayed and made clapping-like movements more to music than to scrambled music. None of the babies, up to 12 months, moved exactly in time with the beat yet.[^m5_3e]
     - Keeping time takes a while to learn. By about 11 months, some babies drumming along to a song start slowing down towards its beat, but they don’t yet match it.[^m5_3b]
     - In one study, children as young as 2½ started fitting their drumming to a beat, but only with a friendly grown-up drumming alongside them. Older children kept time more accurately.[^m5_3c]
 - The hand-grip reflex usually fades at about 5 to 6 months. After that, holding on is on purpose.[^m5_4]
@@ -519,6 +523,8 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m5_2]: [Mireault 2017, “Laughing matters”](https://pmc.ncbi.nlm.nih.gov/articles/PMC6201262)
 [^m5_3]: [Zentner & Eerola 2010, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC2851927)
 [^m5_3b]: [Rocha et al. 2024, Developmental Science](https://research.gold.ac.uk/37999/1/Developmental%20Science%20-%202024%20-%20Rocha%20-%20Precursors%20to%20infant%20sensorimotor%20synchronization%20to%20speech%20and%20non%E2%80%90speech%20rhythms%20.pdf)
+[^m5_3d]: [Phillips-Silver & Trainor 2005, Science](https://pubmed.ncbi.nlm.nih.gov/15933193/)
+[^m5_3e]: [Nguyen et al. 2025, eLife](https://elifesciences.org/articles/107088)
 [^m5_3c]: [Kirschner & Tomasello 2009, Journal of Experimental Child Psychology](https://scholars.duke.edu/publication/1458233)
 [^m5_4]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx)
 [^m5_4b]: [Futagi et al. 2012, the palmar grasp reflex](https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944)
