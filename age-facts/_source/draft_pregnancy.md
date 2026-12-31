@@ -14,7 +14,7 @@
     - Most mothers don’t feel any movement until about 16 to 24 weeks. Early on, the baby is simply too small to feel.
 - Your baby’s heart is speeding up. By about 9 to 10 weeks, it beats about 170 to 180 times a minute, two to three times as fast as yours.[^pw8_4]
     - It slows down again later in pregnancy, to about 130 beats a minute by birth.
-- Around 8 to 10 weeks, the word for your baby changes from “embryo” to “fetus”. Fetus comes from Latin, and it means “offspring”.[^pw8_5]
+- Around 8 to 10 weeks, the word for your baby changes from “embryo” to “fetus”. Embryo comes from Greek, and means “ingrowing”, from the words for “in” and “to swell”. Fetus comes from Latin, and it means “offspring”.[^pw8_5]
 - At 4 weeks of pregnancy, your baby was only about 2 mm long, the size of a poppy seed. Since then, they’ve grown through a sesame seed, a lentil and a blueberry, all the way to a raspberry.[^pw8_9]
 - In the 8 weeks since your pregnancy count began, Earth has carried you about 144 million km around the Sun. That’s almost the whole distance from Earth to the Sun.[^sp37]
     - Earth travels about 2.6 million km a day on its lap round the Sun. The Sun is about 150 million km away.
@@ -29,6 +29,8 @@ Your uterus has grown to about the size of a tennis ball, and for many mothers t
 
 - A cat’s whole pregnancy lasts about 60 to 65 days, around 9 weeks.[^pw8_6]
 - A weedy seadragon father carries the eggs stuck under his tail for about 8 weeks. Up to 250 babies can hatch from one batch.[^pw8_sd]
+- Monkeys have tails, but apes, including us, don’t. Apes lost their tails about 25 million years ago, when they split off from monkeys. In 2024, scientists found a small piece of extra DNA that apes share and monkeys don’t, which may be part of the reason.[^pw8_tl]
+    - Human embryos still start to grow a little tail, but it shrinks away again in the first weeks of pregnancy.
 
 ### Try this
 
@@ -51,9 +53,10 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw8_2]: [Pregnancy, Birth and Baby: pregnancy at week 8](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-8); [Raising Children Network: 8 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/8-weeks)
 [^pw8_3]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf); [Pregnancy, Birth and Baby: baby movements during pregnancy](https://www.pregnancybirthbaby.org.au/baby-movements-during-pregnancy)
 [^pw8_4]: [NHS Best Start in Life: week 10](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-10/); [NHS Best Start in Life: week 28](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-28/)
-[^pw8_5]: [NHS Best Start in Life: week 8](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-8/); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
+[^pw8_5]: [NHS Best Start in Life: week 8](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-8/); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week); [Dictionary.com: embryo](https://www.dictionary.com/browse/embryo)
 [^pw8_6]: [MSD Veterinary Manual (Australian edition): reproduction in cats](https://www.msdvetmanual.com/en-au/cat-owners/reproductive-disorders-of-cats/management-of-reproduction-of-cats)
 [^pw8_sd]: [Australian Museum: common seadragon](https://australian.museum/learn/animals/fishes/weedy-seadragon-phyllopteryx-taeniolatus/)
+[^pw8_tl]: [NYU Langone Health: change in genetic code may explain how human ancestors lost their tails](https://nyulangone.org/news/change-genetic-code-may-explain-how-human-ancestors-lost-tails); [Xia et al. 2024, Nature](https://pubmed.ncbi.nlm.nih.gov/38418917/); [Santos et al. 2024, eLife: tail development in human embryos](https://pubmed.ncbi.nlm.nih.gov/39636098/)
 [^pw8_9]: [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic); [NHS Best Start in Life: week 4](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-4/)
 [^pw8_10]: [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
 [^sp37]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/); [NASA: Sun facts](https://science.nasa.gov/sun/facts/)
