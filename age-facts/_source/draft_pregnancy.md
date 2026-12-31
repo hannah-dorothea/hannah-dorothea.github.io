@@ -312,15 +312,15 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 **Intro:** Welcome to the third trimester. Your baby can open their eyes, practise breathing, and knows your voice.
 
-**Drawing:** sound waves carrying a “hello!” to a heart. **Caption:** Your baby knows familiar voices, including yours.[^pw28_6]
+**Drawing:** the space station going round Earth. **Caption:** The space station goes round Earth about every 90 minutes.[^sp42]
 
 ### Fun facts
 
 - Your baby is about 37 cm long and weighs about 1 kg, about the size of a papaya.[^pw28_1]
-- Your baby’s heart beats about 140 times a minute. Yours beats about 80 to 85.[^pw28_2]
+- Your baby’s heart beats about 140 times a minute. Your own heart beats about 80 to 85 times a minute.[^pw28_2]
     - A baby’s heart is so small that it can’t pump much blood with each beat, so it makes up for it by beating faster. By birth, it slows to about 130 beats a minute.
 - The tiny bones of the middle ear are already almost adult size.[^pw28_3]
-    - There are three of them, called the hammer, the anvil and the stirrup. They pass sound from the eardrum to the inner ear.
+    - There are three of them, called the hammer, the anvil and the stirrup. They pass sound from the eardrum to the inner ear. They’re ready early because hearing starts before birth: the inner ear reaches its adult size at about 23 weeks, and babies can hear by about 26 weeks.[^pw28_11]
 - Your baby is practising breathing, using the fluid around them instead of air. These practice breaths increase most between about 26 and 32 weeks.[^pw28_4]
 - Your baby can open their eyes and is learning to blink.[^pw28_5]
 - Your baby knows familiar voices, including yours, and may jump at a loud noise.[^pw28_6]
@@ -328,7 +328,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Flavours from your food reach your baby. In one study, babies whose mothers drank carrot juice in late pregnancy pulled fewer faces at carrot-flavoured cereal months later.[^pw28_cj]
     - Some mothers drank carrot juice for several weeks near the end of pregnancy, and others drank water. Babies swallow the fluid around them, which carries flavours from food.
 - In 28 weeks, astronauts on the space station have seen more than 3,000 sunrises.[^sp42]
-    - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day.
+    - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day. Down here on Earth, 28 weeks is 196 sunrises.
+- NASA’s Perseverance rover took 203 days, about 29 weeks, to fly from Earth to Mars. It launched on 30 July 2020 and landed on 18 February 2021.[^sp42b]
 
 ### About this age
 
@@ -342,7 +343,6 @@ Some babies are still head-up at this stage, and most turn head-down by the time
 
 ### Try this
 
-- *Ear to the bump.* Your baby’s heart can be heard through a stethoscope. Someone close to you can try putting an ear to your bump to listen. It’s tricky to find the right spot, so don’t worry if they can’t hear it.[^pw28_2]
 - *Trace the kick.* When your baby kicks, gently trace the spot on your belly with your finger, as if to say “I felt that”. Partners and big brothers and sisters can have a turn too.[^pw28_10]
 
 ### Looking for milestones?
@@ -364,6 +364,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw28_10]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
 [^pw28_cj]: [Mennella et al. 2001, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/11389286/)
 [^sp42]: [NASA: space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/)
+[^sp42b]: [NASA JPL: Perseverance rover launches to Mars](https://www.jpl.nasa.gov/videos/nasas-perseverance-rover-launches-to-mars/); [NASA JPL: touchdown! Perseverance safely lands on the Red Planet](https://www.jpl.nasa.gov/news/touchdown-nasas-mars-perseverance-rover-safely-lands-on-red-planet/)
+[^pw28_11]: [StatPearls (US National Library of Medicine): embryology, ear](https://www.ncbi.nlm.nih.gov/books/NBK557588/); [Takanashi et al. 2013, Annals of Anatomy](https://pubmed.ncbi.nlm.nih.gov/23706648/)
 
 ## 32 weeks pregnant
 

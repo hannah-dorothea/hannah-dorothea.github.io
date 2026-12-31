@@ -1,4 +1,18 @@
-<svg viewBox="0 0 440 244" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">Sound waves carrying a hello towards a round, glowing circle with a little heart inside</title>
-<circle cx="310" cy="124" r="70" fill="#faf4e2" stroke="#23281f" stroke-width="2.2"/><path d="M310 150 C280 128 286 104 302 106 C308 106 310 112 310 116 C310 112 312 106 318 106 C334 104 340 128 310 150 Z" fill="#e8a40f" stroke="#23281f" stroke-width="1.6"/><g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-<path d="M170 96 C182 112 182 136 170 152" stroke="#2f6b3a"/><path d="M196 90 C208 112 208 136 196 158" stroke="#2f6b3a"/><path d="M222 84 C234 112 234 136 222 164" stroke="#2f6b3a"/></g><text x="100" y="132" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-style="italic" fill="#2f6b3a">hello!</text>
+<svg viewBox="0 0 440 244" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">The space station going round Earth, with the Sun rising at Earth's edge</title>
+<g stroke="#23281f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="220" cy="128" rx="150" ry="44" fill="none" stroke-width="1.4" stroke-dasharray="5 6" transform="rotate(-12 220 128)"/>
+<path d="M262 74 A62 62 0 0 1 286 118" fill="none" stroke="#e8a40f" stroke-width="5"/>
+<circle cx="220" cy="128" r="62" fill="#dbe9f2"/>
+<path d="M186 92 C200 84 214 92 210 104 C206 116 190 112 184 124 C178 134 168 126 170 112 C172 100 178 96 186 92 Z" fill="#cfdcc4"/>
+<path d="M232 128 C246 120 262 128 258 144 C254 160 240 168 230 160 C222 152 222 136 232 128 Z" fill="#cfdcc4"/>
+<path d="M200 168 C208 164 218 170 214 178 C208 184 198 180 200 168 Z" fill="#cfdcc4"/>
+<path d="M70 128 A150 44 0 0 0 370 128" fill="none" stroke-width="1.4" stroke-dasharray="5 6" transform="rotate(-12 220 128)"/>
+<g transform="translate(352 88) rotate(-12)">
+<rect x="-24" y="-12" width="14" height="24" fill="#faf4e2"/><rect x="10" y="-12" width="14" height="24" fill="#faf4e2"/>
+<path d="M-24 -4 H-10 M-24 4 H-10 M10 -4 H24 M10 4 H24" stroke-width="1.2"/>
+<line x1="-10" y1="0" x2="10" y2="0" stroke-width="2.5"/>
+<rect x="-5" y="-5" width="10" height="10" rx="2" fill="#faf4e2"/>
+</g>
+</g>
+<text x="356" y="58" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#555" text-anchor="middle">space station</text>
 </svg>
