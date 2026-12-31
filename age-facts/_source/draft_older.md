@@ -83,7 +83,7 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 - Some clumsiness in a growth spurt is normal. The body’s balance point moves as it grows, and the brain takes a while to catch up.[^a11_pu]
 - In puberty, growth speeds up to about twice the rate of the years before.[^a11_hf]
 - On average, the brain reaches its biggest size at around 11 to 13. After that, it gets more efficient rather than bigger.[^a11_bc][^a11_br]
-    - A 2022 study combined over 120,000 brain scans from more than 100,000 people, from before birth to age 100. The surface area of the brain’s outer layer was largest, on average, at about 11, and total brain size at about 12½.
+    - A 2022 study combined over 120,000 brain scans from more than 100,000 people, from before birth to age 100. The surface area of the brain’s outer layer was largest, on average, at about 11, and total brain size at about 12½.[^a11_bc]
 - The body clock moves later. The brain starts releasing melatonin, the “sleepy” hormone, later at night than it did in childhood.[^a11_sl]
     - Sleep researchers think teenagers don’t need much less sleep than younger children, even though they usually get less.
 - The second adult molars, sometimes called “12-year molars”, usually come through between 11 and 13.[^a11_te]
@@ -147,7 +147,7 @@ This page celebrates your child, and it isn’t a checklist. For information abo
     - Many girls’ voices drop by only a couple of tones, which is hard to notice. Many boys’ voices drop a lot further.
 - When the voice box grows a lot, it tilts inside the neck, and part of it sticks out at the front. That’s the “Adam’s apple”.[^a14_vo]
 - Voice cracks happen while the brain gets used to a bigger voice box. They usually settle within a few months.[^a14_vo]
-    - Raising Children Network says some voices jump from high to low and back again, even in one sentence. This stops in time.
+    - Raising Children Network says some voices jump from high to low and back again, even in one sentence. This stops in time.[^a14_vos2]
 - It isn’t only the voice box. The bones of the face grow, and the spaces in the nose, sinuses and throat get bigger, giving the voice more room to resonate.[^a14_vo]
 - A new kind of sweat gland switches on in puberty, in the armpits and groin. Body odour comes from skin bacteria feeding on this new sweat.[^a14_sw]
 - Bones grow longer at growth plates, made of rubbery cartilage near the ends of long bones like the thighbone. They usually close near the end of puberty, and then that bone stops getting longer.[^a14_gp]
@@ -184,6 +184,7 @@ This page celebrates your teenager, and it isn’t a checklist. For information 
 - [Raising Children Network: social and emotional changes, 9 to 15 years](https://raisingchildren.net.au/teens/development/social-emotional-development/social-emotional-changes-9-15-years)
 
 [^a14_vo]: [KidsHealth (Nemours): changing voice](https://kidshealth.org/en/parents/changing-voice.html); [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
+[^a14_vos2]: [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
 [^a14_sw]: [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
 [^a14_gp]: [KidsHealth (Nemours): growth plates](https://kidshealth.org/en/parents/growth-plates.html)
 [^a14_sl]: [Raising Children Network: sleep, teenagers](https://raisingchildren.net.au/teens/healthy-lifestyle/sleep/sleep-teens)
@@ -206,7 +207,7 @@ This page celebrates your teenager, and it isn’t a checklist. For information 
 ### Fun facts
 
 - Wisdom teeth usually come through somewhere between 17 and 21, if they come through at all.[^a17_wt]
-    - Sources give different ranges: Raising Children Network says anywhere from 14 to 25. Some people have one, two or three wisdom teeth, and some never get any.
+    - Sources give different ranges: Raising Children Network says anywhere from 14 to 25.[^a17_wts2] Some people have one, two or three wisdom teeth, and some never get any.
 - The roots of the wisdom teeth are usually the very last tooth roots to finish growing, at about 19 to 21.[^a17_wr]
 - Many girls reach their adult height at around 16 or 17, and many boys at around 18 to 20.[^a17_ht]
 - Up to 90% of the bone a person will ever have is built by about 18 to 20.[^a17_bm]
@@ -225,7 +226,7 @@ Height growth is usually finished or nearly finished, but bones are still gettin
 ### Happy birthday!
 - In the world of Harry Potter, 17 is the big one: witches and wizards come of age and can finally use magic outside school.[^hb17_1]
 - At 17, Mendelssohn wrote his overture to *A Midsummer Night’s Dream*. It still sounds like fairies dancing.[^hb17_2]
-- Mary Shelley was 18 when she began writing *Frankenstein*, on a stormy summer by Lake Geneva in 1816. It started as a friendly ghost-story contest.[^hb17_3]
+- Mary Shelley was 18 when she began writing *Frankenstein*, on a stormy summer by Lake Geneva in 1816.[^hb17_3] It started as a friendly ghost-story contest.[^hb17_3s2]
 - Dorothea Mackellar was 19 and homesick in England when she wrote the first draft of “My Country”. That’s the poem with “I love a sunburnt country”.[^hb17_4]
 
 ### Animal facts
@@ -246,6 +247,7 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 
 [^a17_gp]: [KidsHealth (Nemours): growth plates](https://kidshealth.org/en/parents/growth-plates.html)
 [^a17_wt]: [Better Health Channel: teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children); [Better Health Channel: wisdom teeth](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/wisdom-teeth); [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
+[^a17_wts2]: [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
 [^a17_wr]: [Liversidge 2008, Annals of Human Biology](https://pubmed.ncbi.nlm.nih.gov/18568594/)
 [^a17_ht]: [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
 [^a17_bm]: [British Nutrition Foundation: osteoporosis and nutrition](https://www.nutrition.org.uk/health-conditions/osteoporosis-and-nutrition/)
@@ -258,7 +260,8 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 [^a17_or]: [Whale Watch Western Australia: how do orca dorsal fins grow?](https://whalewatchwesternaustralia.com/?p=6830); [US National Park Service, Kenai Fjords: orca](https://www.nps.gov/kefj/learn/nature/orca.htm)
 [^hb17_1]: [Harry Potter (official site): Some rules about magic it's important to bear in mind](https://www.harrypotter.com/features/some-rules-about-magic-its-important-to-bear-in-mind)
 [^hb17_2]: [Bournemouth Symphony Orchestra: Mendelssohn, A Midsummer Night's Dream](https://www.bhso.org.uk/work/mendelssohn-a-midsummer-nights-dream/)
-[^hb17_3]: [Shelley-Godwin Archive: Charles E. Robinson, Introduction to The Frankenstein Notebooks](https://shelleygodwinarchive.org/contents/frankenstein/the-frankenstein-notebooks-introduction/); [Mary Shelley’s 1831 introduction to Frankenstein (Project Gutenberg)](https://www.gutenberg.org/ebooks/42324)
+[^hb17_3]: [Shelley-Godwin Archive: Charles E. Robinson, Introduction to The Frankenstein Notebooks](https://shelleygodwinarchive.org/contents/frankenstein/the-frankenstein-notebooks-introduction/)
+[^hb17_3s2]: [Mary Shelley’s 1831 introduction to Frankenstein (Project Gutenberg)](https://www.gutenberg.org/ebooks/42324)
 [^hb17_4]: [Dorothea Mackellar Memorial Society: The poetry of Dorothea Mackellar](https://dorothea.com.au/the-poetry-of-dorothea-mackellar/)
 [^sp28]: [Canadian Space Agency: Altair](https://asc-csa.gc.ca/eng/multimedia/search/image/17424)
 
@@ -271,14 +274,14 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 ### Fun facts
 
 - Your collarbones are the last bones in your body to finish growing. The inner ends, next to your breastbone, are often still joining up in your early to mid-20s.[^a20_cl]
-    - In a German study of CT scans from 502 people aged 10 to 35, the inner end was first seen fully joined at age 21. The faint line where it joined had completely gone only from age 26.
+    - In a German study of CT scans from 502 people aged 10 to 35, the inner end was first seen fully joined at age 21. The faint line where it joined had completely gone only from age 26.[^a20_cls2]
 - Your bones are at their strongest some time in your 20s. Sources differ a little: some say the early 20s, others around 30.[^a20_bm]
 - Wisdom teeth usually come through between about 17 and 21, though some arrive as late as 25, if they come at all. Some people never get any.[^a20_wt]
     - You can have up to four. They’re the last teeth to appear, right at the back of your mouth. A few people have more than four.
 - Your brain’s white matter, the wiring that links different areas, keeps growing right through your 20s. In a study of more than 120,000 brain scans, it peaked at about 29, on average.[^a20_wm]
-    - Grey matter peaked much earlier, at about 6. You may have heard that the brain is “finished at 25”. There’s no single finishing age: different parts and measures mature at different times, and scientists find the end of adolescence hard to pin down.[^a20_25]
-- Remembering new names is at its best at around 22. Remembering new faces keeps improving until just after 30.[^a20_nm]
-    - Both findings come from huge online studies. Tens of thousands of people did memory tests on a research website, so researchers could compare every single year of age.
+    - Grey matter peaked much earlier, at about 6.[^a20_wm] You may have heard that the brain is “finished at 25”. There’s no single finishing age: different parts and measures mature at different times, and scientists find the end of adolescence hard to pin down.[^a20_25]
+- Remembering new names is at its best at around 22.[^a20_nm] Remembering new faces keeps improving until just after 30.[^a20_nms2]
+    - Both findings come from huge online studies. Tens of thousands of people did memory tests on a research website, so researchers could compare every single year of age.[^a20_nm][^a20_nms2]
 - By your 25th birthday, you’ve travelled about 23.5 billion km around the Sun.[^a20_sun]
     - Earth moves around the Sun at about 30 km every second. One lap is about 940 million km.
 - Your first Saturn birthday comes at about 29 years 5 months. Saturn takes 10,747 Earth days to go round the Sun once.[^sp29]
@@ -287,7 +290,7 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 
 In your 20s, your skeleton finishes growing. The last growth plates close, and your bones keep getting stronger until they reach their peak.[^a20_cl][^a20_bm]
 
-Your brain is still fine-tuning too. Its wiring keeps growing and getting more efficient, and some kinds of memory are at their sharpest.[^a20_wm][^a20_nm]
+Your brain is still fine-tuning too. Its wiring keeps growing and getting more efficient, and some kinds of memory are at their sharpest.[^a20_wm][^a20_nm][^a20_nms2]
 
 ### Happy birthday!
 - Hobbits have a name for your decade: the “tweens”, “the irresponsible twenties between childhood and coming of age at thirty-three”. Enjoy them![^hb20_1]
@@ -314,11 +317,13 @@ This page is for fun. For health information at any age, visit:
 - [Healthdirect: mouth and teeth](https://www.healthdirect.gov.au/anatomy/mouth-and-teeth)
 
 [^a20_cl]: [Kellinghaus et al. 2010, International Journal of Legal Medicine](https://pubmed.ncbi.nlm.nih.gov/20013127/); [Wesp et al. 2024, International Journal of Legal Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC11164764/)
+[^a20_cls2]: [Kellinghaus et al. 2010, International Journal of Legal Medicine](https://pubmed.ncbi.nlm.nih.gov/20013127/)
 [^a20_bm]: [Jean Hailes: bone health](https://www.jeanhailes.org.au/health-a-z/bone-health/healthy-bones); [Healthdirect: healthy bones](https://www.healthdirect.gov.au/healthy-bones)
 [^a20_wt]: [Healthdirect: mouth and teeth](https://www.healthdirect.gov.au/anatomy/mouth-and-teeth); [Better Health Channel: wisdom teeth](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/wisdom-teeth)
 [^a20_wm]: [Bethlehem et al. 2022, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC9021021/)
-[^a20_25]: [Bethlehem et al. 2022, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC9021021/); [University of Cambridge: five ages of the human brain](https://www.cam.ac.uk/stories/five-ages-human-brain)
-[^a20_nm]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/); [Germine, Duchaine & Nakayama 2011, Cognition](https://pubmed.ncbi.nlm.nih.gov/21130422/)
+[^a20_25]: [University of Cambridge: five ages of the human brain](https://www.cam.ac.uk/stories/five-ages-human-brain)
+[^a20_nm]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/)
+[^a20_nms2]: [Germine, Duchaine & Nakayama 2011, Cognition](https://pubmed.ncbi.nlm.nih.gov/21130422/)
 [^a20_sun]: [NASA: Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
 [^a20_bw]: [NOAA Fisheries: bowhead whale](https://www.fisheries.noaa.gov/species/bowhead-whale)
 [^hb20_1]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
@@ -336,7 +341,7 @@ This page is for fun. For health information at any age, visit:
 ### Fun facts
 
 - Your skill at learning new faces keeps improving until just after 30.[^a30_fc]
-    - Over 60,000 people took part in three online experiments. Other skills, like remembering names or recognising upside-down faces, stopped improving years earlier.
+    - Over 60,000 people took part in three online experiments. Other skills, like remembering names or recognising upside-down faces, stopped improving years earlier.[^a30_fcs2]
 - At around 32, your brain’s wiring shifts into “adult mode”, according to a 2025 study.[^a30_br]
     - Cambridge researchers studied brain scans from about 4,000 people aged 0 to 90. They found four big turning points, at around 9, 32, 66 and 83. The one at 32 was the biggest. After it, the wiring stays fairly steady for about 30 years.
 - Your skeleton is being rebuilt all the time. Each bone is rebuilt from scratch about every 10 years.[^a30_bn]
@@ -379,6 +384,7 @@ This page is for fun. For health information at any age, visit:
 - [Healthdirect: healthy bones](https://www.healthdirect.gov.au/healthy-bones)
 
 [^a30_fc]: [Germine, Duchaine & Nakayama 2011, Cognition](https://pubmed.ncbi.nlm.nih.gov/21130422/); [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/)
+[^a30_fcs2]: [Germine, Duchaine & Nakayama 2011, Cognition](https://pubmed.ncbi.nlm.nih.gov/21130422/)
 [^a30_br]: [University of Cambridge: five ages of the human brain](https://www.cam.ac.uk/stories/five-ages-human-brain); [Mousley et al. 2025, Nature Communications](https://pubmed.ncbi.nlm.nih.gov/41290675/)
 [^a30_bn]: [Better Health Channel: bones](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/bones)
 [^a30_tb]: [Feng, Huang & Wang 2014, Chemical Senses](https://pmc.ncbi.nlm.nih.gov/articles/PMC3864165/)
@@ -420,7 +426,7 @@ Some skills keep growing. Reading emotions is at its best, and knowledge-based s
 ### Happy birthday!
 - “Life begins at forty” became a saying thanks to Walter B. Pitkin’s 1932 bestseller of that name. He predicted: “Tomorrow it will be an axiom.”[^hb40_1]
 - In *The Hitchhiker’s Guide to the Galaxy*, 42 is the answer to life, the universe and everything. Douglas Adams said it was just a number that sounded funny.[^hb40_2]
-    - Lewis Carroll liked 42 too. In *Alice’s Adventures in Wonderland*, the King reads out “Rule Forty-two”: all persons more than a mile high must leave the court.
+    - Lewis Carroll liked 42 too. In *Alice’s Adventures in Wonderland*, the King reads out “Rule Forty-two”: all persons more than a mile high must leave the court.[^hb40_2s2]
 - Tolkien was 45 when *The Hobbit* was published on 21 September 1937. It was an immediate success.[^hb40_3]
 - May Gibbs was 41 when *Snugglepot and Cuddlepie* came out in 1918. Australian children have loved her gumnut babies ever since.[^hb40_4]
 
@@ -430,7 +436,7 @@ Some skills keep growing. Reading emotions is at its best, and knowledge-based s
 
 ### Try this
 
-- *Find your near point.* Hold a page of small print at arm’s length. Bring it slowly closer until the words start to blur, and measure the distance from your eye. That’s your near point. It moves further away as the lens stiffens. In a study of university students aged 18 to 20, it averaged about 10 cm.[^a40_np]
+- *Find your near point.* Hold a page of small print at arm’s length. Bring it slowly closer until the words start to blur, and measure the distance from your eye. That’s your near point. It moves further away as the lens stiffens.[^a40_np] In a study of university students aged 18 to 20, it averaged about 10 cm.[^a40_nps2]
 
 ### Want to know more?
 
@@ -446,9 +452,11 @@ This page is for fun. For health information at any age, visit:
 [^a40_hg]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/)
 [^a40_pm]: [Jean Hailes: about menopause](https://www.jeanhailes.org.au/health-a-z/menopause/about-menopause); [Healthdirect: perimenopause](https://www.healthdirect.gov.au/conditions/female-health/perimenopause)
 [^a40_gt]: [Queensland Government: green turtle](https://www.qld.gov.au/environment/plants-animals/animals/discovering-wildlife/marine-wildlife/turtles/species/green-turtle)
-[^a40_np]: [Monash University: accommodation and the near point](https://ilearn.med.monash.edu/physiology/vision/accommodation); [Hashemi et al. 2019, near points in university students](https://pmc.ncbi.nlm.nih.gov/articles/PMC6815340/)
+[^a40_np]: [Monash University: accommodation and the near point](https://ilearn.med.monash.edu/physiology/vision/accommodation)
+[^a40_nps2]: [Hashemi et al. 2019, near points in university students](https://pmc.ncbi.nlm.nih.gov/articles/PMC6815340/)
 [^hb40_1]: [The Phrase Finder: Life begins at forty](https://www.phrases.org.uk/meanings/life-begins-at-forty.html)
-[^hb40_2]: [Penguin UK: 42 facts about The Hitchhiker's Guide to the Galaxy](https://www.penguin.co.uk/articles/2020/july/hitchhikers-guide-galaxy-douglas-adams-42-facts); [Lewis Carroll, Alice's Adventures in Wonderland, ch. XII "Alice's Evidence" (Project Gutenberg)](https://www.gutenberg.org/ebooks/11)
+[^hb40_2]: [Penguin UK: 42 facts about The Hitchhiker's Guide to the Galaxy](https://www.penguin.co.uk/articles/2020/july/hitchhikers-guide-galaxy-douglas-adams-42-facts)
+[^hb40_2s2]: [Lewis Carroll, Alice's Adventures in Wonderland, ch. XII "Alice's Evidence" (Project Gutenberg)](https://www.gutenberg.org/ebooks/11)
 [^hb40_3]: [Tolkien Estate: John D. Rateliff on The Hobbit](https://www.tolkienestate.com/writing/john-d-rateliff-the-hobbit/); [Tolkien Estate: Biography](https://www.tolkienestate.com/life/biography/)
 [^hb40_4]: [The Australian Women's Register: Gibbs, Cecilia May](https://womenaustralia.info/leaders/biogs/WLE0691b.htm); [State Library of NSW: May Gibbs, published author](https://www.sl.nsw.gov.au/stories/may-gibbs/published-author)
 [^sp31]: [NASA: TRAPPIST-1](https://science.nasa.gov/exoplanets/trappist1/)
@@ -462,7 +470,7 @@ This page is for fun. For health information at any age, visit:
 ### Fun facts
 
 - Your ears keep getting longer, by about 0.2 mm a year on average.[^a50_er]
-    - Four GPs in England asked patients aged 30 to 93 if they could measure their left ear with a clear ruler. Nobody said no. The published paper accidentally gave the average ear length as 675 mm, and an accountant wrote in to point out that would be elephant-sized. (It was 67.5 mm.)
+    - Four GPs in England asked patients aged 30 to 93 if they could measure their left ear with a clear ruler. Nobody said no. The published paper accidentally gave the average ear length as 675 mm, and an accountant wrote in to point out that would be elephant-sized. (It was 67.5 mm.)[^a50_ers2]
 - Most women reach menopause between 45 and 55. The average age in Australia is 51.[^a50_mp]
     - Menopause is the final period. You know you’ve reached it once there’s been no period for 12 months. It’s a natural life stage.
 - The “50-50-50 rule”, that half of people are half grey by 50, turns out to be a myth. In a worldwide study, only 6 to 23% of 50-year-olds had that much grey.[^a50_gr]
@@ -487,8 +495,8 @@ Some things keep growing, like your ears and your vocabulary.[^a50_er][^a50_vc]
 
 ### Animal facts
 
-- Female killer whales usually stop having calves in their 30s or 40s, but can live for many decades after that. In a long-term study, these older females often led their family group to salmon, especially in years when salmon was scarce.[^a50_ow]
-    - Apart from humans, only a handful of toothed whales are known to have such a long life after their breeding years end: killer whales, short-finned pilot whales, false killer whales, belugas and narwhals.
+- Female killer whales usually stop having calves in their 30s or 40s, but can live for many decades after that.[^a50_ow] In a long-term study, these older females often led their family group to salmon, especially in years when salmon was scarce.[^a50_ows2]
+    - Apart from humans, only a handful of toothed whales are known to have such a long life after their breeding years end: killer whales, short-finned pilot whales, false killer whales, belugas and narwhals.[^a50_ows3]
 
 ### Try this
 
@@ -503,12 +511,15 @@ This page is for fun. For health information at any age, visit:
 - [Better Health Channel: menopause](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/menopause)
 
 [^a50_er]: [Heathcote 1995, BMJ](https://pubmed.ncbi.nlm.nih.gov/8541753/); [Tan, Osman & Tan 1997, Archives of Gerontology and Geriatrics](https://pubmed.ncbi.nlm.nih.gov/18653105/)
+[^a50_ers2]: [Heathcote 1995, BMJ](https://pubmed.ncbi.nlm.nih.gov/8541753/)
 [^a50_mp]: [Healthdirect: menopause](https://www.healthdirect.gov.au/menopause); [Jean Hailes: about menopause](https://www.jeanhailes.org.au/health-a-z/menopause/about-menopause)
 [^a50_gr]: [Panhard, Lozano & Loussouarn 2012, British Journal of Dermatology](https://pubmed.ncbi.nlm.nih.gov/22716034/)
 [^a50_st]: [Sun et al. 2023, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC10132989/)
 [^a50_vc]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/)
 [^a50_sun]: [NASA: Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
-[^a50_ow]: [University of Exeter: menopause in killer whales, 2017](https://news-archive.exeter.ac.uk/2017/january/title_563253_en.html); [Brent et al. 2015, Current Biology](https://pubmed.ncbi.nlm.nih.gov/25754636/); [Ellis et al. 2024, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC10954554/)
+[^a50_ow]: [University of Exeter: menopause in killer whales, 2017](https://news-archive.exeter.ac.uk/2017/january/title_563253_en.html)
+[^a50_ows2]: [Brent et al. 2015, Current Biology](https://pubmed.ncbi.nlm.nih.gov/25754636/)
+[^a50_ows3]: [Ellis et al. 2024, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC10954554/)
 [^hb50_1]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
 [^hb50_2]: [Beethoven-Haus Bonn: BTHVN 2024](https://www.beethoven.de/en/g/bthvn2024); [Beethoven-Haus Bonn: Timeline, Beethoven in Bonn](https://www.beethoven.de/en/g/Zeittafel-Beethoven-in-Bonn)
 [^hb50_4]: [Penguin UK: Richard Adams and Watership Down](https://www.penguin.co.uk/articles/2020/05/richard-adams-watership-down)
@@ -528,9 +539,9 @@ This page is for fun. For health information at any age, visit:
 - In a 10-year study of everyday feelings, emotional life became more positive and more stable with age. The researchers suggest it may not peak until well into a person’s 60s.[^a60_em]
     - People reported how they felt five times a day, for a week at a time, three times over 10 years. With age, feelings grew more positive, and more often a mix of good and bad together.
 - Many large surveys find that wellbeing rises again after about 50, in a U-shape across adult life.[^a60_u]
-    - In a 2008 US survey of over 340,000 people, stress fell steadily from the early 20s, and worry fell after middle age. Not every researcher agrees the U-shape is real for everyone. Some argue that studies following the same people over time give a more mixed picture.
+    - In a 2008 US survey of over 340,000 people, stress fell steadily from the early 20s, and worry fell after middle age.[^a60_us2] Not every researcher agrees the U-shape is real for everyone. Some argue that studies following the same people over time give a more mixed picture.[^a60_us3]
 - The lens in your eye slowly turns a little more yellow with age, so it lets through a bit less blue light.[^a60_ln]
-    - Even so, in a study of 50 people aged 11 to 78, the light that looked pure white was, on average, the same at every age. The researchers think the visual system adjusts to keep colours steady.
+    - Even so, in a study of 50 people aged 11 to 78, the light that looked pure white was, on average, the same at every age. The researchers think the visual system adjusts to keep colours steady.[^a60_lns2]
 - After middle age, the body clock gradually shifts earlier. Sleep hormones are released earlier in the day, so many people feel sleepy sooner and wake earlier.[^a60_sl]
     - Most adults in their 60s still need about the same sleep as other adults, around 7 to 8 hours a night.
 - In a small study, adults aged 60 to 85 who had never played music took 6 months of piano lessons. They got better at some thinking tests compared with a group who didn’t.[^a60_pi]
@@ -556,7 +567,7 @@ Your senses keep changing gently, as they have all your life. Eyes, ears and sle
 ### Try this
 
 - *Find your blind spot.* Draw two dots about 10 cm apart on paper. Close your right eye and look at the right dot. Move the paper closer and further away until the left dot disappears. Your brain usually fills in the gap.[^a60_bs]
-- *Eclipse day.* On 22 July 2028, a total solar eclipse crosses Australia, from the Kimberley to Sydney. Sydney’s last total eclipse was in 1857, and the next one is in 2858. Only ever look at the Sun through proper eclipse glasses.[^a60_ec]
+- *Eclipse day.* On 22 July 2028, a total solar eclipse crosses Australia, from the Kimberley to Sydney.[^a60_ec] Sydney’s last total eclipse was in 1857, and the next one is in 2858.[^a60_ecs2] Only ever look at the Sun through proper eclipse glasses.
 
 ### Want to know more?
 
@@ -568,12 +579,16 @@ This page is for fun. For health information at any age, visit:
 
 [^a60_vo]: [MIT News 2015](https://news.mit.edu/2015/brain-peaks-at-different-ages-0306); [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/)
 [^a60_em]: [Carstensen et al. 2011, Psychology and Aging](https://pmc.ncbi.nlm.nih.gov/articles/PMC3332527/)
-[^a60_u]: [Stone et al. 2010, PNAS](https://pubmed.ncbi.nlm.nih.gov/20479218/); [Blanchflower & Oswald 2008, Social Science & Medicine](https://pubmed.ncbi.nlm.nih.gov/18316146/); [Galambos et al. 2020, Perspectives on Psychological Science](https://pubmed.ncbi.nlm.nih.gov/32375015/)
-[^a60_ln]: [Pokorny, Smith & Lutze 1987, Applied Optics](https://pubmed.ncbi.nlm.nih.gov/20454339/); [Werner & Schefrin 1993, JOSA A](https://pubmed.ncbi.nlm.nih.gov/8350147/)
+[^a60_u]: [Stone et al. 2010, PNAS](https://pubmed.ncbi.nlm.nih.gov/20479218/); [Blanchflower & Oswald 2008, Social Science & Medicine](https://pubmed.ncbi.nlm.nih.gov/18316146/)
+[^a60_us2]: [Stone et al. 2010, PNAS](https://pubmed.ncbi.nlm.nih.gov/20479218/)
+[^a60_us3]: [Galambos et al. 2020, Perspectives on Psychological Science](https://pubmed.ncbi.nlm.nih.gov/32375015/)
+[^a60_ln]: [Pokorny, Smith & Lutze 1987, Applied Optics](https://pubmed.ncbi.nlm.nih.gov/20454339/)
+[^a60_lns2]: [Werner & Schefrin 1993, JOSA A](https://pubmed.ncbi.nlm.nih.gov/8350147/)
 [^a60_sl]: [Sleep Health Foundation: ageing and sleep](https://www.sleephealthfoundation.org.au/sleep-topics/ageing-sleep)
 [^a60_pi]: [Bugos et al. 2007, Aging & Mental Health](https://pubmed.ncbi.nlm.nih.gov/17612811/)
 [^a60_ml]: [CSIRO: live from the Moon](https://apollo11.csiro.au/the-australian-connection/live-from-the-moon/)
-[^a60_ec]: [Astronomical Society of Australia: eclipse Australia 2028](https://eclipse.asa.astronomy.org.au/eclipse-australia-2028/); [NASA: total solar eclipses visible from Sydney](https://eclipse.gsfc.nasa.gov/SEcirc/SEcircAU/SydneyAUS3.html)
+[^a60_ec]: [Astronomical Society of Australia: eclipse Australia 2028](https://eclipse.asa.astronomy.org.au/eclipse-australia-2028/)
+[^a60_ecs2]: [NASA: total solar eclipses visible from Sydney](https://eclipse.gsfc.nasa.gov/SEcirc/SEcircAU/SydneyAUS3.html)
 [^a60_el]: [McComb et al. 2011, Proceedings of the Royal Society B](https://pmc.ncbi.nlm.nih.gov/articles/PMC3169024/); [McComb et al. 2001, Science](https://pubmed.ncbi.nlm.nih.gov/11313492/)
 [^a60_bs]: [Better Health Channel: eyes explained](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/eyes)
 [^hb60_1]: [Rolling Stone Australia: How Paul McCartney's dad inspired "When I'm Sixty-Four"](https://au.rollingstone.com/music/music-news/beatles-sgt-pepper-at-50-how-paul-mccartneys-dad-inspired-when-im-sixty-four-1787)
@@ -667,7 +682,7 @@ In your 80s, your brain and body are still renewing and learning. Bones are rebu
 Memories from your teens and twenties are often the most vivid, and that’s where many favourite songs come from too.[^a80_rb]
 
 ### Happy birthday!
-- Goethe was 81 when he finished *Faust, Part Two*, in the summer of 1831. He had been working on Faust, on and off, for about 60 years.[^hb80_1]
+- Goethe was 81 when he finished *Faust, Part Two*, in the summer of 1831.[^hb80_1] He had been working on Faust, on and off, for about 60 years.[^hb80_1s2]
 - Albert Facey was about 86 when his memoir *A Fortunate Life* was published in 1981. He had taught himself to read and write, and sent in his handwritten story at his children’s urging. It became an Australian classic.[^hb80_2]
 
 ### Animal facts
@@ -691,7 +706,8 @@ This page is for fun. For health information at any age, visit:
 [^a80_ph]: [Park et al. 2014, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4154531/)
 [^a80_su]: [NASA Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
 [^a80_co]: [Australian Museum: sulphur-crested cockatoo](https://australian.museum/learn/animals/birds/sulphur-crested-cockatoo/)
-[^hb80_1]: [Binghamton University Libraries: Faust, der Tragödie zweiter Teil (vollendet im Sommer 1831)](https://omeka.binghamton.edu/omeka/items/show/1661); [Goethe, Dichtung und Wahrheit (zeno.org), for his birth date](https://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Autobiographisches/Aus+meinem+Leben.+Dichtung+und+Wahrheit/Erster+Teil/Erstes+Buch); [Faust, Part 1, introduction (Project Gutenberg)](https://www.gutenberg.org/ebooks/3023)
+[^hb80_1]: [Binghamton University Libraries: Faust, der Tragödie zweiter Teil (vollendet im Sommer 1831)](https://omeka.binghamton.edu/omeka/items/show/1661); [Goethe, Dichtung und Wahrheit (zeno.org), for his birth date](https://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Autobiographisches/Aus+meinem+Leben.+Dichtung+und+Wahrheit/Erster+Teil/Erstes+Buch)
+[^hb80_1s2]: [Faust, Part 1, introduction (Project Gutenberg)](https://www.gutenberg.org/ebooks/3023)
 [^hb80_2]: [Fremantle Press: A.B. Facey](https://fremantlepress.com.au/contributor/a-b-facey/)
 [^sp35]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
@@ -708,7 +724,7 @@ This page is for fun. For health information at any age, visit:
 - By 90, you’ve travelled about 84.6 billion km round the Sun. At 100, it’s about 94 billion km.[^a90_su]
 - In a 10-year study of people aged 18 to 94, everyday feelings grew more positive with age until the mid-60s. Even in the oldest people, they stayed more positive than in young adults.[^a90_em]
 - Memories from your teens and twenties are often the clearest of all, even decades later.[^a90_rb]
-- In May 2024, Ed Dwight flew to space at 90 years and 253 days old, becoming the oldest person to do so. He had been a pilot, and later became a sculptor.[^sp36]
+- In May 2024, Ed Dwight flew to space at 90 years and 253 days old, becoming the oldest person to do so.[^sp36] He had been a pilot, and later became a sculptor.[^sp36s2]
 
 ### About this age
 
@@ -726,7 +742,7 @@ Memories from early adulthood often stay especially vivid.[^a90_rb] And everyday
 ### Animal facts
 
 - Greenland sharks can live for at least 272 years. Scientists worked this out by radiocarbon dating the centre of their eye lenses.[^a90_gs]
-- Jonathan, a Seychelles giant tortoise on the island of St Helena, is thought to have hatched around 1832. In December 2026 he reached his estimated 194th birthday.[^a90_jo]
+- Jonathan, a Seychelles giant tortoise on the island of St Helena, is thought to have hatched around 1832.[^a90_jo] In December 2026 he reached his estimated 194th birthday.[^a90_jos2]
 - An Australian lungfish called Methuselah has lived at the Steinhart Aquarium in San Francisco since 1938. In 2023, a DNA test estimated her age at about 93, give or take 9 years.[^a90_lf]
 
 ### Try this
@@ -746,10 +762,12 @@ This page is for fun. For health information at any age, visit:
 [^a90_rb]: [Rubin, Rahhal & Poon 1998, Memory & Cognition](https://pubmed.ncbi.nlm.nih.gov/9519693/)
 [^a90_bo]: [Better Health Channel: bones](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/bones)
 [^a90_gs]: [Nielsen et al. 2016, Science](https://pubmed.ncbi.nlm.nih.gov/27516602/)
-[^a90_jo]: [Guinness World Records: Jonathan the tortoise](https://www.guinnessworldrecords.com/news/icons/jonathan-the-tortoise-the-oldest-terrestrial-animal.html); [AP via WFSB, 14 December 2026](https://www.wfsb.com/2026/12/14/jonathan-tortoise-worlds-oldest-living-land-animal-has-reached-new-birthday-milestone/?outputType=amp)
+[^a90_jo]: [Guinness World Records: Jonathan the tortoise](https://www.guinnessworldrecords.com/news/icons/jonathan-the-tortoise-the-oldest-terrestrial-animal.html)
+[^a90_jos2]: [AP via WFSB, 14 December 2026](https://www.wfsb.com/2026/12/14/jonathan-tortoise-worlds-oldest-living-land-animal-has-reached-new-birthday-milestone/?outputType=amp)
 [^a90_lf]: [California Academy of Sciences, 2023](https://docent.calacademy.org/press/releases/california-academy-of-sciences-reveals-age-of-world’s-oldest-living-aquarium-fish)
 [^hb90_1]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
 [^hb90_2]: [Pau Casals Museum: Pablo Casals and the United Nations](https://paucasals.org/en/pablo-casals-and-the-united-nations)
 [^hb90_3]: [Governor-General of Australia: Receiving an anniversary message](https://www.gg.gov.au/about-governor-general/receiving-anniversary-message-governor-general)
 [^hb90_4]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
-[^sp36]: [Guinness World Records: oldest person in space (male)](https://www.guinnessworldrecords.com/world-records/oldest-astronaut-male); [NBC News: Ed Dwight](https://www.nbcnews.com/science/space/ed-dwight-americas-first-black-astronaut-candidate-becomes-oldest-pers-rcna153008)
+[^sp36]: [Guinness World Records: oldest person in space (male)](https://www.guinnessworldrecords.com/world-records/oldest-astronaut-male)
+[^sp36s2]: [NBC News: Ed Dwight](https://www.nbcnews.com/science/space/ed-dwight-americas-first-black-astronaut-candidate-becomes-oldest-pers-rcna153008)
