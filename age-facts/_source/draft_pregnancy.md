@@ -28,7 +28,9 @@ Your uterus has grown to about the size of a tennis ball, and for many mothers t
 ### Animal facts
 
 - A cat’s whole pregnancy lasts about 60 to 65 days, around 9 weeks.[^pw8_6]
+    - Vets count a cat’s pregnancy from mating. Cats release their eggs when they mate, so that’s also about when the kittens are conceived. Human pregnancy weeks start about 2 weeks before conception, so 9 weeks for a cat is more like 11 weeks of a human pregnancy. After birth, kittens drink their mother’s milk until about 8 weeks, and wild kittens often stay with her for several months.
 - A weedy seadragon father carries the eggs stuck under his tail for about 8 weeks. Up to 250 babies can hatch from one batch.[^pw8_sd]
+    - Once they hatch, the babies are on their own straight away. They feed themselves from the start, and their father’s job is done.
 - Monkeys have tails, but apes, including us, don’t. Apes lost their tails about 25 million years ago, when they split off from monkeys. In 2024, scientists found a small piece of extra DNA that apes share and monkeys don’t, which may be part of the reason.[^pw8_tl]
     - Human embryos still start to grow a little tail, but it shrinks away again in the first weeks of pregnancy.
 
@@ -54,8 +56,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw8_3]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf); [Pregnancy, Birth and Baby: baby movements during pregnancy](https://www.pregnancybirthbaby.org.au/baby-movements-during-pregnancy)
 [^pw8_4]: [NHS Best Start in Life: week 10](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-10/); [NHS Best Start in Life: week 28](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-28/)
 [^pw8_5]: [NHS Best Start in Life: week 8](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-8/); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week); [Dictionary.com: embryo](https://www.dictionary.com/browse/embryo)
-[^pw8_6]: [MSD Veterinary Manual (Australian edition): reproduction in cats](https://www.msdvetmanual.com/en-au/cat-owners/reproductive-disorders-of-cats/management-of-reproduction-of-cats)
-[^pw8_sd]: [Australian Museum: common seadragon](https://australian.museum/learn/animals/fishes/weedy-seadragon-phyllopteryx-taeniolatus/)
+[^pw8_6]: [MSD Veterinary Manual (Australian edition): reproduction in cats](https://www.msdvetmanual.com/en-au/cat-owners/reproductive-disorders-of-cats/management-of-reproduction-of-cats); [RSPCA Australia: how old should a kitten be before adoption?](https://kb.rspca.org.au/knowledge-base/how-old-should-a-kitten-be-before-they-are-adopted-purchased/); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
+[^pw8_sd]: [Australian Museum: common seadragon](https://australian.museum/learn/animals/fishes/weedy-seadragon-phyllopteryx-taeniolatus/); [University of California: Birch Aquarium welcomes baby weedy seadragons](https://www.universityofcalifornia.edu/news/birch-aquarium-welcomes-baby-weedy-seadragons)
 [^pw8_tl]: [NYU Langone Health: change in genetic code may explain how human ancestors lost their tails](https://nyulangone.org/news/change-genetic-code-may-explain-how-human-ancestors-lost-tails); [Xia et al. 2024, Nature](https://pubmed.ncbi.nlm.nih.gov/38418917/); [Santos et al. 2024, eLife: tail development in human embryos](https://pubmed.ncbi.nlm.nih.gov/39636098/)
 [^pw8_9]: [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic); [NHS Best Start in Life: week 4](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-4/)
 [^pw8_10]: [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
@@ -69,7 +71,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 ### Fun facts
 
-- Your baby has grown fast: from about 1.6 cm at 8 weeks to about 5.4 to 6 cm now from head to bottom, about the size of a plum. They now fill your whole uterus.[^pw12_1]
+- Your baby has grown fast: from about 1.6 cm at 8 weeks to about 5.4 to 6 cm now from head to bottom, about the size of a plum.[^pw12_1]
 - Your baby’s chest rises and falls. They’re practising breathing movements, long before there’s any air to breathe.[^pw12_9]
 - Your baby drinks the fluid around them, then wees it back out. It’s good practice for the kidneys and gut.[^pw12_2]
     - The fluid around your baby is called amniotic fluid. Swallowing it helps the lungs, gut and muscles develop. By about 25 weeks, most of this fluid is your baby’s wee.
@@ -106,14 +108,14 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 [^pw12_1]: [Pregnancy, Birth and Baby: pregnancy at week 12](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-12); [NHS Best Start in Life: week 12](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/); [Raising Children Network: 12 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/12-weeks); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
 [^pw12_2]: [Pregnancy, Birth and Baby: pregnancy at week 12](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-12); [NHS Best Start in Life: week 25](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-25/)
-[^pw12_3]: [Tessler et al. 2008, Pediatric Research](https://pubmed.ncbi.nlm.nih.gov/18360312/); [NHS Best Start in Life: week 38](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-38/); [Wiktionary: meconium](https://en.wiktionary.org/wiki/meconium); [Dictionary.com: meconium](https://www.dictionary.com/browse/meconium)
+[^pw12_3]: [Tessler et al. 2008, Pediatric Research](https://pubmed.ncbi.nlm.nih.gov/18360312/) (meconium is first found at 12 weeks); [NHS Best Start in Life: week 38](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-38/) (what meconium is made of); [Dictionary.com: meconium](https://www.dictionary.com/browse/meconium) (where the word comes from)
 [^pw12_4]: [NHS Best Start in Life: week 11](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-11/); [NHS Best Start in Life: week 12](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/)
 [^pw12_5]: [Hepper 2005, The Psychologist: unravelling our beginnings](https://bps.org.uk/psychologist/unravelling-our-beginnings); [Hepper, Wells & Lynch 2005, Neuropsychologia](https://pubmed.ncbi.nlm.nih.gov/15707608/)
 [^pw12_6]: [Australian Museum: short-beaked echidna](https://australian.museum/learn/animals/mammals/short-beaked-echidna/)
 [^pw12_7]: [Australian Museum: platypus](https://australian.museum/learn/animals/mammals/platypus/)
 [^pw12_8]: [NHS Best Start in Life: week 14](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-14/)
 [^pw12_9]: [Raising Children Network: 12 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/12-weeks)
-[^pw12_10]: [Wiktionary: trimester](https://en.wiktionary.org/wiki/trimester); [NHS Best Start in Life: week 12](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/); [Dictionary.com: trimester](https://www.dictionary.com/browse/trimester)
+[^pw12_10]: [NHS Best Start in Life: week 12](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/); [Dictionary.com: trimester](https://www.dictionary.com/browse/trimester)
 [^pw12_11]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
 [^sp38]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
@@ -169,14 +171,14 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw16_4]: [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16); [NHS Best Start in Life: week 16](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-16/)
 [^pw16_5]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week); [Mennella, Johnson & Beauchamp 1995, Chemical Senses](https://pubmed.ncbi.nlm.nih.gov/7583013/)
 [^pw16_6]: [Walusinski 2006, yawning from birth to old age](https://pubmed.ncbi.nlm.nih.gov/16556517/); [Reissland, Francis & Mason 2012, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/23185638/)
-[^pw16_7]: [NHS Best Start in Life: week 15](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-15/); [NHS Best Start in Life: week 21](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-21/); [Wiktionary: lanugo](https://en.wiktionary.org/wiki/lanugo); [Dictionary.com: lanugo](https://www.dictionary.com/browse/lanugo)
+[^pw16_7]: [NHS Best Start in Life: week 15](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-15/); [NHS Best Start in Life: week 21](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-21/); [Dictionary.com: lanugo](https://www.dictionary.com/browse/lanugo)
 [^pw16_8]: [Pregnancy, Birth and Baby: baby movements during pregnancy](https://www.pregnancybirthbaby.org.au/baby-movements-during-pregnancy); [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16); [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks)
 [^pw16_9]: [Penn State Extension: developmental milestones during pig gestation](https://extension.psu.edu/developmental-milestones-during-pig-gestation)
 [^pw16_10]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf)
 [^pw16_11]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week); [NHS Best Start in Life: week 13](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-13/); [Hepper, Shahidullah & White 1991, Neuropsychologia](https://pubmed.ncbi.nlm.nih.gov/1775228/)
 [^pw16_12]: [Castiello et al. 2010, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/20949058/)
 [^pw16_13]: [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks)
-[^pw16_14]: [Wiktionary: quickening](https://en.wiktionary.org/wiki/quickening); [Wiktionary: quick](https://en.wiktionary.org/wiki/quick); [Dictionary.com: quick](https://www.dictionary.com/browse/quick)
+[^pw16_14]: [Dictionary.com: quick](https://www.dictionary.com/browse/quick)
 [^sp39]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 20 weeks pregnant
