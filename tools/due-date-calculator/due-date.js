@@ -1,4 +1,5 @@
-// Due date calculator. Everything happens in the browser; nothing is saved or sent.
+// Due date calculator. Everything happens in the browser; nothing is sent anywhere.
+// Dates are saved in this browser (localStorage) only if the person ticks "Remember my dates".
 // Dates are handled as whole days in UTC so daylight saving never shifts them.
 (function () {
   const DAY = 86400000;
@@ -107,6 +108,26 @@
     }
     $("dd-weeks").innerHTML = rows;
   }
+
+  // "Remember my dates": saved only in this browser, and only when ticked
+  const KEY = "dd-saved";
+  const store = { get() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } },
+    set(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} },
+    clear() { try { localStorage.removeItem(KEY); } catch (e) {} } };
+  const save = () => {
+    if (!$("dd-remember").checked) return;
+    store.set({ from: document.querySelector('input[name="from"]:checked').value, date: $("dd-date").value, cycle: $("dd-cycle").value });
+  };
+  const saved = store.get();
+  if (saved && saved.date && labels[saved.from]) {
+    document.querySelector(`input[name="from"][value="${saved.from}"]`).checked = true;
+    $("dd-date").value = saved.date;
+    if (saved.cycle) $("dd-cycle").value = saved.cycle;
+    $("dd-remember").checked = true;
+  }
+  $("dd-remember").addEventListener("change", () => { if ($("dd-remember").checked) save(); else store.clear(); });
+  $("dd-form").addEventListener("input", save);
+  $("dd-form").addEventListener("change", save);
 
   document.querySelectorAll('input[name="from"]').forEach((r) => r.addEventListener("change", update));
   $("dd-date").addEventListener("input", update);

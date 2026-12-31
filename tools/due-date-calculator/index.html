@@ -15,7 +15,7 @@
   <main class="page">
     <a class="back" href="../../">← Hannah Dorothea</a>
     <h1>Due date calculator</h1>
-    <p class="lead">Work out your due date, see how far along you are, and get a week-by-week calendar of your pregnancy. It’s a best guess: very few babies arrive exactly on the day.</p>
+    <p class="lead">Work out your due date or see how far along you are. Then you can check some fun facts about each stage of your pregnancy. Due dates are always approximate: very few babies arrive exactly on the day.</p>
 
     <form id="dd-form" class="dd-form" onsubmit="return false">
       <fieldset class="dd-from">
@@ -32,6 +32,10 @@
         <label for="dd-cycle">Usual cycle length</label>
         <span class="dd-cycle"><input type="number" id="dd-cycle" min="20" max="45" value="28" inputmode="numeric"> days</span>
         <span class="dd-hint">Most calculators assume 28 days. If your cycle is usually longer or shorter, the due date moves by the difference.<sup><a href="#s-nhs">1</a></sup></span>
+      </div>
+      <div class="dd-row dd-remember">
+        <label><input type="checkbox" id="dd-remember"> Remember my dates on this device</label>
+        <span class="dd-hint">If you tick this, your dates are saved only in this browser, so they’re here next time you visit. They’re never sent anywhere. Untick it to forget them.</span>
       </div>
     </form>
 
@@ -79,17 +83,20 @@
     </section>
 
     <h2 class="dd-how-h">How it works</h2>
-    <p>The calculator uses Naegele’s rule, from the German doctor Franz Naegele (1778 to 1851): the due date is 280 days, or 40 weeks, after the first day of your last period.<sup><a href="#s-naegele">8</a></sup> Conception usually happens about 2 weeks after that, so from a conception date it adds 266 days.<sup><a href="#s-bh">6</a></sup> It’s a good guide, not a definite date, because pregnancies naturally vary in length.<sup><a href="#s-naegele">8</a></sup> In one study that pinpointed conception with daily hormone tests, healthy pregnancies still varied by more than 5 weeks. The same study found that a mother’s pregnancies tend to be a similar length to each other.<sup><a href="#s-jukic">9</a></sup></p>
+    <p>This calculator uses Naegele’s rule.<sup><a href="#s-naegele">8</a></sup> The due date is 280 days, or 40 weeks, after the first day of your last period. Conception usually happens about 2 weeks after that, so from a conception date it adds 266 days.<sup><a href="#s-bh">6</a></sup> It’s a good guide, not a definite date, because pregnancies naturally vary in length.<sup><a href="#s-naegele">8</a></sup> In one study that pinpointed conception with daily hormone tests, healthy pregnancies still varied by more than 5 weeks.<sup><a href="#s-jukic">9</a></sup></p>
+    <p>When labour starts on its own, it often starts after the due date. In a Swedish study of women with regular 28-day cycles whose labour started on its own, half were still pregnant 4 days after their due date.<sup><a href="#s-kieler">5</a></sup> Datayze’s <a href="https://datayze.com/labor-probability-chart?mode=table" target="_blank" rel="noopener">labour probability chart</a> puts the most likely days for labour to start between 40 weeks and 4 days, and 41 weeks.</p>
+    <p>Pregnancy length also runs in families, a little. A mother’s pregnancies tend to be a similar length to each other.<sup><a href="#s-jukic">9</a></sup> Women who were born after a long pregnancy are slightly more likely to have a long pregnancy themselves, and women who were born early are more likely to give birth early.<sup><a href="#s-mogren">10</a>,<a href="#s-wilcox">11</a></sup></p>
     <p>Your midwife or doctor may give you a different due date, often from an ultrasound scan. Theirs is the one to go by.</p>
     <p>For fun facts about your baby at each stage, see <a href="../../age-facts/8-weeks-pregnant/">Age Facts: pregnancy</a>.</p>
 
-    <h2 class="dd-more-h">More detailed tools elsewhere</h2>
-    <p class="small">These are on Datayze, another website. Their numbers are estimates worked out from published studies, not medical advice.</p>
+    <h2 class="dd-more-h">More detailed tools</h2>
+    <p class="small">These are found on Datayze, another website. Their numbers are estimates, not medical advice.</p>
     <ul class="dd-more">
       <li><a href="https://datayze.com/labor-probability-calculator" target="_blank" rel="noopener">Labour probability calculator</a>: the chance that labour starts on its own on a given day, based on your due date.</li>
       <li><a href="https://datayze.com/miscarriage-reassurer" target="_blank" rel="noopener">Miscarriage odds reassurer</a>: how the chance of a pregnancy continuing rises week by week.</li>
     </ul>
-    <p class="small">The research behind them includes the two Swedish studies listed below and, for miscarriage, <a href="https://pubmed.ncbi.nlm.nih.gov/18310375/" target="_blank" rel="noopener">a study at a Melbourne hospital (Tong et al. 2008)</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/22511535/" target="_blank" rel="noopener">a review of several studies (Avalos et al. 2012)</a>. If you’d like support after a pregnancy loss, <a href="https://www.pregnancybirthbaby.org.au/miscarriage" target="_blank" rel="noopener">Pregnancy, Birth and Baby</a> has information and support services, or you can call them on 1800 882 436.</p>
+    <p class="small">The research behind them includes the two Swedish studies listed below and, for miscarriage, <a href="https://pubmed.ncbi.nlm.nih.gov/18310375/" target="_blank" rel="noopener">a study at a Melbourne hospital (Tong et al. 2008)</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/22511535/" target="_blank" rel="noopener">a review of several studies (Avalos et al. 2012)</a>.</p>
+    <p class="small">For support after a pregnancy loss, <a href="https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage" target="_blank" rel="noopener">Pregnancy, Birth and Baby</a> has information and support services, or you can call the <a href="https://www.panda.org.au/pink-elephants" target="_blank" rel="noopener">Pink Elephants Pregnancy Loss Helpline</a>, run by PANDA, on 1300 726 306, or <a href="https://rednose.org.au/grief-and-loss-support/overview/" target="_blank" rel="noopener">Red Nose Grief and Loss</a>, any time of day or night, on 1300 308 307.</p>
 
     <h2 class="dd-src-h">Sources</h2>
     <ol class="dd-sources">
@@ -100,12 +107,14 @@
       <li id="s-kieler"><a href="https://pubmed.ncbi.nlm.nih.gov/8590208/" target="_blank" rel="noopener">Kieler et al. 1995, Ultrasound in Obstetrics &amp; Gynecology (Uppsala University): median pregnancy of 284 days from the last period</a></li>
       <li id="s-bh"><a href="https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week" target="_blank" rel="noopener">Better Health Channel (Victorian Government): pregnancy week by week</a></li>
       <li id="s-fruit"><a href="https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic" target="_blank" rel="noopener">Pregnancy, Birth and Baby: how big is your baby?</a></li>
-      <li id="s-naegele"><a href="https://pubmed.ncbi.nlm.nih.gov/33079400/" target="_blank" rel="noopener">Lawson 2021, Australian and New Zealand Journal of Obstetrics and Gynaecology: Naegele’s rule and the length of pregnancy</a></li>
+      <li id="s-naegele">Franz Naegele was a German doctor who lived from 1778 to 1851. <a href="https://pubmed.ncbi.nlm.nih.gov/33079400/" target="_blank" rel="noopener">Lawson 2021, Australian and New Zealand Journal of Obstetrics and Gynaecology: Naegele’s rule and the length of pregnancy</a></li>
       <li id="s-jukic"><a href="https://pubmed.ncbi.nlm.nih.gov/23922246/" target="_blank" rel="noopener">Jukic et al. 2013, Human Reproduction: length of human pregnancy and its natural variation</a></li>
+      <li id="s-mogren"><a href="https://pubmed.ncbi.nlm.nih.gov/10342687/" target="_blank" rel="noopener">Mogren et al. 1999, International Journal of Epidemiology (Umeå University): mothers and daughters in Sweden</a></li>
+      <li id="s-wilcox"><a href="https://pubmed.ncbi.nlm.nih.gov/18048376/" target="_blank" rel="noopener">Wilcox et al. 2008, American Journal of Epidemiology: 191,282 mothers in Norway</a></li>
     </ol>
     <p class="small">Milestones in the calendar link to the Age Facts pages, where each one has its own sources.</p>
 
-    <p class="small dd-fine">Everything is worked out in your browser. Nothing you enter is saved or sent anywhere. Visits to this page are counted, without cookies. This is a personal project, made for fun. It isn’t medical advice and isn’t connected to any employer or government agency.</p>
+    <p class="small dd-fine">Everything is worked out in your browser, and nothing you enter is sent anywhere. Your dates are only saved, in this browser, if you tick “Remember my dates”. Visits to this page are counted, without cookies. Have an idea or spotted a mistake? Use the <a href="https://docs.google.com/forms/d/e/1FAIpQLScCBcIS5ZM4pGHP1wpFrYk399BYSPVj2jU-VJv3HWZnp8UwdA/viewform" target="_blank" rel="noopener">suggestion form</a>. If you do, your answers are stored by Google Forms, and only I can see them. This is a personal project, made for fun. It isn’t medical advice and isn’t connected to any employer or government agency.</p>
 
     <footer class="signoff">
       <a href="../../">

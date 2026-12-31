@@ -630,7 +630,8 @@ They’re also working out how language is built: where words start and stop,[^m
 
 ### Animal facts
 
-- Baby elephants sometimes suck their trunks. Researchers think it may be for comfort.[^m8_9]
+- A hippo is pregnant for about 8 months, a little less than a human, but her calf is born about 10 times bigger than a human baby.[^m8_9]
+    - Hippo calves are often born underwater. The newborn comes up to the surface for its first breath, sometimes with a push from its mother.
 
 ### Try this
 
@@ -656,7 +657,7 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m8_6]: [Deaf Children Australia: early signing](https://www.deafchildrenaustralia.org.au/news/early-signing-hints-links-and-more)
 [^m8_7]: [Raising Children Network: 7 to 8 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/7-8-months); [Simply Psychology: object permanence](https://www.simplypsychology.org/object-permanence.html)
 [^m8_8]: [Raising Children Network: 8 to 9 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/8-9-months)
-[^m8_9]: [ElephantVoices: trunk-sucking](https://www.elephantvoices.org/the-elephant-ethogram/trunk-sucking)
+[^m8_9]: [San Diego Zoo Wildlife Alliance: hippo](https://animals.sandiegozoo.org/animals/hippo); [Cheyenne Mountain Zoo: first baby hippo in 32 years](https://www.cmzoo.org/news/archive/hip-hippo-hooray-cheyenne-mountain-zoo-welcomes-its-first-baby-hippo-in-32-years/)
 [^sp9]: [NASA Goddard: measuring the Moon’s distance](https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html)
 
 ## 9 months
@@ -798,7 +799,8 @@ Play is how babies learn. They look at, shake, bang, throw, drop and poke things
 
 ### Animal facts
 
-- Meerkat helpers teach pups to hunt step by step. First they bring the pups food that can’t move, then food that’s been slowed down, then live prey. They even remove the sting from scorpions before handing them over.[^m11_5]
+- A humpback whale is pregnant for about 11 to 12 months. Her calf is born 4 to 5 metres long and weighs about 2 tonnes.[^m11_5]
+    - Humpbacks that visit Australia spend summer feeding near Antarctica, then swim north to warm waters off Queensland to have their calves. You can see them passing the NSW coast from May to July, and again from September to November.
 
 ### Try this
 
@@ -820,7 +822,7 @@ Happy 11 months! This page celebrates your baby, and it isn’t a checklist. For
 [^m11_2]: [Woolfe et al. 2010](https://openaccess.city.ac.uk/id/eprint/2218/)
 [^m11_3]: [Thompson et al. 2012, press release](https://www.psychologicalscience.org/news/releases/the-road-to-language-learning-is-iconic.html); [Caselli & Pyers 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5507709)
 [^m11_4]: [Raising Children Network: 11 to 12 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/11-12-months)
-[^m11_5]: [University of Cambridge: wild meerkats school their young](https://www.cam.ac.uk/research/news/wild-meerkats-school-their-young)
+[^m11_5]: [NSW Government: humpback whale](https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/marine-mammals/whales/humpback-whale); [Queensland Government: whales](https://www.qld.gov.au/environment/plants-animals/animals/discovering-wildlife/whales)
 [^m11_6]: [Caselli, Lieberman & Pyers 2020](https://sites.bu.edu/lavalab/files/2020/05/Caselli-Lieberman-Pyers-2020.pdf); [Auslan Signbank](https://www.auslan.org.au/)
 [^sp12]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
@@ -1023,7 +1025,8 @@ They’re also kind. Many toddlers this age help and share, even when it costs t
 
 ### Animal facts
 
-- Southern cassowary dads do all the parenting. The mother lays the eggs and leaves, and the father keeps them warm and raises the striped yellow-and-black chicks.[^m21_7]
+- Snow leopard cubs stay with their mother until they’re about 18 to 22 months old. She teaches them to hunt, and then they head off on their own.[^m21_7]
+    - Snow leopards wrap their long, thick tails around their bodies to keep warm, like a built-in blanket.
 
 ### Try this
 
@@ -1046,7 +1049,7 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m21_4]: [Better Health Channel (Victorian Government): teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children); [NHS: teething](https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/)
 [^m21_5]: [DeLoache et al. 2004, press release](https://www.eurekalert.org/news-releases/789242)
 [^m21_6]: [Brownell et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC3351035)
-[^m21_7]: [Australian Museum: southern cassowary](https://australian.museum/learn/animals/birds/southern-cassowary/)
+[^m21_7]: [San Diego Zoo Wildlife Alliance: snow leopard](https://animals.sandiegozoo.org/animals/snow-leopard); [Snow Leopard Trust: life cycle](https://snowleopard.org/snow-leopard-facts/life-cycle/)
 [^sp16]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 2 years
@@ -1185,7 +1188,7 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - “Long” here means front to back. An adult eye is about 22 to 25 mm long, so by 3 the eye has done most of its growing.[^m3y_5b] These numbers come from a review of 27 studies measuring more than 6,000 eyes. Eyes grow fastest before birth: at 12 weeks of pregnancy, the eyeball is only about 5 mm long.
 - At a doctor’s check-up, 3-year-olds who loved a particular blanket were just as calm holding it as having their mother with them. Having both didn’t help any more than one.[^m3y_bl]
     - In the study, 64 children had four routine check-up procedures with their mother, their blanket, both, or neither. Children with no comfort at all were the most upset, so the researchers suggest children shouldn’t be examined without one.
-- Nearly a third of young children develop an extremely intense interest in one thing, such as trains, trucks, dinosaurs or tea sets.[^m3y_in]
+- Nearly a third of young children develop an extremely intense interest in one thing, such as trains, trucks, dinosaurs or horses.[^m3y_in]
     - In these studies, boys were more likely than girls to have one. The researchers point out that toys like dinosaur models and bug-collecting kits are often marketed to boys, and that parents’ expectations may play a part too.
 - Since your child was born, the space station has circled Earth about 17,500 times.[^sp19]
     - Astronauts on board see 16 sunrises and 16 sunsets every day.
@@ -1415,7 +1418,8 @@ Many children start school around now. Friendships matter more and more, and chi
 
 ### Animal facts
 
-- Bottlenose dolphins each have their own signature whistle, a bit like a name. Mother dolphins whistle in a higher, more sing-song way when their calf is with them, a bit like the way many people talk to babies.[^m5y_7]
+- Horses have baby teeth too. They start losing them at about 2½, and by 5, a horse has all its adult teeth. Horse people call this a “full mouth”.[^m5y_7]
+    - That’s why people can guess a young horse’s age by looking at its teeth.
 
 ### Try this
 
@@ -1440,7 +1444,7 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 [^m5y_4]: [BrainFacts](https://www.brainfacts.org/thinking-sensing-and-behaving/brain-development/2019/the-first-years-of-life-092419); [Choe et al. 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3729199)
 [^m5y_5]: [Raising Children Network: 4 to 5 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/4-5-years)
 [^m5y_6]: [Raising Children Network: 5 to 6 years](https://raisingchildren.net.au/school-age/development/development-tracker/5-6-years)
-[^m5y_7]: [Sayigh et al. 2023, PNAS](https://pubmed.ncbi.nlm.nih.gov/37364108/); [King & Janik 2013, PNAS](https://pubmed.ncbi.nlm.nih.gov/23878217/)
+[^m5y_7]: [Utah State University Extension: aging horses by their teeth](https://extension.usu.edu/equine/research/aging-horses-by-their-teeth); [MSD Veterinary Manual: dental development of horses](https://www.msdvetmanual.com/en-au/horse-owners/digestive-disorders-of-horses/dental-development-of-horses)
 [^m5y_in]: [Alexander et al. 2008, Cognitive Development](https://www3.nd.edu/~kkelley/publications/articles/Alexander_Johnson_Leibham_Kelley_CD_2008.pdf); [Johnson et al. 2004, Cognitive Development](https://groups.psych.northwestern.edu/biothought/articles/johnson%202004.pdf)
 [^sp23]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
