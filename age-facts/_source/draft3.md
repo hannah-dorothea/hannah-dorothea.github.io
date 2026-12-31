@@ -557,20 +557,21 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
     - In a later study, 6-month-olds also linked the words “hand” and “feet” to pictures of hands and feet.[^m6_1b]
     - Another research team found the same kind of early understanding in 6- to 9-month-olds, for everyday words like foods and body parts (see the next fact).[^m6_2]
 - From about 6 months, babies understand some everyday words, like the names of foods and body parts.[^m6_2]
-    - Parents named one of two pictures while their baby sat on their lap, and an eye tracker recorded where the baby looked. Babies from 6 to 9 months looked at the named picture. Nobody had taught them these words in the lab: they had picked them up from everyday life.
+    - Parents named one of two pictures while their baby sat on their lap, and an eye tracker recorded where the baby looked. Babies from 6 to 9 months looked at the named picture. Nobody had taught them these words in the lab: they had picked them up from everyday life.[^m6_2]
 - 6-month-olds can tell individual monkeys apart by their faces. By 9 months, like adults, most babies can’t.[^m6_3]
     - At 6 months, babies noticed when they were shown a new monkey face, just as they did with human faces. At 9 months, they only noticed new human faces.[^m6_3]
     - In a follow-up study, parents showed their babies a folder of six monkey photos, each with a name, for a minute or two a day from 6 months. At 9 months, those babies could still tell monkeys apart. The brain tunes in to the faces a baby sees most.[^m6_3b]
-- Babbling in syllables, like “bababa”, often starts around 6 months.[^m6_4] Babies hearing two languages start at about the same age.[^m6_4s2]
-    - Babbling isn’t random. It’s practice for the sounds and rhythms of speech, and babies’ babble slowly starts to sound like the language around them.
-- Teeth don’t come in a neat row. The back teeth called first molars usually arrive before the pointy canines next to the front teeth.[^m6_5]
-    - First teeth often arrive around 6 months. Some babies start before 4 months, some after 12, and a few are born with one. The order is more predictable than the timing: the lower front teeth usually come first.
+- Babbling in syllables, like “bababa”, often starts around 6 months.[^m6_4] Babies hearing two languages start babbling at about the same age as babies hearing only one.[^m6_4s2]
+    - Babbling isn’t random. It’s practice for the sounds and rhythms of speech, and babies’ babble slowly starts to sound like the language around them.[^m6_4][^m6_4s2]
+- Baby teeth don’t arrive in a neat row from front to back. The first molars at the back usually come before the pointy canines.[^m6_5]
+    - The usual order: the two bottom front teeth, then the two top front teeth, then the four teeth beside them. Next come the first molars at the back, then the canines in the gaps, and last of all the back molars.[^m6_5]
+    - First teeth often arrive around 6 months. Some babies start before 4 months, some after 12, and a few are born with one. The order is more predictable than the timing.[^m6_5]
 - The startle reflex, where a baby flings out their arms at a sudden noise, usually fades somewhere between about 2 and 6 months.[^m6_6]
-    - It’s called the Moro reflex. As it fades, babies are less likely to startle themselves awake.
+    - It’s called the Moro reflex. As it fades, babies are less likely to startle themselves awake.[^m6_6]
 - Babies are born with their own supply of iron, built up in the womb. It runs low at about 6 months, around the time many babies are ready for solid food.[^m6_ir]
 - Until about 4 to 6 months, babies have a “tongue-thrust” reflex: put something on their tongue and it gets pushed straight back out.[^m6_ir]
 - Half a lap! At 6 months, Earth is on the far side of the Sun from where it was on your baby’s birthday.[^sp7]
-    - Mercury has already been round twice: its second “birthday” came at about 5¾ months.
+    - Mercury has already been round twice: its second “birthday” came at about 5¾ months.[^sp7]
 
 ### About this age
 
