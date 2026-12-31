@@ -455,17 +455,18 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 ### About this age
 
-Your baby is fully developed and tightly curled up, ready to be born. In a first pregnancy, the head often moves down into the pelvis around now. This is called engagement, and you might feel your bump drop a little.[^pw36_2] Your baby’s head is now more in proportion with their body,[^pw36_11] and they’re getting chubbier, which will help them keep warm after birth.[^pw36_8] Your uterus reaches all the way up to your ribcage, so there isn’t much room left.[^pw36_2]
-
-Even so, your baby should keep moving right up until birth.[^pw36_2] If their movements ever change, contact your midwife or doctor straight away.[^pw36_2]
+Your baby is fully developed and tightly curled up, ready to be born. In a first pregnancy, the head often moves down into the pelvis around now. This is called engagement, and you might feel your bump drop a little.[^pw36_2] Your baby’s head is now more in proportion with their body,[^pw36_11] and they’re getting chubbier, which will help them keep warm after birth.[^pw36_8] Your uterus reaches all the way up to your ribcage, so there isn’t much room left![^pw36_2]
 
 ### Animal facts
 
 - A gorilla’s pregnancy lasts about 8½ months. Newborn gorillas weigh about 1.5 to 2 kg, smaller than a human baby.[^pw36_9]
+    - Gorilla pregnancies are a lot like ours: mothers put on weight, and some get morning sickness. At the Smithsonian’s National Zoo in Washington, a pregnant gorilla called Calaya suddenly went off her biscuits, so her keepers soaked them in fruit juice. Later, she ate all the food she could get her hands on, even other gorillas’ dinners.
+- An orangutan’s pregnancy lasts about 7½ to 8½ months, up to about 37 weeks. Orangutan babies depend on their mothers for longer than any other land animal, including humans: they can keep drinking their mother’s milk until they’re 6 or 7.[^pw36_or]
 
 ### Try this
 
 - *Your theme tune.* Choose a song or piece of music you love and play it often, at a comfortable volume, not too loud. After birth, play it and see if your baby settles.[^pw36_4]
+- *Sing the same song.* Pick a song or lullaby, sing it to your bump often, and keep singing it after birth. In a Finnish study, babies whose mothers played “Twinkle, Twinkle, Little Star” often in late pregnancy still showed stronger brain responses to the tune at 4 months. In an Italian study, mothers who sang lullabies in pregnancy and after birth felt more bonded with their baby at 3 months, and their babies cried less often in the first month.[^pw36_sg]
 
 ### Looking for milestones?
 
@@ -482,6 +483,8 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw36_7]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf) (describes Nijhuis et al. 1982)
 [^pw36_8]: [NHS Best Start in Life: week 35](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-35/)
 [^pw36_9]: [Taronga Zoo: gorilla](https://www.taronga.org.au/wildlife-and-conservation/animals/detail/gorilla); [Smithsonian’s National Zoo: morning sickness and eating for two](https://nationalzoo.si.edu/node/10231)
+[^pw36_or]: [Smithsonian’s National Zoo: orangutan](https://nationalzoo.si.edu/animals/orangutan); [SeaWorld: orangutan care of young](https://seaworld.org/animals/all-about/orangutan/care-of-young/)
+[^pw36_sg]: [Partanen et al. 2013, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/24205353/); [Persico et al. 2017, Women and Birth](https://pubmed.ncbi.nlm.nih.gov/28169158/)
 [^pw36_10]: [NHS Best Start in Life: week 34](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-34/)
 [^pw36_11]: [Raising Children Network: 36 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/36-weeks)
 [^pw36_fc]: [Reid et al. 2017, Current Biology](https://doi.org/10.1016/j.cub.2017.05.044); [Lancaster University news](https://www.lancaster.ac.uk/sci-tech/about-us/news/archive/2017/jun/babies-preference-for-faces-begins-before-birth-/index.php)
@@ -494,23 +497,24 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 **Intro:** Due date! Your baby is watermelon-sized, ready, and will choose their own birthday.
 
-**Drawing:** a calendar with one day circled, and a crescent Moon. **Caption:** Only about 1 in 20 babies is born on their due date.[^pw40_2]
+**Drawing:** the Moon drifting away from Earth. **Caption:** Over a whole pregnancy, the Moon drifts about 3 cm farther from Earth.[^sp45]
 
 ### Fun facts
 
-- A baby born at full term weighs about 3.5 kg on average, anywhere from about 2.9 to 4.2 kg, and is about 50 cm long. That’s about the size of a watermelon.[^pw40_1]
+- Babies born in Australia at 40 weeks weigh about 3.5 kg on average: girls a little less, boys a little more. Eight in 10 weigh between about 3 and 4.2 kg. Newborns are about 50 cm long. That’s about the size of a watermelon.[^pw40_1]
 - Only about 1 in 20 babies is born on their due date. About 2 in 3 are born within a week either side.[^pw40_2]
     - Babies are “full term” anywhere from 37 to 42 weeks. The due date is a best guess at the middle.
 - The 40-week due date comes from a German doctor, Franz Naegele, who lived from 1778 to 1851. His rule: add 9 months and 7 days to the first day of your last period.[^pw40_8]
-    - An [Australian review in 2021](https://pubmed.ncbi.nlm.nih.gov/33079400/) says the rule is a good guide, not a definite date, because pregnancies naturally vary in length. In a Swedish study of more than 400,000 births, the most common length of pregnancy was 283 days, 3 days after the due date.[^pw40_sw] To work out your own dates, try the [due date calculator](../../tools/due-date-calculator/).
-- Forty weeks is 280 days. That’s about 9½ trips of the Moon through all its phases, from new Moon to new Moon.[^pw40_9]
+    - An [Australian review in 2021](https://pubmed.ncbi.nlm.nih.gov/33079400/) says the rule is a good guide, not a definite date, because pregnancies naturally vary in length. In a Swedish study of more than 400,000 births, the most common length of pregnancy was 283 days, 3 days after the due date.[^pw40_sw] When labour starts on its own, it often starts after the due date. In a Swedish study of women with regular 28-day cycles whose labour started on its own, half were still pregnant 4 days after their due date.[^pw40_ki] Datayze’s [labour probability chart](https://datayze.com/labor-probability-chart?mode=table) puts the most likely days for labour to start between 40 weeks and 4 days, and 41 weeks. To work out your own dates, try the [due date calculator](../../tools/due-date-calculator/).
+- Forty weeks is 280 days. That’s about 9½ trips of the Moon through all its phases, and a bit more than 9 calendar months. So a “nine-month” pregnancy is really closer to nine and a quarter.[^pw40_9]
 - Nobody knows exactly what starts labour. It’s most likely a mix of signals from both mother and baby.[^pw40_3]
-- Your baby’s skull bones are still soft and can overlap a little, so the head can squeeze through at birth. That’s why a newborn’s head can look a bit pointed at first.[^pw40_4]
+    - One signal may come from the placenta. In an Australian study of 485 pregnant women, a hormone made by the placenta, called CRH, rose faster and faster towards the end of pregnancy, reaching its highest levels around the time labour began. The researchers called it a “placental clock”.[^pw40_cl] Another signal may come from the baby. As your baby’s lungs mature, they release a protein into the fluid around them, and in studies in mice, this helps tell the mother’s body that it’s time.[^pw40_lu]
 - Your baby already knows the sounds of your language.[^pw40_10]
     - In a study in Sweden and the US, babies just hours old reacted differently to vowel sounds from their own language and from a foreign one. They sucked more on a dummy to hear the unfamiliar vowels, as if those were new and interesting.
 - A little of your baby may stay with you. During pregnancy, some of your baby’s cells cross into your body, and some can stay for decades.[^pw40_11]
-    - Scientists call this microchimerism. It works both ways: some of your cells cross into your baby too. Baby cells have been found in many parts of mothers’ bodies, and researchers are studying what they do there. One idea is that they may help with things like healing wounds. A famous study in 1996 found cells from sons in their mothers’ blood up to 27 years after birth.
-- Your baby’s first poo is waiting. It’s sticky and dark green, and it’s made of everything they’ve swallowed in the womb, including fluid and fine hair.[^pw40_5]
+    - Scientists call this microchimerism. It works both ways: some of your cells cross into your baby too.[^pw40_11b] Baby cells have been found in many parts of mothers’ bodies, and researchers are studying what they do there. One idea is that they may help with things like healing wounds.[^pw40_11c] A famous study in 1996 found cells from sons in their mothers’ blood up to 27 years after birth.[^pw40_11d]
+- Your baby’s first poo, meconium, is waiting. It’s sticky and dark green, and it’s made of everything they’ve swallowed in the womb, including fluid and fine hair.[^pw40_5]
+    - About 15 to 20 in 100 babies pass some meconium into the fluid around them before birth, and 30 to 40 in 100 babies born well after their due date. Midwife and researcher Rachel Reed explains that for babies born after their due date, this is usually a sign of a mature gut that has started working, and that most babies with meconium in the fluid are born in good condition.[^pw40_mc]
 - Some babies are born covered in white, creamy vernix, and for others it’s mostly gone. Babies born after their due date often have dry, peeling skin, which comes off by itself after a few days.[^pw40_6]
 - Over a whole pregnancy, the Moon drifts about 3 cm farther from Earth.[^sp45]
     - It moves away about 3.8 cm a year. Scientists measure this by bouncing lasers off mirrors that Apollo astronauts left on the Moon.
@@ -537,7 +541,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - [Pregnancy, Birth and Baby: pregnancy at week 40](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-40)
 - [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks)
 
-[^pw40_1]: [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks); [Pregnancy, Birth and Baby: pregnancy at week 40](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-40); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
+[^pw40_1]: [Dobbins et al. 2012, Medical Journal of Australia: Australian national birthweight percentiles](https://www.mja.com.au/journal/2012/197/5/australian-national-birthweight-percentiles-sex-and-gestational-age-1998-2007); [World Health Organization: length-for-age standards](https://www.who.int/tools/child-growth-standards/standards/length-height-for-age); [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
 [^pw40_2]: [Khambalia et al. 2013, International Journal of Gynecology & Obstetrics (University of Sydney)](https://pubmed.ncbi.nlm.nih.gov/23932061/); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
 [^pw40_3]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
 [^pw40_4]: [Pregnancy, Birth and Baby: pregnancy at week 40](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-40); [NHS Best Start in Life: week 40](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-40/)
@@ -547,7 +551,14 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw40_8]: [Lawson 2021, Australian and New Zealand Journal of Obstetrics and Gynaecology](https://pubmed.ncbi.nlm.nih.gov/33079400/)
 [^pw40_9]: [NASA: Moon phases](https://science.nasa.gov/moon/moon-phases/); [Lawson 2021, Australian and New Zealand Journal of Obstetrics and Gynaecology](https://pubmed.ncbi.nlm.nih.gov/33079400/)
 [^pw40_10]: [Moon, Lagercrantz & Kuhl 2013, Acta Paediatrica](https://pubmed.ncbi.nlm.nih.gov/23173548/)
-[^pw40_11]: [Cómitre-Mariano et al. 2022, iScience (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8762399/); [Fjeldstad et al. 2020, Obstetric Medicine (review, University of Oslo)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7543167/); [Boddy et al. 2015, BioEssays (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/); [Bianchi et al. 1996, PNAS](https://pubmed.ncbi.nlm.nih.gov/8570620/)
+[^pw40_11]: [Cómitre-Mariano et al. 2022, iScience (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8762399/)
+[^pw40_11b]: [Fjeldstad et al. 2020, Obstetric Medicine (review, University of Oslo)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7543167/)
+[^pw40_11c]: [Boddy et al. 2015, BioEssays (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/)
+[^pw40_11d]: [Bianchi et al. 1996, PNAS](https://pubmed.ncbi.nlm.nih.gov/8570620/)
+[^pw40_ki]: [Kieler et al. 1995, Ultrasound in Obstetrics & Gynecology (Uppsala University)](https://pubmed.ncbi.nlm.nih.gov/8590208/)
+[^pw40_cl]: [McLean et al. 1995, Nature Medicine](https://pubmed.ncbi.nlm.nih.gov/7585095/)
+[^pw40_lu]: [Gao et al. 2015, Journal of Clinical Investigation](https://pubmed.ncbi.nlm.nih.gov/26098214/)
+[^pw40_mc]: [Rachel Reed: meconium-stained amniotic fluid, variation or complication?](https://www.rachelreed.website/blog/meconium-stained-amniotic-fluid); [Ausmed: meconium-stained liquor](https://www.ausmed.com/cpd/articles/meconium-stained-liquor)
 [^pw40_12]: [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks)
 [^pw40_sw]: [Bergsjø et al. 1990, Acta Obstetricia et Gynecologica Scandinavica](https://pubmed.ncbi.nlm.nih.gov/2220340/)
 [^sp45]: [NASA Goddard: measuring the Moon’s distance](https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html)
