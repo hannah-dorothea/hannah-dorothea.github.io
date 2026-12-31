@@ -203,7 +203,7 @@ Happy 1 month! This page celebrates your baby, and it isn’t a checklist. For d
 
 ## 2 months
 
-**Intro:** The first coos arrive, and the eyes start working as a team.
+**Intro:** The soft spot at the back of the head is closing, and your baby’s eyes are starting to work as a team.
 
 **Drawing:** a baby’s skull seen from above, with the bony plates, the soft spot at the front and the soft spot at the back labelled. **Caption:** A baby’s skull is made of separate plates with soft spots between them. The soft spot at the back usually closes at around 1 to 2 months. The one on top takes longer.[^m2_4]
 
@@ -216,21 +216,26 @@ Happy 1 month! This page celebrates your baby, and it isn’t a checklist. For d
 - Between about 6 weeks and 3 months, jumpy eye movements start turning into smooth following.[^m2_3]
   - The two eyes are also learning to work together, so they can follow a toy up, down and side to side.
 - The soft spot at the back of the head usually closes at around 1 to 2 months.[^m2_4]
-  - The bigger soft spot on top closes much later, somewhere between about 7 and 19 months. The soft spots let the head squeeze through at birth and give the brain room to grow.
+  - Doctors call the soft spots fontanelles. The one at the back is the posterior fontanelle. The bigger one on top, towards the front, is the anterior fontanelle, and it closes much later, somewhere between about 7 and 19 months. The soft spots let the head squeeze through at birth and give the brain room to grow.
 - The “stepping” reflex, where a baby held upright seems to walk, usually fades by about 2 months.[^m2_5]
   - Hold a newborn upright with their feet on a flat surface and they may lift one foot, then the other. It disappears long before real walking, which starts somewhere between about 8 and 18 months.
-- Between about 1 and 3 months, many babies turn towards sounds less often for a while.[^m2_6]
-  - Newborns can turn towards a sound, slowly. Then many go through a quiet patch, before starting again later, much faster. Scientists think the brain is reorganising how it works out where sounds come from.
+- Between about 1 and 3 months, many babies turn their head towards a sound less often for a while. It’s a normal part of development, and the sound is still being noticed.[^m2_6]
+  - Newborns can slowly turn towards a sound beside them. From about 1 month, many stop doing this for a while, then start again at around 4 months, much faster and more accurately. Researchers first described this pattern in the 1980s, and later studies have seen it too.[^m2_6]
+  - The brain is still listening during the quiet patch. In a 2014 study, researchers measured brain activity in 2-month-olds while a sound jumped from one side of the room to the other. Their brains noticed the change, even though babies this age rarely turn to look.[^m2_6b]
+  - The original researchers thought the head-turning moves from a simple reflex to control by the thinking part of the brain, and the turning takes a break while that happens. Others think practice and other changes play a part too. The exact reason isn’t settled.[^m2_6c]
 - Babies are born with lots of a special “fetal” haemoglobin, built for getting oxygen from the placenta. Once they’re breathing air there’s plenty of oxygen, so the body takes a little break from making red blood cells.[^m2_7]
-  - The level gently dips around 2 to 3 months. That’s normal, and doctors have a name for it: the “physiologic nadir”. Then it climbs again.
+  - Haemoglobin is the part of red blood cells that carries oxygen around the body. Before birth, a baby gets all their oxygen from your blood through the placenta, where there’s much less of it than in air. Fetal haemoglobin holds on to oxygen more tightly, so it can take oxygen from your blood.[^m2_7b]
+  - At birth, about 80% of a baby’s haemoglobin is the fetal kind. After birth, the body slowly switches to making adult haemoglobin. By 2 years, less than 1% is still the fetal kind.[^m2_7]
+  - With the first breaths, there’s suddenly plenty of oxygen. The body notices, turns down the hormone that tells it to make red blood cells (erythropoietin), and makes fewer new ones for a while. Newborn red blood cells also wear out a bit sooner than adult ones, after about 90 days instead of 120.[^m2_7]
+  - So the level gently dips between about 8 and 12 weeks. This is completely normal for healthy babies, and doctors have a name for it: the “physiologic nadir”. Then the body starts making more red blood cells again, and the level slowly climbs from about 4 to 6 months.[^m2_7][^m2_7b]
 - By 2 months, a baby has travelled farther round the Sun than the whole distance from Earth to the Sun: about 157 million km.[^sp3]
     - Earth carries us about 2.6 million km a day. The Sun is about 150 million km away.
 
 ### About this age
 
-At 2 months, a baby’s senses are starting to work together. Eyes are beginning to team up and follow smoothly,[^m2_3] and babies are learning which voice goes with which face.[^m2_2] The first coos are the start of a long conversation.[^m2_1]
+At 2 months, a baby’s senses are starting to work together. Eyes are beginning to team up and follow smoothly,[^m2_3] and babies are learning which voice goes with which face.[^m2_2] In one study, 2-month-olds heard a vowel sound, like “ee” or “ah”, while watching two faces side by side. They looked longer at the face whose mouth matched the sound.[^m2_2b] And when you chat to your baby, they’re starting to answer with little sounds of their own.[^m2_1]
 
-The body is changing quietly too. The soft spot at the back of the skull is usually closing,[^m2_4] the stepping reflex is fading,[^m2_5] and the blood is switching from the fetal kind of haemoglobin to the adult kind.[^m2_7]
+The body is changing quickly too. The soft spot at the back of the skull is usually closing,[^m2_4] the stepping reflex is fading,[^m2_5] and the blood is slowly switching from the fetal kind of haemoglobin, which was built for life in the womb, to the adult kind, which suits breathing air. Along the way, the number of red blood cells takes a normal dip.[^m2_7]
 
 ### Animal facts
 
@@ -254,12 +259,16 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
 - [Raising Children Network: 1 to 2 months](https://raisingchildren.net.au/newborns/development/development-tracker/1-2-months)
 
 [^m2_1]: [HealthyChildren (AAP): hearing and making sounds](https://www.healthychildren.org/English/ages-stages/baby/Pages/Hearing-and-Making-Sounds.aspx)
-[^m2_2]: [Raising Children Network: 2 to 3 months](https://raisingchildren.net.au/newborns/development/development-tracker/2-3-months)
+[^m2_2]: [Raising Children Network: 2 to 3 months](https://raisingchildren.net.au/newborns/development/development-tracker/2-3-months); [Patterson & Werker 2003, Developmental Science](https://doi.org/10.1111/1467-7687.00271)
+[^m2_2b]: [Patterson & Werker 2003, Developmental Science](https://doi.org/10.1111/1467-7687.00271); [Baier, Idsardi & Lidz 2007 (a similar study)](https://www.isca-archive.org/avsp_2007/baier07_avsp.pdf)
 [^m2_3]: [Strand-Brodd et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3123744); [AboutKidsHealth: vision in the first year](https://www.aboutkidshealth.ca/vision-in-the-first-year)
 [^m2_4]: [MedlinePlus: cranial sutures](https://medlineplus.gov/ency/article/002320.htm); [AAFP 2003](https://www.aafp.org/pubs/afp/issues/2003/0615/p2547.html)
 [^m2_5]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx); [WHO motor development milestones](https://www.who.int/tools/child-growth-standards/standards/motor-development-milestones)
-[^m2_6]: [Muir, Clifton & Clarkson 1989](https://pubmed.ncbi.nlm.nih.gov/2486495/)
+[^m2_6]: [Kezuka, Amano & Reddy 2017, Frontiers in Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC5611710/); [Muir, Clifton & Clarkson 1989](https://pubmed.ncbi.nlm.nih.gov/2486495/)
+[^m2_6b]: [Slugocki & Trainor 2014, European Journal of Neuroscience](https://pubmed.ncbi.nlm.nih.gov/25308742/)
+[^m2_6c]: [Muir, Clifton & Clarkson 1989](https://pubmed.ncbi.nlm.nih.gov/2486495/); [Kezuka, Amano & Reddy 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5611710/)
 [^m2_7]: [MSD Manual Professional: perinatal anaemia](https://www.msdmanuals.com/professional/pediatrics/perinatal-hematologic-disorders/perinatal-anemia)
+[^m2_7b]: [Widness 2008, NeoReviews](https://pmc.ncbi.nlm.nih.gov/articles/PMC2867612/); [MSD Manual Professional: perinatal anaemia](https://www.msdmanuals.com/professional/pediatrics/perinatal-hematologic-disorders/perinatal-anemia)
 [^m2_8]: [Smithsonian’s National Zoo: panda cub at six weeks](https://nationalzoo.si.edu/animals/news/pandastory-six-weeks-old)
 [^m2_9]: [Natural History Museum: ten reasons to love echidnas](https://www.nhm.ac.uk/discover/ten-reasons-to-love-echidnas.html); [NSW Government: echidnas](https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/land-mammals/echidnas)
 [^m2_10]: [Raising Children Network: turn-taking and talking games](https://raisingchildren.net.au/guides/activity-guides/thinking-and-brain-games/turn-taking-talking-games-for-babies-toddlers)
