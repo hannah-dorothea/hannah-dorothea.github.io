@@ -345,6 +345,10 @@ Some babies are still head-up at this stage, and most turn head-down by the time
 
 - *Trace the kick.* When your baby kicks, gently trace the spot on your belly with your finger, as if to say “I felt that”. Partners and big brothers and sisters can have a turn too.[^pw28_10]
 
+### Further reading
+
+- ***Why Induction Matters*** by Rachel Reed (2018). A midwife and researcher explains why labour is sometimes induced, what the research says about it, and what’s involved, to help families make their own decisions. [Goodreads](https://www.goodreads.com/book/show/42195284) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=why%20induction%20matters%20rachel%20reed)
+
 ### Looking for milestones?
 
 This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
@@ -407,6 +411,7 @@ Your bump is growing fast too. Your belly button might be stretched flat or even
 
 ### Further reading
 
+- ***Rachel Reed’s blog*** (formerly MidwifeThinking). Articles on pregnancy, birth and the first days after birth, with links to the research. [Read the blog](https://www.rachelreed.website/blog)
 - ***How to Raise a Reader*** by Pamela Paul and Maria Russo (2019). Two editors of The New York Times Book Review share ideas for reading with children at every stage, from babies to teenagers, with lists of recommended books for each age. [Goodreads](https://www.goodreads.com/book/show/43212423) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20raise%20a%20reader%20pamela%20paul)
 
 ### Looking for milestones?
@@ -470,8 +475,6 @@ Your baby is fully developed and tightly curled up, ready to be born. In a first
 
 ### Further reading
 
-- ***Why Induction Matters*** by Rachel Reed (2018). A midwife and researcher explains why labour is sometimes induced, what the research says about it, and what’s involved, to help families make their own decisions. [Goodreads](https://www.goodreads.com/book/show/42195284) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=why%20induction%20matters%20rachel%20reed)
-- ***Rachel Reed’s blog*** (formerly MidwifeThinking). Articles on pregnancy, birth and the first days after birth, with links to the research. [Read the blog](https://www.rachelreed.website/blog)
 - ***The Midwives’ Cauldron*** (podcast). Rachel Reed and Katie James talk about midwifery, birth, breastfeeding and more. [Listen on Apple Podcasts](https://podcasts.apple.com/au/podcast/the-midwives-cauldron/id1523178579)
 
 ### Looking for milestones?

@@ -141,11 +141,11 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
 
 **Intro:** Eyes and ears are busy working things out, one little jump at a time.
 
-**Drawing:** two paths following a moving toy: one a zigzag of little jumps, labelled “1 month: little jumps”, and one a smooth curve, labelled “3 to 4 months: smooth”. **Caption:** Young babies follow a moving toy with their eyes in little jumps. Between about 6 weeks and 3 months, the jumps turn into smooth following.[^m1_2]
+**Drawing:** a toy moving across the page, with a baby’s eyes following it in little jumps at 1 month and smoothly at 3 to 4 months. **Caption:** Young babies follow a moving toy with their eyes in little jumps. Between about 6 weeks and 3 months, the jumps turn into smooth following.[^m1_2]
 
 ### Fun facts
 
-- A young baby’s eyes follow things in little jumps, a bit like a walking chicken, which holds its head still and then jerks it forward.[^m1_2]
+- A young baby’s eyes follow things in little jumps, a bit like the way a chicken moves its head jerkily to look at different things.[^m1_2]
   - Each little jump is called a saccade. Young babies often need several small jumps to reach something an adult’s eyes would reach in one. Smooth following takes over between about 6 weeks and 3 months.
 - Newborns can turn towards a sound, in slow motion: in one study, the turn took about 5 seconds from start to finish![^m1_3]
   - When researchers played sounds to one side, many newborns slowly turned towards them. Between about 1 and 3 months, babies turn towards sounds less often for a while, then start again by 4 to 5 months.
@@ -153,6 +153,7 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
   - They may calm, go still or turn when they hear it. Familiar voices are among the first things babies learn.
 - Blow gently on a baby’s face and they briefly hold their breath. Doctors call this the diving reflex.[^m1_4]
   - In one study, 95% of newborns did it, and 90% still did at 12 months. It doesn’t make babies safe in water, though: always stay within arm’s reach.
+  - A tip some nurses share: when giving a baby medicine from a syringe, squirt it slowly into the side of the cheek, then blow gently on their face to help them swallow. The cheek part is standard advice; there’s no research on the blowing part yet.[^m1_4b]
 - Newborns cry with fewer tears than older babies. Tear-making picks up over the first few weeks.[^m1_5]
   - Newborns do make some tears, just fewer. In one study, tear production went up within the first 2 to 4 weeks.
 - Babies prefer breathing through their nose, but they aren’t stuck with it. With a blocked nose, babies in one study switched to mouth breathing after about 8 seconds.[^m1_6]
@@ -176,7 +177,8 @@ Many newborn reflexes are still going strong, such as gripping a finger and fann
 
 ### Further reading
 
-- ***Cribsheet*** by Emily Oster (2019). An economist looks at the research behind the big early decisions, like feeding, sleep and childcare, from birth to preschool. Its main message is calming: often the evidence is weaker than the arguments online, so families can choose what suits them. [Goodreads](https://www.goodreads.com/book/show/40121328) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=cribsheet%20emily%20oster)
+- ***Matrescence*** by Lucy Jones (2023). A science writer explores how pregnancy, birth and early motherhood change a mother’s body, brain and life, mixing research with her own experience. [Goodreads](https://www.goodreads.com/book/show/195889653) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=matrescence%20lucy%20jones)
+- ***A Life’s Work: On Becoming a Mother*** by Rachel Cusk (2001). The novelist’s honest, raw memoir of her first year with a newborn, including the hard parts. It divided readers when it came out. [Goodreads](https://www.goodreads.com/book/show/522426) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=a%20life%27s%20work%20rachel%20cusk)
 
 ### Looking for milestones?
 
@@ -189,6 +191,7 @@ Happy 1 month! This page celebrates your baby, and it isn’t a checklist. For d
 [^m1_2]: [Aslin & Salapatek 1975](https://link.springer.com/article/10.3758/BF03203214); [Strand-Brodd et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3123744); chickens: [Necker 2007](https://www.reinhold-necker.de/Head%20bobbing%20print.pdf)
 [^m1_3]: [Muir & Field 1979](https://pubmed.ncbi.nlm.nih.gov/487883/); [Muir, Clifton & Clarkson 1989](https://pubmed.ncbi.nlm.nih.gov/2486495/)
 [^m1_4]: [Pedroso et al. 2012, Journal of Child Neurology](https://pubmed.ncbi.nlm.nih.gov/21881008/)
+[^m1_4b]: [PHARMAC (New Zealand Government): tips for giving medicine to children](https://www.pharmac.govt.nz/assets/tips-for-kids-english.pdf)
 [^m1_5]: [Tear production study, 2002](https://pubmed.ncbi.nlm.nih.gov/12036663/)
 [^m1_6]: [Rodenstein et al. 1985, “Infants are not obligatory nasal breathers”](https://pubmed.ncbi.nlm.nih.gov/3977172/)
 [^m1_7]: [HealthyChildren (AAP): vision development](https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-Vision-Development.aspx); [AboutKidsHealth: vision in the first year](https://www.aboutkidshealth.ca/vision-in-the-first-year)
