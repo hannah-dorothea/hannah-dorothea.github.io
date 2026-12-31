@@ -276,9 +276,9 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ## 3 months
 
-**Intro:** The giggles start, and so does the cheekiness.
+**Intro:** You could be looking forward to a giggle or two this month, and maybe even a party: some families celebrate a baby’s first laugh, and many celebrate their first 100 days.
 
-**Drawing:** a puppet-show style screen with a toy car rolling behind it, and a baby watching. Labels: “toy goes behind the screen”, “screen drops: toy is gone!”, “baby looks longer”. **Caption:** Baby scientists measure surprise by how long babies look. From about 3 months, babies look longer when a hidden toy fails to reappear, as if they expected it to still be there.[^m3_4]
+**Drawing:** a big round cake covered in 100 little candles. **Caption:** A baby’s 100th day comes about a week after they turn 3 months. In China, Korea and Japan, many families celebrate it.[^m3_hd][^m3_hdk][^m3_hdj]
 
 ### Fun facts
 
@@ -286,28 +286,37 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
   - Over the next months, they learn to do it on purpose and become little clowns. Teasing comes a bit later, from about 9 months.
 - Navajo (Diné) families celebrate a baby’s first laugh with a party, hosted by whoever got the first giggle.[^m3_2]
   - Diné writer Jaclyn Roessel explains that whoever makes the baby laugh first hosts the celebration. Her tip: don’t tickle a Navajo baby unless you’re ready to make dinner for the whole family.
+- Many families celebrate a baby’s 100th day, about a week after they turn 3 months.[^m3_hd]
+  - In China, including Hong Kong, the hundredth day (bǎi tiān, 百天) is celebrated with a banquet for family and friends. Guests bring red envelopes, and a gold or silver “longevity lock” necklace is a traditional gift, to wish the baby a long and healthy life.[^m3_hd]
+  - In Korea, families celebrate baegil with white rice cakes called baekseolgi. *Baek* can mean both “white” and “a hundred”, and the cakes are shared with family, friends and neighbours.[^m3_hdk]
+  - In Japan, families hold okuizome, the “first meal” ceremony, at around 100 days. A festive meal is laid out for the baby, and a whole sea bream is an essential part of it.[^m3_hdj]
 - In peekaboo, babies under about 6 months are truly surprised every time you come back.[^m3_3]
-  - Older babies learn to see you coming, and start laughing just before you pop out. Peekaboo is a little lesson in things that disappear and come back.
+  - Older babies learn to see you coming, and start laughing just before you pop out.
+  - Peekaboo is a little lesson in things that disappear and come back. Psychologists call knowing that something still exists when you can’t see or hear it “object permanence”.[^m3_3][^m3_4b]
 - From about 3 months, babies look longer, as if surprised, when a hidden toy fails to reappear.[^m3_4]
-  - Researchers debate exactly what this means. But it suggests babies have some idea that hidden things still exist, long before they can search for them.
-- Babies everywhere love baby talk. In a study of babies from 16 countries, babies everywhere preferred it, even though every recording was in American English.[^m3_5]
-  - The study was run in dozens of labs at once. Babies listened longer to the sing-song, high-pitched way adults talk to babies, even in recordings of American English. Baby talk seems to say: “This speech is for you!”
+  - The psychologist Jean Piaget thought babies only learn object permanence at around 8 months, because that’s when they start to search for a hidden toy. Before that, out of sight seemed to be out of mind.[^m3_4b]
+  - Looking-time studies, which started in the 1980s, suggest babies have some idea much earlier: they just can’t reach and search yet. Some researchers think babies are born with a basic sense that objects keep existing, which grows richer over the first months.[^m3_4b]
+  - Others say a longer look only shows that a baby noticed something different, not that they truly expected the toy to still be there. Psychologists call these the “rich” and “lean” readings of the studies, and the debate is still going.[^m3_4b]
+- Babies everywhere love “baby talk”: the sing-song, high-pitched way adults talk to babies. In a study of babies from 16 countries, babies everywhere preferred it, even though every recording was in American English.[^m3_5]
+  - The study was run in dozens of labs at once. Babies listened longer to recordings of adults talking to a baby than to the same adults talking to another adult. Scientists call baby talk “infant-directed speech”. It seems to say: “This speech is for you!”
 - Happy Mercury birthday! Mercury goes round the Sun every 88 days, so a baby has their first “Mercury birthday” just before 3 months.[^sp4]
     - Mercury is the smallest planet and the closest to the Sun.
 
 ### About this age
 
-At 3 months, a baby is becoming wonderfully social. Smiles turn into chuckles, and many babies quickly learn which silly things make you laugh.[^m3_1] They prefer the sing-song way adults talk to babies.[^m3_5]
+At 3 months, a baby is becoming wonderfully social. Smiles turn into chuckles, and their funny faces and noises can make you laugh, even though they don’t mean to be funny yet.[^m3_1] They prefer the sing-song way adults talk to babies.[^m3_5]
 
-Their thinking is growing fast too. Babies already seem to expect hidden things to still exist,[^m3_4] and their eyes are now following things much more smoothly.[^m3_6] By about 3 months, they can see the full range of colours, though less vividly than adults.[^m3_7]
+Their thinking is growing fast too. Babies this age won’t search for a hidden toy yet, but in experiments they look surprised when a hidden toy doesn’t come back. This suggests they already have some idea that hidden things still exist, though researchers still debate how much.[^m3_4][^m3_4b] Their eyes are now following things much more smoothly.[^m3_6] By about 3 months, they can see the full range of colours, though less vividly than adults.[^m3_7]
 
 ### Animal facts
 
-- Emperor penguin dads keep the egg warm on their feet, under a fold of skin, through the Antarctic winter. By the time the chick hatches, the dad hasn’t eaten for about 4 months, apart from a little snow.[^m3_8]
+- Lion cubs start eating meat at about 3 months, though they keep drinking milk until about 6 months.[^m3_8]
+- Grey-headed flying fox pups start to fly by themselves at about 3 months, heading out at night to look for food. Before that, they cling to their mothers, then wait in a nursery group in the camp while the adults go out.[^m3_8b]
 
 ### Try this
 
 - *Peekaboo.* Hide your face behind your hands, then pop out with a smile and a “boo!” Watch for the moment they start to expect you.[^m3_9]
+- *Nails on the go.* A tip from parents: try trimming your baby’s nails while they’re in a front-facing carrier. They wriggle less, and you can walk around outside to distract them. It’s a parent tip rather than something from research.
 
 ### Further reading
 
@@ -324,10 +333,15 @@ Happy 3 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m3_2]: [CBC Unreserved](https://www.cbc.ca/radio/unreserved/stand-up-sketch-and-satire-the-rise-of-indigenous-comedy-1.5425646/why-every-navajo-baby-s-first-laugh-is-celebrated-1.5430265)
 [^m3_3]: [Addyman, Aeon](https://aeon.co/ideas/why-playing-peekaboo-with-babies-is-a-very-serious-matter)
 [^m3_4]: [Aguiar & Baillargeon 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC4241364)
+[^m3_4b]: [Margoni, Surian & Baillargeon 2024, Psychological Review](https://infantcognition.web.illinois.edu/wp-content/uploads/2024/04/Margoni-F.-Surian-L.-Baillargeon-R.-2024.-The-violation-of-expectation-paradigm-A-conceptual-overview.-Psychological-Review-1313-716-748.pdf); [Baillargeon et al. 2009](https://labs.psychology.illinois.edu/infantlab/articles.old/baillargeon_li_ng_yuan2009.PDF)
+[^m3_hd]: [Yanlin Wang, Chinese Culture (open textbook): birthday customs](https://raider.pressbooks.pub/chineseculture/chapter/3-chinese-customs/)
+[^m3_hdk]: [Gwangju News: Korea’s 100-day celebration](https://gwangjunewsgic.com/history-tradition/koreas-100-day-celebration-the-baegil/); [Asia Society: baek-il](https://asiasociety.org/node/19409)
+[^m3_hdj]: [Government of Japan, Highlighting Japan: okuizome](https://www.gov-online.go.jp/pdf/hlj/20230501/hlj_202305_14-15_japans_traditional_okuizome_ceremony.pdf)
 [^m3_5]: [Stanford news](https://news.stanford.edu/stories/2020/03/babies-love-baby-talk-world); [ManyBabies 2020](https://journals.sagepub.com/doi/10.1177/2515245919900809)
 [^m3_6]: [Strand-Brodd et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3123744)
 [^m3_7]: [Skelton et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9314692/)
-[^m3_8]: [Australian Antarctic Program: emperor penguin breeding cycle](https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/)
+[^m3_8]: [Smithsonian’s National Zoo: lion](https://nationalzoo.si.edu/animals/lion); [Columbus Zoo: African lion](https://columbuszoo.org/animals/african-lion)
+[^m3_8b]: [Wildlife Victoria (Victorian Government): flying-foxes](https://www.wildlife.vic.gov.au/our-wildlife/flying-foxes); [Department for Environment and Water (SA): grey-headed flying foxes](https://www.environment.sa.gov.au/topics/animals-and-plants/living-with-wildlife/grey-headed-flying-foxes)
 [^m3_9]: [Raising Children Network: turn-taking and talking games](https://raisingchildren.net.au/guides/activity-guides/thinking-and-brain-games/turn-taking-talking-games-for-babies-toddlers)
 [^sp4]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 

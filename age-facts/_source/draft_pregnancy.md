@@ -152,6 +152,7 @@ Some mothers feel the first movements around now, especially if it isn’t their
 ### Animal facts
 
 - A pig’s pregnancy lasts about 115 days, about 16 weeks. Farmers remember it as “3 months, 3 weeks and 3 days”.[^pw16_9]
+- Emperor penguin dads keep their egg warm on their feet, under a fold of skin, through the Antarctic winter. By the time the chick hatches, the dad hasn’t eaten for about 4 months, apart from a little snow: about as long as you’ve been pregnant at 16 weeks.[^pw16_pe]
 
 ### Try this
 
@@ -178,6 +179,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw16_12]: [Castiello et al. 2010, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/20949058/)
 [^pw16_13]: [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks)
 [^pw16_14]: [Dictionary.com: quick](https://www.dictionary.com/browse/quick)
+[^pw16_pe]: [Australian Antarctic Program: emperor penguin breeding cycle](https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/)
 [^sp39]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 20 weeks pregnant
