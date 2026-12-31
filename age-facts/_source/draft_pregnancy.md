@@ -521,18 +521,18 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 ### About this age
 
-Every part of your baby is well developed, including their bones.[^pw40_4] They’re getting quite squashed, but they should keep moving in their usual pattern right up until birth.[^pw40_4] Labour usually starts by itself somewhere between 37 and 42 weeks.[^pw40_12] If you’re ever unsure, your midwife or doctor is there to help.
+Congratulations, you’ve reached your due date! Every part of your baby is now well developed.[^pw40_4] Things are getting squishy in there now. Labour usually starts by itself somewhere between 37 and 42 weeks.[^pw40_12]
 
-Your baby has been practising for this for months: swallowing, sucking, breathing movements, and listening to your voice. Soon you’ll meet.
+Your baby is ready to meet you, and already has so many skills. They can swallow and suck, they’ve been practising breathing movements for months, and they know your voice.[^pw40_ab] Their daily rhythms already follow yours.[^pw40_rt]
 
 ### Animal facts
 
 - Cows are pregnant for about 283 days, about 40 weeks, almost exactly as long as people.[^pw40_7]
+- An American bison is pregnant for about 285 days, only five days longer than the 280 days of a human pregnancy. Bison calves are born with a reddish-tan coat. Within about 30 minutes they can stand and drink milk, and within a couple of hours they’re walking with the herd.[^pw40_bi]
 
 ### Try this
 
 - *Birthday sweepstake.* Ask family and friends to guess your baby’s birthday. Only about 1 in 20 babies arrives on the due date, so it’s worth guessing a day other than the due date![^pw40_2]
-- *Moon birthday.* On the day your baby is born, look at the Moon and note its shape. About 29½ days later, it will look the same again: your baby’s first “Moon birthday”.[^pw40_9]
 
 ### Looking for milestones?
 
@@ -555,6 +555,9 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw40_11b]: [Fjeldstad et al. 2020, Obstetric Medicine (review, University of Oslo)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7543167/)
 [^pw40_11c]: [Boddy et al. 2015, BioEssays (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4712643/)
 [^pw40_11d]: [Bianchi et al. 1996, PNAS](https://pubmed.ncbi.nlm.nih.gov/8570620/)
+[^pw40_ab]: [Pregnancy, Birth and Baby: pregnancy at week 40](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-40); [Pillai & James 1990, Archives of Disease in Childhood](https://pubmed.ncbi.nlm.nih.gov/2241230/); [Voegtline et al. 2013, Infant Behavior and Development](https://pubmed.ncbi.nlm.nih.gov/23748167/)
+[^pw40_rt]: [Mirmiran, Maas & Ariagno 2003, Sleep Medicine Reviews](https://pubmed.ncbi.nlm.nih.gov/14505599/)
+[^pw40_bi]: [US National Park Service: Bison Bellows, bison as a k-selected species](https://www.nps.gov/articles/bison-bellows-5-26-16.htm); [US National Park Service: Bison Bellows](https://www.nps.gov/articles/bison-bellows-2-11-16.htm)
 [^pw40_ki]: [Kieler et al. 1995, Ultrasound in Obstetrics & Gynecology (Uppsala University)](https://pubmed.ncbi.nlm.nih.gov/8590208/)
 [^pw40_cl]: [McLean et al. 1995, Nature Medicine](https://pubmed.ncbi.nlm.nih.gov/7585095/)
 [^pw40_lu]: [Gao et al. 2015, Journal of Clinical Investigation](https://pubmed.ncbi.nlm.nih.gov/26098214/)
