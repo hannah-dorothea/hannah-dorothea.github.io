@@ -16,7 +16,7 @@
     - It slows down again later in pregnancy, to about 130 beats a minute by birth.
 - Around 8 to 10 weeks, the word for your baby changes from “embryo” to “fetus”. Embryo comes from Greek, and means “ingrowing”, from the words for “in” and “to swell”. Fetus comes from Latin, and it means “offspring”.[^pw8_5]
 - At 4 weeks of pregnancy, your baby was only about 2 mm long, the size of a poppy seed. Since then, they’ve grown through a sesame seed, a lentil and a blueberry, all the way to a raspberry.[^pw8_9]
-- In the 8 weeks since your pregnancy count began, Earth has carried you about 144 million km around the Sun. That’s almost the whole distance from Earth to the Sun.[^sp37]
+- In the 8 weeks since your pregnancy began, Earth has carried you about 144 million km around the Sun. That’s almost the whole distance from Earth to the Sun.[^sp37]
     - Earth travels about 2.6 million km a day on its lap round the Sun. The Sun is about 150 million km away.
 
 ### About this age
@@ -81,18 +81,18 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Tiny fingernails are growing, and the fingers and toes are separating.[^pw12_4]
 - Left or right hand? Babies already prefer one hand from about 10 weeks.[^pw12_5]
     - In a study from Northern Ireland, researchers followed up children who had been seen sucking their thumb on a scan before birth. All 60 who sucked their right thumb grew up right-handed. Of the 15 who sucked their left thumb, 10 grew up left-handed.
-- Mercury, the fastest planet, takes 88 days to go round the Sun. At 12 weeks (84 days), it has almost finished a whole lap since your pregnancy count began.[^sp38]
+- Mercury, the closest planet to the Sun, is also the fastest. It races round at about 47 km a second, compared with Earth’s 30. One lap takes just 88 days, so at 12 weeks (84 days), it has almost finished a whole lap since your pregnancy began.[^sp38]
 
 ### About this age
 
 By 12 weeks, your baby is fully formed, with all of their organs, muscles, limbs and bones in place. The kidneys and gut are starting to work.[^pw12_1] The skeleton is still mostly soft, and it is slowly hardening into bone.[^pw12_4]
 
-You’re nearly at the end of the first trimester. “Trimester” comes from the Latin for “of three months”.[^pw12_10] From here on, your baby’s main job is growing. Many mothers start to feel less sick and a bit more energetic around now, and this is often when pregnancy check-ups begin.[^pw12_1]
+You’re nearly at the end of the first trimester. Many mothers start to feel less sick and a bit more energetic around now, and this is often when pregnancy check-ups begin.[^pw12_1]
 
 ### Animal facts
 
-- An echidna is a mammal that lays eggs. The mother lays one egg at a time, and it hatches after about 10 days. The baby stays in her pouch, drinking milk, for two or three months, until it grows spines and gets too prickly. Then she digs it a burrow.[^pw12_6]
-- A platypus lays 1 to 3 eggs and keeps them warm by curling up and holding them against her belly with her tail. Platypus mothers have no nipples. The babies drink milk from two patches of skin on her tummy for 3 to 4 months before they leave the burrow.[^pw12_7]
+- An echidna mother lays one egg at a time, and it hatches after about 10 days. The baby stays in her pouch, drinking milk, for two or three months, until it grows spines and gets too prickly. Then she digs it a burrow.[^pw12_6]
+- A guinea pig is pregnant for about 59 to 72 days, roughly as long as your baby has been growing since conception. Guinea pig babies are born with fur, open eyes and teeth, and within a few hours they’re running about.[^pw12_7]
 
 ### Try this
 
@@ -112,10 +112,9 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw12_4]: [NHS Best Start in Life: week 11](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-11/); [NHS Best Start in Life: week 12](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/)
 [^pw12_5]: [Hepper 2005, The Psychologist: unravelling our beginnings](https://bps.org.uk/psychologist/unravelling-our-beginnings); [Hepper, Wells & Lynch 2005, Neuropsychologia](https://pubmed.ncbi.nlm.nih.gov/15707608/)
 [^pw12_6]: [Australian Museum: short-beaked echidna](https://australian.museum/learn/animals/mammals/short-beaked-echidna/)
-[^pw12_7]: [Australian Museum: platypus](https://australian.museum/learn/animals/mammals/platypus/)
+[^pw12_7]: [RSPCA Australia: how do guinea pigs breed?](https://kb.rspca.org.au/knowledge-base/how-do-guinea-pigs-breed/); [NSW Department of Education: guinea pigs](https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/guinea-pigs/guinea-pigs-introduction.html)
 [^pw12_8]: [NHS Best Start in Life: week 14](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-14/)
 [^pw12_9]: [Raising Children Network: 12 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/first-trimester/12-weeks)
-[^pw12_10]: [NHS Best Start in Life: week 12](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/); [Dictionary.com: trimester](https://www.dictionary.com/browse/trimester)
 [^pw12_11]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
 [^sp38]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
@@ -262,7 +261,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - The researchers filmed babies from 21 to 33 weeks with 4D ultrasound. When the mother talked, babies moved their arms and head less, as if they were listening. Older babies were more likely to respond by touching their own body, crossing their arms or yawning.
 - Faces are getting more complicated. In a small study that followed two babies, between 24 and 35 weeks, their face movements started to combine into recognisable expressions, like a “cry face” or a “laughter face”.[^pw24_5]
 - The taste buds are becoming more sensitive.[^pw24_3]
-- By 24 weeks, Earth has travelled almost halfway round the Sun since your pregnancy count began: about 430 million km.[^sp41]
+- By 24 weeks, Earth has travelled almost halfway round the Sun since your pregnancy began: about 430 million km.[^sp41]
 
 ### About this age
 
@@ -373,7 +372,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - REM sleep is the stage when the eyes flicker and the brain is busy. It stays high after birth, which is why newborns twitch and smile in their sleep. By age 3, only about a fifth of sleep is REM.
 - The hip-wiggle reflex is already there by 32 weeks.[^pw32_hip]
     - After birth, stroke down one side of your baby’s back and their hip swings towards your finger (try it on the [Newborn page](../newborn/)). Doctors think this wiggle may help babies wriggle into position for birth.
-- Happy Venus birthday! A year on Venus is 224.7 Earth days, and 32 weeks is 224 days. So since your pregnancy count began, Venus has gone once round the Sun.[^sp43]
+- Happy Venus birthday! A year on Venus is 224.7 Earth days, and 32 weeks is 224 days. So since your pregnancy began, Venus has gone once round the Sun.[^sp43]
 
 ### About this age
 
