@@ -468,6 +468,12 @@ Your baby is fully developed and tightly curled up, ready to be born. In a first
 - *Your theme tune.* Choose a song or piece of music you love and play it often, at a comfortable volume, not too loud. After birth, play it and see if your baby settles.[^pw36_4]
 - *Sing the same song.* Pick a song or lullaby, sing it to your bump often, and keep singing it after birth. In a Finnish study, babies whose mothers played “Twinkle, Twinkle, Little Star” often in late pregnancy still showed stronger brain responses to the tune at 4 months. In an Italian study, mothers who sang lullabies in pregnancy and after birth felt more bonded with their baby at 3 months, and their babies cried less often in the first month.[^pw36_sg]
 
+### Further reading
+
+- ***Why Induction Matters*** by Rachel Reed (2018). A midwife and researcher explains why labour is sometimes induced, what the research says about it, and what’s involved, to help families make their own decisions. [Goodreads](https://www.goodreads.com/book/show/42195284) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=why%20induction%20matters%20rachel%20reed)
+- ***Rachel Reed’s blog*** (formerly MidwifeThinking). Articles on pregnancy, birth and the first days after birth, with links to the research. [Read the blog](https://www.rachelreed.website/blog)
+- ***The Midwives’ Cauldron*** (podcast). Rachel Reed and Katie James talk about midwifery, birth, breastfeeding and more. [Listen on Apple Podcasts](https://podcasts.apple.com/au/podcast/the-midwives-cauldron/id1523178579)
+
 ### Looking for milestones?
 
 This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
@@ -561,7 +567,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw40_ki]: [Kieler et al. 1995, Ultrasound in Obstetrics & Gynecology (Uppsala University)](https://pubmed.ncbi.nlm.nih.gov/8590208/)
 [^pw40_cl]: [McLean et al. 1995, Nature Medicine](https://pubmed.ncbi.nlm.nih.gov/7585095/)
 [^pw40_lu]: [Gao et al. 2015, Journal of Clinical Investigation](https://pubmed.ncbi.nlm.nih.gov/26098214/)
-[^pw40_mc]: [Rachel Reed: meconium-stained amniotic fluid, variation or complication?](https://www.rachelreed.website/blog/meconium-stained-amniotic-fluid); [Ausmed: meconium-stained liquor](https://www.ausmed.com/cpd/articles/meconium-stained-liquor)
+[^pw40_mc]: [Rachel Reed: meconium-stained amniotic fluid, variation or complication?](https://www.rachelreed.website/blog/meconium-stained-amniotic-fluid); [StatPearls (US National Library of Medicine): meconium](https://www.ncbi.nlm.nih.gov/books/NBK542240/)
 [^pw40_12]: [Raising Children Network: 40 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/40-weeks)
 [^pw40_sw]: [Bergsjø et al. 1990, Acta Obstetricia et Gynecologica Scandinavica](https://pubmed.ncbi.nlm.nih.gov/2220340/)
 [^sp45]: [NASA Goddard: measuring the Moon’s distance](https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html)
