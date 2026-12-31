@@ -348,25 +348,33 @@ Happy 3 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ## 4 months
 
-**Intro:** Four months: an age of hand-gazing, cooing chats and a brain growing at full speed.
+**Intro:** Four months: your baby is waking up out of the newborn phase. An age of hand-gazing, cooing chats and a brain growing at full speed.
 
-**Drawing:** a brain cell (neuron), with its parts labelled: dendrites, cell body, nucleus, axon, myelin and axon terminals. **Caption:** The parts of a brain cell. A fatty coat called myelin lets messages race along the axon, and the brain’s wiring matures fastest in the first year.[^21] In that year, a baby’s brain more than doubles in size.[^1]
+**Drawing:** three balls drawn to scale, showing how big a baby’s brain is at birth, at 3 months and as an adult, with their volumes. **Caption:** If you rolled a brain into a ball, this is how the sizes would compare. A newborn’s brain is about 340 mL, a bit less than a can of soft drink, and about a third of adult size. In the first 3 months it grows by about two-thirds, to just over half of adult size.[^4m_br]
 
 ### Fun facts
 
-- Tickle a 4-month-old’s foot and they usually wiggle the right one, even with their feet crossed. By 6 months, crossed feet muddle them. Younger babies win\![^13]
-  - In the study, 30 babies felt a gentle buzz on one foot. By 6 months, babies start to place touches in the world around them, linked to where their feet usually are. Crossed feet confuse them, just as crossed hands confuse adults. Younger babies just go by feel.
-- By 3 to 4 months, babies sort colours into groups, roughly red, yellow, green, blue and purple.[^15]
-  - Researchers showed babies colour after colour until they got bored, then a new one. Babies perked up when the new colour crossed into a different group, a bit like we do between “blue” and “green”. Scientists still debate what this means, because it suggests colour groups aren’t only something we learn from language.
+- Tickle a 4-month-old’s foot and they usually move the foot you touched, even with their feet crossed. By 6 months, crossed feet muddle them. Younger babies win\![^13]
+  - In the study, 30 babies aged 4 and 6 months felt a gentle buzz on one foot, sometimes with their legs crossed.[^13]
+  - The researchers think that by 6 months, babies start to place a touch in the world around them, based on where their feet usually are. So crossed feet confuse them, just as crossed hands confuse adults. Younger babies just go by feel.[^4m_ft]
+  - Studies of babies’ hands point the same way. In a brain-recording study, crossing the hands changed how the brain handled a touch from 8 months, but not yet at 6½ months.[^4m_hd]
+- By 3 to 4 months, babies don’t just see in black and white. They see colours and even sort them into groups, roughly red, yellow, green, blue and purple.[^15]
+  - Researchers showed babies colour after colour until they got bored, then a new one. Babies perked up when the new colour crossed into a different group, a bit like we do between “blue” and “green”.[^15]
+  - Scientists still debate what this means, because it suggests colour groups aren’t only something we learn from language.[^4m_cd]
+  - One of the researchers, Alice Skelton, put it like this: “I’d like to lay to rest the myth that babies only see in black and white. Newborns can see some colour, particularly red, from birth; they just have to be very intense.”[^4m_bw]
 - Babies who grow up with sign language babble with their hands.[^12]
-  - It often starts at about 4 to 7 months. The hand movements are built from the same handshapes and movements as real signs, but they don’t mean anything yet, just like “bababa”.
+  - It often starts at about 4 to 7 months.[^12]
+  - The hand movements are built from the same handshapes and movements as real signs, but they don’t mean anything yet, just like “bababa”.[^4m_sg]
 - Babies start to like salty tastes at about 4 months.[^14]
-  - Newborns don’t seem to notice salt at all. A liking for it appears at around 4 to 6 months, probably as the taste system matures. Their food still doesn’t need added salt.
+  - Newborns don’t seem to notice salt at all. A liking for it appears at around 4 to 6 months, probably as the taste system matures.[^14]
+  - Their food still doesn’t need added salt.[^4m_ns]
 - Babies start adding consonants to their babble, sounds like “muh” and “bah”.[^11]
-  - First come coos, the soft vowel sounds like “ooh” and “aah”. Then consonants join in. Repeated syllables like “bababa” usually follow at around 6 months, and babies hearing two languages start at about the same age.
+  - First come coos, the soft vowel sounds like “ooh” and “aah”. Then consonants join in.[^11]
+  - Repeated syllables like “bababa” usually follow at around 6 months,[^4m_cb] and babies hearing two languages start at about the same age.[^4m_bl]
 - The rooting reflex is saying goodbye.[^16]
   - Newborns turn towards a touch on the cheek, looking for a feed. By about 4 months, most babies no longer do this automatically. They turn because they want to.
-- At 4 months, Earth has carried your baby a third of the way round the Sun, about 310 million km.[^sp5]
+- In 1969, the spacecraft Mariner 7 flew from Earth to Mars in 131 days: just over 4 months. So your baby has been in the world for about as long as one of the first trips to Mars.[^sp5]
+  - Mariner 7 flew past Mars about 3,430 km above the surface, and sent back pictures of its south pole.[^sp5]
 
 ### About this age
 
@@ -374,18 +382,19 @@ At 4 months, a baby is in the middle of the fastest brain growth of their life. 
 
 The senses are maturing quickly. They can see the full range of colours, though less vividly than adults,[^4] and eyes can still cross for a moment when looking closely at something, which is natural in the first few months.[^5] Many babies have discovered their own hands, and spend a long time staring at them and playing with their fingers.[^6]
 
-Several newborn reflexes are fading as the thinking parts of the brain take over: the rooting reflex is usually gone by about 4 months,[^7] and the hip-wiggle (Galant) reflex by 4 to 6 months.[^8] Babble is picking up consonants,[^9] and the extra crying of the early weeks usually settles at around 12 to 16 weeks.[^10]
+Several newborn reflexes are fading as the thinking parts of the brain take over: the rooting reflex is usually gone by about 4 months,[^7] and the hip-wiggle (Galant) reflex by 4 to 6 months.[^8] Babble is picking up consonants,[^9] and sleep is slowly changing too: newborns sleep for an hour or two at a time, day or night, and by 4 to 6 months many babies are starting to tell day from night.[^4m_sl] Your baby is waking up to the world.
 
 ### Animal facts
 
 - Polar bear cubs are born weighing about 600 g. By 3 months, they weigh 10 to 12 kg: about 20 times their birth weight in 12 weeks. They leave the den at 3 to 4 months, so a polar bear’s “4 months” is their first look at the world.[^17]
-- Mother rabbits feed their babies about once a day, for about 3 minutes. The babies wake up and get ready shortly before she arrives.[^18] They stay with her until about 8 weeks, and smaller breeds can have babies of their own from 3 to 5 months. So a rabbit not much older than your baby might already be a parent.[^22]
-- Baby platypuses drink milk from two patches of fur on their mother’s tummy.[^m4y_5]
+- Mother rabbits feed their babies about once a day, for about 3 minutes. The babies wake up and get ready shortly before she arrives.[^18]
+  - Rabbits grow up fast. The babies stay with their mother until about 8 weeks, and smaller breeds are grown up by 3 to 5 months, old enough to start families of their own.[^22]
+- Baby platypuses drink milk for 3 to 4 months, deep in their burrow, before they come out to see the world. Platypuses don’t have teats: the milk comes out through two patches on their mother’s tummy.[^4m_pl]
 
 ### Try this
 
 - *Coo conversation.* When your baby coos, coo back, then pause. You may get another coo, and before long you’re taking turns.[^19]
-- *Cheek touch.* Gently stroke your baby’s cheek and see if they turn towards your finger. If they don’t any more, that reflex has already said goodbye.[^20]
+- *Foot tickle.* Gently touch one of your baby’s feet and see which foot moves. Then, if they’re happy to, cross their legs and try again. At 4 months, many babies still get it right.[^13]
 
 ### Further reading
 
@@ -418,15 +427,23 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 [^10]: [Raising Children Network: 3 to 4 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/3-4-months)
 
-[^11]: [HealthyChildren (AAP)](https://www.healthychildren.org/English/ages-stages/baby/Pages/Hearing-and-Making-Sounds.aspx); [Yankowitz et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9235227); [Lee et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5869132)
+[^11]: [HealthyChildren (AAP): hearing and making sounds](https://www.healthychildren.org/English/ages-stages/baby/Pages/Hearing-and-Making-Sounds.aspx)
+[^4m_cb]: [Lee et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5869132)
+[^4m_bl]: [Yankowitz et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9235227)
 
-[^12]: [Deaf Children Australia: early signing](https://www.deafchildrenaustralia.org.au/news/early-signing-hints-links-and-more); [Petitto et al. 2004](https://mx0.psych.mcgill.ca/labs/mcl/pdf/cognition_2004.pdf)
+[^12]: [Deaf Children Australia: early signing](https://www.deafchildrenaustralia.org.au/news/early-signing-hints-links-and-more)
+[^4m_sg]: [Petitto et al. 2004, Cognition](https://mx0.psych.mcgill.ca/labs/mcl/pdf/cognition_2004.pdf)
 
 [^13]: [Begum Ali, Spence & Bremner 2015, Current Biology](https://pubmed.ncbi.nlm.nih.gov/26485368/)
+[^4m_ft]: [Begum Ali, Spence & Bremner 2015 (full text)](https://eprints-gro.gold.ac.uk/17710/1/BegumAliSpenceBremner_GRO.pdf); [Goldsmiths, University of London: young babies don’t experience tickles the way you think](https://gold.ac.uk/news/babies-tickle-experience)
+[^4m_hd]: [Rigato et al. 2014, Current Biology](https://pubmed.ncbi.nlm.nih.gov/24856214/)
 
-[^14]: [Salt taste review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622771/); [Pregnancy, Birth and Baby: introducing solids](https://www.pregnancybirthbaby.org.au/babies/feeding-and-nutrition/introducing-solid-food)
+[^14]: [Salt taste review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622771/)
+[^4m_ns]: [Pregnancy, Birth and Baby: introducing solids](https://www.pregnancybirthbaby.org.au/babies/feeding-and-nutrition/introducing-solid-food)
 
-[^15]: [Skelton et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9314692/); [University of Sussex](https://www.sussex.ac.uk/broadcast/read/47443)
+[^15]: [Skelton et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9314692/)
+[^4m_cd]: [Skelton et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9314692/)
+[^4m_bw]: [University of Sussex: “I’d like to lay to rest the myth that babies only see in black and white”](https://www.sussex.ac.uk/broadcast/read/47443)
 
 [^16]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx)
 
@@ -441,7 +458,10 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^21]: [Qiu, Mori & Miller 2015, “Diffusion tensor imaging for understanding brain development in early life”, Annual Review of Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC4474038/)
 
 [^22]: [RSPCA (UK): pregnant rabbits](https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/health/pregnancy)
-[^sp5]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^sp5]: [NASA Science: Mariner 7](https://science.nasa.gov/mission/mariner-7); [NASA: 50 years ago, Mariner 6 and 7 explore Mars](https://www.nasa.gov/history/50-years-ago-mariner-6-and-7-explore-mars/)
+[^4m_br]: [Holland et al. 2014, JAMA Neurology](https://pubmed.ncbi.nlm.nih.gov/25111045/); [UC San Diego: infant brain growth in the first three months](https://today.ucsd.edu/story/novel_study_maps_infant_brain_growth_in_first_three_months_of_life_using_mr)
+[^4m_sl]: [MSD Manual (consumer version): sleeping in newborns and infants](https://www.msdmanuals.com/home/children-s-health-issues/care-of-newborns-and-infants/sleeping-in-newborns-and-infants); [Gilchrist, Aylward & Laine 2025, Frontiers in Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC12075199/)
+[^4m_pl]: [Australian Museum: platypus](https://australian.museum/learn/animals/mammals/platypus/); [Queensland Government: platypus](https://www.qld.gov.au/environment/plants-animals/animals/discovering-wildlife/platypus)
 
 ## 5 months
 
