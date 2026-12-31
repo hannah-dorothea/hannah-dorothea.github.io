@@ -192,27 +192,30 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - From about 20 weeks, babies are measured from head to heel. Before that, they’re measured from head to bottom, because the legs are curled up and hard to see on a scan.
 - Your baby has fingerprints. Even identical twins have different fingerprints.[^pw20_2]
     - Scientists in Edinburgh found that fingerprint ridges start at a few spots on each fingertip and spread outwards in waves. Where the waves begin and meet decides whether a fingerprint becomes a loop, a whorl or an arch.[^pw20_3]
+    - The ridges start forming at about 10 weeks, and by about 16 weeks the pattern is set for life. From then on, fingerprints just grow bigger along with your baby.[^pw20_15]
 - Your baby can hear. The first sounds babies respond to are middle-pitched hums, and they hear low sounds before high ones.[^pw20_4]
     - In a study in Belfast, researchers played single notes through a speaker on the mother’s belly and watched for movements on ultrasound. The first response was at 19 weeks, to a note of 500 Hz, close to the B above middle C. Babies then started to respond to lower notes, and only later to high ones.
 - Your baby’s soundtrack includes your heartbeat and the gurgles of your tummy.[^pw20_12]
-- The adult teeth are already there, lined up in the gums behind the baby teeth.[^pw20_5]
-- Your baby is covered in a white, creamy layer called vernix, which comes from the Latin word for “varnish”.[^pw20_6]
-    - It’s thought to protect the skin in the fluid of the womb. Some babies are born still covered in it, and for others it’s mostly gone.
+- The adult teeth are getting started, lined up in the gums behind the baby teeth.[^pw20_5]
+    - For now they’re tiny tooth buds: soft clusters of cells, neither bone nor cartilage. The adult teeth begin forming at about 20 weeks, and they harden much later. At birth, your baby will have all 20 baby teeth and some adult teeth growing, hidden in the jaws.[^pw20_16]
+- Your baby is covered in a white, creamy coating called vernix, which comes from the Latin word for “varnish”.[^pw20_6]
+    - It’s about 80% water, with the rest fats and proteins. The fats make it waterproof, so it protects the skin in the fluid of the womb. Its full name, vernix caseosa, means “cheesy varnish”. Some babies are born still covered in it, and for others it’s mostly gone.[^pw20_17]
 - Your baby’s bone marrow is starting to make blood cells.[^pw20_7]
+    - Your baby has had blood since the early weeks. The first blood cells were made in the yolk sac, and then mostly in the liver. Now the bone marrow is starting to take over, and after birth it does almost all the work.[^pw20_18]
 - If your baby is a girl, she already has eggs in her ovaries.[^pw20_7]
-- Your baby is building up brown fat, a special kind of fat that will help keep them warm after birth.[^pw20_7]
-- Halfway! Meanwhile, the whole Solar System has travelled about 2.4 billion km around the centre of our galaxy, the Milky Way.[^sp40]
-    - The Sun takes the planets round the galaxy at about 720,000 km an hour. Even so, one lap takes about 230 million years.
+    - About now, she has the most she will ever have: about 7 million. Most fade away before birth, leaving about 1 to 2 million, and about 300,000 by puberty. No new ones are made after birth. So the egg you grew from formed while your mother was growing in your grandmother’s womb.[^pw20_19]
+- Light from the Sun reaches us in about 8 minutes. Light sent out when your pregnancy began, 20 weeks ago, would now be about 3.6 trillion km away. That’s still less than a tenth of the way to the nearest star after the Sun, Proxima Centauri. Its light takes about 4.2 years to reach us.[^sp40]
 
 ### About this age
 
-You’re halfway there. The top of your uterus is now about level with your belly button. At check-ups, the midwife may measure your bump: from about now, it usually measures about as many centimetres as the weeks you are pregnant.[^pw20_7]
+You’re halfway there. The top of your uterus may now be about level with your belly button. At check-ups, the midwife may measure your bump: from about now, it usually measures about as many centimetres as the weeks you are pregnant.[^pw20_7]
 
 Your baby has fingerprints, and the cartilage in their body is turning into bone.[^pw20_7] They can hear muffled sounds from outside the womb.[^pw20_6] Your baby is busy: kicking, punching, turning around, and maybe sucking their thumb.[^pw20_13] Many mothers feel their baby move by around now: the first movements often feel like fluttering, bubbling or tiny kicks.[^pw20_8]
 
 ### Animal facts
 
 - A sheep’s pregnancy lasts about 147 days, a bit over 20 weeks.[^pw20_9]
+    - Lambs are up and having their first drink of milk within about an hour of birth. A ewe lets only her own lambs feed. On Australian farms, lambs usually stay with their mothers for about 3 months.[^pw20_10]
 
 ### Try this
 
@@ -235,11 +238,17 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw20_7]: [Pregnancy, Birth and Baby: pregnancy at week 20](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-20)
 [^pw20_8]: [Pregnancy, Birth and Baby: baby movements during pregnancy](https://www.pregnancybirthbaby.org.au/baby-movements-during-pregnancy)
 [^pw20_9]: [MSD Veterinary Manual (Australian edition): breeding and lambing in sheep](https://www.msdvetmanual.com/en-au/veterinary/management-and-nutrition/preventative-health-care-and-husbandry-of-sheep/breeding,-parturition,-and-common-lamb-diseases-of-sheep)
+[^pw20_10]: [MSD Veterinary Manual: social behaviour of sheep](https://www.msdvetmanual.com/en-au/behavior/normal-social-behavior-and-behavioral-problems-of-domestic-animals/social-behavior-of-sheep); [Agriculture Victoria: to wean or not to wean](https://agriculture.vic.gov.au/support-and-resources/funds-grants-programs/on-farm-demonstrations-program/to-wean-or-not-to-wean)
+[^pw20_15]: [Wertheim 2011, “Embryology and morphology of friction ridge skin”, in *The Fingerprint Sourcebook* (US National Institute of Justice)](https://www.ojp.gov/ncjrs/virtual-library/abstracts/fingerprint-sourcebook-chapter-3-embryology-physiology-and); [Babler 1991, Birth Defects Original Article Series](https://pubmed.ncbi.nlm.nih.gov/1786361/)
+[^pw20_16]: [StatPearls (US National Library of Medicine): physiology, tooth](https://www.ncbi.nlm.nih.gov/books/NBK538475/); [Better Health Channel (Victorian Government): teeth development in children](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/teeth-development-in-children)
+[^pw20_17]: [Nishijima et al. 2019, Journal of Obstetrics and Gynaecology Research](https://pubmed.ncbi.nlm.nih.gov/31507021/); [Dictionary.com: vernix caseosa](https://www.dictionary.com/browse/vernix-caseosa)
+[^pw20_18]: [Golub & Cumano 2013, Blood Cells, Molecules and Diseases](https://pubmed.ncbi.nlm.nih.gov/24041595/); [Pregnancy, Birth and Baby: pregnancy at week 20](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-20)
+[^pw20_19]: [MSD Manual (consumer version): how many eggs?](https://www.msdmanuals.com/home/multimedia/table/how-many-eggs); [Wallace & Kelsey 2010, PLoS One](https://pubmed.ncbi.nlm.nih.gov/20111701/)
 [^pw20_11]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf); [NHS Best Start in Life: week 21](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-21/)
 [^pw20_12]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy); [NHS Best Start in Life: week 15](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-15/)
 [^pw20_13]: [NHS Best Start in Life: week 20](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-20/); [Raising Children Network: 20 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/20-weeks)
 [^pw20_14]: [Raising Children Network: preparing children for a new baby](https://raisingchildren.net.au/pregnancy/preparing-for-a-baby/relationships/new-baby-preparing-children); [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
-[^sp40]: [NASA: Sun facts](https://science.nasa.gov/sun/facts/)
+[^sp40]: [NASA: what is a light-year?](https://science.nasa.gov/exoplanets/what-is-a-light-year/); [NASA Imagine the Universe: the nearest star](https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html); [NASA: Proxima Centauri](https://science.nasa.gov/asset/hubble/proxima-centauri/)
 
 ## 24 weeks pregnant
 
