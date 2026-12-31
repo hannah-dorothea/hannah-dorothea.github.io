@@ -536,18 +536,21 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ## 6 months
 
-**Intro:** “Bababa”, first teeth, and the first words they understand.
+**Intro:** “Bababa”, first teeth, and the first words they understand. Your baby may already understand a few words, like “mummy” and “daddy”.
 
 **Drawing:** an upper and a lower row of baby teeth, seen from above like a horseshoe, with each kind of tooth labelled with the usual order it arrives: front teeth (1), side front teeth (2), first molars (3), canines (4), back molars (5). **Caption:** Baby teeth arrive in a fairly regular order, but at very different ages. The lower front teeth usually come first, and the first molars often arrive before the pointy canines. All 20 are usually in by about 3 years.[^m6_5]
 
 ### Fun facts
 
 - At 6 months, babies in one US study already knew “Mommy” and “Daddy”: they looked at a video of the right parent when they heard the word.[^m6_1]
-    - They didn’t look at the video of another man or woman, so the words seemed to mean *their* mum and dad. In a later study, 6-month-olds also linked the words “hand” and “feet” to pictures of hands and feet.
+    - They didn’t look at the video of another man or woman, so the words seemed to mean *their* mum and dad.[^m6_1]
+    - In a later study, 6-month-olds also linked the words “hand” and “feet” to pictures of hands and feet.[^m6_1b]
+    - Another research team found the same kind of early understanding in 6- to 9-month-olds, for everyday words like foods and body parts (see the next fact).[^m6_2]
 - From about 6 months, babies understand some everyday words, like the names of foods and body parts.[^m6_2]
     - Parents named one of two pictures while their baby sat on their lap, and an eye tracker recorded where the baby looked. Babies from 6 to 9 months looked at the named picture. Nobody had taught them these words in the lab: they had picked them up from everyday life.
 - 6-month-olds can tell individual monkeys apart by their faces. By 9 months, like adults, most babies can’t.[^m6_3]
-    - At 6 months, babies noticed when they were shown a new monkey face, just as they did with human faces. At 9 months, they only noticed new human faces. In a follow-up study, parents showed their babies a folder of six monkey photos, each with a name, for a minute or two a day from 6 months. At 9 months, those babies could still tell monkeys apart. The brain tunes in to the faces a baby sees most.
+    - At 6 months, babies noticed when they were shown a new monkey face, just as they did with human faces. At 9 months, they only noticed new human faces.[^m6_3]
+    - In a follow-up study, parents showed their babies a folder of six monkey photos, each with a name, for a minute or two a day from 6 months. At 9 months, those babies could still tell monkeys apart. The brain tunes in to the faces a baby sees most.[^m6_3b]
 - Babbling in syllables, like “bababa”, often starts around 6 months. Babies hearing two languages start at about the same age.[^m6_4]
     - Babbling isn’t random. It’s practice for the sounds and rhythms of speech, and babies’ babble slowly starts to sound like the language around them.
 - Teeth don’t come in a neat row. The back teeth called first molars usually arrive before the pointy canines next to the front teeth.[^m6_5]
@@ -573,7 +576,8 @@ Language is quietly racing ahead. Babies babble in syllables,[^m6_4] and they un
 ### Try this
 
 - *Name game.* Say your baby’s name softly from beside them and see if they turn. Some do, some are far too busy. Both are fine.[^m6_10]
-- *Hands and feet.* When you’re changing or dressing your baby, name the body part you’re touching: “Here’s your hand. Here are your feet!”[^m6_1]
+- *Where do they look?* Say “Where’s Mummy?” or “Where’s Daddy?” when you’re both in the room, and watch where your baby looks. Their eyes may show you what they understand.[^m6_1]
+- *Hands and feet.* When you’re changing or dressing your baby, name the body part you’re touching: “Here’s your hand. Here are your feet!”[^m6_1b]
 
 ### Further reading
 
@@ -586,9 +590,11 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
 - [Pregnancy, Birth and Baby: 6 months old](https://www.pregnancybirthbaby.org.au/babies/growth-and-development/babys-growth-and-development-6-months-old)
 - [Raising Children Network: 5 to 6 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/5-6-months)
 
-[^m6_1]: [Tincoff & Jusczyk 2012, Infancy](https://pubmed.ncbi.nlm.nih.gov/32693484/) (describes their 1999 “Mommy” and “Daddy” study)
+[^m6_1]: [Tincoff & Jusczyk 1999, Psychological Science](https://doi.org/10.1111/1467-9280.00127)
+[^m6_1b]: [Tincoff & Jusczyk 2012, Infancy](https://pubmed.ncbi.nlm.nih.gov/32693484/)
 [^m6_2]: [Bergelson & Swingley 2012, PNAS](https://pubmed.ncbi.nlm.nih.gov/22331874/)
-[^m6_3]: [Pascalis, de Haan & Nelson 2002, Science](https://pubmed.ncbi.nlm.nih.gov/12016317/); [Pascalis et al. 2005, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC555965/)
+[^m6_3]: [Pascalis, de Haan & Nelson 2002, Science](https://pubmed.ncbi.nlm.nih.gov/12016317/)
+[^m6_3b]: [Pascalis et al. 2005, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC555965/)
 [^m6_4]: [Yankowitz et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9235227); [Healthdirect: speech development in children](https://www.healthdirect.gov.au/life-stages/babies-and-toddlers-health/speech-development-in-children); [Lee et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5869132)
 [^m6_5]: [Better Health Channel (Victorian Government): teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children); [NHS: teething](https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/)
 [^m6_6]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx); [Futagi et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944)
