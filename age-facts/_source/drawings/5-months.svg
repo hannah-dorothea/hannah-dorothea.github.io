@@ -1,16 +1,30 @@
-<svg viewBox="0 0 470 210" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">A baby sitting between two loudspeakers, one playing the baby's own name and one playing a different name</title>
+<svg viewBox="0 0 440 244" xmlns="http://www.w3.org/2000/svg" class="cf-drawing" role="img" aria-labelledby="t"><title id="t">A mother koala sitting on a branch, with her joey peeping out of her pouch</title>
 <g fill="none" stroke="#23281f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-<rect x="61" y="61" width="28" height="48" rx="4" fill="#fffdf6"/><circle cx="75" cy="76" r="5"/><circle cx="75" cy="94" r="9"/><path d="M97 76 q7 9 0 18 M105 68 q12 17 0 34" stroke-width="1.6"/>
-<rect x="381" y="61" width="28" height="48" rx="4" fill="#fffdf6"/><circle cx="395" cy="76" r="5"/><circle cx="395" cy="94" r="9"/><path d="M373 76 q-7 9 0 18 M365 68 q-12 17 0 34" stroke-width="1.6"/>
-<path d="M228 74 C232 68 240 69 242 74" stroke-width="1.6"/>
-<path d="M206 150 C206 112 264 112 264 150 Z" fill="#fffdf6"/>
-<path d="M212 122 C200 130 198 138 204 142 M258 122 C270 130 272 138 266 142"/>
-<path d="M206 150 C196 156 196 164 214 164 L230 160 M264 150 C274 156 274 164 256 164 L240 160"/>
-<circle cx="235" cy="94" r="24" fill="#fffdf6"/>
-<path d="M225 98 a3 3 0 0 0 0.1 0 M245 98 a3 3 0 0 0 0.1 0" stroke-width="3.5"/>
-<path d="M229 108 Q235 112 241 108" stroke-width="1.6"/>
+<path d="M18 214 C120 204 300 200 424 194"/>
+<path d="M18 226 C120 216 300 212 424 206"/>
+<path d="M330 201 C344 186 356 182 372 180 M356 182 C360 172 368 166 378 164"/>
+<path fill="#fffdf6" d="M366 176 C376 164 392 162 398 168 C390 176 378 180 366 176 Z"/>
+<path fill="#fffdf6" d="M150 196 C140 150 160 104 220 102 C280 104 300 150 290 196 C270 214 170 214 150 196 Z"/>
+<path fill="#fffdf6" d="M162 186 C150 194 146 206 160 210 C172 212 182 206 184 198"/>
+<path fill="#fffdf6" d="M278 186 C290 194 294 206 280 210 C268 212 258 206 256 198"/>
+<path fill="#fffdf6" d="M168 122 C150 146 150 170 166 188 C172 194 182 192 180 184 C170 168 172 146 186 130"/>
+<path fill="#fffdf6" d="M272 122 C290 146 290 170 274 188 C268 194 258 192 260 184 C270 168 268 146 254 130"/>
+<circle fill="#fffdf6" cx="168" cy="54" r="26"/>
+<circle fill="#fffdf6" cx="272" cy="54" r="26"/>
+<path stroke-width="1.6" d="M158 64 C150 56 154 44 164 42 M282 64 C290 56 286 44 276 42"/>
+<path stroke-width="1.4" d="M146 46 l-6 -3 M144 58 l-7 1 M150 32 l-4 -5 M294 46 l6 -3 M296 58 l7 1 M290 32 l4 -5"/>
+<ellipse fill="#fffdf6" cx="220" cy="80" rx="50" ry="44"/>
+<path fill="#23281f" d="M208 80 C208 70 232 70 232 80 L232 98 C232 110 208 110 208 98 Z"/>
+<circle fill="#23281f" cx="194" cy="74" r="3.6"/>
+<circle fill="#23281f" cx="246" cy="74" r="3.6"/>
+<path stroke-width="1.6" d="M212 116 C216 119 224 119 228 116"/>
+<circle fill="#fffdf6" cx="204" cy="150" r="10"/>
+<circle fill="#fffdf6" cx="236" cy="150" r="10"/>
+<ellipse fill="#fffdf6" cx="220" cy="166" rx="21" ry="19"/>
+<path fill="#23281f" d="M215 164 C215 159 225 159 225 164 L225 171 C225 177 215 177 215 171 Z"/>
+<circle fill="#23281f" cx="211" cy="161" r="2.2"/>
+<circle fill="#23281f" cx="229" cy="161" r="2.2"/>
+<path fill="#fffdf6" d="M190 176 C204 186 236 186 250 176 L252 200 C232 208 208 208 188 200 Z" stroke="none"/>
+<path d="M190 176 C204 186 236 186 250 176"/>
 </g>
-<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#4a4d42">
-<text x="75" y="133" text-anchor="middle">their own name</text>
-<text x="395" y="133" text-anchor="middle">a different name</text><text x="395" y="148" text-anchor="middle">with the same rhythm</text>
-<text x="235" y="195" text-anchor="middle">babies listened longer to their own name</text></g></svg>
+</svg>

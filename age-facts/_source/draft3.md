@@ -245,9 +245,11 @@ The body is changing quickly too. The soft spot at the back of the skull is usua
 ### Try this
 
 - *Chat and pause.* Talk to your baby, then pause as if waiting for a reply. You may get a coo back.[^m2_10]
+- *Spot the fencing pose.* When your baby is lying on their back and turns their head to one side, watch their arms. The arm on that side may stretch out while the other bends, like a fencer. Doctors call it the tonic neck reflex, and it usually fades at about 5 to 7 months.[^m2_fp]
 
 ### Further reading
 
+- ***The Discontented Little Baby Book*** by Pamela Douglas (revised edition, 2021). A GP and the founder of the Possums programme writes about feeding, sleep and crying in the early months, and about looking after yourself too. It reads more like a flowing conversation than a reference book sorted by topic, so it may suit reading from start to finish. [University of Queensland Press](https://www.uqp.com.au/books/the-discontented-little-baby-book-revised-edition) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=discontented%20little%20baby%20book)
 - ***There Are Moms Way Worse Than You*** by Glenn Boozan (2022). A funny picture book for grown-ups about animal mothers with very questionable parenting. It’s a popular gift for new parents, and there’s a dads version too. [Goodreads](https://www.goodreads.com/book/show/58506211) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=there%20are%20moms%20way%20worse%20than%20you)
 - ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. It has clear explanations of how baby experiments work. It has a slower pace and is more about ideas than practical tips. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
 
@@ -271,6 +273,7 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m2_7b]: [Widness 2008, NeoReviews](https://pmc.ncbi.nlm.nih.gov/articles/PMC2867612/); [MSD Manual Professional: perinatal anaemia](https://www.msdmanuals.com/professional/pediatrics/perinatal-hematologic-disorders/perinatal-anemia)
 [^m2_8]: [Smithsonian’s National Zoo: panda cub at six weeks](https://nationalzoo.si.edu/animals/news/pandastory-six-weeks-old)
 [^m2_9]: [Natural History Museum: ten reasons to love echidnas](https://www.nhm.ac.uk/discover/ten-reasons-to-love-echidnas.html); [NSW Government: echidnas](https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/land-mammals/echidnas)
+[^m2_fp]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx); [Futagi et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944)
 [^m2_10]: [Raising Children Network: turn-taking and talking games](https://raisingchildren.net.au/guides/activity-guides/thinking-and-brain-games/turn-taking-talking-games-for-babies-toddlers)
 [^sp3]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/); [NASA: Sun facts](https://science.nasa.gov/sun/facts/)
 
@@ -382,7 +385,7 @@ At 4 months, a baby is in the middle of the fastest brain growth of their life. 
 
 The senses are maturing quickly. They can see the full range of colours, though less vividly than adults,[^4] and eyes can still cross for a moment when looking closely at something, which is natural in the first few months.[^5] Many babies have discovered their own hands, and spend a long time staring at them and playing with their fingers.[^6]
 
-Several newborn reflexes are fading as the thinking parts of the brain take over: the rooting reflex is usually gone by about 4 months,[^7] and the hip-wiggle (Galant) reflex by 4 to 6 months.[^8] Babble is picking up consonants,[^9] and sleep is slowly changing too: newborns sleep for an hour or two at a time, day or night, and by 4 to 6 months many babies are starting to tell day from night.[^4m_sl] Your baby is waking up to the world.
+Several newborn reflexes are fading as the thinking parts of the brain take over: the rooting reflex is usually gone by about 4 months,[^7] and the hip-wiggle (Galant) reflex by 4 to 6 months.[^8] Babble is picking up consonants,[^9] and sleep is slowly changing too: newborns sleep for an hour or two at a time, day or night, and by 4 to 6 months many babies are starting to tell day from night.[^4m_sl] Total sleep is slowly dropping too: from about 16 to 17 hours a day as a newborn to about 13 to 14 hours by 6 months, with longer stretches.[^4m_sl2] Your baby is waking up to the world.
 
 ### Animal facts
 
@@ -435,7 +438,7 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^4m_sg]: [Petitto et al. 2004, Cognition](https://mx0.psych.mcgill.ca/labs/mcl/pdf/cognition_2004.pdf)
 
 [^13]: [Begum Ali, Spence & Bremner 2015, Current Biology](https://pubmed.ncbi.nlm.nih.gov/26485368/)
-[^4m_ft]: [Begum Ali, Spence & Bremner 2015 (full text)](https://eprints-gro.gold.ac.uk/17710/1/BegumAliSpenceBremner_GRO.pdf); [Goldsmiths, University of London: young babies don’t experience tickles the way you think](https://gold.ac.uk/news/babies-tickle-experience)
+[^4m_ft]: [Begum Ali, Spence & Bremner 2015, Current Biology (full text)](https://eprints-gro.gold.ac.uk/17710/1/BegumAliSpenceBremner_GRO.pdf)
 [^4m_hd]: [Rigato et al. 2014, Current Biology](https://pubmed.ncbi.nlm.nih.gov/24856214/)
 
 [^14]: [Salt taste review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622771/)
@@ -461,13 +464,14 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^sp5]: [NASA Science: Mariner 7](https://science.nasa.gov/mission/mariner-7); [NASA: 50 years ago, Mariner 6 and 7 explore Mars](https://www.nasa.gov/history/50-years-ago-mariner-6-and-7-explore-mars/)
 [^4m_br]: [Holland et al. 2014, JAMA Neurology](https://pubmed.ncbi.nlm.nih.gov/25111045/); [UC San Diego: infant brain growth in the first three months](https://today.ucsd.edu/story/novel_study_maps_infant_brain_growth_in_first_three_months_of_life_using_mr)
 [^4m_sl]: [MSD Manual (consumer version): sleeping in newborns and infants](https://www.msdmanuals.com/home/children-s-health-issues/care-of-newborns-and-infants/sleeping-in-newborns-and-infants); [Gilchrist, Aylward & Laine 2025, Frontiers in Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC12075199/)
+[^4m_sl2]: [O’Connor et al. 2026, “Sleep and infant development in the first year”, Pediatric Research](https://link.springer.com/article/10.1038/s41390-026-04780-4)
 [^4m_pl]: [Australian Museum: platypus](https://australian.museum/learn/animals/mammals/platypus/); [Queensland Government: platypus](https://www.qld.gov.au/environment/plants-animals/animals/discovering-wildlife/platypus)
 
 ## 5 months
 
 **Intro:** Big laughs, wriggly dancing, and a name that’s starting to sound familiar.
 
-**Drawing:** a baby sitting between two little loudspeakers. One speaker is labelled “their own name”, the other “a different name with the same rhythm”. A label by the baby says “listens longer to their own name”. **Caption:** In this 1995 study, babies of about 4½ months listened longer to their own name than to other names, even names with the same rhythm.[^m5_1]
+**Drawing:** a mother koala on a branch, with her joey peeping out of her pouch. **Caption:** At about 5 months, a koala joey’s eyes open and it starts to peep out of its mother’s pouch.[^m5_7]
 
 ### Fun facts
 
@@ -476,11 +480,11 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 - Babies can find things funny all by themselves. In one study, babies of about 5 months laughed when a researcher popped a squishy red foam ball on their own nose, even when the grown-ups kept a straight face.[^m5_2]
     - Because the grown-ups stayed serious, the babies weren’t just copying a laugh. They seemed to notice for themselves that something was silly.
 - Babies boogie more to music and drumbeats than to talking. They don’t keep time with it, though.[^m5_3]
-    - In the study, 120 babies from 5 months to 2 years heard music, drumbeats and speech. They moved rhythmically much more to music and drumbeats, and faster music got somewhat faster wiggles. Babies whose movements matched the music better also looked happier.
+    - In the study, 120 babies from 5 months to 2 years heard music, drumbeats and speech. They moved rhythmically much more to music and drumbeats, and faster music got somewhat faster wiggles. Babies whose movements matched the music better also smiled more.[^m5_3]
+    - Keeping time takes a while to learn. By about 11 months, some babies drumming along to a song start slowing down towards its beat, but they don’t yet match it.[^m5_3b]
+    - In one study, children as young as 2½ started fitting their drumming to a beat, but only with a friendly grown-up drumming alongside them. Older children kept time more accurately.[^m5_3c]
 - The hand-grip reflex usually fades at about 5 to 6 months. After that, holding on is on purpose.[^m5_4]
-    - Newborns grip anything placed in their palm. As the thinking parts of the brain take over, babies start reaching and grabbing because they want to.
-- The “fencing” pose usually fades at about 5 to 7 months.[^m5_5]
-    - When a young baby turns their head to one side, the arm on that side stretches out and the other arm bends, like a fencer. Doctors call it the tonic neck reflex.
+    - Newborns grip anything placed in their palm. As the thinking parts of the brain take over, babies start reaching and grabbing because they want to.[^m5_4b]
 - In 5 months, astronauts on the space station have watched about 2,400 sunrises.[^sp6]
     - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day.
 
@@ -493,6 +497,7 @@ Sound is a big part of their world. They pick out their own name,[^m5_1] they wi
 ### Animal facts
 
 - A koala joey spends its first months tucked inside its mother’s pouch. At about 22 weeks, around 5 months, its eyes open and it starts to peep out.[^m5_7]
+- By about 5 months old, emperor penguin chicks are nearly as big as their parents. Little black patches appear on their flippers as their real, waterproof feathers start to grow through the fluffy down.[^m5_8]
 
 ### Try this
 
@@ -513,9 +518,13 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m5_1]: [Mandel, Jusczyk & Pisoni 1995, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4140581/)
 [^m5_2]: [Mireault 2017, “Laughing matters”](https://pmc.ncbi.nlm.nih.gov/articles/PMC6201262)
 [^m5_3]: [Zentner & Eerola 2010, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC2851927)
-[^m5_4]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx); [Futagi et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944)
+[^m5_3b]: [Rocha et al. 2024, Developmental Science](https://research.gold.ac.uk/37999/1/Developmental%20Science%20-%202024%20-%20Rocha%20-%20Precursors%20to%20infant%20sensorimotor%20synchronization%20to%20speech%20and%20non%E2%80%90speech%20rhythms%20.pdf)
+[^m5_3c]: [Kirschner & Tomasello 2009, Journal of Experimental Child Psychology](https://scholars.duke.edu/publication/1458233)
+[^m5_4]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx)
+[^m5_4b]: [Futagi et al. 2012, the palmar grasp reflex](https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944)
 [^m5_5]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx)
 [^m5_6]: [Raising Children Network: 4 to 5 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/4-5-months)
+[^m5_8]: [Australian Antarctic Program: emperor penguin breeding cycle](https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/)
 [^m5_7]: [Australian Koala Foundation: koala life cycle](https://savethekoala.com/about-koalas/life-cycle-koala/)
 [^sp6]: [NASA: space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/)
 
@@ -903,7 +912,7 @@ From 12 months, cow’s milk can be a drink. Too much can crowd out iron-rich fo
 
 ### Further reading
 
-- ***Cribsheet*** by Emily Oster (2019). An economist looks at the research behind the big early decisions, like feeding, sleep, childcare and toilet training, from birth to preschool. Its main message is calming: often the evidence is weaker than the arguments online, so families can choose what suits them. [Goodreads](https://www.goodreads.com/book/show/40121328) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=cribsheet%20emily%20oster)
+- ***Kids Eat in Color*** (Instagram and website). Jennifer Anderson, a registered dietitian, shares short, practical ideas about feeding toddlers and fussy eating, with the research behind them. Her Instagram is the easiest place to start. [Instagram](https://www.instagram.com/kidseatincolor/) · [Website](https://kidseatincolor.com/)
 
 ### Looking for milestones?
 
