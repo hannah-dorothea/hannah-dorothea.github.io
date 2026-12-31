@@ -122,7 +122,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 **Intro:** Eyebrows, eyelashes, taste buds, a thumb to suck, and a lot of funny faces.
 
-**Drawing:** a bulb of garlic with smell lines. **Caption:** Flavours from your food reach the fluid around your baby. In one study, garlic did too.[^pw16_5]
+**Drawing:** a bulb of garlic with loose cloves and smell lines. **Caption:** Flavours from your food reach the fluid around your baby. In one study, garlic did too.[^pw16_5]
 
 ### Fun facts
 
@@ -132,14 +132,14 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby may have started sucking their thumb. It’s good practice for feeding after birth.[^pw16_11]
     - In a Belfast study, researchers watched babies on ultrasound from 15 weeks until birth. Most preferred to suck the thumb of their right hand, and kept the same preference all through pregnancy.
 - Your baby sometimes holds on to the umbilical cord.[^pw16_4]
-    - All the joints work now, and your baby can wriggle their fingers and toes and make fists. The umbilical cord is fully formed, with three blood vessels inside: two arteries and a vein.
+    - All the joints work now, and your baby can wiggle their fingers and toes and make fists. The umbilical cord is fully formed, with three blood vessels inside: two arteries and a vein.
 - Twins reach out for each other. By 14 weeks, twins make movements aimed at their twin, not just at the walls of the womb.[^pw16_12]
-    - Italian researchers filmed five pairs of twins with 4D ultrasound at 14 and 18 weeks. Movements towards the other twin were slower and more careful than movements towards the womb wall, just like the gentle movements babies make towards their own eyes.
+    - Italian researchers filmed five pairs of twins with 4D ultrasound (a 3D scan that moves, like a film) at 14 and 18 weeks. Movements towards the other twin were slower and more careful than movements towards the womb wall, just like the gentle movements babies make towards their own eyes.
 - The tongue already has taste buds, and the fluid around your baby carries flavours from your food.[^pw16_5]
-    - In one study, mothers took either garlic capsules or plain capsules about 45 minutes before a routine test that collected a little of the fluid around the baby. A panel of adults sniffed the samples. Most of the samples from the garlic group smelled more of garlic.
+    - In one study, mothers took either garlic capsules or plain capsules about 45 minutes before a routine test that collected a little of the fluid around the baby. A panel of adults sniffed the samples. Most of the samples from the garlic group smelled more of garlic. In another study, babies whose mothers drank carrot juice in late pregnancy pulled fewer faces at carrot-flavoured cereal months later.
 - Babies yawn before birth, starting in the first half of pregnancy.[^pw16_6]
 - A soft, fine hair called lanugo is growing all over your baby’s body. Most of it falls out before birth.[^pw16_7]
-    - Lanugo comes from the Latin word for wool.
+    - Lanugo comes from the Latin word for wool, lana.
 - Your baby floats in about 180 ml of amniotic fluid, about three-quarters of a cup.[^pw16_13]
 - Since your baby was conceived, about 14 weeks ago, Mercury has gone all the way round the Sun. A year on Mercury is just 88 days.[^sp39]
 
@@ -168,7 +168,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw16_2]: [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks); [NHS Best Start in Life: week 16](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-16/); [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
 [^pw16_3]: [NHS Best Start in Life: week 16](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-16/); [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16); [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks)
 [^pw16_4]: [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16); [NHS Best Start in Life: week 16](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-16/)
-[^pw16_5]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week); [Mennella, Johnson & Beauchamp 1995, Chemical Senses](https://pubmed.ncbi.nlm.nih.gov/7583013/)
+[^pw16_5]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week); [Mennella, Johnson & Beauchamp 1995, Chemical Senses](https://pubmed.ncbi.nlm.nih.gov/7583013/); [Mennella et al. 2001, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/11389286/)
 [^pw16_6]: [Walusinski 2006, yawning from birth to old age](https://pubmed.ncbi.nlm.nih.gov/16556517/); [Reissland, Francis & Mason 2012, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/23185638/)
 [^pw16_7]: [NHS Best Start in Life: week 15](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-15/); [NHS Best Start in Life: week 21](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-21/); [Dictionary.com: lanugo](https://www.dictionary.com/browse/lanugo)
 [^pw16_8]: [Pregnancy, Birth and Baby: baby movements during pregnancy](https://www.pregnancybirthbaby.org.au/baby-movements-during-pregnancy); [Pregnancy, Birth and Baby: pregnancy at week 16](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-16); [Raising Children Network: 16 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/16-weeks)
