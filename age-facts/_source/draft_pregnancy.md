@@ -141,7 +141,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - A soft, fine hair called lanugo is growing all over your baby’s body. Most of it falls out before birth.[^pw16_7]
     - Lanugo comes from the Latin word for wool, lana.
 - Your baby floats in about 180 ml of amniotic fluid, about three-quarters of a cup.[^pw16_13]
-- Since your baby was conceived, about 14 weeks ago, Mercury has gone all the way round the Sun. A year on Mercury is just 88 days.[^sp39]
+- Happy Mercury birthday! Since your baby was conceived, about 14 weeks ago, Mercury has gone all the way round the Sun. A year on Mercury is just 88 days.[^sp39]
 
 ### About this age
 
@@ -371,16 +371,17 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 **Intro:** Pumpkin-sized, sleeping a lot, learning sounds, and already fussy about vegetables.
 
-**Drawing:** a smiling carrot and a frowning bunch of kale. **Caption:** After carrot, babies more often pulled a “laughter face”. After kale, they more often made a “cry face”.[^pw32_3]
+**Drawing:** a smiling carrot and a frowning kale leaf. **Caption:** After carrot, babies more often pulled a “laughter face”. After kale, they more often made a “cry face”.[^pw32_3]
 
 ### Fun facts
 
 - Your baby is about 42 cm long and weighs about 1.7 kg, about the size of a pumpkin. They’ve put on about 700 grams in the past 4 weeks.[^pw32_1]
-    - From now on, your baby gains weight faster than they grow in length.
+    - From now on, your baby gets heavier faster than they get longer.
 - Your baby spends most of their time asleep.[^pw32_2]
+    - In a German study that recorded babies’ heartbeats and movements, babies after 32 weeks spent about 9 in every 10 minutes asleep, mostly in active (dream) sleep, and about 1 in 10 minutes awake. Quiet sleep and dream sleep can be told apart in the last 10 weeks of pregnancy.[^pw32_sl]
 - Your baby can taste the difference between carrot and kale, and pulls faces to match.[^pw32_3]
     - Researchers in England gave mothers a capsule of carrot or kale powder, then filmed their babies’ faces with 4D ultrasound. After carrot, babies more often pulled the corners of their mouth up, in a “laughter face”. After kale, they more often made a “cry face”.
-- Babies learn sounds before birth. Babies who heard a made-up word, “tatata”, often in late pregnancy recognised it after birth.[^pw32_4]
+- Babies learn sounds before birth. Babies who often heard a made-up word in late pregnancy, “tatata”, recognised it after birth.[^pw32_4]
     - In a Finnish study, mothers played a recording of the made-up word several times a week, from 29 weeks until birth. After birth, recordings of the babies’ brainwaves showed they reacted more strongly to that word, and to small changes in how it was said, than babies who hadn’t heard it.
 - Inside the womb, voices sound muffled, a bit like hearing someone through a wall. The ups and downs of speech come through clearly, and babies can still tell many speech sounds apart.[^pw32_5]
 - Your baby’s eyes can now focus.[^pw32_6]
@@ -388,22 +389,26 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - REM sleep is the stage when the eyes flicker and the brain is busy. It stays high after birth, which is why newborns twitch and smile in their sleep. By age 3, only about a fifth of sleep is REM.
 - The hip-wiggle reflex is already there by 32 weeks.[^pw32_hip]
     - After birth, stroke down one side of your baby’s back and their hip swings towards your finger (try it on the [Newborn page](../newborn/)). Doctors think this wiggle may help babies wriggle into position for birth.
-- Happy Venus birthday! A year on Venus is 224.7 Earth days, and 32 weeks is 224 days. So since your pregnancy began, Venus has gone once round the Sun.[^sp43]
+- Happy Venus birthday! A year on Venus is 224.7 Earth days, and 32 weeks is 224 days. So since your pregnancy began, Venus has gone round the Sun once.[^sp43]
 
 ### About this age
 
-Your baby is fully formed, and their main job now is to put on weight.[^pw32_6] They’re getting plumper all the time as fat builds up under the skin.[^pw32_10] Their movements are strong and coordinated, and many babies have turned head-down by now, ready for birth.[^pw32_2] Their bones are hardening, except for the skull, which stays soft so the head can squeeze through at birth.[^pw32_6]
+Your baby’s main job now is to put on weight.[^pw32_6] They’re getting plumper all the time as fat builds up under the skin.[^pw32_10] Their movements are strong and coordinated, and many babies have turned head-down by now, ready for birth.[^pw32_2] Their bones are hardening, except for the skull, which stays soft so the head can squeeze through at birth.[^pw32_6]
 
 Your bump is growing fast too. Your belly button might be stretched flat or even pop out.[^pw32_1]
 
 ### Animal facts
 
 - A chimpanzee’s pregnancy lasts about 235 days, about 33½ weeks.[^pw32_11]
-- A red kangaroo joey leaves its mother’s pouch for good at about 235 days old, the same as a chimpanzee’s pregnancy.[^pw32_kg]
+- A red kangaroo joey leaves its mother’s pouch for good at about 235 days old, also about 33½ weeks.[^pw32_kg]
 
 ### Try this
 
 - *Story time.* Pick a favourite picture book and read it aloud to your bump often. After birth, newborns may recognise, and even prefer, a story they heard again and again before they were born.[^pw32_5]
+
+### Further reading
+
+- ***How to Raise a Reader*** by Pamela Paul and Maria Russo (2019). Two editors of The New York Times Book Review share ideas for reading with children at every stage, from babies to teenagers, with lists of recommended books for each age. [Goodreads](https://www.goodreads.com/book/show/43212423) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20raise%20a%20reader%20pamela%20paul)
 
 ### Looking for milestones?
 
@@ -421,6 +426,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw32_10]: [Raising Children Network: 32 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/32-weeks)
 [^pw32_kg]: [Australian Museum: red kangaroo](https://australian.museum/learn/animals/mammals/red-kangaroo/)
 [^pw32_11]: [Taronga Zoo: chimpanzee](https://www.taronga.org.au/wildlife-and-conservation/animals/detail/chimpanzee)
+[^pw32_sl]: [Brändle et al. 2015, Frontiers in Human Neuroscience](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00147/full); [Mirmiran, Maas & Ariagno 2003, Sleep Medicine Reviews](https://pubmed.ncbi.nlm.nih.gov/14505599/)
 [^pw32_rem]: [REM sleep review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9602694/); [Pregnancy, Birth and Baby: sleep patterns](https://www.pregnancybirthbaby.org.au/babies/sleep-and-settling/sleep-patterns-for-babies)
 [^pw32_hip]: [StatPearls: Primitive reflexes](https://www.ncbi.nlm.nih.gov/books/NBK554606/)
 [^sp43]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
