@@ -204,7 +204,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - Your baby has had blood since the early weeks. The first blood cells were made in the yolk sac, and then mostly in the liver. Now the bone marrow is starting to take over, and after birth it does almost all the work.[^pw20_18]
 - If your baby is a girl, she already has eggs in her ovaries.[^pw20_7]
     - About now, she has the most she will ever have: about 7 million. Most fade away before birth, leaving about 1 to 2 million, and about 300,000 by puberty. No new ones are made after birth. So the egg you grew from formed while your mother was growing in your grandmother’s womb.[^pw20_19]
-- Light from the Sun reaches us in about 8 minutes. Light sent out when your pregnancy began, 20 weeks ago, would now be about 3.6 trillion km away. That’s still less than a tenth of the way to the nearest star after the Sun, Proxima Centauri. Its light takes about 4.2 years to reach us.[^sp40]
+- Themisto, one of Jupiter’s small moons, takes about 130 days to go once round Jupiter. That’s about as long as your baby has been growing since conception.[^sp40]
 
 ### About this age
 
@@ -215,7 +215,7 @@ Your baby has fingerprints, and the cartilage in their body is turning into bone
 ### Animal facts
 
 - A sheep’s pregnancy lasts about 147 days, a bit over 20 weeks.[^pw20_9]
-    - Lambs are up and having their first drink of milk within about an hour of birth. A ewe lets only her own lambs feed. On Australian farms, lambs usually stay with their mothers for about 3 months.[^pw20_10]
+    - Lambs are up and having their first drink of milk within about an hour of birth.[^pw20_10]
 
 ### Try this
 
@@ -238,7 +238,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw20_7]: [Pregnancy, Birth and Baby: pregnancy at week 20](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-20)
 [^pw20_8]: [Pregnancy, Birth and Baby: baby movements during pregnancy](https://www.pregnancybirthbaby.org.au/baby-movements-during-pregnancy)
 [^pw20_9]: [MSD Veterinary Manual (Australian edition): breeding and lambing in sheep](https://www.msdvetmanual.com/en-au/veterinary/management-and-nutrition/preventative-health-care-and-husbandry-of-sheep/breeding,-parturition,-and-common-lamb-diseases-of-sheep)
-[^pw20_10]: [MSD Veterinary Manual: social behaviour of sheep](https://www.msdvetmanual.com/en-au/behavior/normal-social-behavior-and-behavioral-problems-of-domestic-animals/social-behavior-of-sheep); [Agriculture Victoria: to wean or not to wean](https://agriculture.vic.gov.au/support-and-resources/funds-grants-programs/on-farm-demonstrations-program/to-wean-or-not-to-wean)
+[^pw20_10]: [MSD Veterinary Manual: social behaviour of sheep](https://www.msdvetmanual.com/en-au/behavior/normal-social-behavior-and-behavioral-problems-of-domestic-animals/social-behavior-of-sheep)
 [^pw20_15]: [Wertheim 2011, “Embryology and morphology of friction ridge skin”, in *The Fingerprint Sourcebook* (US National Institute of Justice)](https://www.ojp.gov/ncjrs/virtual-library/abstracts/fingerprint-sourcebook-chapter-3-embryology-physiology-and); [Babler 1991, Birth Defects Original Article Series](https://pubmed.ncbi.nlm.nih.gov/1786361/)
 [^pw20_16]: [StatPearls (US National Library of Medicine): physiology, tooth](https://www.ncbi.nlm.nih.gov/books/NBK538475/); [Better Health Channel (Victorian Government): teeth development in children](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/teeth-development-in-children)
 [^pw20_17]: [Nishijima et al. 2019, Journal of Obstetrics and Gynaecology Research](https://pubmed.ncbi.nlm.nih.gov/31507021/); [Dictionary.com: vernix caseosa](https://www.dictionary.com/browse/vernix-caseosa)
@@ -248,28 +248,28 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw20_12]: [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy); [NHS Best Start in Life: week 15](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-15/)
 [^pw20_13]: [NHS Best Start in Life: week 20](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-20/); [Raising Children Network: 20 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/20-weeks)
 [^pw20_14]: [Raising Children Network: preparing children for a new baby](https://raisingchildren.net.au/pregnancy/preparing-for-a-baby/relationships/new-baby-preparing-children); [Pregnancy, Birth and Baby: bonding with your baby during pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy)
-[^sp40]: [NASA: what is a light-year?](https://science.nasa.gov/exoplanets/what-is-a-light-year/); [NASA Imagine the Universe: the nearest star](https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html); [NASA: Proxima Centauri](https://science.nasa.gov/asset/hubble/proxima-centauri/)
+[^sp40]: [NASA: Themisto](https://science.nasa.gov/jupiter/moons/themisto/); [NASA: all of Jupiter’s moons](https://science.nasa.gov/jupiter/jupiter-moons/all-jupiter-moons/)
 
 ## 24 weeks pregnant
 
-**Intro:** Hiccups, a touch of light, night-time wriggles, and lungs growing like a tree.
+**Intro:** Hiccups, a touch of light, night-time wriggles, and lungs branching out and growing.
 
-**Drawing:** bubbles rising with “hic!”. **Caption:** Hic! Before about 26 weeks, hiccups are the main way your baby’s diaphragm moves.[^pw24_2]
+**Drawing:** a twig of gum leaves. **Caption:** At 24 weeks old, a koala joey has its first taste of gum leaves.[^pw24_ko]
 
 ### Fun facts
 
 - Your baby is about 30 cm long and weighs about 630 grams, about the size of an eggplant.[^pw24_1]
 - Hiccups! Before about 26 weeks, hiccups are the main way your baby’s diaphragm moves. You might feel them as tiny, regular waves of movement in your belly.[^pw24_2]
-    - The diaphragm is the muscle under the lungs that does the work of breathing. Hiccups become less common after about 26 weeks, and practice breathing movements take over. A study of premature and newborn babies found that each hiccup sends a burst of signals to the brain, which may help it learn about the body.
+    - The diaphragm is the muscle under the lungs that does the work of breathing. Hiccups become less common after about 26 weeks, and practice breathing movements take over. A study of premature and newborn babies found that each hiccup sends a burst of signals to the brain. The researchers think this may help the brain learn to keep track of the breathing muscles, so that one day your baby can control their breathing.[^pw24_9]
 - Your baby likes to move when you’re trying to sleep. That’s one reason many mothers feel more movement at night.[^pw24_7]
 - Your baby’s eyes can sense light.[^pw24_3]
     - The eyelids have been closed for weeks. From about now they separate, and by around 26 weeks your baby opens their eyes for the first time.
+    - Red light gets through skin and muscle much better than blue light. In a computer model of late pregnancy, a red light shone on the belly lit up the womb about as brightly as an overcast night, or a full moon on a clear night.[^pw24_10]
 - Your baby is learning to plan ahead. More and more often, they open their mouth *before* their hand reaches it, not after.[^pw24_8]
     - In a study at Durham University in England, 15 babies were scanned at 24, 28, 32 and 36 weeks. With each extra week, babies were more likely to open their mouth just before their hand arrived, as if they knew it was coming.
 - Your baby can tell when you touch your bump. In one study, babies moved their arms, head and mouth more when their mother stroked her belly.[^pw24_4]
     - The researchers filmed babies from 21 to 33 weeks with 4D ultrasound. When the mother talked, babies moved their arms and head less, as if they were listening. Older babies were more likely to respond by touching their own body, crossing their arms or yawning.
 - Faces are getting more complicated. In a small study that followed two babies, between 24 and 35 weeks, their face movements started to combine into recognisable expressions, like a “cry face” or a “laughter face”.[^pw24_5]
-- The taste buds are becoming more sensitive.[^pw24_3]
 - By 24 weeks, Earth has travelled almost halfway round the Sun since your pregnancy began: about 430 million km.[^sp41]
 
 ### About this age
@@ -280,11 +280,12 @@ The top of your uterus is now just above your belly button. Some mothers start t
 
 ### Animal facts
 
-- After about six months in its mother’s pouch, a koala joey starts moving from milk to gum leaves. In between, it eats pap, a soft kind of poo from its mother.[^pw24_ko]
+- At about 22 weeks old, a koala joey opens its eyes and starts poking its head out of its mother’s pouch. It eats pap, a soft kind of poo from its mother, which gives its tummy the bacteria it needs to digest gum leaves. At 24 weeks, it gets its first teeth and has its first taste of gum leaves.[^pw24_ko]
 
 ### Try this
 
-- *Bump hello.* In a quiet moment, rest your hands on your bump and stroke it gently. Your baby may respond with a wriggle, though you won’t always feel it.[^pw24_4]
+- *Bump hello.* In a quiet moment, rest your hands on your bump and stroke it gently. In a study in Scotland, babies watched on ultrasound moved their arms, head and mouth more while their mother stroked her belly. In a second study, babies later in pregnancy reached out and touched the wall of the womb for longer while their mother touched her bump. You won’t always feel it, but your baby may be reaching back.[^pw24_11]
+- *Play your favourite song.* Your baby can hear sounds from outside the womb now. Put on a song you love, and notice whether your baby moves.[^pw24_12]
 
 ### Looking for milestones?
 
@@ -294,11 +295,15 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - [Raising Children Network: 24 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/24-weeks)
 
 [^pw24_1]: [NHS Best Start in Life: week 24](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-24/); [Raising Children Network: 24 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/24-weeks); [Pregnancy, Birth and Baby: how big is your baby?](https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/how-big-is-your-baby-infographic)
-[^pw24_2]: [Pillai & James 1990, Archives of Disease in Childhood](https://pubmed.ncbi.nlm.nih.gov/2241230/); [Raising Children Network: 24 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/24-weeks); [NHS Best Start in Life: week 25](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-25/); [Whitehead et al. 2019, Clinical Neurophysiology](https://pubmed.ncbi.nlm.nih.gov/31677560/)
+[^pw24_2]: [Pillai & James 1990, Archives of Disease in Childhood](https://pubmed.ncbi.nlm.nih.gov/2241230/); [Raising Children Network: 24 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/24-weeks); [NHS Best Start in Life: week 25](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-25/)
 [^pw24_3]: [Pregnancy, Birth and Baby: pregnancy at week 24](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-24); [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week); [NHS Best Start in Life: week 26](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-26/)
 [^pw24_4]: [Marx & Nagy 2015, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/26053388/)
 [^pw24_5]: [Reissland et al. 2011, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/21904607/)
-[^pw24_ko]: [Australian Museum: koala](https://australian.museum/learn/animals/mammals/koala/)
+[^pw24_ko]: [South Australian Government: life of a koala (fact sheet)](https://cdn.environment.sa.gov.au/environment/docs/pa-fact-koalalife.pdf); [Australian Museum: koala](https://australian.museum/learn/animals/mammals/koala/)
+[^pw24_9]: [Whitehead et al. 2019, Clinical Neurophysiology](https://pubmed.ncbi.nlm.nih.gov/31677560/); [University College London news, via EurekAlert: newborn baby hiccups could be key to brain development](https://www.eurekalert.org/news-releases/563888)
+[^pw24_10]: [Isaac, Heerikhuisen & Reid 2025, Scientific Reports](https://pubmed.ncbi.nlm.nih.gov/39966378/); [University of Waikato: discovery lights the way for in-utero research](https://www.waikato.ac.nz/news-events/news/discovery-lights-the-way-for-in-utero-research-innovation/)
+[^pw24_11]: [Marx & Nagy 2017, Infant Behavior and Development](https://pubmed.ncbi.nlm.nih.gov/28371722/); [Marx & Nagy 2015, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/26053388/)
+[^pw24_12]: [Hepper & Shahidullah 1994, Archives of Disease in Childhood](https://pubmed.ncbi.nlm.nih.gov/7979483/); [Pregnancy, Birth and Baby: pregnancy at week 24](https://www.pregnancybirthbaby.org.au/pregnancy-at-week-24)
 [^pw24_7]: [Raising Children Network: 24 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/second-trimester/24-weeks)
 [^pw24_8]: [Reissland et al. 2014, Developmental Psychobiology](https://pubmed.ncbi.nlm.nih.gov/24752616/)
 [^sp41]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
