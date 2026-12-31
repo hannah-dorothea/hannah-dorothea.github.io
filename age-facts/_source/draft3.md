@@ -60,7 +60,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 **Intro:** Your newborn has more bones than you do, a heart that changed its plumbing with the first breath, and a whole set of built-in reflexes.
 
-**Drawing:** a heart, with its four chambers labelled and a small flap between the two top chambers. **Caption:** The heart has four rooms, called chambers. The two at the top collect blood coming in, and the two at the bottom pump it out.[^nb6]
+**Drawing:** the tube from the middle ear to the throat, in a newborn and an adult. **Caption:** In a newborn, the tube that drains the middle ear lies almost flat, at about 10°. In adults, it slopes down at about 30° to 40°.[^nb8]
 
 ### Fun facts
 
@@ -71,19 +71,17 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Babies do have kneecaps. They’re just soft cartilage for now, so they don’t show on an X-ray.[^nb3]
   - Kneecaps start turning into bone at about 3 to 5 years, and reach their final grown-up shape in the late teens.
 - Newborns see some colour. In one study, about 3 in 4 newborns could pick out a big patch of red, but only about 1 in 7 could pick out blue.[^nb4]
-  - Babies were shown a coloured patch on a grey background. About 74% noticed red, 36% green, 25% yellow and 14% blue. Black, white and bold contrast are easiest of all, so black-and-white books are a lovely choice. Colour vision develops fast: by about 3 months, babies can see the full range of colours, though less vividly than adults.
-- Not every baby is born with blue eyes. In one hospital study, most had brown eyes at birth.[^nb5]
-  - In a study of 192 babies at a US hospital, 63% had brown eyes at birth. Australian health sites say most babies start with blue or grey eyes. It probably depends on the families studied. Eye colour can keep changing until about 12 months.
-- Before birth, a little flap in the heart lets blood skip the lungs. With the first breath, the pressure changes and the flap starts to close.[^nb6]
+  - Babies were shown a coloured patch on a grey background. About 74% noticed red, 36% green, 25% yellow and 14% blue. Researchers have found that newborns look longest at bold patterns with strong contrast, like black-and-white stripes, and that’s why black-and-white baby books are so popular. (No study has yet shown that the books themselves boost vision.)[^nb4b] Colour vision develops fast: by about 3 months, babies can see the full range of colours, though less vividly than adults.
+- Not every baby is born with blue eyes. Newborn eye colour depends a lot on family background.[^nb5]
+  - Eye colour comes from a pigment called melanin, the same pigment that colours skin and hair. In a study of 192 babies at a US hospital with families from many backgrounds, 63% had brown eyes at birth and 21% had blue. Australian health sites say many babies start with blue or grey eyes, which often darken. The cells that make melanin keep working through the first year, so eye colour can keep changing until about 12 months.[^nb5b]
+- Before birth, a little flap in the heart, called the foramen ovale, lets blood skip the lungs. With the first breath, the pressure changes and the flap starts to close.[^nb6]
   - Before birth, oxygen comes from the placenta, so the lungs don’t need much blood. The first breaths open up the lungs, and the change in pressure pushes the flap shut, a bit like a door closing in a draught.
 - Myth-buster: babies don’t breathe and swallow at the same time. They take turns, like the rest of us.[^nb7]
-  - The idea is often repeated, even in textbooks. Researchers who looked into it found no good evidence for it. Babies swallow very quickly between breaths.
+  - The idea is often repeated, even in textbooks. Researchers who looked into it found no good evidence for it. Babies swallow very quickly between breaths. They do have some built-in help for feeding: fatty “sucking pads” in their cheeks and a big tongue fill the small mouth, which makes sucking easier, and their voice box sits high, close to the back of the mouth.[^nb7b]
 - The tube that drains a newborn’s middle ear lies almost flat.[^nb8]
   - It sits at about 10° in a newborn, compared with 30° to 40° in adults. That’s one reason little children get fluid behind the ears so often.
-- Newborns already know their mother’s voice and smell.[^nb9]
-  - In a famous 1980 study, newborns learned to suck on a special dummy in a certain rhythm to hear a recording of their mother’s voice instead of another woman’s. Newborns also learn their mother’s unique smell, which helps them find a first feed.
-- Newborn skin has some lovely names. Tiny white spots on the nose are milia, and the same spots on the roof of the mouth are called Epstein pearls.[^nb10]
-  - About half of all newborns have milia, and they mostly disappear by 4 weeks. A pink “salmon patch” birthmark has two nicknames: a “stork bite” on the back of the neck, and an “angel’s kiss” on the eyelids or forehead.
+- Newborns already know their mother’s voice, and they quickly learn her smell.[^nb9]
+  - In a famous 1980 study, babies less than 3 days old were given a dummy connected to a tape player. Sucking one way played a recording of their mother reading a story, and sucking another way played a different woman. The babies changed how they sucked so they could hear their mother more often. Newborns also learn their mother’s unique smell in the first days, which helps them find a feed.
 - Some sugars in breast milk aren’t food for the baby at all. They feed the friendly bacteria in the baby’s gut instead.[^nb11]
   - The baby can’t digest these sugars. They travel down to the gut, where they feed helpful *Bifidobacterium* bacteria.
 - Stroke a newborn’s cheek and they turn towards your finger, looking for a feed. At first they search with a little head shake, turning towards the touch and away again in smaller and smaller swings.[^nb19]
@@ -94,7 +92,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 A newborn is built for the first big job: getting used to air. With the first breaths, the lungs open, the heart’s little flap starts to close, and blood takes a new route through the body.[^nb6] Babies prefer breathing through their nose, but they can switch to their mouth when they need to.[^nb12]
 
-The skeleton is still mostly soft. There are about 275 to 300 bones and bone pieces,[^nb2] and the skull is made of separate plates with soft spots between them, so the head can squeeze through at birth.[^nb13] Newborns see best at about 20 to 30 cm, roughly the distance to your face during a feed.[^nb14] In Australia, all newborns are offered a free, quick hearing test, usually in the first days.[^nb15]
+The skeleton is still mostly soft. There are about 275 to 300 bones and bone pieces,[^nb2] and the skull is made of separate plates with soft spots between them, so the head can squeeze through at birth.[^nb13] Newborns see best at about 20 to 30 cm, roughly the distance to your face during a feed.[^nb14]
 
 ### Animal facts
 
@@ -104,14 +102,9 @@ The skeleton is still mostly soft. There are about 275 to 300 bones and bone pie
 
 ### Try this
 
-- *Tiny grip.* Put your finger in their palm and feel them hold on.[^nb19]
+- *Tiny grip.* Put your finger in their palm and feel them hold on. It’s called the palmar grasp reflex, and newborns hold on tightly without thinking about it. It usually fades by about 5 to 6 months, as your baby learns to reach and grab on purpose.[^nb20]
 - *Hip wiggle.* With your baby awake on their tummy, gently stroke down one side of their back, about a finger-width from the spine, from shoulder to bottom. Their body may curve and their hip swing up towards your finger, like a little dance. Then try the other side. It’s called the Galant reflex, and it usually fades by 4 to 6 months as the brain takes over. It won’t happen every time, so just try again another day.[^nb20]
-- *Toe fan.* Gently stroke up the sole of their foot. The big toe may point up while the other toes fan out. Adults do the opposite![^nb21]
-
-### Further reading
-
-- ***Baby Love*** by Robin Barker (first published 1994, updated many times). A midwife and child health nurse’s practical guide to the first year, much loved in Australia. It’s easy to dip into: look up whatever odd thing your baby is doing, and often find out it’s normal. Look for the newest Australian edition, which follows current safe sleep advice. [Goodreads](https://www.goodreads.com/book/show/378530) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=baby%20love%20robin%20barker)
-- ***There Are Moms Way Worse Than You*** by Glenn Boozan (2022). A funny picture book for grown-ups about animal mothers with very questionable parenting. It’s a popular gift for new parents, and there’s a dads version too. [Goodreads](https://www.goodreads.com/book/show/58506211) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=there%20are%20moms%20way%20worse%20than%20you)
+- *Toe fan.* Gently stroke up the sole of their foot. The big toe may point up while the other toes fan out. It’s called the Babinski reflex, after the French doctor Joseph Babinski, who described it in 1896. It usually fades by about age 2, as the nerves from the brain to the legs mature. Adults’ toes curl down instead![^nb21]
 
 ### Looking for milestones?
 
@@ -129,18 +122,19 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
 [^nb7]: [Vilensky et al. 2022, Clinical Anatomy](https://pubmed.ncbi.nlm.nih.gov/34636089/)
 [^nb8]: [Eustachian tube in children, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9395912/)
 [^nb9]: [DeCasper & Fifer 1980, Science](https://pubmed.ncbi.nlm.nih.gov/7375928/); [Winberg & Porter 1998, Acta Paediatrica](https://pubmed.ncbi.nlm.nih.gov/9510439/)
-[^nb10]: [DermNet: skin conditions in newborn babies](https://dermnetnz.org/topics/skin-conditions-in-newborn-babies); [DermNet: naevus simplex](https://dermnetnz.org/topics/naevus-simplex)
+[^nb4b]: [Fantz 1963, Science](https://pubmed.ncbi.nlm.nih.gov/17788054/); [Hamer 2016, American Scientist: the visual world of infants](https://www.ski.org/sites/default/files/publications/hameramersci2016-03final.pdf)
+[^nb5b]: [Ludwig et al. 2016, Acta Ophthalmologica](https://pubmed.ncbi.nlm.nih.gov/27061128/); [HealthyChildren (American Academy of Pediatrics): what colour will my baby’s eyes be?](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Eye-Color.aspx); [Pregnancy, Birth and Baby: newborn head to toe](https://www.pregnancybirthbaby.org.au/babies/health-and-wellbeing/your-newborn-babys-health-head-to-toe)
+[^nb7b]: [Swallowing Disorders (open textbook, New Mexico OER): infant anatomy](https://nmoer.pressbooks.pub/swallowingdisorders/?p=67); [Vilensky et al. 2022, Clinical Anatomy](https://pubmed.ncbi.nlm.nih.gov/34636089/)
 [^nb11]: [Garrido, Dallas & Mills 2013, Microbiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC4083661/)
 [^nb12]: [Rodenstein et al. 1985, “Infants are not obligatory nasal breathers”](https://pubmed.ncbi.nlm.nih.gov/3977172/)
 [^nb13]: [MedlinePlus: cranial sutures](https://medlineplus.gov/ency/article/002320.htm)
 [^nb14]: [Raising Children Network: newborn, 0 to 1 month](https://raisingchildren.net.au/newborns/development/development-tracker/0-1-month); [HealthyChildren (AAP): vision development](https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-Vision-Development.aspx)
-[^nb15]: [Pregnancy, Birth and Baby: newborn hearing screening](https://www.pregnancybirthbaby.org.au/newborn-hearing-screening-test)
 [^nb16]: [Chester Zoo: Stanley the baby giraffe](https://www.chesterzoo.org/news/introducing-our-latest-arrival-stanley-the-adorable-baby-giraffe)
 [^nb17]: [Australian Museum: eastern grey kangaroo](https://australian.museum/learn/animals/mammals/eastern-grey-kangaroo/)
 [^nb18]: [Australian Museum: Australian brush-turkey](https://australian.museum/learn/animals/birds/australian-brush-turkey/)
 [^nb19]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx)
 [^nb20]: [StatPearls: Primitive reflexes](https://www.ncbi.nlm.nih.gov/books/NBK554606/); [MedlinePlus: infant reflexes](https://medlineplus.gov/ency/article/003292.htm)
-[^nb21]: [MedlinePlus: Babinski reflex](https://medlineplus.gov/ency/article/003294.htm)
+[^nb21]: [MedlinePlus: Babinski reflex](https://medlineplus.gov/ency/article/003294.htm); [StatPearls (US National Library of Medicine): Babinski reflex](https://www.ncbi.nlm.nih.gov/books/NBK519009/)
 [^sp1]: [NASA: where are Voyager 1 and 2 now?](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)
 
 ## 1 month
@@ -246,6 +240,7 @@ The body is changing quietly too. The soft spot at the back of the skull is usua
 
 ### Further reading
 
+- ***There Are Moms Way Worse Than You*** by Glenn Boozan (2022). A funny picture book for grown-ups about animal mothers with very questionable parenting. It’s a popular gift for new parents, and there’s a dads version too. [Goodreads](https://www.goodreads.com/book/show/58506211) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=there%20are%20moms%20way%20worse%20than%20you)
 - ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. It has clear explanations of how baby experiments work. It has a slower pace and is more about ideas than practical tips. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
 
 ### Looking for milestones?
