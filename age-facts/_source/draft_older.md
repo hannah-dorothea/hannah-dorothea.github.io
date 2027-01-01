@@ -101,7 +101,7 @@ Young people are busy working out who they are. Many try out new styles, music, 
 - *Anne of Green Gables* is 11 when she arrives at Green Gables. “I’m eleven years old,” she says, even though the Cuthberts had asked for a boy.[^hb11_2]
 - In *Seven Little Australians*, bold, brave Judy is 13. Ethel Turner’s 1894 book is set in Sydney and is still in print.[^hb11_3]
 - The great cellist Pablo Casals was 13 when he came across Bach’s six Cello Suites. He went on to make them famous all over the world.[^hb11_4]
-    - Cellists still play these suites today, and many learn them while still at school.
+    - Cellists still play these suites today.[^hb11_4]
 
 ### Animal facts
 

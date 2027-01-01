@@ -167,7 +167,7 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
 - Newborns cry with fewer tears than older babies. Tear-making picks up over the first few weeks.[^m1_5]
   - Newborns do make some tears, just fewer. In one study, tear production went up within the first 2 to 4 weeks.[^m1_5]
 - Babies prefer breathing through their nose, but they aren’t stuck with it. With a blocked nose, babies in one study switched to mouth breathing after about 8 seconds.[^m1_6]
-  - It was a small study of 19 babies, and older or awake babies switched faster. A stuffy nose is still uncomfortable, so a blocked nose that makes feeding hard is worth a chat with your GP.
+  - It was a small study of 19 babies, and older or awake babies switched faster.[^m1_6]
 - At about 1 month, your baby has seen the Moon go through all its phases once. From one new Moon to the next takes 29.5 days.[^sp2]
 
 ### About this age
@@ -990,7 +990,7 @@ Happy first birthday! This page celebrates your child, and it isn’t a checklis
 - The soft spot on top of the head closes somewhere between about 7 and 19 months.[^m15_3] About half have closed by 14 months.[^m15_3s2]
     - It’s called the anterior fontanelle. The bones around it keep growing for years, giving the brain room to grow.[^m15_3]
 - Little ones may grow in bursts: up to 2.5 cm in one go, then days or weeks with no growth at all.[^m15_4]
-    - In the study, researchers measured babies very often, some every day. Not every scientist agrees that growth really happens in sudden jumps, so it’s still being debated.
+    - In the study, researchers measured babies very often, some every day.[^m15_4] Not every scientist agrees that growth really happens in sudden jumps, so it’s still being debated.[^m15_4c]
 - Around now come a fifth Mercury birthday, at about 14½ months, and a second Venus birthday, at about 14¾ months.[^sp14]
 
 ### About this age
@@ -1024,6 +1024,7 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m15_3]: [MedlinePlus: cranial sutures](https://medlineplus.gov/ency/article/002320.htm)
 [^m15_3s2]: [AAFP 2003](https://www.aafp.org/pubs/afp/issues/2003/0615/p2547.html)
 [^m15_4]: [Lampl et al. 1992, Science](https://pubmed.ncbi.nlm.nih.gov/1439787/)
+[^m15_4c]: [Heinrichs et al. 1995, “Patterns of human growth”, Science (letter questioning the jumps)](https://pubmed.ncbi.nlm.nih.gov/7716552/)
 [^m15_5]: [Raising Children Network: 12 to 15 months](https://raisingchildren.net.au/toddlers/development/development-tracker-1-3-years/12-15-months)
 [^m15_6]: [Raising Children Network: language 0 to 8](https://raisingchildren.net.au/babies/development/language-development/language-development-0-8)
 [^m15_7]: [Australian Museum: bare-nosed wombat](https://australian.museum/learn/animals/mammals/bare-nosed-wombat/)
@@ -1288,7 +1289,7 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
 - By age 3, only about a fifth of sleep is dream (REM) sleep, down from most of it before birth.[^m3y_4]
     - REM sleep is the stage when the eyes flicker and the brain is busy. The share of REM sleep keeps falling through early childhood.[^m3y_4]
 - A newborn’s eyeball is about 16 mm long. By 3, it’s about 22 mm, a third longer.[^m3y_5]
-    - “Long” here means front to back. An adult eye is about 22 to 25 mm long, so by 3 the eye has done most of its growing.[^m3y_5b] These numbers come from a review of 27 studies measuring more than 6,000 eyes.[^m3y_5] Eyes grow fastest before birth: at 12 weeks of pregnancy, the eyeball is only about 5 mm long.
+    - “Long” here means front to back. An adult eye is about 22 to 25 mm long, so by 3 the eye has done most of its growing.[^m3y_5b] These numbers come from a review of 27 studies measuring more than 6,000 eyes.[^m3y_5]
 - At a doctor’s check-up, 3-year-olds who loved a particular blanket were just as calm holding it as having their mother with them. Having both didn’t help any more than one.[^m3y_bl]
     - In the study, 64 children had four routine check-up procedures with their mother, their blanket, both, or neither. Children with no comfort at all were the most upset, so the researchers suggest children shouldn’t be examined without one.[^m3y_bl]
 - Nearly a third of young children develop an extremely intense interest in one thing, such as trains, trucks, dinosaurs or horses.[^m3y_in]
