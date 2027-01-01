@@ -669,6 +669,7 @@ Their memory and feelings are growing. Many babies get upset when a favourite pe
 
 ### Further reading
 
+- ***Bluey: “Baby Race”*** (ABC Kids, about 7 minutes). Chilli remembers when Bluey and her cousin Judo were babies, and how she couldn’t help comparing who rolled, crawled and walked first. Its message: “run your own race”. It came second in the ABC’s 2023 vote for the best Bluey episode. [Watch on ABC iview](https://iview.abc.net.au/show/bluey/series/2/video/CH1903Q037S00) · [ABC News: the top five Bluey episodes](https://www.abc.net.au/news/2023-11-19/your-top-five-bluey-episodes-biggest-little-bluey-countdown/103078468)
 - ***The Gardener and the Carpenter*** by Alison Gopnik (2016). A child psychologist argues that “parenting” as a job of shaping a child into a particular adult doesn’t work well. Instead, she suggests being like a gardener: making a safe, rich space where children can explore and grow in their own way. It’s thought-provoking and focused on ideas about parenting rather than practical advice, with lots of research on how children learn. [Goodreads](https://www.goodreads.com/book/show/28595855) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=gardener%20and%20the%20carpenter%20gopnik)
 
 ### Looking for milestones?
