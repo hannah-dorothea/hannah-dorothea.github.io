@@ -779,7 +779,7 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ## 9 months
 
-**Intro:** The start of teasing, copying, and real back-and-forth.
+**Intro:** Language development is kicking into gear. Babble with your baby for a fun conversation.
 
 **Drawing:** two small scenes side by side. On the left, a person sitting with a baby and a picture book, labelled “a real person speaking Mandarin: babies learned the sounds”. On the right, a baby in front of a screen, labelled “the same speaker on a video: no learning”. **Caption:** In this study, 9-month-old American babies who played with Mandarin speakers in 12 short sessions kept their ear for Mandarin sounds. Babies who watched the same speakers on video didn’t.[^m9_1]
 
@@ -1212,7 +1212,6 @@ The blood has changed too. Haemoglobin is the part of red blood cells that carri
 ### Further reading
 
 - ***The Sh!t No One Tells You About Baby #2*** by Dawn Dais (2016). A funny, honest guide to adding a second child to the family, with tips and stories from lots of other parents. It’s light and quick to read. [Hachette](https://www.hachettebookgroup.com/titles/dawn-dais/the-sht-no-one-tells-you-about-baby-2/9781580056311/) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=no%20one%20tells%20you%20about%20baby%20%232%20dais)
-- ***How to Talk So Little Kids Will Listen*** by Joanna Faber and Julie King (2017). A practical guide for life with children aged 2 to 7, from the daughter of one of the authors of the classic *How to Talk So Kids Will Listen*. It’s full of real stories and tools, like acknowledging feelings, being playful and giving choices. [Goodreads](https://www.goodreads.com/book/show/29430725) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20talk%20so%20little%20kids%20will%20listen)
 
 ### Looking for milestones?
 
@@ -1246,6 +1245,8 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
     - Family members understand more because they know a child’s words and what they’re likely to be talking about. In one large study, parents rated how well different people understood their child, and the gap between family and strangers shrank as children grew.[^m30_2s2] Clear speech keeps developing right through the primary school years.[^m30_2]
 - Being wary of new foods is normal at this age. Scientists call it food neophobia.[^m30_3]
     - Tasting a new food again and again, without pressure, helps children come to like it. In one school study, children who were simply offered a taste of red capsicum every day for 8 days liked it more and ate more of it afterwards. Children promised a sticker for eating it didn’t change as much.[^m30_4]
+- Sounds like p, b and m are some of the first that children learn to say clearly. Most children can say p, b, m, n, h, w and d somewhere between 2 and 3.[^m30_sp]
+    - A review of 15 studies of nearly 19,000 American children found the ages by which 9 in 10 children could say each sound: p, b, m, n, h, w and d between 2 and 3; k, g, f, t, y and the “ng” in “sing” between 3 and 4; s, z, l, v, j, “ch” and “sh” between 4 and 5; r, the “th” in “this” and the middle sound in “measure” between 5 and 6; and the “th” in “thumb” between 6 and 7.[^m30_sp] A review of 27 languages found the same broad pattern: most children can say most of their language’s consonants by about 5.[^m30_sp2]
 
 ### About this age
 
@@ -1263,10 +1264,6 @@ Feelings are still big, and tantrums are common, because children can’t always
 - *Tiny tastes.* Offer one tiny taste of the same new vegetable every day for a week or so, with no pressure to eat more.[^m30_4]
 - *Question count.* For one meal, keep a tally of their questions. Are they asking “what?” or “why?”[^m30_1][^m30_1s2]
 - *Knee kick.* Sit them on a high chair or bench with their legs dangling. Gently tap just below the kneecap with the side of your hand. Find the right spot and the leg kicks all by itself. The message only travels to the spinal cord and back, so the leg kicks before the brain gets the news.[^m30_kk]
-
-### Further reading
-
-- ***How to Talk So Little Kids Will Listen*** by Joanna Faber and Julie King (2017). A practical guide for life with children aged 2 to 7, from the daughter of one of the authors of the classic *How to Talk So Kids Will Listen*. It’s full of real stories and tools, like acknowledging feelings, being playful and giving choices. [Goodreads](https://www.goodreads.com/book/show/29430725) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20talk%20so%20little%20kids%20will%20listen)
 
 ### Looking for milestones?
 
@@ -1287,6 +1284,8 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m30_kb]: [Australian Museum: laughing kookaburra](https://australian.museum/learn/animals/birds/laughing-kookaburra/)
 [^m30_kk]: [KidsHealth: reflexes](https://kidshealth.org/en/parents/reflexes.html); [Frontiers for Young Minds: reflexes](https://kids.frontiersin.org/articles/10.3389/frym.2017.00010)
 [^sp18]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^m30_sp]: [Crowe & McLeod 2020, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/33181047/)
+[^m30_sp2]: [McLeod & Crowe 2018, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/30177993/)
 
 ## 3 years
 
@@ -1363,6 +1362,8 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
     - This is a big part of what scientists call “theory of mind”: understanding that other people have their own thoughts, wishes and beliefs, which can be different from yours. Understanding “false belief” is one piece of it. A big review pulled together 178 studies of it. In every country studied, children went from mostly getting it wrong to mostly getting it right during the preschool years, though the age varied a little between countries.[^m42_1s2]
 - By about 4, many children love tricking people and telling you about it: “Mum thought I was asleep!”
     - A trick only works if you know someone else can believe something that isn’t true. At the same time, children start to worry about being tricked themselves.[^m42_2]
+- Between 3 and 4, children usually add sounds like k, g, f and t, along with y and the “ng” in “sing”.
+    - These are the ages by which 9 in 10 children could say each sound, in a review of nearly 19,000 American children. Before this, p, b, m, n, h, w and d usually arrive between 2 and 3. Next come s, z, l, v, j, “ch” and “sh”, usually between 4 and 5.[^m42_sp]
 
 ### About this age
 
@@ -1392,6 +1393,7 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m42_4]: [Clayton, Dally & Emery 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2346514/)
 [^m42_5]: [Simply Psychology: theory of mind](https://www.simplypsychology.org/theory-of-mind.html); [Wellman et al. 2001](https://pubmed.ncbi.nlm.nih.gov/11405571/)
 [^sp20]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^m42_sp]: [Crowe & McLeod 2020, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/33181047/)
 
 ## 4 years
 
@@ -1467,6 +1469,8 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
     - Most children under 3 have flat feet. Arches usually appear on their own as children grow, and arch supports don’t help an arch form. See a doctor if feet are painful or stiff, or one foot is different from the other.[^m54_2]
 - Children are happy to have their toys copied, except the one they cuddle at bedtime.
     - Researchers showed children aged 3 to 6 a “copying machine” that seemed to make exact copies of objects (it was really a magic trick). Children were happy with copies of ordinary toys. But when it came to the special toy or blanket they took to bed, a quarter refused to have it copied at all, and most of the others wanted the original back.[^m54_3]
+- Between 4 and 5, children usually add the hissing and buzzing sounds s, z and v, plus l, j, “ch” and “sh”.[^m54_sp]
+    - These are the ages by which 9 in 10 children could say each sound, in a review of nearly 19,000 American children. Still to come are r, the two “th” sounds, and the middle sound in “measure”.[^m54_sp] A review of 27 languages found that most children can say most of their language’s consonants by about 5.[^m54_sp2]
 
 ### About this age
 
@@ -1503,6 +1507,8 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m54_5]: [Australian Museum: emu](https://australian.museum/learn/animals/birds/emu/)
 [^m54_an1]: [National Geographic: chimpanzee](https://www.nationalgeographic.com/animals/mammals/facts/chimpanzee); [Stanton et al. 2017, Journal of Human Evolution](https://pmc.ncbi.nlm.nih.gov/articles/PMC5659293/)
 [^sp22]: [NASA Imagine the Universe: the nearest star](https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html)
+[^m54_sp]: [Crowe & McLeod 2020, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/33181047/)
+[^m54_sp2]: [McLeod & Crowe 2018, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/30177993/)
 
 ## 5 years
 
@@ -1522,6 +1528,8 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - If you played the [card game at 3](../3-years/#try-this), this is a fun one to repeat.[^m5y_3]
 - Big passions for topics like dinosaurs or horses often fade once school starts. Researchers think it’s partly because there’s less free time, and so many new things to be interested in.
     - In a study of 211 four-year-olds, children were more likely to keep up an interest when their families had time for free play and enjoyed learning things together.[^m5y_in]
+- Between 5 and 6, children usually add r, the “th” in “this”, and the middle sound in “measure”.
+    - These are the ages by which 9 in 10 children could say each sound, in a review of nearly 19,000 American children. The very last is often the “th” in “thumb”, between 6 and 7.[^m5y_sp]
 
 ### About this age
 
@@ -1561,6 +1569,7 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 [^m5y_7]: [Utah State University Extension: aging horses by their teeth](https://extension.usu.edu/equine/research/aging-horses-by-their-teeth); [MSD Veterinary Manual: dental development of horses](https://www.msdvetmanual.com/en-au/horse-owners/digestive-disorders-of-horses/dental-development-of-horses)
 [^m5y_in]: [Alexander et al. 2008, Cognitive Development](https://www3.nd.edu/~kkelley/publications/articles/Alexander_Johnson_Leibham_Kelley_CD_2008.pdf); [Johnson et al. 2004, Cognitive Development](https://groups.psych.northwestern.edu/biothought/articles/johnson%202004.pdf)
 [^sp23]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^m5y_sp]: [Crowe & McLeod 2020, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/33181047/)
 
 ## Older children (5 to 7)
 
