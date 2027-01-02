@@ -264,7 +264,6 @@ The body is changing quickly too. The soft spot at the back of the skull is usua
 
 - ***The Discontented Little Baby Book*** by Pamela Douglas (revised edition, 2021). A GP and the founder of the Possums programme writes about feeding, sleep and crying in the early months, and about looking after yourself too. It reads more like a conversation than a reference book. [University of Queensland Press](https://www.uqp.com.au/books/the-discontented-little-baby-book-revised-edition) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=discontented%20little%20baby%20book)
 - ***There Are Moms Way Worse Than You*** by Glenn Boozan (2022). A funny picture book for grown-ups about animal mothers with very questionable parenting. It’s a popular gift for new parents, and there’s a dads version too. [Goodreads](https://www.goodreads.com/book/show/58506211) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=there%20are%20moms%20way%20worse%20than%20you)
-- ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. It has clear explanations of how baby experiments work. It has a slower pace and is more about ideas than practical tips. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
 
 ### Looking for milestones?
 
@@ -334,10 +333,6 @@ Their thinking is growing fast too. Babies this age won’t search for a hidden 
 
 - *Peekaboo.* Hide your face behind your hands, then pop out with a smile and a “boo!” Watch for the moment they start to expect you.[^m3_9]
 - *Nails on the go.* A tip from parents: try trimming your baby’s nails while they’re in a front-facing carrier. They wriggle less, and you can walk around outside to distract them. It’s a parent tip rather than something from research.
-
-### Further reading
-
-- ***Brain Rules for Baby*** by John Medina (2010). A molecular biologist sums up research on pregnancy and the first five years, from relationships to sleep to emotions. It’s written in a short, punchy style, with each chapter built around research findings. [Goodreads](https://www.goodreads.com/book/show/8445273) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=brain%20rules%20for%20baby%20medina)
 
 ### Looking for milestones?
 
@@ -412,10 +407,6 @@ Several newborn reflexes are fading as the thinking parts of the brain take over
 
 - *Coo conversation.* When your baby coos, coo back, then pause. You may get another coo, and before long you’re taking turns.[^19]
 - *Foot tickle.* Gently touch one of your baby’s feet and see which foot moves. Then, if they’re happy to, cross their legs and try again. At 4 months, many babies still get it right.[^13]
-
-### Further reading
-
-- ***The Scientist in the Crib*** by Alison Gopnik, Andrew Meltzoff and Patricia Kuhl (1999). Three baby scientists explain what babies know and how they learn, from faces to language. Their big idea: babies learn like little scientists, and adults are built to teach them. It’s funny as well as research-based, and more about how babies think than practical tips. [Read an excerpt (University of Washington)](https://ilabs.uw.edu/scientist-crib-excerpt/) · [Goodreads](https://www.goodreads.com/book/show/27667) *\[Draft: more books per age to come.\]*
 
 ### Looking for milestones?
 
@@ -810,10 +801,6 @@ Babies this age are also strong social learners. They copy what they see, even a
 - *Say it back.* When your baby babbles “ba ba”, say “ba ba” back and wait. It’s their first conversation.[^m9_8]
 - *Copy me tomorrow.* Show your baby something simple and new, like tapping a spoon on a cup lid. Tomorrow, hand them the same things and see what they do.[^m9_3]
 
-### Further reading
-
-- ***The Scientist in the Crib*** by Alison Gopnik, Andrew Meltzoff and Patricia Kuhl (1999). Written by three baby scientists, including the researcher behind the Mandarin study on this page and the one behind the copying study. They explain what babies know and how they learn, from faces to language. It’s funny as well as research-based, and more about how babies think than practical tips. [Read an excerpt (University of Washington)](https://ilabs.uw.edu/scientist-crib-excerpt/) · [Goodreads](https://www.goodreads.com/book/show/27667)
-
 ### Looking for milestones?
 
 Happy 9 months! This page celebrates your baby, and it isn’t a checklist. For developmental milestones, visit:
@@ -866,10 +853,6 @@ They love finding hidden toys, looking at picture books and bouncing to music.[^
 ### Try this
 
 - *Name the people.* Point to family members and say (or sign) their names. Babies often understand words long before they say them.[^m10_4]
-
-### Further reading
-
-- ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. It has clear explanations of how baby experiments work. It has a slower pace and is more about ideas than practical tips. Some of the research on babies and morality is being looked at again, as this page explains. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
 
 ### Looking for milestones?
 
@@ -1031,10 +1014,6 @@ Words are building up slowly, with understanding racing ahead of talking.[^m15_6
 
 - *Oops, I dropped it.* Drop a clothes peg or a pen, and reach for it without asking for help. Watch what they do.[^m15_1]
 - *Copy me, copy you.* Copy your toddler’s sounds and actions, and see if they start copying yours.[^m15_2]
-
-### Further reading
-
-- ***Brain Rules for Baby*** by John Medina (2010). A molecular biologist sums up research on pregnancy and the first five years, from relationships to sleep to emotions. It’s written in a short, punchy style, with each chapter built around research findings. [Goodreads](https://www.goodreads.com/book/show/8445273) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=brain%20rules%20for%20baby%20medina)
 
 ### Looking for milestones?
 
@@ -1337,10 +1316,6 @@ Pretend play is getting richer, with tea parties, imaginary friends and trying o
 - *The extra tap.* Before opening a box, tap the lid twice for no reason, then hand it over.[^m3y_2]
 - *Colour game, number game.* Put out two Uno cards as the “piles”, say a red 3 and a blue 7. Hand over cards like a blue 3 or a red 7, and sort by colour a few times. Then say “now the number game!” and see what happens.[^m3y_3]
 
-### Further reading
-
-- ***The Gardener and the Carpenter*** by Alison Gopnik (2016). A child psychologist argues that “parenting” as a job of shaping a child into a particular adult doesn’t work well. Instead, she suggests being like a gardener: making a safe, rich space where children can explore and grow in their own way. It’s thought-provoking and focused on ideas about parenting rather than practical advice, with lots of research on how children learn. [Goodreads](https://www.goodreads.com/book/show/28595855) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=gardener%20and%20the%20carpenter%20gopnik)
-
 ### Looking for milestones?
 
 Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist. For developmental milestones, visit:
@@ -1390,10 +1365,6 @@ Children are starting to understand other people’s minds: what someone else kn
 ### Try this
 
 - *Puppet story.* You need any two toys, a basket, a box and a ball. Tell the story with your toys, for example: Teddy puts his ball in the basket and goes for a walk. While he’s gone, Bunny moves the ball into the box. Then Teddy comes back. Where will he look for his ball? Lots of younger children say the box, because that’s where the ball really is. Somewhere around 4 (anywhere from 3 to 5), many start saying the basket, because they’re thinking about what Teddy believes. Either answer is a lovely peek at how they’re thinking. This is a story game, not a test of anything, and a sleepy day or a tricky question can change the answer. Favourite toys make it even better, and you can tell it in signs or pictures too.[^m42_5]
-
-### Further reading
-
-- ***The Philosophical Baby*** by Alison Gopnik (2009). A developmental psychologist and philosopher asks what babies’ minds are like, from imagination to love to right and wrong. It has clear explanations of how baby experiments work. It has a slower pace and is more about ideas than practical tips. [Goodreads](https://www.goodreads.com/book/show/6343761) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=philosophical%20baby%20gopnik)
 
 ### Looking for milestones?
 
