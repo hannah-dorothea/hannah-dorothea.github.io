@@ -25,7 +25,7 @@ Before birth, a baby’s senses switch on one by one. In the last months of preg
 
 Most of their sleep is dream (REM) sleep,[^bb4] and they are already practising reflexes they’ll use after birth, like the hip-wiggle reflex.[^bb5] All 20 baby teeth are forming in the gums, ready to appear months later.[^bb6]
 
-### Animal facts
+### Meanwhile, before birth…
 
 - Elephants are pregnant for about 22 months, the longest of any mammal.[^bb7]
 - In a saltwater crocodile nest, the temperature decides whether the babies are boys or girls. At about 32 °C, most are male; cooler or warmer nests make more females. When the babies are ready, they chirp to call their mother, who carries them to the water in her mouth.[^bb8]
@@ -86,8 +86,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Some sugars in breast milk aren’t food for the baby at all. They feed the friendly bacteria in the baby’s gut instead.[^nb11]
   - The baby can’t digest these sugars. They travel down to the gut, where they feed helpful *Bifidobacterium* bacteria.[^nb11]
 - Stroke a newborn’s cheek and they turn towards your finger, looking for a feed. At first they search with a little head shake, turning towards the touch and away again in smaller and smaller swings.[^nb19]
-- Radio messages take about a day to reach Voyager 1, the farthest spacecraft from Earth. In November 2026 it became the first human-made thing to reach one “light-day” away, about 26 billion km.[^sp1]
-    - Voyager 1 launched in 1977 and is still sending messages home.[^sp1]
 
 ### About this age
 
@@ -95,11 +93,13 @@ A newborn is built for the first big job: getting used to air. With the first br
 
 The skeleton is still mostly soft. There are about 275 to 300 bones and bone pieces,[^nb2] and the skull is made of separate plates with soft spots between them, so the head can squeeze through at birth.[^nb13] Newborns see best at about 20 to 30 cm, roughly the distance to your face during a feed.[^nb14]
 
-### Animal facts
+### Meanwhile, in the newborn weeks…
 
 - A giraffe calf is born by falling more than 2 metres onto the ground, because its mother gives birth standing up. Soon after, it’s up on its wobbly legs.[^nb16]
 - A newborn kangaroo weighs less than 1 gram. It climbs into its mother’s pouch all by itself, then stays there for months.[^nb17]
 - Australian brush-turkey chicks hatch inside a mound of leaves, dig their way out, and are on their own from then on. They can fly a few hours after hatching.[^nb18]
+- Radio messages take about a day to reach Voyager 1, the farthest spacecraft from Earth. In November 2026 it became the first human-made thing to reach one “light-day” away, about 26 billion km.[^sp1]
+    - Voyager 1 launched in 1977 and is still sending messages home.[^sp1]
 
 ### Try this
 
@@ -168,7 +168,6 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
   - Newborns do make some tears, just fewer. In one study, tear production went up within the first 2 to 4 weeks.[^m1_5]
 - Babies prefer breathing through their nose, but they aren’t stuck with it. With a blocked nose, babies in one study switched to mouth breathing after about 8 seconds.[^m1_6]
   - It was a small study of 19 babies, and older or awake babies switched faster.[^m1_6]
-- At about 1 month, your baby has seen the Moon go through all its phases once. From one new Moon to the next takes 29.5 days.[^sp2]
 
 ### About this age
 
@@ -176,10 +175,11 @@ At 1 month, babies are very short-sighted, seeing best at about 20 to 30 cm.[^m1
 
 Many newborn reflexes are still going strong, such as gripping a finger and fanning the toes.[^m1_8] Real tears are on their way,[^m1_5] and sleep is still light, with lots of active (REM) sleep, which is important for brain development.[^m1_9]
 
-### Animal facts
+### Meanwhile, at 1 month…
 
 - Dolphin and killer whale mothers and their calves barely sleep in the usual way for the whole first month after birth.[^m1_10]
 - Hooded seal mothers feed their pups for only 3 to 5 days, the shortest of any mammal. The pups are born weighing about 20 kg.[^m1_11]
+- At about 1 month, your baby has seen the Moon go through all its phases once. From one new Moon to the next takes 29.5 days.[^sp2]
 
 ### Try this
 
@@ -241,8 +241,6 @@ Happy 1 month! This page celebrates your baby, and it isn’t a checklist. For d
   - At birth, about 80% of a baby’s haemoglobin is the fetal kind. After birth, the body slowly switches to making adult haemoglobin. By 2 years, less than 1% is still the fetal kind.[^m2_7]
   - With the first breaths, there’s suddenly plenty of oxygen. The body notices, turns down the hormone that tells it to make red blood cells (erythropoietin), and makes fewer new ones for a while. Newborn red blood cells also wear out a bit sooner than adult ones, after about 90 days instead of 120.[^m2_7]
   - So the level gently dips between about 8 and 12 weeks. This is completely normal for healthy babies, and doctors have a name for it: the “physiologic nadir”. Then the body starts making more red blood cells again, and the level slowly climbs from about 4 to 6 months.[^m2_7][^m2_7b]
-- By 2 months, a baby has travelled farther round the Sun than the whole distance from Earth to the Sun: about 157 million km.[^sp3]
-    - Earth carries us about 2.6 million km a day. The Sun is about 150 million km away.[^sp3]
 
 ### About this age
 
@@ -250,10 +248,12 @@ At 2 months, a baby’s senses are starting to work together. Eyes are beginning
 
 The body is changing quickly too. The soft spot at the back of the skull is usually closing,[^m2_4] the stepping reflex is fading,[^m2_5] and the blood is slowly switching from the fetal kind of haemoglobin, which was built for life in the womb, to the adult kind, which suits breathing air. Along the way, the number of red blood cells takes a normal dip.[^m2_7]
 
-### Animal facts
+### Meanwhile, at 2 months…
 
 - Giant panda cubs are born with their eyes closed. They start to open at about 6 weeks and are fully open at around 8 weeks.[^m2_8]
 - Baby echidnas, called puggles, live in their mother’s pouch for about 2 months, until their spines start to grow. Then she leaves them in a burrow and pops back every 3 to 6 days to feed them.[^m2_9]
+- By 2 months, a baby has travelled farther round the Sun than the whole distance from Earth to the Sun: about 157 million km.[^sp3]
+    - Earth carries us about 2.6 million km a day. The Sun is about 150 million km away.[^sp3]
 
 ### Try this
 
@@ -316,8 +316,6 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
   - Others say a longer look only shows that a baby noticed something different, not that they truly expected the toy to still be there. Psychologists call these the “rich” and “lean” readings of the studies, and the debate is still going.[^m3_4b]
 - Babies everywhere love “baby talk”: the sing-song, high-pitched way adults talk to babies. In a study of babies from 16 countries, babies everywhere preferred it, even though every recording was in American English.[^m3_5]
   - The study was run in dozens of labs at once. Babies listened longer to recordings of adults talking to a baby than to the same adults talking to another adult. Scientists call baby talk “infant-directed speech”. It seems to say: “This speech is for you!”[^m3_5]
-- Happy Mercury birthday! Mercury goes round the Sun every 88 days, so a baby has their first “Mercury birthday” just before 3 months.[^sp4]
-    - Mercury is the smallest planet and the closest to the Sun.[^sp4]
 
 ### About this age
 
@@ -325,10 +323,12 @@ At 3 months, a baby is becoming wonderfully social. Smiles turn into chuckles, a
 
 Their thinking is growing fast too. Babies this age won’t search for a hidden toy yet, but in experiments they look surprised when a hidden toy doesn’t come back. This suggests they already have some idea that hidden things still exist, though researchers still debate how much.[^m3_4][^m3_4b] Their eyes are now following things much more smoothly.[^m3_6] By about 3 months, they can see the full range of colours, though less vividly than adults.[^m3_7]
 
-### Animal facts
+### Meanwhile, at 3 months…
 
 - Lion cubs start eating meat at about 3 months, though they keep drinking milk until about 6 months.[^m3_8]
 - Grey-headed flying fox pups start to fly by themselves at about 3 months, heading out at night to look for food. Before that, they cling to their mothers, then wait in a nursery group in the camp while the adults go out.[^m3_8b]
+- Happy Mercury birthday! Mercury goes round the Sun every 88 days, so a baby has their first “Mercury birthday” just before 3 months.[^sp4]
+    - Mercury is the smallest planet and the closest to the Sun.[^sp4]
 
 ### Try this
 
@@ -390,8 +390,6 @@ Happy 3 months! This page celebrates your baby, and it isn’t a checklist. For 
   - Repeated syllables like “bababa” usually follow at around 6 months,[^4m_cb] and babies hearing two languages start at about the same age.[^4m_bl]
 - The rooting reflex is saying goodbye.[^16]
   - Newborns turn towards a touch on the cheek, looking for a feed. By about 4 months, most babies no longer do this automatically. They turn because they want to.[^16]
-- In 1969, the spacecraft Mariner 7 flew from Earth to Mars in 131 days: just over 4 months. So your baby has been in the world for about as long as one of the first trips to Mars.[^sp5]
-  - Mariner 7 flew past Mars about 3,430 km above the surface, and sent back pictures of its south pole.[^sp5]
 
 ### About this age
 
@@ -401,12 +399,14 @@ The senses are maturing quickly. They can see the full range of colours, though 
 
 Several newborn reflexes are fading as the thinking parts of the brain take over: the rooting reflex is usually gone by about 4 months,[^7] and the hip-wiggle (Galant) reflex by 4 to 6 months.[^8] Babble is picking up consonants,[^9] and sleep is slowly changing too: newborns sleep for an hour or two at a time, day or night, and by 4 to 6 months many babies are starting to tell day from night.[^4m_sl] Total sleep is slowly dropping too: from about 16 to 17 hours a day as a newborn to about 13 to 14 hours by 6 months, with longer stretches.[^4m_sl2] Your baby is waking up to the world.
 
-### Animal facts
+### Meanwhile, at 4 months…
 
 - Polar bear cubs are born weighing about 600 g. By 3 months, they weigh 10 to 12 kg: about 20 times their birth weight in 12 weeks. They leave the den at 3 to 4 months, so a polar bear’s “4 months” is their first look at the world.[^17]
 - Mother rabbits feed their babies about once a day, for about 3 minutes. The babies wake up and get ready shortly before she arrives.[^18]
   - Rabbits grow up fast. The babies stay with their mother until about 8 weeks, and smaller breeds are grown up by 3 to 5 months, old enough to start families of their own.[^22]
 - Baby platypuses drink milk for 3 to 4 months, deep in their burrow, before they come out to see the world. Platypuses don’t have teats: the milk comes out through two patches on their mother’s tummy.[^4m_pl]
+- In 1969, the spacecraft Mariner 7 flew from Earth to Mars in 131 days: just over 4 months. So your baby has been in the world for about as long as one of the first trips to Mars.[^sp5]
+  - Mariner 7 flew past Mars about 3,430 km above the surface, and sent back pictures of its south pole.[^sp5]
 
 ### Try this
 
@@ -503,8 +503,6 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
     - In one study, children as young as 2½ started fitting their drumming to a beat, but only with a friendly grown-up drumming alongside them. Older children kept time more accurately.[^m5_3c]
 - The hand-grip reflex usually fades at about 5 to 6 months. After that, holding on is on purpose.[^m5_4]
     - Newborns grip anything placed in their palm. As the thinking parts of the brain take over, babies start reaching and grabbing because they want to.[^m5_4b]
-- In 5 months, astronauts on the space station have watched about 2,400 sunrises.[^sp6]
-    - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day.[^sp6]
 
 ### About this age
 
@@ -512,10 +510,12 @@ At 5 months, many babies are reaching, grabbing and rolling, and finding their f
 
 Sound is a big part of their world. They pick out their own name,[^m5_1] they wiggle to music,[^m5_3] and their babble is full of new sounds. Several newborn reflexes, like the hand grip and the fencing pose, are fading as the baby takes control.[^m5_4][^m5_5]
 
-### Animal facts
+### Meanwhile, at 5 months…
 
 - A koala joey spends its first months tucked inside its mother’s pouch. At about 22 weeks, around 5 months, its eyes open and it starts to peep out.[^m5_7]
 - By about 5 months old, emperor penguin chicks are nearly as big as their parents. Little black patches appear on their flippers as their real, waterproof feathers start to grow through the fluffy down.[^m5_8]
+- In 5 months, astronauts on the space station have watched about 2,400 sunrises.[^sp6]
+    - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day.[^sp6]
 
 ### Try this
 
@@ -573,30 +573,38 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
 - The startle reflex, where a baby flings out their arms at a sudden noise, usually fades somewhere between about 2 and 6 months.[^m6_6]
     - It’s called the Moro reflex. As it fades, babies are less likely to startle themselves awake.[^m6_6]
 - Babies are born with their own supply of iron, built up in the womb. It runs low at about 6 months, around the time many babies are ready for solid food.[^m6_ir]
+- Scientists are rethinking food allergies. Studies now suggest that babies who eat common allergy foods early, and keep eating them, are less likely to become allergic.[^m6_al1][^m6_al3]
+    - In the LEAP study, babies at high risk of peanut allergy started eating peanut foods between 4 and 11 months. By age 5, only about 2% had a peanut allergy, compared with about 14% of babies who avoided peanut.[^m6_al1]
+    - When the same children were checked again at 12, the protection had lasted, even though many had stopped eating peanut regularly.[^m6_al2]
+    - In a Norwegian and Swedish study of ordinary families, babies had tastes of peanut, milk, wheat and egg from 3 months. At 3, fewer had a food allergy.[^m6_al3] By 7, the difference had faded, so the researchers think babies may need to keep eating these foods regularly, not just try them early.[^m6_al4]
+    - In the US, fewer young children were diagnosed with peanut allergy after doctors started recommending peanut foods early.[^m6_al5]
 - Until about 4 to 6 months, babies have a “tongue-thrust” reflex: put something on their tongue and it gets pushed straight back out.[^m6_ir]
-- Most astronauts on the space station stay for about 6 months at a time. So your baby has been on Earth about as long as a typical stay in space.[^m6_iss]
-    - A few astronauts have stayed about a year, like Scott Kelly, Christina Koch and Frank Rubio.[^m6_iss]
-- Half a lap! At 6 months, Earth is on the far side of the Sun from where it was on your baby’s birthday.[^sp7]
-    - Mercury has already been round twice: its second “birthday” came at about 5¾ months.[^sp7]
 
 ### About this age
 
-Around 6 months, many babies are ready to start solid food. Australian advice is to start at around 6 months, when your baby shows signs they’re ready, and not before 4 months.[^m6_7] The iron a baby stores before birth is running low by about 6 months, so iron-rich foods are among the first to offer. Common allergy foods, like well-cooked egg and smooth peanut butter, are best included in the first year.[^m6_7s2] Baby swimming lessons, where you and your baby learn together, can start from about 6 months.[^m6_sw]
+Around 6 months, many babies are ready to start solid food.[^m6_7] The iron a baby stores before birth is running low by about 6 months, so iron-rich foods are important.[^m6_ir] Baby swimming lessons, where you and your baby learn together, can start from about 6 months.[^m6_sw]
 
-Language is quietly racing ahead. Babies babble in syllables,[^m6_4] and they understand more than they can say, including some everyday words.[^m6_2] Their brain is also tuning in to the faces and sounds around them.[^m6_3] Many babies are learning to sit, which they may manage without support anywhere from about 4 to 9 months.[^m6_8]
+Language is quietly racing ahead. Babies babble in syllables,[^m6_4] and they understand more than they can say, including some everyday words.[^m6_2] Their brain is also tuning in to the faces and sounds around them.[^m6_3] Many babies are learning to sit on their own. In a large WHO study, babies first sat without support anywhere between about 4 and 9 months, usually a few months before crawling, for those who crawl.[^m6_8]
 
-### Animal facts
+### Meanwhile, at 6 months…
 
 - Baby greater sac-winged bats babble, just like human babies. Their babble shares features with ours, including repeated syllables a bit like “ba ba ba”, and a pup may babble for up to 40 minutes at a time.[^m6_9]
-- Emu dads do all the egg sitting. For about eight weeks, the father hardly moves and doesn’t eat or drink. The chicks can walk soon after hatching, and dad stays with them for five to seven months. He may even adopt chicks from other families.[^m6_emu]
+    - Adult males of this bat sing songs to defend their patch and to court females. Pups, boys and girls alike, learn parts of these songs by copying adult males, and babbling is how they practise.[^m6_9b]
+    - For about seven weeks, pups spend almost a third of their active daytime hours babbling. Their babble mixes adult-like sounds with plain gibberish.[^m6_9b]
+    - Apart from humans, these bats are the clearest example of a mammal that learns complex sounds by babbling.[^m6_9c]
+- Emu chicks can walk soon after hatching, and their dad stays with them for five to seven months. He may even adopt chicks from other families.[^m6_emu]
+- Half a lap! At 6 months, Earth is on the far side of the Sun from where it was on your baby’s birthday.[^sp7]
+    - Mercury has already been round twice: its second “birthday” came at about 5¾ months.[^sp7]
+- Most astronauts on the space station stay for about 6 months at a time. So your baby has been on Earth about as long as a typical stay in space.[^m6_iss]
+    - A few astronauts have stayed about a year, like Scott Kelly, Christina Koch and Frank Rubio.[^m6_iss]
 
 ### Try this
 
-- *Name game.* Say your baby’s name softly from beside them and see if they turn. Some do, some are far too busy. Both are fine.[^m6_10]
 - *Where do they look?* Say “Where’s Mummy?” or “Where’s Daddy?” when you’re both in the room, and watch where your baby looks. Their eyes may show you what they understand.[^m6_1]
 - *A first sign or two.* If you’d like to try baby signing, pick a few everyday signs, like “milk”, “more” or “all done”, and make the sign each time you say the word. Babies learning to sign usually make their first signs somewhere between about 8 and 16 months.[^m6_sg1]
     - Will signing slow down talking? Research so far says no. In a 2013 study, babies whose mothers used signs started talking at the same pace as other babies, and the signing mothers became more tuned in to their babies’ cues.[^m6_sg2]
-    - A 2014 review of the research found no evidence that baby signing gets in the way of normal development, though it also found no clear proof that it speeds up talking.[^m6_sg3]
+    - A 2014 review of the research found that baby signing doesn’t get in the way of normal development.[^m6_sg3] Some early studies found signing babies were a little ahead with words,[^m6_sg4] but later, more careful studies haven’t found a clear difference either way.[^m6_sg3]
+    - One clear plus: signs can help you understand what your baby wants before they can say it, and in the 2013 study, signing parents became more responsive to their babies’ cues.[^m6_sg2]
 - *Hands and feet.* When you’re changing or dressing your baby, name the body part you’re touching: “Here’s your hand. Here are your feet!”[^m6_1b]
 
 ### Further reading
@@ -631,6 +639,14 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m6_sg1]: [Deaf Children Australia: early signing](https://www.deafchildrenaustralia.org.au/news/early-signing-hints-links-and-more)
 [^m6_sg2]: [Kirk et al. 2013, Child Development](https://eprints.whiterose.ac.uk/83741/)
 [^m6_sg3]: [Fitzpatrick et al. 2014, First Language](https://journals.sagepub.com/doi/10.1177/0142723714562864)
+[^m6_sg4]: [Goodwyn, Acredolo & Brown 2000, Journal of Nonverbal Behavior](https://doi.org/10.1023/A:1006653828895)
+[^m6_9b]: [Fernandez et al. 2021, Science](https://pubmed.ncbi.nlm.nih.gov/34413237/)
+[^m6_9c]: [Smithsonian: baby bats learn to communicate through babbling](https://dashboard.si.edu/es/newsdesk/releases/similar-human-babies-bat-species-learns-communicate-through-babbling-and-vocal)
+[^m6_al1]: [Du Toit et al. 2015, New England Journal of Medicine (LEAP study)](https://pubmed.ncbi.nlm.nih.gov/25705822/)
+[^m6_al2]: [Du Toit et al. 2024, NEJM Evidence (LEAP follow-up at age 12)](https://pubmed.ncbi.nlm.nih.gov/38804779/)
+[^m6_al3]: [Skjerven et al. 2022, The Lancet (PreventADALL)](https://pubmed.ncbi.nlm.nih.gov/35753340/)
+[^m6_al4]: [PreventADALL 7-year follow-up, Lancet Child & Adolescent Health](https://pubmed.ncbi.nlm.nih.gov/43039015/)
+[^m6_al5]: [Gabryszewski et al. 2025, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/41110838/)
 [^sp7]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 7 months
@@ -651,7 +667,6 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
     - So if you’re wondering what colour your baby’s eyes will be, it’s worth waiting until after their first birthday.[^m7_4]
 - Around now, a baby’s imagination comes alive, and they get better at remembering favourite people, toys and books.[^m7_5]
     - Around the same age, many babies start to get upset when a favourite person leaves the room.[^m7_5]
-- A Venus birthday is coming up. Venus takes 224.7 days to go round the Sun, so a baby’s first “Venus birthday” is at about 7½ months.[^sp8]
 
 ### About this age
 
@@ -659,9 +674,10 @@ At 7 months, babies are on the move in all sorts of ways: rolling, sitting, shuf
 
 Their memory and feelings are growing. Many babies get upset when a favourite person leaves, which is called separation anxiety. It’s a normal sign that they know who their special people are.[^m7_5] Their babble is getting more varied too, with voices or hands.[^m7_3]
 
-### Animal facts
+### Meanwhile, at 7 months…
 
 - From about 22 to 30 weeks, around 5 to 7 months, a koala joey starts eating “pap”, a special kind of droppings from its mother. It helps the joey’s tummy get ready to digest gum leaves.[^m7_7]
+- A Venus birthday is coming up. Venus takes 224.7 days to go round the Sun, so a baby’s first “Venus birthday” is at about 7½ months.[^sp8]
 
 ### Try this
 
@@ -709,8 +725,6 @@ Happy 7 months! This page celebrates your baby, and it isn’t a checklist. For 
     - It can sound like your baby is telling you a long, serious story in a language you don’t quite speak.[^m8_5]
 - Babies who see signing every day may make their first sign anywhere from about 8 to 16 months.[^m8_6]
     - In Australia, that might be Auslan. Babies usually understand many more signs, or words, than they can make.[^m8_6]
-- Since your baby was born, the Moon has drifted about 2½ cm farther from Earth.[^sp9]
-    - It moves away about 3.8 cm a year. Scientists measure this by bouncing lasers off mirrors that Apollo astronauts left on the Moon.[^sp9]
 
 ### About this age
 
@@ -718,10 +732,12 @@ At 8 months, babies are learning to find things that have been hidden. They look
 
 They’re also working out how language is built: where words start and stop,[^m8_1] and which sounds and faces belong to the languages around them.[^m8_3] Their babble starts to have the tune of real speech.[^m8_5]
 
-### Animal facts
+### Meanwhile, at 8 months…
 
 - A hippo is pregnant for about 8 months, a little less than a human, but her calf is born about 10 times bigger than a human baby.[^m8_9]
     - Hippo calves are often born underwater. The newborn comes up to the surface for its first breath, sometimes with a push from its mother.[^m8_9]
+- Since your baby was born, the Moon has drifted about 2½ cm farther from Earth.[^sp9]
+    - It moves away about 3.8 cm a year. Scientists measure this by bouncing lasers off mirrors that Apollo astronauts left on the Moon.[^sp9]
 
 ### Try this
 
@@ -768,8 +784,6 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
     - They may also turn when they hear their name, or look for a familiar person or toy when you name it.[^m9_4]
 - The side front teeth often arrive around now, after the two middle ones. Every child’s timing is different.[^m9_5]
     - In Australian health guidance, the top side front teeth usually arrive somewhere between about 9 and 13 months, and the bottom ones between about 10 and 16 months, so “around now” covers a wide range.[^m9_5s2]
-- A 9-month-old has had three Mercury birthdays. The third was at about 8¾ months.[^sp10]
-    - A year on Mercury is just 88 days.[^sp10]
 
 ### About this age
 
@@ -777,9 +791,11 @@ Around 9 months, many babies are crawling, pulling up to stand, and maybe walkin
 
 Babies this age are also strong social learners. They copy what they see, even a day later,[^m9_3] they tease,[^m9_2] and they learn language best from people who talk with them.[^m9_1] Worry about strangers or being apart from you is common now, and it’s a typical part of development.[^m9_6]
 
-### Animal facts
+### Meanwhile, at 9 months…
 
 - A young eastern grey kangaroo leaves its mother’s pouch at around 9 months, but it isn’t fully independent until it’s about 18 months old.[^m9_7]
+- A 9-month-old has had three Mercury birthdays. The third was at about 8¾ months.[^sp10]
+    - A year on Mercury is just 88 days.[^sp10]
 
 ### Try this
 
@@ -826,8 +842,6 @@ Happy 9 months! This page celebrates your baby, and it isn’t a checklist. For 
     - At this age, many babies respond to simple instructions, like crawling to you when you say “come here” and hold out your arms.[^m10_4]
 - Many babies are less wary of strangers than they were a month or two ago.[^m10_5]
     - Worry about strangers often peaks a little earlier, then eases. Every baby is different.[^m10_5]
-- In 10 months, the whole Solar System has travelled about 5 billion km around the Milky Way.[^sp11]
-    - Even at about 720,000 km an hour, one lap of the galaxy takes about 230 million years.[^sp11]
 
 ### About this age
 
@@ -835,9 +849,11 @@ At 10 months, babies are very interested in conversations. They babble and copy 
 
 They love finding hidden toys, looking at picture books and bouncing to music.[^m10_5] They like it when you show them how things work, like putting a lid on a container, and they may stand alone for a few seconds.[^m10_5]
 
-### Animal facts
+### Meanwhile, at 10 months…
 
 - A baby bare-nosed wombat grows in its mother’s pouch for 6 to 10 months. So at 10 months, some wombat joeys are just climbing out for good.[^m10_6]
+- In 10 months, the whole Solar System has travelled about 5 billion km around the Milky Way.[^sp11]
+    - Even at about 720,000 km an hour, one lap of the galaxy takes about 230 million years.[^sp11]
 
 ### Try this
 
@@ -882,7 +898,6 @@ Happy 10 months! This page celebrates your baby, and it isn’t a checklist. For
     - At around 11 to 12 months, many babies point at something and then look at you, as if to say: “Look at that!” They also look at what you point to.[^m11_4]
 - Pretend play may start around now, like pretending to drink from an empty cup.[^m11_4]
     - It’s one of the first signs of imagination: using an object as if it were something else.[^m11_4]
-- By 11 months, your baby is halfway to their first Mars birthday. A year on Mars is 687 Earth days.[^sp12]
 
 ### About this age
 
@@ -890,10 +905,11 @@ At 11 months, babies communicate in many ways: pointing, nodding, waving, grunti
 
 Play is how babies learn. They look at, shake, bang, throw, drop and poke things,[^m11_4] and they pay special attention to things that surprise them.[^m11_1]
 
-### Animal facts
+### Meanwhile, at 11 months…
 
 - A humpback whale is pregnant for about 11 to 12 months. Her calf is born 4 to 5 metres long and weighs about 2 tonnes.[^m11_5]
     - Humpbacks that visit Australia spend summer feeding near Antarctica, then swim north to warm waters off Queensland to have their calves. You can see them passing the NSW coast from May to July, and again from September to November.[^m11_5]
+- By 11 months, your baby is halfway to their first Mars birthday. A year on Mars is 687 Earth days.[^sp12]
 
 ### Try this
 
@@ -937,7 +953,6 @@ Happy 11 months! This page celebrates your baby, and it isn’t a checklist. For
     - Just like spoken first words, early signs are for the people and things that matter most to a baby.[^m12_3]
 - The toe-fan reflex usually fades somewhere between 1 and 2 years.[^m12_4]
     - Stroke the sole of a baby’s foot and their big toe points up while the others fan out. When it fades, the toes curl down instead, like an adult’s.[^m12_4]
-- One lap of the Sun: about 940 million km. In the same time, a baby has also had four Mercury birthdays and one Venus birthday.[^sp13]
 
 ### About this age
 
@@ -945,9 +960,10 @@ At 12 months, many babies are standing, cruising along the furniture or taking f
 
 From 12 months, cow’s milk can be a drink. Too much can crowd out iron-rich food, so the Royal Children’s Hospital suggests less than 500 mL a day.[^m12_7] Many babies are saying a word or two, or signing, and understanding many more.[^m12_3]
 
-### Animal facts
+### Meanwhile, at 12 months…
 
 - Koala joeys stay with their mothers for about a year. From 12 months onwards, they head off to find a home of their own.[^m12_8]
+- One lap of the Sun: about 940 million km. In the same time, a baby has also had four Mercury birthdays and one Venus birthday.[^sp13]
 
 ### Try this
 
@@ -991,7 +1007,6 @@ Happy first birthday! This page celebrates your child, and it isn’t a checklis
     - It’s called the anterior fontanelle. The bones around it keep growing for years, giving the brain room to grow.[^m15_3]
 - Little ones may grow in bursts: up to 2.5 cm in one go, then days or weeks with no growth at all.[^m15_4]
     - In the study, researchers measured babies very often, some every day.[^m15_4] Not every scientist agrees that growth really happens in sudden jumps, so it’s still being debated.[^m15_4c]
-- Around now come a fifth Mercury birthday, at about 14½ months, and a second Venus birthday, at about 14¾ months.[^sp14]
 
 ### About this age
 
@@ -999,9 +1014,10 @@ At 15 months, many toddlers are walking, or getting close, and they love to expl
 
 Words are building up slowly, with understanding racing ahead of talking.[^m15_6] The skull is nearly closed over, as the soft spot on top fills in.[^m15_3]
 
-### Animal facts
+### Meanwhile, at 15 months…
 
 - Once a young bare-nosed wombat leaves the pouch, it stays close to its mother for another 8 to 10 months before heading off on its own.[^m15_7]
+- Around now come a fifth Mercury birthday, at about 14½ months, and a second Venus birthday, at about 14¾ months.[^sp14]
 
 ### Try this
 
@@ -1050,8 +1066,6 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
     - In one study of deaf children learning British Sign Language at home, new signs suddenly came much faster at around this age.[^m18_3]
 - About 6 in 10 preschoolers in surveys in the US and the Netherlands had a favourite cuddly toy or blanket.[^m18_7]
     - Children want it most at bedtime, when they’re tired or unwell, at stressful moments, and on long trips away from home. Many need it with them even when their parents are right there.[^m18_7]
-- An 18-month-old has seen about 18 full moons,[^sp15] and the Moon is now almost 6 cm farther away than on the day they were born.[^sp15s2]
-    - The Moon drifts about 3.8 cm farther from Earth every year.[^sp15s2]
 
 ### About this age
 
@@ -1059,10 +1073,12 @@ At 18 months, a sense of self is arriving. Many children start to recognise them
 
 Words and signs are starting to join up,[^m18_1] and many toddlers have a sudden burst of new words or signs.[^m18_3] Toddlers also start to understand that other people can want different things from them.[^m18_8]
 
-### Animal facts
+### Meanwhile, at 18 months…
 
 - In 2006, an Asian elephant named Happy passed the mirror test. She touched a mark on her head that she could only see in a mirror. She was one of three elephants tested.[^m18_9]
 - A young eastern grey kangaroo becomes independent at about 18 months.[^m18_10]
+- An 18-month-old has seen about 18 full moons,[^sp15] and the Moon is now almost 6 cm farther away than on the day they were born.[^sp15s2]
+    - The Moon drifts about 3.8 cm farther from Earth every year.[^sp15s2]
 
 ### Try this
 
@@ -1113,8 +1129,6 @@ Happy 18 months! This page celebrates your toddler, and it isn’t a checklist. 
     - The canines usually arrive somewhere between about 16 and 23 months.[^m21_4s2]
 - While sitting on a small mat, a toddler asked to pass it over may tug at it without getting off first.[^m21_6]
     - It takes time to understand that your own body can be in the way. In one study of children aged 18 to 26 months, every child made at least one mistake like this, and the mistakes got rarer with age.[^m21_6]
-- A Mars birthday is coming! A year on Mars lasts 687 Earth days, so the first “Mars birthday” is at about 22½ months.[^sp16]
-    - Mars is the red planet. Its year is nearly twice as long as ours.[^sp16]
 
 ### About this age
 
@@ -1122,10 +1136,12 @@ At 21 months, toddlers are busy learning how the world fits together, including 
 
 They’re also kind. Many toddlers this age help and share, even when it costs them something.[^m21_1] Lots of children have a favourite comfort object now, and lots don’t: both are normal.[^m21_2]
 
-### Animal facts
+### Meanwhile, at 21 months…
 
 - Snow leopard cubs stay with their mother until they’re about 18 to 22 months old. She teaches them to hunt, and then they head off on their own.[^m21_7]
     - Snow leopards wrap their long, thick tails around their bodies to keep warm, like a built-in blanket.[^m21_7]
+- A Mars birthday is coming! A year on Mars lasts 687 Earth days, so the first “Mars birthday” is at about 22½ months.[^sp16]
+    - Mars is the red planet. Its year is nearly twice as long as ours.[^sp16]
 
 ### Try this
 
@@ -1174,8 +1190,6 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
     - That’s 20 teeth. Adults have 32. Some of those adult teeth are already growing, hidden in the jaw, at birth.[^m2y_5]
 - When children ask “why?”, they really want to know. Given a real explanation, they tend to agree or ask a follow-up question. Given a non-answer, they ask again, or offer their own explanation.[^m2y_6]
     - Researchers looked at everyday conversations with children aged 2 to 4, and ran a lab study with 3- to 5-year-olds. Children reacted differently depending on whether they got a real explanation, which suggests they’re actively hunting for one.[^m2y_6]
-- Light that left Earth on your child’s birthday is now 2 light-years away: nearly halfway to the nearest star.[^sp17]
-    - The closest star after the Sun, Proxima Centauri, is about 4¼ light-years away. A light-year is about 9.5 million million km.[^sp17]
 
 ### About this age
 
@@ -1185,9 +1199,11 @@ All 20 baby teeth have usually arrived, or are nearly there.[^m2y_5]
 
 The blood has changed too. Haemoglobin is the part of red blood cells that carries oxygen. Babies are born with mostly “fetal” haemoglobin, which is good at grabbing oxygen from the placenta. After birth, the body slowly swaps it for the adult kind.[^m2y_7]
 
-### Animal facts
+### Meanwhile, at 2 years…
 
 - A Tasmanian devil mother carries her young in a pouch that opens towards her back legs for about 4 months. Then she leaves them in a den, often a hollow log, until they’re weaned at 5 to 6 months. Devils are grown up, and ready to have babies of their own, in their second year.[^m2y_8]
+- Light that left Earth on your child’s birthday is now 2 light-years away: nearly halfway to the nearest star.[^sp17]
+    - The closest star after the Sun, Proxima Centauri, is about 4¼ light-years away. A light-year is about 9.5 million million km.[^sp17]
 
 ### Try this
 
@@ -1230,7 +1246,6 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
     - Family members understand more because they know a child’s words and what they’re likely to be talking about. In one large study, parents rated how well different people understood their child, and the gap between family and strangers shrank as children grew.[^m30_2s2] Clear speech keeps developing right through the primary school years.[^m30_2]
 - Being wary of new foods is normal at this age. Scientists call it food neophobia.[^m30_3]
     - Tasting a new food again and again, without pressure, helps children come to like it. In one school study, children who were simply offered a taste of red capsicum every day for 8 days liked it more and ate more of it afterwards. Children promised a sticker for eating it didn’t change as much.[^m30_4]
-- Two space birthdays around now: a 10th Mercury birthday at about 2 years 5 months, and a 4th Venus birthday at about 2½.[^sp18]
 
 ### About this age
 
@@ -1238,9 +1253,10 @@ At 2½, many children are learning lots of new words, and they may start using s
 
 Feelings are still big, and tantrums are common, because children can’t always put strong feelings into words yet.[^m30_5] Children learning two or more languages, such as Auslan and English, may mix their languages in one sentence. That’s a normal part of learning more than one language.[^m30_6] In one study of 5- and 6-year-olds who spoke English and Mandarin, the children who switched languages more were no weaker in either language.[^m30_7]
 
-### Animal facts
+### Meanwhile, at 2½ years…
 
 - Laughing kookaburra parents often get help from their older children. Young kookaburras from the previous one or two years stay on as “helpers”, and every bird in the group shares the parenting. So a kookaburra only 1 or 2 years old may already be helping to raise its baby brothers and sisters.[^m30_kb]
+- Two space birthdays around now: a 10th Mercury birthday at about 2 years 5 months, and a 4th Venus birthday at about 2½.[^sp18]
 
 ### Try this
 
@@ -1294,8 +1310,6 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - In the study, 64 children had four routine check-up procedures with their mother, their blanket, both, or neither. Children with no comfort at all were the most upset, so the researchers suggest children shouldn’t be examined without one.[^m3y_bl]
 - Nearly a third of young children develop an extremely intense interest in one thing, such as trains, trucks, dinosaurs or horses.[^m3y_in]
     - In these studies, boys were more likely than girls to have one. The researchers point out that toys like dinosaur models and bug-collecting kits are often marketed to boys, and that parents’ expectations may play a part too.[^m3y_in]
-- Since your child was born, the space station has circled Earth about 17,500 times.[^sp19]
-    - Astronauts on board see 16 sunrises and 16 sunsets every day.[^sp19]
 
 ### About this age
 
@@ -1303,9 +1317,11 @@ At 3, many children use sentences of three to five words or more, and can have s
 
 Pretend play is getting richer, with tea parties, imaginary friends and trying out roles like doctor or parent.[^m3y_6] Children are more interested in playing with other children, and they’re starting to understand “mine” and “yours”.[^m3y_6]
 
-### Animal facts
+### Meanwhile, at 3 years…
 
 - Young bottlenose dolphins drink their mother’s milk for about 20 months, and usually stay with her until they’re 3 to 6 years old.[^m3y_an1]
+- Since your child was born, the space station has circled Earth about 17,500 times.[^sp19]
+    - Astronauts on board see 16 sunrises and 16 sunsets every day.[^sp19]
 
 ### Try this
 
@@ -1351,7 +1367,6 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
     - This is a big part of what scientists call “theory of mind”: understanding that other people have their own thoughts, wishes and beliefs, which can be different from yours. Understanding “false belief” is one piece of it. A big review pulled together 178 studies of it. In every country studied, children went from mostly getting it wrong to mostly getting it right during the preschool years, though the age varied a little between countries.[^m42_1s2]
 - By about 4, many children love tricking people and telling you about it: “Mum thought I was asleep!”[^m42_2]
     - A trick only works if you know someone else can believe something that isn’t true. At the same time, children start to worry about being tricked themselves.[^m42_2]
-- A second Mars birthday is coming, at about 3¾ years. A year on Mars is 687 Earth days.[^sp20]
 
 ### About this age
 
@@ -1359,9 +1374,10 @@ At 3½, many children are fascinated by the world and ask a lot of questions.[^m
 
 Children are starting to understand other people’s minds: what someone else knows, wants or believes.[^m42_1] They care about how other people act and show kindness to others.[^m42_2]
 
-### Animal facts
+### Meanwhile, at 3½ years…
 
 - Western scrub-jays hide food to eat later. If another jay was watching, jays that have stolen food themselves come back once the watcher has gone, and move it somewhere new. Jays that have never stolen don’t bother.[^m42_4]
+- A second Mars birthday is coming, at about 3¾ years. A year on Mars is 687 Earth days.[^sp20]
 
 ### Try this
 
@@ -1401,7 +1417,6 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - In “don’t peek” experiments, a child is left alone with a hidden toy and asked not to look. Most peek. Asked about it later, many say they didn’t, but younger children often give themselves away by naming the toy.[^m4y_lys3]
 - Whether swimming lessons start at 2, 3 or 4, children tend to gain water confidence and basic swimming skills at about 4, and swim freestyle at about 5½.[^m4y_sw]
     - Swimming often, in lessons or just for fun, helps children do better in lessons. Floaties can give a false sense of how safe a child is in the water, so a grown-up still needs to stay within reach.[^m4y_sw]
-- Light from Proxima Centauri, the nearest star after the Sun, takes about 4¼ years to reach us. The light arriving tonight set off just before your child was born.[^sp21]
 
 ### About this age
 
@@ -1409,14 +1424,14 @@ At 4, many children know hundreds of words and use sentences of five or six word
 
 Make-believe play is a big part of life, and children are learning the difference between fantasy and reality.[^m4y_4] Underneath, bones are still growing and changing.[^m4y_1]
 
-### Animal facts
+### Meanwhile, at 4 years…
 
 - Young gorillas share their mother’s sleeping nest until they’re about 4 to 6 years old. Before that, they practise building little nests of their own during the day.[^m4y_an1]
 - For dinosaur fans: dinosaurs had no kneecaps. Birds, their descendants, do.[^m4y_2]
     - Bony kneecaps seem to have evolved separately at least three times: in birds, in lizards and in mammals. Turtles and crocodiles don’t have them.[^m4y_2]
 - Most marsupials don’t have a bony kneecap either.[^m4y_2]
     - Almost all placental mammals, like us, have kneecaps. Among marsupials, only a few species do.[^m4y_2]
-
+- Light from Proxima Centauri, the nearest star after the Sun, takes about 4¼ years to reach us. The light arriving tonight set off just before your child was born.[^sp21]
 
 ### Try this
 
@@ -1460,8 +1475,6 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
     - Most children under 3 have flat feet. Arches usually appear on their own as children grow, and arch supports don’t help an arch form. See a doctor if feet are painful or stiff, or one foot is different from the other.[^m54_2]
 - Children are happy to have their toys copied, except the one they cuddle at bedtime.[^m54_3]
     - Researchers showed children aged 3 to 6 a “copying machine” that seemed to make exact copies of objects (it was really a magic trick). Children were happy with copies of ordinary toys. But when it came to the special toy or blanket they took to bed, a quarter refused to have it copied at all, and most of the others wanted the original back.[^m54_3]
-- Alpha Centauri looks like one star, but it’s really two stars close together. Their light takes about 4⅓ years to reach us, so tonight’s starlight set off around the time your child was born.[^sp22]
-    - A third, small star in the same family, Proxima Centauri, is the nearest star to the Sun.[^sp22]
 
 ### About this age
 
@@ -1469,9 +1482,11 @@ At 4½, many children love make-believe, singing, dancing and acting, and enjoy 
 
 They may know the names of letters and numbers, count to 10, and talk about their ideas.[^m54_4] Some feel nervous about starting school, which is very normal.[^m54_4]
 
-### Animal facts
+### Meanwhile, at 4½ years…
 
 - Young chimpanzees ride on their mother’s back until they stop drinking her milk, at about 3 to 5 years old. Then they keep travelling with her for another 4 or 5 years.[^m54_an1]
+- Alpha Centauri looks like one star, but it’s really two stars close together. Their light takes about 4⅓ years to reach us, so tonight’s starlight set off around the time your child was born.[^sp22]
+    - A third, small star in the same family, Proxima Centauri, is the nearest star to the Sun.[^sp22]
 
 ### Try this
 
@@ -1515,7 +1530,6 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
     - If you played the [card game at 3](../3-years/#try-this), this is a fun one to repeat.[^m5y_3]
 - Big passions for topics like dinosaurs or horses often fade once school starts. Researchers think it’s partly because there’s less free time, and so many new things to be interested in.[^m5y_in]
     - In a study of 211 four-year-olds, children were more likely to keep up an interest when their families had time for free play and enjoyed learning things together.[^m5y_in]
-- By a 5th birthday, a child has had about 20 Mercury birthdays. The 20th came at about 4 years 10 months.[^sp23]
 
 ### About this age
 
@@ -1523,10 +1537,11 @@ At 5, many children speak clearly, use longer sentences and follow instructions 
 
 Many children start school around now. Friendships matter more and more, and children are getting better at seeing other people’s points of view.[^m5y_6]
 
-### Animal facts
+### Meanwhile, at 5 years…
 
 - Horses have baby teeth too. They start losing them at about 2½, and by 5, a horse has all its adult teeth. Horse people call this a “full mouth”.[^m5y_7]
     - That’s why people can guess a young horse’s age by looking at its teeth.[^m5y_7]
+- By a 5th birthday, a child has had about 20 Mercury birthdays. The 20th came at about 4 years 10 months.[^sp23]
 
 ### Try this
 
@@ -1576,7 +1591,6 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
     - Our brains are built to treat a thing and its mirror image as the same: a cup is a cup whichever way the handle points. Letters and numbers are one of the few things where the direction matters, so children have to learn to switch that habit off.[^m57_mw]
 - Learning to read changes the brain. A small patch at the back of the left side starts to specialise in written words.[^m57_rd]
     - The study compared adults who learned to read as children, adults who learned later, and adults who never had the chance to learn. Most of the changes happened even in people who learned to read as adults.[^m57_rd]
-- The two Voyager spacecraft each carry a golden record of sounds and greetings from Earth, in 55 languages.[^sp24] The English greeting says: “Hello from the children of planet Earth.”[^sp24s2]
 
 ### About this age
 
@@ -1586,9 +1600,10 @@ Thinking is changing too. Children start to understand cause and effect, and may
 
 Children aged 5 to 13 need about 9 to 11 hours of sleep a night, according to Australian guidelines.[^m57_sl]
 
-### Animal facts
+### Meanwhile, at 5 to 7…
 
 - Young Sumatran orangutans may keep drinking their mother’s milk for more than eight years, longer than any other wild animal.[^m57_8]
+- The two Voyager spacecraft each carry a golden record of sounds and greetings from Earth, in 55 languages.[^sp24] The English greeting says: “Hello from the children of planet Earth.”[^sp24s2]
 
 ### Try this
 

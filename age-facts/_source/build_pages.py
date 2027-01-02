@@ -259,6 +259,8 @@ def age_page(i):
                 out.append(fig())
                 figure = False
             anchor = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+            if name.startswith("Meanwhile"):
+                anchor = "meanwhile"
             out.append(f'    <h2 class="cf-h" id="{anchor}">{esc(name)}</h2>')
             for para in part["paras"]:
                 out.append(f'    <p>{render(para, notes)}</p>')

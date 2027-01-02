@@ -16,8 +16,6 @@
     - It slows down again later in pregnancy, to about 130 beats a minute by birth.[^pw8_4s2]
 - Around 8 to 10 weeks, the word for your baby changes from “embryo” to “fetus”.[^pw8_5] Embryo comes from Greek, and means “ingrowing”, from the words for “in” and “to swell”. Fetus comes from Latin, and it means “offspring”.[^pw8_5s2]
 - At 4 weeks of pregnancy, your baby was only about 2 mm long, the size of a poppy seed. Since then, they’ve grown through a sesame seed, a lentil and a blueberry, all the way to a raspberry.[^pw8_9]
-- In the 8 weeks since your pregnancy began, Earth has carried you about 144 million km around the Sun. That’s almost the whole distance from Earth to the Sun.[^sp37]
-    - Earth travels about 2.6 million km a day on its lap round the Sun. The Sun is about 150 million km away.[^sp37]
 
 ### About this age
 
@@ -25,14 +23,18 @@ At 8 weeks, your baby is about the size of a raspberry,[^pw8_10] but the eyes an
 
 Your uterus has grown to about the size of a tennis ball, and for many mothers this is when morning sickness is at its worst.[^pw8_2] If you’re wondering about anything, your midwife or GP is a good person to ask.
 
-### Animal facts
+### Meanwhile, at 8 weeks…
 
 - A cat’s whole pregnancy lasts about 60 to 65 days, around 9 weeks.[^pw8_6]
     - Vets count a cat’s pregnancy from mating. Cats release their eggs when they mate, so that’s also about when the kittens are conceived.[^pw8_6] Human pregnancy weeks start about 2 weeks before conception, so 9 weeks for a cat is more like 11 weeks of a human pregnancy.[^pw8_6s2] After birth, kittens drink their mother’s milk until about 8 weeks, and wild kittens often stay with her for several months.[^pw8_6s3]
+- Emu dads do all the egg sitting. For about 8 weeks, the father hardly moves and doesn’t eat or drink.[^pw8_emu]
+    - When the chicks hatch, they can walk almost straight away, and dad looks after them for months.[^pw8_emu]
 - A weedy seadragon father carries the eggs stuck under his tail for about 8 weeks. Up to 250 babies can hatch from one batch.[^pw8_sd]
     - Once they hatch, the babies are on their own straight away. They feed themselves from the start, and their father’s job is done.[^pw8_sd]
 - Monkeys have tails, but apes, including us, don’t. Apes lost their tails about 25 million years ago, when they split off from monkeys. In 2024, scientists found a small piece of extra DNA that apes share and monkeys don’t, which may be part of the reason.[^pw8_tl]
     - Human embryos still start to grow a little tail, but it shrinks away again in the first weeks of pregnancy.[^pw8_tls2]
+- In the 8 weeks since your pregnancy began, Earth has carried you about 144 million km around the Sun. That’s almost the whole distance from Earth to the Sun.[^sp37]
+    - Earth travels about 2.6 million km a day on its lap round the Sun. The Sun is about 150 million km away.[^sp37]
 
 ### Try this
 
@@ -62,6 +64,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw8_6]: [MSD Veterinary Manual (Australian edition): reproduction in cats](https://www.msdvetmanual.com/en-au/cat-owners/reproductive-disorders-of-cats/management-of-reproduction-of-cats)
 [^pw8_6s2]: [Better Health Channel (Victorian Government): pregnancy week by week](https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week)
 [^pw8_6s3]: [RSPCA Australia: how old should a kitten be before adoption?](https://kb.rspca.org.au/knowledge-base/how-old-should-a-kitten-be-before-they-are-adopted-purchased/)
+[^pw8_emu]: [Australian Museum: emu](https://australian.museum/learn/animals/birds/emu/)
 [^pw8_sd]: [Australian Museum: common seadragon](https://australian.museum/learn/animals/fishes/weedy-seadragon-phyllopteryx-taeniolatus/); [University of California: Birch Aquarium welcomes baby weedy seadragons](https://www.universityofcalifornia.edu/news/birch-aquarium-welcomes-baby-weedy-seadragons)
 [^pw8_tl]: [NYU Langone Health: change in genetic code may explain how human ancestors lost their tails](https://nyulangone.org/news/change-genetic-code-may-explain-how-human-ancestors-lost-tails); [Xia et al. 2024, Nature](https://pubmed.ncbi.nlm.nih.gov/38418917/)
 [^pw8_tls2]: [Santos et al. 2024, eLife: tail development in human embryos](https://pubmed.ncbi.nlm.nih.gov/39636098/)
@@ -87,7 +90,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Tiny fingernails are growing, and the fingers and toes are separating.[^pw12_4]
 - Left or right hand? Babies already prefer one hand from about 10 weeks.[^pw12_5]
     - In a study from Northern Ireland, researchers followed up children who had been seen sucking their thumb on a scan before birth. All 60 who sucked their right thumb grew up right-handed. Of the 15 who sucked their left thumb, 10 grew up left-handed.[^pw12_5s2]
-- Mercury, the closest planet to the Sun, is also the fastest. It races round at about 47 km a second, compared with Earth’s 30. One lap takes just 88 days, so at 12 weeks (84 days), it has almost finished a whole lap since your pregnancy began.[^sp38]
 
 ### About this age
 
@@ -95,10 +97,11 @@ By 12 weeks, your baby is fully formed, with all of their organs, muscles, limbs
 
 You’re nearly at the end of the first trimester. Many mothers start to feel less sick and a bit more energetic around now, and this is often when pregnancy check-ups begin.[^pw12_1]
 
-### Animal facts
+### Meanwhile, at 12 weeks…
 
 - An echidna mother lays one egg at a time, and it hatches after about 10 days. The baby stays in her pouch, drinking milk, for two or three months, until it grows spines and gets too prickly. Then she digs it a burrow.[^pw12_6]
 - A guinea pig is pregnant for about 59 to 72 days, roughly as long as your baby has been growing since conception. Guinea pig babies are born with fur, open eyes and teeth, and within a few hours they’re running about.[^pw12_7]
+- Mercury, the closest planet to the Sun, is also the fastest. It races round at about 47 km a second, compared with Earth’s 30. One lap takes just 88 days, so at 12 weeks (84 days), it has almost finished a whole lap since your pregnancy began.[^sp38]
 
 ### Try this
 
@@ -151,7 +154,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - A soft, fine hair called lanugo is growing all over your baby’s body. Most of it falls out before birth.[^pw16_7]
     - Lanugo comes from the Latin word for wool, lana.[^pw16_7s2]
 - Your baby floats in about 180 ml of amniotic fluid, about three-quarters of a cup.[^pw16_13]
-- Happy Mercury birthday! Since your baby was conceived, about 14 weeks ago, Mercury has gone all the way round the Sun. A year on Mercury is just 88 days.[^sp39]
 
 ### About this age
 
@@ -159,10 +161,11 @@ Your baby is growing fast. Their eyes have moved from the sides of the head to t
 
 Some mothers feel the first movements around now, especially if it isn’t their first pregnancy. Many don’t notice anything for a few more weeks: the first movements are usually felt somewhere between 16 and 24 weeks, and they’re often described as butterflies in your tummy.[^pw16_8] There’s a lovely old word for that first feeling: “quickening”. In old English, “quick” meant “alive”.[^pw16_14]
 
-### Animal facts
+### Meanwhile, at 16 weeks…
 
 - A pig’s pregnancy lasts about 115 days, about 16 weeks. Farmers remember it as “3 months, 3 weeks and 3 days”.[^pw16_9]
 - Emperor penguin dads keep their egg warm on their feet, under a fold of skin, through the Antarctic winter. By the time the chick hatches, the dad hasn’t eaten for about 4 months, apart from a little snow: about as long as you’ve been pregnant at 16 weeks.[^pw16_pe]
+- Happy Mercury birthday! Since your baby was conceived, about 14 weeks ago, Mercury has gone all the way round the Sun. A year on Mercury is just 88 days.[^sp39]
 
 ### Try this
 
@@ -220,7 +223,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - Your baby has had blood since the early weeks. The first blood cells were made in the yolk sac, and then mostly in the liver. Now the bone marrow is starting to take over, and after birth it does almost all the work.[^pw20_18]
 - If your baby is a girl, she already has eggs in her ovaries.[^pw20_7]
     - About now, she has the most she will ever have: about 7 million. Most fade away before birth, leaving about 1 to 2 million, and about 300,000 by puberty. No new ones are made after birth. So the egg you grew from formed while your mother was growing in your grandmother’s womb.[^pw20_19]
-- Themisto, one of Jupiter’s small moons, takes about 130 days to go once round Jupiter. That’s about as long as your baby has been growing since conception.[^sp40]
 
 ### About this age
 
@@ -228,10 +230,11 @@ You’re halfway there. The top of your uterus may now be about level with your 
 
 Your baby has fingerprints, and the cartilage in their body is turning into bone.[^pw20_7] They can hear muffled sounds from outside the womb.[^pw20_6] Your baby is busy: kicking, punching, turning around, and maybe sucking their thumb.[^pw20_13] Many mothers feel their baby move by around now: the first movements often feel like fluttering, bubbling or tiny kicks.[^pw20_8]
 
-### Animal facts
+### Meanwhile, at 20 weeks…
 
 - A sheep’s pregnancy lasts about 147 days, a bit over 20 weeks.[^pw20_9]
     - Lambs are up and having their first drink of milk within about an hour of birth.[^pw20_10]
+- Themisto, one of Jupiter’s small moons, takes about 130 days to go once round Jupiter. That’s about as long as your baby has been growing since conception.[^sp40]
 
 ### Try this
 
@@ -287,7 +290,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby can tell when you touch your bump. In one study, babies moved their arms, head and mouth more when their mother stroked her belly.[^pw24_4]
     - The researchers filmed babies from 21 to 33 weeks with 4D ultrasound. When the mother talked, babies moved their arms and head less, as if they were listening. Older babies were more likely to respond by touching their own body, crossing their arms or yawning.[^pw24_4]
 - Faces are getting more complicated. In a small study that followed two babies, between 24 and 35 weeks, their face movements started to combine into recognisable expressions, like a “cry face” or a “laughter face”.[^pw24_5]
-- By 24 weeks, Earth has travelled almost halfway round the Sun since your pregnancy began: about 430 million km.[^sp41]
 
 ### About this age
 
@@ -295,9 +297,10 @@ Your baby’s brain is growing fast, and their senses are developing: they can t
 
 The top of your uterus is now just above your belly button. Some mothers start to notice their bump going hard for a short time now and then: these practice contractions are called Braxton Hicks contractions.[^pw24_3]
 
-### Animal facts
+### Meanwhile, at 24 weeks…
 
 - At about 22 weeks old, a koala joey opens its eyes and starts poking its head out of its mother’s pouch. It eats pap, a soft kind of poo from its mother, which gives its tummy the bacteria it needs to digest gum leaves. At 24 weeks, it gets its first teeth and has its first taste of gum leaves.[^pw24_ko]
+- By 24 weeks, Earth has travelled almost halfway round the Sun since your pregnancy began: about 430 million km.[^sp41]
 
 ### Try this
 
@@ -345,9 +348,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby may still get the hiccups. They’re caused by the diaphragm tightening, and they’re perfectly normal.[^pw28_6]
 - Flavours from your food reach your baby. In one study, babies whose mothers drank carrot juice in late pregnancy pulled fewer faces at carrot-flavoured cereal months later.[^pw28_cj]
     - Some mothers drank carrot juice for several weeks near the end of pregnancy, and others drank water. Babies swallow the fluid around them, which carries flavours from food.[^pw28_cj]
-- In 28 weeks, astronauts on the space station have seen more than 3,000 sunrises.[^sp42]
-    - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day. Down here on Earth, 28 weeks is 196 sunrises.[^sp42]
-- NASA’s Perseverance rover took 203 days, about 29 weeks, to fly from Earth to Mars. It launched on 30 July 2020 and landed on 18 February 2021.[^sp42b]
 
 ### About this age
 
@@ -355,9 +355,12 @@ Your baby’s major organ systems are now fully developed. Their lungs are makin
 
 Some babies are still head-up at this stage, and most turn head-down by the time they’re ready to be born.[^pw28_6] By around 28 weeks, many mothers know their baby’s usual pattern of movements.[^pw28_7] If you ever notice a change, contact your midwife or doctor straight away.[^pw28_7]
 
-### Animal facts
+### Meanwhile, at 28 weeks…
 
 - A pygmy hippo’s pregnancy lasts about 190 to 210 days, about 27 to 30 weeks.[^pw28_8]
+- In 28 weeks, astronauts on the space station have seen more than 3,000 sunrises.[^sp42]
+    - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day. Down here on Earth, 28 weeks is 196 sunrises.[^sp42]
+- NASA’s Perseverance rover took 203 days, about 29 weeks, to fly from Earth to Mars. It launched on 30 July 2020 and landed on 18 February 2021.[^sp42b]
 
 ### Try this
 
@@ -411,7 +414,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - REM sleep is the stage when the eyes flicker and the brain is busy. It stays high after birth, which is why newborns twitch and smile in their sleep. By age 3, only about a fifth of sleep is REM.[^pw32_rem]
 - The hip-wiggle reflex is already there by 32 weeks.[^pw32_hip]
     - After birth, stroke down one side of your baby’s back and their hip swings towards your finger (try it on the [Newborn page](../newborn/)). Doctors think this wiggle may help babies wriggle into position for birth.[^pw32_hip]
-- Happy Venus birthday! A year on Venus is 224.7 Earth days, and 32 weeks is 224 days. So since your pregnancy began, Venus has gone round the Sun once.[^sp43]
 
 ### About this age
 
@@ -419,10 +421,11 @@ Your baby’s main job now is to put on weight.[^pw32_6] They’re getting plump
 
 Your bump is growing fast too. Your belly button might be stretched flat or even pop out.[^pw32_1]
 
-### Animal facts
+### Meanwhile, at 32 weeks…
 
 - A chimpanzee’s pregnancy lasts about 235 days, about 33½ weeks.[^pw32_11]
 - A red kangaroo joey leaves its mother’s pouch for good at about 235 days old, also about 33½ weeks.[^pw32_kg]
+- Happy Venus birthday! A year on Venus is 224.7 Earth days, and 32 weeks is 224 days. So since your pregnancy began, Venus has gone round the Sun once.[^sp43]
 
 ### Try this
 
@@ -476,17 +479,17 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - Researchers shone three dots of red light through the belly: two on top, like eyes, and one below, like a mouth. A liking for faces seems to start before birth. (The researchers ask: please don’t shine bright lights at your bump.)[^pw36_fc]
 - In one study at 36 weeks, babies whose mother had been chatting went still for about 10 seconds when she started reading aloud, as if listening.[^pw36_vo]
     - In the study, 69 mothers each read a short, ordinary passage aloud. If a mother had been awake and chatting beforehand, her baby went still and their heart rate dipped a little: the same “what’s that?” response we show when something catches our attention. If she had been resting quietly beforehand, her baby’s heart rate went up and they moved more instead, as if her voice had woken them.[^pw36_vo] That’s one way researchers know babies are listening. Within hours of birth, newborns already prefer their mother’s voice to others.[^pw36_vos2]
-- NASA’s Curiosity rover took 254 days, about 36 weeks, to fly from Earth to Mars. It launched on 26 November 2011 and landed on 6 August 2012.[^sp44]
 
 ### About this age
 
 Your baby is fully developed and tightly curled up, ready to be born. In a first pregnancy, the head often moves down into the pelvis around now. This is called engagement, and you might feel your bump drop a little.[^pw36_2] Your baby’s head is now more in proportion with their body,[^pw36_11] and they’re getting chubbier, which will help them keep warm after birth.[^pw36_8] Your uterus reaches all the way up to your ribcage, so there isn’t much room left![^pw36_2]
 
-### Animal facts
+### Meanwhile, at 36 weeks…
 
 - A gorilla’s pregnancy lasts about 8½ months. Newborn gorillas weigh about 1.5 to 2 kg, smaller than a human baby.[^pw36_9]
     - Gorilla pregnancies are a lot like ours: mothers put on weight, and some get morning sickness. At the Smithsonian’s National Zoo in Washington, a pregnant gorilla called Calaya suddenly went off her biscuits, so her keepers soaked them in fruit juice. Later, she ate all the food she could get her hands on, even other gorillas’ dinners.[^pw36_9s2]
 - An orangutan’s pregnancy lasts about 7½ to 8½ months, up to about 37 weeks. Orangutan babies depend on their mothers for longer than any other land animal, including humans: they can keep drinking their mother’s milk until they’re 6 or 7.[^pw36_or]
+- NASA’s Curiosity rover took 254 days, about 36 weeks, to fly from Earth to Mars. It launched on 26 November 2011 and landed on 6 August 2012.[^sp44]
 
 ### Try this
 
@@ -540,7 +543,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
     - Babies are “full term” anywhere from 37 to 42 weeks. The due date is a best guess at the middle.[^pw40_2]
 - The 40-week due date comes from a German doctor, Franz Naegele, who lived from 1778 to 1851. His rule: add 9 months and 7 days to the first day of your last period.[^pw40_8]
     - An [Australian review in 2021](https://pubmed.ncbi.nlm.nih.gov/33079400/) says the rule is a good guide, not a definite date, because pregnancies naturally vary in length. In a Swedish study of more than 400,000 births, the most common length of pregnancy was 283 days, 3 days after the due date.[^pw40_sw] When labour starts on its own, it often starts after the due date. In a Swedish study of women with regular 28-day cycles whose labour started on its own, half were still pregnant 4 days after their due date.[^pw40_ki] Datayze’s [labour probability chart](https://datayze.com/labor-probability-chart?mode=table) puts the most likely days for labour to start between 40 weeks and 4 days, and 41 weeks. To work out your own dates, try the [due date calculator](../../tools/due-date-calculator/).
-- Forty weeks is 280 days. That’s about 9½ trips of the Moon through all its phases,[^pw40_9] and a bit more than 9 calendar months. So a “nine-month” pregnancy is really closer to nine and a quarter.[^pw40_9s2]
 - Nobody knows exactly what starts labour. It’s most likely a mix of signals from both mother and baby.[^pw40_3]
     - One signal may come from the placenta. In an Australian study of 485 pregnant women, a hormone made by the placenta, called CRH, rose faster and faster towards the end of pregnancy, reaching its highest levels around the time labour began. The researchers called it a “placental clock”.[^pw40_cl] Another signal may come from the baby. As your baby’s lungs mature, they release a protein into the fluid around them, and in studies in mice, this helps tell the mother’s body that it’s time.[^pw40_lu]
 - Your baby already knows the sounds of your language.[^pw40_10]
@@ -550,8 +552,6 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby’s first poo, meconium, is waiting. It’s sticky and dark green, and it’s made of everything they’ve swallowed in the womb, including fluid and fine hair.[^pw40_5]
     - About 15 to 20 in 100 babies pass some meconium into the fluid around them before birth, and 30 to 40 in 100 babies born well after their due date.[^pw40_mc] Midwife and researcher Rachel Reed explains that for babies born after their due date, this is usually a sign of a mature gut that has started working, and that most babies with meconium in the fluid are born in good condition.[^pw40_mcs2]
 - Some babies are born covered in white, creamy vernix, and for others it’s mostly gone.[^pw40_6] Babies born after their due date often have dry, peeling skin, which comes off by itself after a few days.[^pw40_6s2]
-- Over a whole pregnancy, the Moon drifts about 3 cm farther from Earth.[^sp45]
-    - It moves away about 3.8 cm a year. Scientists measure this by bouncing lasers off mirrors that Apollo astronauts left on the Moon.[^sp45]
 
 ### About this age
 
@@ -559,10 +559,13 @@ Congratulations, you’ve reached your due date! Every part of your baby is now 
 
 Your baby is ready to meet you, and already has so many skills. They can swallow and suck,[^pw40_ab] they’ve been practising breathing movements for months,[^pw40_abs2] and they know your voice.[^pw40_abs3] Their daily rhythms already follow yours.[^pw40_rt]
 
-### Animal facts
+### Meanwhile, at 40 weeks…
 
 - Cows are pregnant for about 283 days, about 40 weeks, almost exactly as long as people.[^pw40_7]
 - An American bison is pregnant for about 285 days, only five days longer than the 280 days of a human pregnancy. Bison calves are born with a reddish-tan coat. Within about 30 minutes they can stand and drink milk, and within a couple of hours they’re walking with the herd.[^pw40_bi]
+- Over a whole pregnancy, the Moon drifts about 3 cm farther from Earth.[^sp45]
+    - It moves away about 3.8 cm a year. Scientists measure this by bouncing lasers off mirrors that Apollo astronauts left on the Moon.[^sp45]
+- Forty weeks is 280 days. That’s about 9½ trips of the Moon through all its phases,[^pw40_9] and a bit more than 9 calendar months. So a “nine-month” pregnancy is really closer to nine and a quarter.[^pw40_9s2]
 
 ### Try this
 

@@ -16,10 +16,6 @@
 - Children’s ears are more sensitive than adults’ to very high sounds, above about 8,000 vibrations a second (8 kHz).[^a8_hf]
     - In a 2025 study of children aged 4 to 14, those very high sounds helped children pick out one voice when several people were talking at once.[^a8_hf]
 - From about age 2 or 3 until puberty, children grow on average about 5 cm a year.[^a8_gr]
-- By a 10th birthday, a person has travelled about 9.4 billion km around the Sun.[^a8_sun]
-    - Earth moves along its orbit at about 30 km every second, which adds up to about 940 million km a year.[^a8_sun]
-- Sirius, the brightest star in the night sky, is 8.6 light-years away. The light you see from it tonight set off when an 8½-year-old was born.[^sp25]
-    - Sirius has a tiny companion star, a white dwarf, too faint to see without a big telescope.[^sp25]
 
 ### About this age
 
@@ -35,9 +31,13 @@ Children aged 5 to 13 need about 9 to 11 hours of sleep a night, according to Au
 - In *Through the Looking-Glass*, with Alice’s help, Humpty Dumpty works out that there are 364 days a year for “un-birthday presents”, and only one for birthday presents. So happy un-birthday, too![^hb8_4]
     - Alice tells him she is “seven years and six months”, so she is just a little younger than you.[^hb8_4]
 
-### Animal facts
+### Meanwhile, at 8 to 10…
 
 - Wandering albatrosses usually raise their first chick at about 7 to 10 years old. In a long study of albatrosses on the Crozet Islands, in the southern Indian Ocean, females started at about 7½ to 9 and males at about 9 to 10.[^a8_al]
+- Sirius, the brightest star in the night sky, is 8.6 light-years away. The light you see from it tonight set off when an 8½-year-old was born.[^sp25]
+    - Sirius has a tiny companion star, a white dwarf, too faint to see without a big telescope.[^sp25]
+- By a 10th birthday, a person has travelled about 9.4 billion km around the Sun.[^a8_sun]
+    - Earth moves along its orbit at about 30 km every second, which adds up to about 940 million km a year.[^a8_sun]
 
 ### Try this
 
@@ -87,8 +87,6 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 - The body clock moves later. The brain starts releasing melatonin, the “sleepy” hormone, later at night than it did in childhood.[^a11_sl]
     - Sleep researchers think teenagers don’t need much less sleep than younger children, even though they usually get less.[^a11_sl]
 - The second adult molars, sometimes called “12-year molars”, usually come through between 11 and 13.[^a11_te]
-- Happy Jupiter birthday! Jupiter takes almost 12 Earth years to go round the Sun, so a first “Jupiter birthday” is at about 11 years 10 months.[^sp26]
-    - Jupiter is the biggest planet. Each Jupiter year is 4,331 Earth days.[^sp26]
 
 ### About this age
 
@@ -103,9 +101,11 @@ Young people are busy working out who they are. Many try out new styles, music, 
 - The great cellist Pablo Casals was 13 when he came across Bach’s six Cello Suites. He went on to make them famous all over the world.[^hb11_4]
     - Cellists still play these suites today.[^hb11_4]
 
-### Animal facts
+### Meanwhile, at 11 to 13…
 
 - Young male African elephants leave their mother’s family herd at around 10 to 15. Many join “bachelor herds”, where older males act as role models. Male elephants keep growing for most of their lives.[^a11_el]
+- Happy Jupiter birthday! Jupiter takes almost 12 Earth years to go round the Sun, so a first “Jupiter birthday” is at about 11 years 10 months.[^sp26]
+    - Jupiter is the biggest planet. Each Jupiter year is 4,331 Earth days.[^sp26]
 
 ### Try this
 
@@ -153,7 +153,6 @@ This page celebrates your child, and it isn’t a checklist. For information abo
 - Bones grow longer at growth plates, made of rubbery cartilage near the ends of long bones like the thighbone. They usually close near the end of puberty, and then that bone stops getting longer.[^a14_gp]
     - KidsHealth gives about 13 to 15 for many girls and 15 to 17 for many boys, but it varies, and different bones finish at different times.[^a14_gp]
 - Most teenagers need 8 to 10 hours of sleep a night. Some need as little as 7, and some as much as 11.[^a14_sl]
-- Astronauts on long missions grow up to 3% taller in space, because their spines stretch out without gravity squashing them. They go back to their usual height when they come home.[^sp27]
 
 ### About this age
 
@@ -167,9 +166,10 @@ As the brain develops, many teenagers get better at planning, solving problems a
 - Paul McCartney said he wrote the tune for “When I’m Sixty-Four” when he was “still 16”. Imagining yourself at 64 is a very 16-year-old thing to do.[^hb14_3]
 - In *Seven Little Australians*, Pip is 14 and Meg, the eldest, is “only sixteen”.[^hb14_4]
 
-### Animal facts
+### Meanwhile, at 14 to 16…
 
 - Male gorillas get their silver backs when they’re fully grown, usually at about 15 years old in the wild. The silver is short white hair, and it isn’t a sign of old age.[^a14_go]
+- Astronauts on long missions grow up to 3% taller in space, because their spines stretch out without gravity squashing them. They go back to their usual height when they come home.[^sp27]
 
 ### Try this
 
@@ -214,8 +214,6 @@ This page celebrates your teenager, and it isn’t a checklist. For information 
 - The brain’s white matter, the wiring that links its different parts, keeps growing until the late 20s.[^a17_wm]
     - In a study combining over 120,000 brain scans, total white matter was greatest, on average, at about 29.[^a17_wm]
 - Different thinking skills are at their best at different ages. In a study of nearly 50,000 people, speed at a quick symbol-matching puzzle was best in the late teens, memory for lists around the 20s and 30s, and vocabulary much later.[^a17_hg]
-- By an 18th birthday, a person has travelled about 17 billion km around the Sun.[^a17_sun]
-- Altair, a bright star, is 16.7 light-years away. The light you see from it tonight set off when you were a baby.[^sp28]
 
 ### About this age
 
@@ -229,9 +227,11 @@ Height growth is usually finished or nearly finished, but bones are still gettin
 - Mary Shelley was 18 when she began writing *Frankenstein*, on a stormy summer by Lake Geneva in 1816.[^hb17_3] It started as a friendly ghost-story contest.[^hb17_3s2]
 - Dorothea Mackellar was 19 and homesick in England when she wrote the first draft of “My Country”. That’s the poem with “I love a sunburnt country”.[^hb17_4]
 
-### Animal facts
+### Meanwhile, at 17 to 19…
 
 - A young male orca’s dorsal fin “sprouts” in the early teens. It keeps growing taller and thicker until the late teens, to almost 2 metres. The fin is made of collagen, a tough protein, not bone.[^a17_or]
+- Altair, a bright star, is 16.7 light-years away. The light you see from it tonight set off when you were a baby.[^sp28]
+- By an 18th birthday, a person has travelled about 17 billion km around the Sun.[^a17_sun]
 
 ### Try this
 
@@ -282,9 +282,6 @@ This page celebrates you, and it isn’t a checklist. For information about deve
     - Grey matter peaked much earlier, at about 6.[^a20_wm] You may have heard that the brain is “finished at 25”. There’s no single finishing age: different parts and measures mature at different times, and scientists find the end of adolescence hard to pin down.[^a20_25]
 - Remembering new names is at its best at around 22.[^a20_nm] Remembering new faces keeps improving until just after 30.[^a20_nms2]
     - Both findings come from huge online studies. Tens of thousands of people did memory tests on a research website, so researchers could compare every single year of age.[^a20_nm][^a20_nms2]
-- By your 25th birthday, you’ve travelled about 23.5 billion km around the Sun.[^a20_sun]
-    - Earth moves around the Sun at about 30 km every second. One lap is about 940 million km.[^a20_sun]
-- Your first Saturn birthday comes at about 29 years 5 months. Saturn takes 10,747 Earth days to go round the Sun once.[^sp29]
 
 ### About this age
 
@@ -299,9 +296,12 @@ Your brain is still fine-tuning too. Its wiring keeps growing and getting more e
 - In *The Pirates of Penzance*, Frederic was born on 29 February. So when he turns 21, he has only had five birthdays, “and a little bit over”![^hb20_3]
 - In Australia, a 21st birthday used to come with a key. When 21 was the legal age of adulthood, a “key to the family home” was the traditional gift. Many were homemade and signed by party guests.[^hb20_4]
 
-### Animal facts
+### Meanwhile, in your 20s…
 
 - Bowhead whales are grown up at about 25 years old, when they’re about 11 to 14 metres long. Scientists think they can live for more than 200 years.[^a20_bw]
+- Your first Saturn birthday comes at about 29 years 5 months. Saturn takes 10,747 Earth days to go round the Sun once.[^sp29]
+- By your 25th birthday, you’ve travelled about 23.5 billion km around the Sun.[^a20_sun]
+    - Earth moves around the Sun at about 30 km every second. One lap is about 940 million km.[^a20_sun]
 
 ### Try this
 
@@ -350,9 +350,6 @@ This page is for fun. For health information at any age, visit:
     - Each taste bud is shaped a bit like an onion, with 50 to 100 cells packed tightly together.[^a30_tb]
 - Working memory, the kind you use to hold a phone number in your head for a moment, peaked at around 30 in a big online study.[^a30_wm]
     - More than 10,000 people aged 10 to 69 took part. Vocabulary kept improving well after that.[^a30_wm]
-- By your 35th birthday, there have been about 433 full moons since you were born.[^a30_mn]
-    - From one full moon to the next takes about 29.5 days, so there are about 12.4 full moons a year.[^a30_mn]
-- Charlie Duke walked on the Moon at 36, the youngest person ever to do so. He left a photo of his family there, signed: “This is the family of Astronaut Duke from Planet Earth. Landed on the Moon, April 1972.”[^sp30]
 
 ### About this age
 
@@ -367,10 +364,13 @@ Some skills are at their best around now, like learning new faces and holding in
 - Banjo Paterson was 30 or 31 when he wrote the words to “Waltzing Matilda” at Dagworth Station near Winton, Queensland, in 1895. He put them to a tune Christina Macpherson played for the guests.[^hb30_3]
 - Jane Austen was 37 when *Pride and Prejudice* came out in January 1813. When her copy arrived, she called the book her “own darling Child”.[^hb30_4]
 
-### Animal facts
+### Meanwhile, in your 30s…
 
 - Elephants go through six sets of big back teeth in their lifetime. At around 30, an African elephant starts using its sixth and final set.[^a30_el]
 - Migaloo, a white humpback whale, was first officially spotted off Byron Bay in 1991. Scientists think he was born around 1989.[^a30_mg]
+- Charlie Duke walked on the Moon at 36, the youngest person ever to do so. He left a photo of his family there, signed: “This is the family of Astronaut Duke from Planet Earth. Landed on the Moon, April 1972.”[^sp30]
+- By your 35th birthday, there have been about 433 full moons since you were born.[^a30_mn]
+    - From one full moon to the next takes about 29.5 days, so there are about 12.4 full moons a year.[^a30_mn]
 
 ### Try this
 
@@ -415,7 +415,6 @@ This page is for fun. For health information at any age, visit:
     - Skills built on what you’ve learned, like vocabulary, general knowledge and arithmetic, peaked later than speed and short-term memory.[^a40_hg]
 - Perimenopause, the lead-up to menopause, usually begins in the 40s.[^a40_pm]
     - Periods start to change, and some women notice other changes too. It usually lasts about 4 to 8 years, but it can be shorter or longer.[^a40_pm]
-- The star TRAPPIST-1 is about 40 light-years away and has seven rocky planets. The light reaching us from it now set off around when today’s 40-year-olds were born.[^sp31]
 
 ### About this age
 
@@ -430,9 +429,10 @@ Some skills keep growing. Reading emotions is at its best, and knowledge-based s
 - Tolkien was 45 when *The Hobbit* was published on 21 September 1937. It was an immediate success.[^hb40_3]
 - May Gibbs was 41 when *Snugglepot and Cuddlepie* came out in 1918. Australian children have loved her gumnut babies ever since.[^hb40_4]
 
-### Animal facts
+### Meanwhile, in your 40s…
 
 - It takes a female green turtle 30 to 40 years to grow up. Most come back to nest in the same area, and their eggs are about the size of ping-pong balls.[^a40_gt]
+- The star TRAPPIST-1 is about 40 light-years away and has seven rocky planets. The light reaching us from it now set off around when today’s 40-year-olds were born.[^sp31]
 
 ### Try this
 
@@ -478,8 +478,6 @@ This page is for fun. For health information at any age, visit:
 - Hair goes grey when the stem cells that make its colour stop doing their job. In mice, researchers found these cells get stranded in the wrong part of the hair root.[^a50_st]
 - Your vocabulary is probably still growing. Older test data put the peak in the late 40s or around 50, and a much bigger online study found it later still, in the late 60s or early 70s.[^a50_vc]
     - Other skills based on knowledge, like general knowledge and arithmetic, also peaked later than speed and memory.[^a50_vc]
-- By your 50th birthday, you’ve travelled about 47 billion km around the Sun.[^a50_sun]
-- Sirius, the brightest star in the night sky, is really two stars. They circle each other once every 50 years, so by your 50th birthday they’ve done one full lap since you were born.[^sp32]
 
 ### About this age
 
@@ -493,10 +491,12 @@ Some things keep growing, like your ears and your vocabulary.[^a50_er][^a50_vc]
 - Richard Adams was in his 50s when his first novel, *Watership Down*, came out in 1972. It began as stories he told his two daughters on long car trips.[^hb50_4]
 - Bryce Courtenay was in his 50s when his first novel, *The Power of One*, came out in 1989. Before that, he spent more than 30 years in advertising in Sydney.[^hb50_5]
 
-### Animal facts
+### Meanwhile, in your 50s…
 
 - Female killer whales usually stop having calves in their 30s or 40s, but can live for many decades after that.[^a50_ow] In a long-term study, these older females often led their family group to salmon, especially in years when salmon was scarce.[^a50_ows2]
     - Apart from humans, only a handful of toothed whales are known to have such a long life after their breeding years end: killer whales, short-finned pilot whales, false killer whales, belugas and narwhals.[^a50_ows3]
+- Sirius, the brightest star in the night sky, is really two stars. They circle each other once every 50 years, so by your 50th birthday they’ve done one full lap since you were born.[^sp32]
+- By your 50th birthday, you’ve travelled about 47 billion km around the Sun.[^a50_sun]
 
 ### Try this
 
@@ -545,8 +545,6 @@ This page is for fun. For health information at any age, visit:
 - After middle age, the body clock gradually shifts earlier. Sleep hormones are released earlier in the day, so many people feel sleepy sooner and wake earlier.[^a60_sl]
     - Most adults in their 60s still need about the same sleep as other adults, around 7 to 8 hours a night.[^a60_sl]
 - In a small study, adults aged 60 to 85 who had never played music took 6 months of piano lessons. They got better at some thinking tests compared with a group who didn’t.[^a60_pi]
-- Many people in their 60s now were children in July 1969, when about 600 million people watched the first Moon walk on TV. The pictures reached the world through two Australian dishes, Honeysuckle Creek near Canberra and Parkes in New South Wales, and NASA’s Goldstone station in California.[^a60_ml]
-- Aldebaran, a bright orange star, is about 65 light-years away. Its light reaching you tonight set off around when you were born, if you’re 65.[^sp33]
 
 ### About this age
 
@@ -560,9 +558,11 @@ Your senses keep changing gently, as they have all your life. Eyes, ears and sle
 - Goethe was about 60 when he began writing his life story, *Dichtung und Wahrheit*. It opens with his birth in Frankfurt, “mittags mit dem Glockenschlage zwölf” (at the stroke of noon).[^hb60_3]
 - Tolkien was 62 when *The Fellowship of the Ring*, the first part of *The Lord of the Rings*, came out on 29 July 1954.[^hb60_4]
 
-### Animal facts
+### Meanwhile, in your 60s…
 
 - In a study in Kenya, elephant families led by the oldest matriarchs, aged 60 and over, were best at telling how dangerous a lion was from its roar. They listened longer and bunched their families together when they heard a male lion.[^a60_el]
+- Aldebaran, a bright orange star, is about 65 light-years away. Its light reaching you tonight set off around when you were born, if you’re 65.[^sp33]
+- Many people in their 60s now were children in July 1969, when about 600 million people watched the first Moon walk on TV. The pictures reached the world through two Australian dishes, Honeysuckle Creek near Canberra and Parkes in New South Wales, and NASA’s Goldstone station in California.[^a60_ml]
 
 ### Try this
 
@@ -613,10 +613,6 @@ This page is for fun. For health information at any age, visit:
     - The same study found that, with age, ears also become a little narrower compared with their length.[^a70_ea]
 - In a one-week Scottish Gaelic course, learners aged 18 to 78 got better at switching attention. Age made no difference.[^a70_la]
     - Nine months later, everyone who had kept practising for 5 hours or more a week was still better than at the start.[^a70_la]
-- By 70, you’ve seen about 866 full moons.[^a70_fm]
-    - A full moon comes round about every 29.5 days, so there are about 12.4 a year.[^a70_fm]
-- Halley’s Comet comes round about every 76 years, so a 76th birthday is one Halley lap. It was last seen in 1986 and is due back in 2061.[^sp34]
-    - Each May and October, Earth passes through its dust and we see meteor showers.[^sp34]
 
 ### About this age
 
@@ -629,9 +625,13 @@ Your body is still changing in small, normal ways. Ears keep slowly changing sha
 - Six years later, at 79, Verdi saw his comic opera *Falstaff* open at La Scala in Milan on 9 February 1893. After a long career of dramatic operas, he ended with a comedy.[^hb70_1]
 - Grandma Moses began painting in earnest in her late 70s. By 80 she had her first solo exhibition, and her cheerful farm scenes became famous across America.[^hb70_2]
 
-### Animal facts
+### Meanwhile, in your 70s…
 
 - A Laysan albatross called Wisdom is at least 75 years old. She was first banded in 1956, and in December 2026 she returned to Midway Atoll for nesting season. Staff estimate she has raised as many as 30 chicks.[^a70_wi]
+- Halley’s Comet comes round about every 76 years, so a 76th birthday is one Halley lap. It was last seen in 1986 and is due back in 2061.[^sp34]
+    - Each May and October, Earth passes through its dust and we see meteor showers.[^sp34]
+- By 70, you’ve seen about 866 full moons.[^a70_fm]
+    - A full moon comes round about every 29.5 days, so there are about 12.4 a year.[^a70_fm]
 
 ### Try this
 
@@ -671,9 +671,6 @@ This page is for fun. For health information at any age, visit:
 - Your skeleton is constantly being rebuilt. The body keeps breaking down old bone and building new bone, so each bone is rebuilt from scratch about every decade.[^a80_bo]
 - In a study of people aged 60 to 90, learning digital photography for about 15 hours a week for 3 months improved memory.[^a80_ph]
     - Doing both photography and quilting helped too. Quilting alone showed a smaller improvement that wasn’t clear-cut. Social activities without new learning helped less than the researchers expected.[^a80_ph]
-- At 80, you’ve been round the Sun 80 times, travelling about 75 billion km.[^a80_su]
-    - Earth travels about 940 million km in each lap.[^a80_su]
-- Happy Uranus birthday! Uranus takes 30,589 Earth days to go round the Sun, so a first “Uranus birthday” is at about 83¾.[^sp35]
 
 ### About this age
 
@@ -685,9 +682,12 @@ Memories from your teens and twenties are often the most vivid, and that’s whe
 - Goethe was 81 when he finished *Faust, Part Two*, in the summer of 1831.[^hb80_1] He had been working on Faust, on and off, for about 60 years.[^hb80_1s2]
 - Albert Facey was about 86 when his memoir *A Fortunate Life* was published in 1981. He had taught himself to read and write, and sent in his handwritten story at his children’s urging. It became an Australian classic.[^hb80_2]
 
-### Animal facts
+### Meanwhile, in your 80s…
 
 - Sulphur-crested cockatoos have been known to live up to 80 years in captivity. In the wild, young birds stay with their parents all year round, and families can stay together for a long time.[^a80_co]
+- Happy Uranus birthday! Uranus takes 30,589 Earth days to go round the Sun, so a first “Uranus birthday” is at about 83¾.[^sp35]
+- At 80, you’ve been round the Sun 80 times, travelling about 75 billion km.[^a80_su]
+    - Earth travels about 940 million km in each lap.[^a80_su]
 
 ### Try this
 
@@ -721,10 +721,8 @@ This page is for fun. For health information at any age, visit:
 
 - The very centre of your eye lens was made around the time you were born, and it has stayed with you, unchanged, ever since.[^a90_le]
     - Scientists can work out a person’s birth year from it, using a rise in a type of carbon in the air in the 1950s and 60s. Until this study, tooth enamel was the only part of the body known to last a whole life like this.[^a90_le]
-- By 90, you’ve travelled about 84.6 billion km round the Sun. At 100, it’s about 94 billion km.[^a90_su]
 - In a 10-year study of people aged 18 to 94, everyday feelings grew more positive with age until the mid-60s. Even in the oldest people, they stayed more positive than in young adults.[^a90_em]
 - Memories from your teens and twenties are often the clearest of all, even decades later.[^a90_rb]
-- In May 2024, Ed Dwight flew to space at 90 years and 253 days old, becoming the oldest person to do so.[^sp36] He had been a pilot, and later became a sculptor.[^sp36s2]
 
 ### About this age
 
@@ -739,11 +737,13 @@ Memories from early adulthood often stay especially vivid.[^a90_rb] And everyday
 - In Australia, you can receive a birthday message from the King and the Governor-General for your 100th birthday, your 105th, and every birthday after that.[^hb90_3]
 - In the Shire, 111 is “a very respectable age for a hobbit”. The Old Took reached 130![^hb90_4]
 
-### Animal facts
+### Meanwhile, at 90 and beyond…
 
 - Greenland sharks can live for at least 272 years. Scientists worked this out by radiocarbon dating the centre of their eye lenses.[^a90_gs]
 - Jonathan, a Seychelles giant tortoise on the island of St Helena, is thought to have hatched around 1832.[^a90_jo] In December 2026 he reached his estimated 194th birthday.[^a90_jos2]
 - An Australian lungfish called Methuselah has lived at the Steinhart Aquarium in San Francisco since 1938. In 2023, a DNA test estimated her age at about 93, give or take 9 years.[^a90_lf]
+- In May 2024, Ed Dwight flew to space at 90 years and 253 days old, becoming the oldest person to do so.[^sp36] He had been a pilot, and later became a sculptor.[^sp36s2]
+- By 90, you’ve travelled about 84.6 billion km round the Sun. At 100, it’s about 94 billion km.[^a90_su]
 
 ### Try this
 
