@@ -308,6 +308,10 @@ Your brain is still fine-tuning too. Its wiring keeps growing and getting more e
 - *Find the last bone.* Follow your collarbone in towards the middle, to where it meets your breastbone at the base of your neck. That inner end was the last part of your skeleton to finish growing.[^a20_cl]
 - *Your laps of the Sun.* Multiply your age by 940 million km to see how far you’ve travelled around the Sun.[^a20_sun]
 
+### Further reading
+
+- ***The Idiot*** by Elif Batuman (2017). A novel about Selin, a first-year university student in the 1990s, working out language, friendship and first love. It’s full of dry humour and misunderstandings. [Goodreads](https://www.goodreads.com/book/show/30962053) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=the%20idiot%20batuman)
+
 ### Want to know more?
 
 This page is for fun. For health information at any age, visit:

@@ -35,11 +35,6 @@ Most of their sleep is dream (REM) sleep,[^bb4] and they are already practising 
 
 - *Sing to your bump.* In late pregnancy, your baby can hear you. Pick a song and sing or hum it often. After birth, see if it’s a favourite.[^bb3][^bb3s2]
 
-### Further reading
-
-- ***Up the Duff*** by Kaz Cooke (first published 1999, updated many times). An Australian classic: a week-by-week guide to pregnancy, with cartoons and lots of jokes. It’s simple, practical and funny. Look for the newest edition. [Goodreads](https://www.goodreads.com/book/show/618745) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=up%20the%20duff%20kaz%20cooke)
-- ***What’s Going On in There?*** by Lise Eliot (1999). A neuroscientist explains how a baby’s brain and senses develop, from conception to age 5, one sense at a time. It’s detailed and thorough. It was published in 1999, so some research has moved on since. [Goodreads](https://www.goodreads.com/book/show/145102) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=what%27s%20going%20on%20in%20there%20lise%20eliot)
-
 ### Looking for milestones?
 
 This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
@@ -515,7 +510,7 @@ Sound is a big part of their world. They pick out their own name,[^m5_1] they wi
 
 ### Further reading
 
-- ***Babies & Toddlers*** by Kaz Cooke (Penguin, 2018; earlier editions were called *Kidwrangling*). The follow-up to *Up the Duff*: an Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Penguin](https://www.penguin.com.au/books/babies-and-toddlers-9780143788607) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=babies%20toddlers%20kaz%20cooke)
+- ***Triple P Online for Baby*** (free, Australia). A free online course for parents of babies up to 1 year: 7 sessions of about 30 minutes, on understanding your baby’s cues, bonding, and looking after yourself. [Triple P Australia](https://www.triplep-parenting.net.au/au/triple-p/)
 
 ### Looking for milestones?
 
@@ -924,10 +919,6 @@ Play is how babies learn. They look at, shake, bang, throw, drop and poke things
 - *Sign it.* Pick one thing your baby loves, like milk, and make its sign every time you offer it. You can look up Auslan signs on [Auslan Signbank](https://www.auslan.org.au/).[^m11_6]
 - *Point and look.* Point at something interesting, like a bird or a bus, say what it is, and see if your baby looks where you point.[^m11_4]
 
-### Further reading
-
-- ***What’s Going On in There?*** by Lise Eliot (1999). A neuroscientist explains how a baby’s brain and senses develop, from conception to age 5, one sense at a time. It’s detailed and thorough. It was published in 1999, so some research has moved on since. [Goodreads](https://www.goodreads.com/book/show/145102) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=what%27s%20going%20on%20in%20there%20lise%20eliot)
-
 ### Looking for milestones?
 
 Happy 11 months! This page celebrates your baby, and it isn’t a checklist. For developmental milestones, visit:
@@ -1091,7 +1082,7 @@ Words and signs are starting to join up,[^m18_1] and many toddlers have a sudden
 
 ### Further reading
 
-- ***The Whole-Brain Child*** by Daniel Siegel and Tina Payne Bryson (2011). A psychiatrist and a parenting educator explain twelve strategies for big feelings and tantrums, using simple pictures of the brain, like the “upstairs” and “downstairs” brain. The brain pictures are simplified on purpose, to be easy to remember in the moment. [Goodreads](https://www.goodreads.com/book/show/10353369) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=whole-brain%20child)
+- ***Triple P Online*** (free, Australia). A free online parenting course for families with children up to 12: 8 sessions of about 30 minutes, with ideas for everyday challenges like tantrums and bedtime. [Triple P Australia](https://www.triplep-parenting.net.au/au/triple-p/)
 
 ### Looking for milestones?
 
@@ -1153,7 +1144,7 @@ They’re also kind. Many toddlers this age help and share, even when it costs t
 
 ### Further reading
 
-- ***Babies & Toddlers*** by Kaz Cooke (Penguin, 2018; earlier editions were called *Kidwrangling*). An Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Penguin](https://www.penguin.com.au/books/babies-and-toddlers-9780143788607) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=babies%20toddlers%20kaz%20cooke)
+- ***Kids Health Info*** (Royal Children’s Hospital Melbourne). Fact sheets on common childhood health topics, from colds to sleep, with some videos. [Kids Health Info](https://www.rch.org.au/kidsinfo/fact_sheets/)
 
 ### Looking for milestones?
 
@@ -1216,6 +1207,7 @@ The blood has changed too. Haemoglobin is the part of red blood cells that carri
 
 ### Further reading
 
+- ***The Sh!t No One Tells You About Baby #2*** by Dawn Dais (2016). A funny, honest guide to adding a second child to the family, with tips and stories from lots of other parents. It’s light and quick to read. [Hachette](https://www.hachettebookgroup.com/titles/dawn-dais/the-sht-no-one-tells-you-about-baby-2/9781580056311/) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=no%20one%20tells%20you%20about%20baby%20%232%20dais)
 - ***How to Talk So Little Kids Will Listen*** by Joanna Faber and Julie King (2017). A practical guide for life with children aged 2 to 7, from the daughter of one of the authors of the classic *How to Talk So Kids Will Listen*. It’s full of real stories and tools, like acknowledging feelings, being playful and giving choices. [Goodreads](https://www.goodreads.com/book/show/29430725) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=how%20to%20talk%20so%20little%20kids%20will%20listen)
 
 ### Looking for milestones?
@@ -1491,7 +1483,7 @@ They may know the names of letters and numbers, count to 10, and talk about thei
 
 ### Further reading
 
-- ***Babies & Toddlers*** by Kaz Cooke (Penguin, 2018; earlier editions were called *Kidwrangling*). The follow-up to *Up the Duff*: an Australian guide from birth to about 5, with expert advice, parents’ tips and lots of jokes. It’s practical and easy to dip into, a section at a time. Look for the newest edition for up-to-date health advice. [Penguin](https://www.penguin.com.au/books/babies-and-toddlers-9780143788607) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=babies%20toddlers%20kaz%20cooke)
+- ***Fact sheets for parents and carers*** (Sydney Children’s Hospitals Network). Plain-language fact sheets on children’s health, conditions and safety. [SCHN fact sheets](https://www.schn.health.nsw.gov.au/parents-and-carers/fact-sheets)
 
 ### Looking for milestones?
 
@@ -1605,10 +1597,6 @@ Children aged 5 to 13 need about 9 to 11 hours of sleep a night, according to Au
 
 - *Water glasses.* Pour the same water from a short, wide glass into a tall, thin one. Ask: same, or more? Younger children answer very confidently.[^m57_1]
 - *Tooth count.* With a torch and a mirror, count teeth together. Look right at the back for a new adult molar coming through.[^m57_2]
-
-### Further reading
-
-- ***First Year at School: Essential Tips for Parents and Carers*** by Early Childhood Australia and the Australian Primary Principals Association. A short Australian guide to starting school: the year before, choosing a school, getting to know teachers, and helping children with friendships and independence. [Early Childhood Australia](https://www.earlychildhoodaustralia.org.au/shop/product/first-year-at-school-essential-tips-for-parents-and-carers/) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=first%20year%20at%20school%20essential%20tips)
 
 ### Looking for milestones?
 

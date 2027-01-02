@@ -41,11 +41,6 @@ Your uterus has grown to about the size of a tennis ball, and for many mothers t
 - *Feel the beat.* Find your pulse on your wrist and count it for one minute. Then try tapping two to three times as fast. That’s about how fast your baby’s heart will soon be beating.[^pw8_4]
 - *Raspberry check.* Next time you’re at the shops, pick up a raspberry and hold it in your palm. That’s about how big your baby is this week. Pregnancy, Birth and Baby has a fruit for every week, all the way to a watermelon at 40.[^pw8_10]
 
-### Further reading
-
-- ***Up the Duff*** by Kaz Cooke (first published 1999, updated many times). An Australian classic: a week-by-week guide to pregnancy, with cartoons and lots of jokes. It’s simple, practical and funny. Look for the newest edition. [Goodreads](https://www.goodreads.com/book/show/618745) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=up%20the%20duff%20kaz%20cooke)
-- ***What’s Going On in There?*** by Lise Eliot (1999). A neuroscientist explains how a baby’s brain and senses develop, from conception to age 5, one sense at a time. It’s detailed and thorough. It was published in 1999, so some research has moved on since. [Goodreads](https://www.goodreads.com/book/show/145102) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=what%27s%20going%20on%20in%20there%20lise%20eliot)
-
 ### Looking for milestones?
 
 This page celebrates your baby, and it isn’t a checklist. For how pregnancy usually goes, visit:
