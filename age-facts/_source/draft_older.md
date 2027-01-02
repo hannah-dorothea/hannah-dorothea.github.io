@@ -19,16 +19,16 @@
 
 ### About this age
 
-By 8, many children can tell a story with plenty of energy, follow a simple recipe, and read on their own in bed at night.[^a8_wd] Many enjoy telling jokes, and they’re getting better at seeing how their actions affect other people.[^a8_wd]
+By 8, many children can tell a story with plenty of energy, follow a simple recipe, and read on their own in bed at night. Many enjoy telling jokes, and they’re getting better at seeing how their actions affect other people.[^a8_wd]
 
 Children aged 5 to 13 need about 9 to 11 hours of sleep a night, according to Australian guidelines.[^a8_sl] For some, the first changes of puberty begin in these years. Anywhere from 8 to 14 is a normal start.[^a8_pu]
 
 ### Happy birthday!
-- Pippi Longstocking began as a birthday present. In 1944 Astrid Lindgren wrote down the Pippi stories as a gift for her daughter Karin’s 10th birthday.[^hb8_1]
+- Pippi Longstocking began as a birthday present. In 1944 Astrid Lindgren wrote down the Pippi stories as a gift for her daughter Karin’s 10th birthday.
     - The book came out the following year and Pippi has been lifting horses ever since.[^hb8_1]
 - *Ramona Quimby, Age 8* has the age right there in the title. In the book, Ramona starts third grade at a new school.[^hb8_2]
-- Mozart wrote his first symphony when he was 8, during a family stay in London in 1764. His big sister Nannerl helped copy out the parts.[^hb8_3]
-- In *Through the Looking-Glass*, with Alice’s help, Humpty Dumpty works out that there are 364 days a year for “un-birthday presents”, and only one for birthday presents. So happy un-birthday, too![^hb8_4]
+- Mozart wrote his first symphony when he was 8, during a family stay in London in 1764. His big sister Nannerl sat beside him and wrote it out.[^hb8_3]
+- In *Through the Looking-Glass*, with Alice’s help, Humpty Dumpty works out that there are 364 days a year for “un-birthday presents”, and only one for birthday presents. So happy un-birthday, too!
     - Alice tells him she is “seven years and six months”, so she is just a little younger than you.[^hb8_4]
 
 ### Meanwhile, at 8 to 10…
@@ -60,7 +60,7 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 [^a8_sun]: [NASA Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html) (distance worked out from Earth’s mean orbital speed, 29.78 km/s, over a year)
 [^a8_sl]: [Australian Government Department of Health: physical activity and sleep, 5 to 17 years](https://www.health.gov.au/topics/physical-activity-and-exercise/physical-activity-and-exercise-guidelines-for-all-australians/recommendations-for-children-and-young-people-5-to-17-years)
 [^a8_pu]: [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
-[^a8_al]: [Agreement on the Conservation of Albatrosses and Petrels: age of first breeding in wandering albatrosses (summary of Rouby et al., Journal of Animal Ecology)](https://acap.aq/latest-news/what-controls-age-of-first-breeding-in-wandering-albatrosses)
+[^a8_al]: [Rouby et al. 2026, Journal of Animal Ecology](https://doi.org/10.1111/1365-2656.70249); [Agreement on the Conservation of Albatrosses and Petrels: summary](https://acap.aq/latest-news/what-controls-age-of-first-breeding-in-wandering-albatrosses)
 [^a8_bs]: [Neuroscience for Kids, University of Washington: the blind spot](https://staff.washington.edu/chudler/chvision.html)
 [^hb8_1]: [Astrid Lindgren Company: Pippi Longstocking](https://www.astridlindgren.com/en/characters/pippi-longstocking)
 [^hb8_2]: [Kirkus Reviews: Ramona Quimby, Age 8 (Morrow, 1981)](https://kirkusreviews.com/book-reviews/beverly-cleary/ramona-quimby-age-8/print)
@@ -92,13 +92,13 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 
 Puberty starts when the brain signals the body to begin releasing new hormones. It happens at different times for everyone, and there’s usually no need to worry about being earlier or later than friends.[^a11_dv] Along with growing taller, skin may get oilier and a new kind of sweat gland starts working.[^a11_pu]
 
-Young people are busy working out who they are. Many try out new styles, music, interests and friendship groups, and want more independence and responsibility.[^a11_se] Friends become more important, but families still matter a lot.[^a11_se]
+Young people are busy working out who they are. Many try out new styles, music, interests and friendship groups, and want more independence and responsibility. Friends become more important, but families still matter a lot.[^a11_se]
 
 ### Happy birthday!
 - In story-land, 11 is the age for big news. Harry Potter finds out he is a wizard on his eleventh birthday, when Hagrid bursts in with his Hogwarts letter.[^hb11_1]
 - *Anne of Green Gables* is 11 when she arrives at Green Gables. “I’m eleven years old,” she says, even though the Cuthberts had asked for a boy.[^hb11_2]
 - In *Seven Little Australians*, bold, brave Judy is 13. Ethel Turner’s 1894 book is set in Sydney and is still in print.[^hb11_3]
-- The great cellist Pablo Casals was 13 when he came across Bach’s six Cello Suites. He went on to make them famous all over the world.[^hb11_4]
+- The great cellist Pablo Casals was 13 when he came across Bach’s six Cello Suites. He went on to make them famous all over the world.
     - Cellists still play these suites today.[^hb11_4]
 
 ### Meanwhile, at 11 to 13…
@@ -189,7 +189,7 @@ This page celebrates your teenager, and it isn’t a checklist. For information 
 [^a14_gp]: [KidsHealth (Nemours): growth plates](https://kidshealth.org/en/parents/growth-plates.html)
 [^a14_sl]: [Raising Children Network: sleep, teenagers](https://raisingchildren.net.au/teens/healthy-lifestyle/sleep/sleep-teens)
 [^a14_gl]: [Australian Government Department of Health: physical activity and sleep, 5 to 17 years](https://www.health.gov.au/topics/physical-activity-and-exercise/physical-activity-and-exercise-guidelines-for-all-australians/recommendations-for-children-and-young-people-5-to-17-years)
-[^a14_br]: [Raising Children Network: physical changes in puberty](https://raisingchildren.net.au/pre-teens/development/puberty-sexual-development/physical-changes-in-puberty)
+[^a14_br]: [Raising Children Network: teenage brain development](https://raisingchildren.net.au/pre-teens/development/understanding-your-pre-teen/brain-development-teens)
 [^a14_se]: [Raising Children Network: social and emotional changes, 9 to 15 years](https://raisingchildren.net.au/pre-teens/development/social-emotional-development/social-emotional-changes-9-15-years)
 [^a14_go]: [Berggorilla & Regenwald Direkthilfe: what is a silverback?](https://www.berggorilla.org/en/gorillas/general/facts/what-is-a-silverback/)
 [^hb14_1]: [Louisa May Alcott, Little Women, ch. 1 "Playing Pilgrims" (Project Gutenberg)](https://www.gutenberg.org/ebooks/514)
@@ -230,7 +230,7 @@ Height growth is usually finished or nearly finished, but bones are still gettin
 ### Meanwhile, at 17 to 19…
 
 - A young male orca’s dorsal fin “sprouts” in the early teens. It keeps growing taller and thicker until the late teens, to almost 2 metres. The fin is made of collagen, a tough protein, not bone.[^a17_or]
-- Altair, a bright star, is 16.7 light-years away. The light you see from it tonight set off when you were a baby.[^sp28]
+- Altair, a bright star, is 16.7 light-years away. The light you see from it tonight set off when you were very little.[^sp28]
 - By an 18th birthday, a person has travelled about 17 billion km around the Sun.[^a17_sun]
 
 ### Try this
@@ -259,7 +259,7 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 [^a17_sl]: [Raising Children Network: sleep, teenagers](https://raisingchildren.net.au/teens/healthy-lifestyle/sleep/sleep-teens)
 [^a17_or]: [Whale Watch Western Australia: how do orca dorsal fins grow?](https://whalewatchwesternaustralia.com/?p=6830); [US National Park Service, Kenai Fjords: orca](https://www.nps.gov/kefj/learn/nature/orca.htm)
 [^hb17_1]: [Harry Potter (official site): Some rules about magic it's important to bear in mind](https://www.harrypotter.com/features/some-rules-about-magic-its-important-to-bear-in-mind)
-[^hb17_2]: [Bournemouth Symphony Orchestra: Mendelssohn, A Midsummer Night's Dream](https://www.bhso.org.uk/work/mendelssohn-a-midsummer-nights-dream/)
+[^hb17_2]: [Hollywood Bowl: Mendelssohn, Octet (programme note)](https://www.hollywoodbowl.com/musicdb/pieces/2509/octet)
 [^hb17_3]: [Shelley-Godwin Archive: Charles E. Robinson, Introduction to The Frankenstein Notebooks](https://shelleygodwinarchive.org/contents/frankenstein/the-frankenstein-notebooks-introduction/)
 [^hb17_3s2]: [Mary Shelley’s 1831 introduction to Frankenstein (Project Gutenberg)](https://www.gutenberg.org/ebooks/42324)
 [^hb17_4]: [Dorothea Mackellar Memorial Society: The poetry of Dorothea Mackellar](https://dorothea.com.au/the-poetry-of-dorothea-mackellar/)
@@ -290,7 +290,7 @@ In your 20s, your skeleton finishes growing. The last growth plates close, and y
 Your brain is still fine-tuning too. Its wiring keeps growing and getting more efficient, and some kinds of memory are at their sharpest.[^a20_wm][^a20_nm][^a20_nms2]
 
 ### Happy birthday!
-- Hobbits have a name for your decade: the “tweens”, “the irresponsible twenties between childhood and coming of age at thirty-three”. Enjoy them![^hb20_1]
+- Hobbits have a name for your decade: the “tweens”, “the irresponsible twenties between childhood and coming of age at thirty-three”. Enjoy them!
     - Frodo is still in his tweens when he moves in with Bilbo, and they share a birthday, 22 September.[^hb20_1]
 - In *Pride and Prejudice*, when nosy Lady Catherine demands to know her age, Elizabeth Bennet answers: “I am not one-and-twenty.”[^hb20_2]
 - In *The Pirates of Penzance*, Frederic was born on 29 February. So when he turns 21, he has only had five birthdays, “and a little bit over”![^hb20_3]
@@ -451,13 +451,13 @@ This page is for fun. For health information at any age, visit:
 - [Jean Hailes: about menopause](https://www.jeanhailes.org.au/health-a-z/menopause/about-menopause)
 
 [^a40_pr]: [Healthdirect: presbyopia](https://www.healthdirect.gov.au/presbyopia)
-[^a40_ln]: [Kuszak, Zoltoski & Sivertson 2004, Experimental Eye Research](https://pubmed.ncbi.nlm.nih.gov/15106947/)
+[^a40_ln]: [Kuszak, Zoltoski & Sivertson 2004, Experimental Eye Research](https://pubmed.ncbi.nlm.nih.gov/15106947/); [Lynnerup et al. 2008, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/18231610/)
 [^a40_em]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/)
 [^a40_hg]: [Hartshorne & Germine 2015, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/)
 [^a40_pm]: [Jean Hailes: about menopause](https://www.jeanhailes.org.au/health-a-z/menopause/about-menopause); [Healthdirect: perimenopause](https://www.healthdirect.gov.au/conditions/female-health/perimenopause)
 [^a40_gt]: [Queensland Government: green turtle](https://www.qld.gov.au/environment/plants-animals/animals/discovering-wildlife/marine-wildlife/turtles/species/green-turtle)
 [^a40_np]: [Monash University: accommodation and the near point](https://ilearn.med.monash.edu/physiology/vision/accommodation)
-[^a40_nps2]: [Hashemi et al. 2019, near points in university students](https://pmc.ncbi.nlm.nih.gov/articles/PMC6815340/)
+[^a40_nps2]: [Hashemi et al. 2019, Journal of Ophthalmic and Vision Research](https://pmc.ncbi.nlm.nih.gov/articles/PMC6815340/)
 [^hb40_1]: [The Phrase Finder: Life begins at forty](https://www.phrases.org.uk/meanings/life-begins-at-forty.html)
 [^hb40_2]: [Penguin UK: 42 facts about The Hitchhiker's Guide to the Galaxy](https://www.penguin.co.uk/articles/2020/july/hitchhikers-guide-galaxy-douglas-adams-42-facts)
 [^hb40_2s2]: [Lewis Carroll, Alice's Adventures in Wonderland, ch. XII "Alice's Evidence" (Project Gutenberg)](https://www.gutenberg.org/ebooks/11)
@@ -514,8 +514,8 @@ This page is for fun. For health information at any age, visit:
 - [Jean Hailes: about menopause](https://www.jeanhailes.org.au/health-a-z/menopause/about-menopause)
 - [Better Health Channel: menopause](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/menopause)
 
-[^a50_er]: [Heathcote 1995, BMJ](https://pubmed.ncbi.nlm.nih.gov/8541753/); [Tan, Osman & Tan 1997, Archives of Gerontology and Geriatrics](https://pubmed.ncbi.nlm.nih.gov/18653105/)
-[^a50_ers2]: [Heathcote 1995, BMJ](https://pubmed.ncbi.nlm.nih.gov/8541753/)
+[^a50_er]: [Heathcote 1995, BMJ](https://pubmed.ncbi.nlm.nih.gov/8541753/); [Tan, Osman & Tan 1997, Archives of Gerontology and Geriatrics](https://pubmed.ncbi.nlm.nih.gov/18653105/); [Sforza et al. 2009, Forensic Science International](https://pubmed.ncbi.nlm.nih.gov/19356871/)
+[^a50_ers2]: [Heathcote 1995, BMJ](https://pubmed.ncbi.nlm.nih.gov/8541753/); [Heathcote 1995 and readers’ letters, reprinted for a McGill University statistics course](https://jhanley.biostat.mcgill.ca/bios601/Surveys/BigEars.pdf)
 [^a50_mp]: [Healthdirect: menopause](https://www.healthdirect.gov.au/menopause); [Jean Hailes: about menopause](https://www.jeanhailes.org.au/health-a-z/menopause/about-menopause)
 [^a50_gr]: [Panhard, Lozano & Loussouarn 2012, British Journal of Dermatology](https://pubmed.ncbi.nlm.nih.gov/22716034/)
 [^a50_st]: [Sun et al. 2023, Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC10132989/)
@@ -586,7 +586,7 @@ This page is for fun. For health information at any age, visit:
 [^a60_u]: [Stone et al. 2010, PNAS](https://pubmed.ncbi.nlm.nih.gov/20479218/); [Blanchflower & Oswald 2008, Social Science & Medicine](https://pubmed.ncbi.nlm.nih.gov/18316146/)
 [^a60_us2]: [Stone et al. 2010, PNAS](https://pubmed.ncbi.nlm.nih.gov/20479218/)
 [^a60_us3]: [Galambos et al. 2020, Perspectives on Psychological Science](https://pubmed.ncbi.nlm.nih.gov/32375015/)
-[^a60_ln]: [Pokorny, Smith & Lutze 1987, Applied Optics](https://pubmed.ncbi.nlm.nih.gov/20454339/)
+[^a60_ln]: [Artigas et al. 2012, Investigative Ophthalmology & Visual Science](https://pubmed.ncbi.nlm.nih.gov/22491402/); [Pokorny, Smith & Lutze 1987, Applied Optics](https://pubmed.ncbi.nlm.nih.gov/20454339/)
 [^a60_lns2]: [Werner & Schefrin 1993, JOSA A](https://pubmed.ncbi.nlm.nih.gov/8350147/)
 [^a60_sl]: [Sleep Health Foundation: ageing and sleep](https://www.sleephealthfoundation.org.au/sleep-topics/ageing-sleep)
 [^a60_pi]: [Bugos et al. 2007, Aging & Mental Health](https://pubmed.ncbi.nlm.nih.gov/17612811/)
@@ -649,7 +649,7 @@ This page is for fun. For health information at any age, visit:
 - [Healthdirect: manage your health in your 70s and older](https://www.healthdirect.gov.au/procedures/health-screenings/manage-your-health-in-your-70s-and-older)
 - [Better Health Channel: healthy ageing, stay involved](https://www.betterhealth.vic.gov.au/health/healthyliving/healthy-ageing-stay-involved)
 
-[^a70_po]: [Mather & Carstensen 2005, Trends in Cognitive Sciences](https://pubmed.ncbi.nlm.nih.gov/16154382/)
+[^a70_po]: [Mather & Carstensen 2005, Trends in Cognitive Sciences](https://pubmed.ncbi.nlm.nih.gov/16154382/); [Reed, Chan & Mikels 2014, Psychology and Aging](https://pubmed.ncbi.nlm.nih.gov/24660792/)
 [^a70_wr]: [Grossmann et al. 2010, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC2867718/)
 [^a70_ea]: [Sforza et al. 2009, Forensic Science International](https://pubmed.ncbi.nlm.nih.gov/19356871/)
 [^a70_la]: [Bak et al. 2016, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/27120179/)
@@ -668,7 +668,7 @@ This page is for fun. For health information at any age, visit:
 
 ### Fun facts
 
-- Your mind may wander less than it did when you were young. In a week-long study of daily life, people over 60 also said their thoughts were more pleasant, interesting and clear.
+- Your mind may wander less than it did when you were young. In a small, week-long study of daily life, people over 60 also said their thoughts were more pleasant, interesting and clear.
     - Young adults said their wandering thoughts were more dreamlike, strange and racing.[^a80_mw]
 - You probably remember most from the years between about 10 and 30. It’s also where most people’s favourite music, films and books come from.
     - In tests ten years apart, older adults were better at quiz questions about films, sport and news from those years than from other times in their lives.[^a80_rb]
@@ -705,7 +705,7 @@ This page is for fun. For health information at any age, visit:
 - [Better Health Channel: walking, the benefits for older people](https://www.betterhealth.vic.gov.au/health/healthyliving/Walking-the-benefits-for-older-people)
 
 [^a80_mw]: [Maillet et al. 2018, Psychology and Aging](https://pubmed.ncbi.nlm.nih.gov/29902056/)
-[^a80_rb]: [Rubin, Rahhal & Poon 1998, Memory & Cognition](https://pubmed.ncbi.nlm.nih.gov/9519693/)
+[^a80_rb]: [Rubin, Rahhal & Poon 1998, Memory & Cognition](https://pubmed.ncbi.nlm.nih.gov/9519693/); [Munawar, Kuhn & Haque 2018, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/30533033/)
 [^a80_bo]: [Better Health Channel: bones](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/bones)
 [^a80_ph]: [Park et al. 2014, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC4154531/)
 [^a80_su]: [NASA Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
@@ -735,7 +735,7 @@ At 90 and beyond, some parts of you are as old as you are, like the centre of yo
 Memories from early adulthood often stay especially vivid.[^a90_rb] And everyday feelings tend to be more stable than in younger years.[^a90_em]
 
 ### Happy birthday!
-- Bilbo Baggins threw his famous party for his eleventy-first (111th) birthday. His speech included: “I don’t know half of you half as well as I should like.”[^hb90_1]
+- Bilbo Baggins threw his famous party for his eleventy-first (111th) birthday. His speech included: “I don’t know half of you half as well as I should like.”
     - Tolkien adds that “at ninety he was much the same as at fifty.”[^hb90_1]
 - The cellist Pablo Casals was 94 when he played the Catalan folk song “The Song of the Birds” for a great hall full of people in New York in 1971.[^hb90_2]
 - In Australia, you can receive a birthday message from the King and the Governor-General for your 100th birthday, your 105th, and every birthday after that.[^hb90_3]
@@ -763,12 +763,12 @@ This page is for fun. For health information at any age, visit:
 [^a90_le]: [Lynnerup et al. 2008, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/18231610/)
 [^a90_su]: [NASA Earth fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)
 [^a90_em]: [Carstensen et al. 2011, Psychology and Aging](https://pmc.ncbi.nlm.nih.gov/articles/PMC3332527/)
-[^a90_rb]: [Rubin, Rahhal & Poon 1998, Memory & Cognition](https://pubmed.ncbi.nlm.nih.gov/9519693/)
+[^a90_rb]: [Rubin, Rahhal & Poon 1998, Memory & Cognition](https://pubmed.ncbi.nlm.nih.gov/9519693/); [Munawar, Kuhn & Haque 2018, PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/30533033/)
 [^a90_bo]: [Better Health Channel: bones](https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/bones)
 [^a90_gs]: [Nielsen et al. 2016, Science](https://pubmed.ncbi.nlm.nih.gov/27516602/)
 [^a90_jo]: [Guinness World Records: Jonathan the tortoise](https://www.guinnessworldrecords.com/news/icons/jonathan-the-tortoise-the-oldest-terrestrial-animal.html)
-[^a90_jos2]: [AP via WFSB, 14 December 2026](https://www.wfsb.com/2026/12/14/jonathan-tortoise-worlds-oldest-living-land-animal-has-reached-new-birthday-milestone/?outputType=amp)
-[^a90_lf]: [California Academy of Sciences, 2023](https://docent.calacademy.org/press/releases/california-academy-of-sciences-reveals-age-of-world’s-oldest-living-aquarium-fish)
+[^a90_jos2]: [Gray News via WFSB, 14 December 2026](https://www.wfsb.com/2026/12/14/jonathan-tortoise-worlds-oldest-living-land-animal-has-reached-new-birthday-milestone/?outputType=amp)
+[^a90_lf]: [California Academy of Sciences, 2023](https://www.calacademy.org/press/releases/california-academy-of-sciences-reveals-age-of-world%E2%80%99s-oldest-living-aquarium-fish)
 [^hb90_1]: J. R. R. Tolkien, *The Lord of the Rings*, Book I, chapter 1, “A Long-expected Party”
 [^hb90_2]: [Pau Casals Museum: Pablo Casals and the United Nations](https://paucasals.org/en/pablo-casals-and-the-united-nations)
 [^hb90_3]: [Governor-General of Australia: Receiving an anniversary message](https://www.gg.gov.au/about-governor-general/receiving-anniversary-message-governor-general)

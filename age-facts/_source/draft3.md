@@ -88,6 +88,10 @@ A newborn is built for the first big job: getting used to air. With the first br
 
 The skeleton is still mostly soft. There are about 275 to 300 bones and bone pieces,[^nb2] and the skull is made of separate plates with soft spots between them, so the head can squeeze through at birth.[^nb13] Newborns see best at about 20 to 30 cm, roughly the distance to your face during a feed.[^nb14]
 
+### What’s happening in the brain
+
+Much of what a newborn does runs on autopilot: reflexes like the grasp and the startle are handled low down, in the spinal cord and the brainstem, rather than by the thinking parts of the brain.[^bnewborn0_1] Meanwhile, the brain is starting its great after-birth project: making far more connections than it will keep, then trimming them back based on experience.[^bnewborn0_2]
+
 ### Meanwhile, in the newborn weeks…
 
 - A giraffe calf is born by falling more than 2 metres onto the ground, because its mother gives birth standing up. Soon after, it’s up on its wobbly legs.[^nb16]
@@ -99,6 +103,7 @@ The skeleton is still mostly soft. There are about 275 to 300 bones and bone pie
 ### Try this
 
 - *Tiny grip.* Put your finger in their palm and feel them hold on. It’s called the palmar grasp reflex, and newborns hold on tightly without thinking about it. It usually fades by about 5 to 6 months, as your baby learns to reach and grab on purpose.[^nb20]
+    - Why it helps: That firm grip is a spinal reflex: a short loop that doesn’t need the thinking parts of the brain. When you press your baby’s palm, sensory nerves carry the signal up the arm to the spinal cord. There, nerve cells pass it straight across to motor nerves, which carry a signal back down the arm to the finger muscles, and the fingers close. As your finger pulls a little, the stretched finger muscles send a second signal that makes the grip cling tighter.[^bnewborn0_1] Textbooks use the knee-jerk reflex as the classic example of this kind of loop: sensory nerve in, spinal cord, motor nerve out.[^bnewborn0_3] The grasp happens too fast for a long trip up to the brain and back. The brain’s movement areas do keep watch from above, though, sending signals down the spinal cord that hold the reflex in check.[^bnewborn0_1] As your baby’s brain builds stronger links to the muscles, reaching and grabbing become something they do on purpose, and the reflex fades. Each week, the grip is a little window on that handover.[^bnewborn0_4]
 - *Hip wiggle.* With your baby awake on their tummy, gently stroke down one side of their back, about a finger-width from the spine, from shoulder to bottom. Their body may curve and their hip swing up towards your finger, like a little dance. Then try the other side. It’s called the Galant reflex, and it usually fades by 4 to 6 months as the brain takes over. It won’t happen every time, so just try again another day.[^nb20]
 - *Toe fan.* Gently stroke up the sole of their foot. The big toe may point up while the other toes fan out. It’s called the Babinski reflex, after the French doctor Joseph Babinski, who described it in 1896. It usually fades by about age 2, as the nerves from the brain to the legs mature. Adults’ toes curl down instead![^nb21]
 
@@ -125,7 +130,7 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
 [^nb8]: [Eustachian tube in children, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9395912/)
 [^nb9]: [DeCasper & Fifer 1980, Science](https://pubmed.ncbi.nlm.nih.gov/7375928/)
 [^nb9s2]: [Winberg & Porter 1998, Acta Paediatrica](https://pubmed.ncbi.nlm.nih.gov/9510439/)
-[^nb4b]: [Fantz 1963, Science](https://pubmed.ncbi.nlm.nih.gov/17788054/); [Hamer 2016, American Scientist: the visual world of infants](https://www.ski.org/sites/default/files/publications/hameramersci2016-03final.pdf)
+[^nb4b]: [Fantz 1963, Science](https://pubmed.ncbi.nlm.nih.gov/17788054/); [Hamer 2016, American Scientist: the visual world of infants](https://doi.org/10.1511/2016.119.96)
 [^nb5b]: [HealthyChildren (American Academy of Pediatrics): what colour will my baby’s eyes be?](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Eye-Color.aspx); [Pregnancy, Birth and Baby: newborn head to toe](https://www.pregnancybirthbaby.org.au/babies/health-and-wellbeing/your-newborn-babys-health-head-to-toe)
 [^nb5bs2]: [Ludwig et al. 2016, Acta Ophthalmologica](https://pubmed.ncbi.nlm.nih.gov/27061128/)
 [^nb5bs3]: [Pregnancy, Birth and Baby: newborn head to toe](https://www.pregnancybirthbaby.org.au/babies/health-and-wellbeing/your-newborn-babys-health-head-to-toe)
@@ -141,6 +146,10 @@ Welcome, little one! This page celebrates your baby, and it isn’t a checklist.
 [^nb20]: [StatPearls: Primitive reflexes](https://www.ncbi.nlm.nih.gov/books/NBK554606/); [MedlinePlus: infant reflexes](https://medlineplus.gov/ency/article/003292.htm)
 [^nb21]: [MedlinePlus: Babinski reflex](https://medlineplus.gov/ency/article/003294.htm); [StatPearls (US National Library of Medicine): Babinski reflex](https://www.ncbi.nlm.nih.gov/books/NBK519009/)
 [^sp1]: [NASA: where are Voyager 1 and 2 now?](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)
+[^bnewborn0_1]: [Futagi, Toribe & Suzuki 2012, International Journal of Pediatrics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944/)
+[^bnewborn0_2]: [Stiles & Jernigan 2010, Neuropsychology Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC2989000/)
+[^bnewborn0_4]: [StatPearls: primitive reflexes](https://www.ncbi.nlm.nih.gov/books/NBK554606/)
+[^bnewborn0_3]: [Purves et al., Neuroscience (textbook, 2nd ed.), “Neural circuits”, NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK11154/)
 
 ## 1 month
 
@@ -170,6 +179,10 @@ At 1 month, babies are very short-sighted, seeing best at about 20 to 30 cm.[^m1
 
 Many newborn reflexes are still going strong, such as gripping a finger and fanning the toes.[^m1_8] Real tears are on their way,[^m1_5] and sleep is still light, with lots of active (REM) sleep, which is important for brain development.[^m1_9]
 
+### What’s happening in the brain
+
+In the first 2 to 3 years, white matter, the brain’s wiring, develops fast, as nerve fibres gain their fatty coating of myelin and pack more tightly together.[^b1m_1] Vision is one of the systems catching up quickest: smooth eye-tracking improves most between about 2 and 3 months.[^b1m_2]
+
 ### Meanwhile, at 1 month…
 
 - Dolphin and killer whale mothers and their calves barely sleep in the usual way for the whole first month after birth.[^m1_10]
@@ -179,6 +192,7 @@ Many newborn reflexes are still going strong, such as gripping a finger and fann
 ### Try this
 
 - *Jumpy eyes.* Move a bright toy slowly sideways about 25 cm from their face. Watch for little jumps at first. Try again every week or two and see the following get smoother.[^m1_2]
+    - Why it helps: Following a moving toy smoothly is a skill that takes time to develop. In a Swedish study, babies’ eye-tracking got smoother with age, especially up to 3 months. By 5 months, their eyes were even slightly ahead of a swinging toy, as if predicting where it would go next. Checking every week or two lets you watch that skill arrive.[^b1m_2]
 
 ### Further reading
 
@@ -208,6 +222,8 @@ Happy 1 month! This page celebrates your baby, and it isn’t a checklist. For d
 [^m1_10]: [Lyamin et al. 2005, Nature (UCLA summary)](https://teams.semel.ucla.edu/sleep-research/publication/animal-behaviour-continuous-activity-cetaceans-after-birth)
 [^m1_11]: [Guinness World Records: shortest lactation period](https://www.guinnessworldrecords.com/world-records/shortest-lactation-period)
 [^sp2]: [NASA: Moon phases](https://science.nasa.gov/moon/moon-phases/)
+[^b1m_1]: [Lebel & Deoni 2018, “The development of brain white matter microstructure”, NeuroImage](https://pmc.ncbi.nlm.nih.gov/articles/PMC6030512/)
+[^b1m_2]: [von Hofsten & Rosander 1997, Vision Research](https://pubmed.ncbi.nlm.nih.gov/9274766/)
 
 ## 2 months
 
@@ -243,6 +259,10 @@ At 2 months, a baby’s senses are starting to work together. Eyes are beginning
 
 The body is changing quickly too. The soft spot at the back of the skull is usually closing,[^m2_4] the stepping reflex is fading,[^m2_5] and the blood is slowly switching from the fetal kind of haemoglobin, which was built for life in the womb, to the adult kind, which suits breathing air. Along the way, the number of red blood cells takes a normal dip.[^m2_7]
 
+### What’s happening in the brain
+
+Brains are built from the bottom up: simple connections form first, and more complex circuits build on them.[^b2m_1] Synapses are forming quickly now and will keep forming fast through the first 2 to 3 years.[^b2m_2]
+
 ### Meanwhile, at 2 months…
 
 - Giant panda cubs are born with their eyes closed. They start to open at about 6 weeks and are fully open at around 8 weeks.[^m2_8]
@@ -253,6 +273,7 @@ The body is changing quickly too. The soft spot at the back of the skull is usua
 ### Try this
 
 - *Chat and pause.* Talk to your baby, then pause as if waiting for a reply. You may get a coo back.[^m2_10]
+    - Why it helps: Harvard’s Center on the Developing Child calls this back-and-forth “serve and return”. Your baby coos or looks (the serve), and you respond (the return). It says these exchanges help build and strengthen connections in a baby’s brain, especially for communication and social skills.[^b2m_3] Connections that get used often are the ones the brain strengthens.[^b2m_1]
 - *Spot the fencing pose.* When your baby is lying on their back and turns their head to one side, watch their arms. The arm on that side may stretch out while the other bends, like a fencer. Doctors call it the tonic neck reflex, and it usually fades at about 5 to 7 months.[^m2_fp]
 
 ### Further reading
@@ -284,6 +305,9 @@ Happy 2 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m2_fp]: [HealthyChildren (AAP): newborn reflexes](https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx); [Futagi et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944)
 [^m2_10]: [Raising Children Network: turn-taking and talking games](https://raisingchildren.net.au/guides/activity-guides/thinking-and-brain-games/turn-taking-talking-games-for-babies-toddlers)
 [^sp3]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/); [NASA: Sun facts](https://science.nasa.gov/sun/facts/)
+[^b2m_1]: [Harvard Center on the Developing Child: brain architecture](https://developingchild.harvard.edu/key-concepts/brain-architecture/)
+[^b2m_2]: [Lebel & Deoni 2018, NeuroImage](https://pmc.ncbi.nlm.nih.gov/articles/PMC6030512/)
+[^b2m_3]: [Harvard Center on the Developing Child: serve and return](https://developingchild.harvard.edu/key-concepts/serve-and-return/)
 
 ## 3 months
 
@@ -317,6 +341,10 @@ At 3 months, a baby is becoming wonderfully social. Smiles turn into chuckles, a
 
 Their thinking is growing fast too. Babies this age won’t search for a hidden toy yet, but in experiments they look surprised when a hidden toy doesn’t come back. This suggests they already have some idea that hidden things still exist, though researchers still debate how much.[^m3_4][^m3_4b] Their eyes are now following things much more smoothly.[^m3_6] By about 3 months, they can see the full range of colours, though less vividly than adults.[^m3_7]
 
+### What’s happening in the brain
+
+In the hearing part of the cortex, the number of synapses peaks at about 3 months.[^b3m_1] Babies’ brains are also little prediction machines. In a 2026 study, newborns just a day or two old learned that a voice saying “ba” came just before a flash of light. When the light was then left out, the visual part of their brain still responded, as if expecting it.[^b3m_2]
+
 ### Meanwhile, at 3 months…
 
 - Lion cubs start eating meat at about 3 months, though they keep drinking milk until about 6 months.[^m3_8]
@@ -327,6 +355,7 @@ Their thinking is growing fast too. Babies this age won’t search for a hidden 
 ### Try this
 
 - *Peekaboo.* Hide your face behind your hands, then pop out with a smile and a “boo!” Watch for the moment they start to expect you.[^m3_9]
+    - Why it helps: Peekaboo is a game of prediction: hide, wait, surprise! In a study of 6-month-olds, once babies had learned that a sound meant a picture was coming, the visual part of the brain reacted even when the picture didn’t appear. When your baby starts to grin before you pop out, you’re seeing that expectation at work.[^b3m_3]
 - *Nails on the go.* A tip from parents: try trimming your baby’s nails while they’re in a front-facing carrier. They wriggle less, and you can walk around outside to distract them. It’s a parent tip rather than something from research.
 
 ### Looking for milestones?
@@ -351,7 +380,9 @@ Happy 3 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m3_8b]: [Wildlife Victoria (Victorian Government): flying-foxes](https://www.wildlife.vic.gov.au/our-wildlife/flying-foxes); [Department for Environment and Water (SA): grey-headed flying foxes](https://www.environment.sa.gov.au/topics/animals-and-plants/living-with-wildlife/grey-headed-flying-foxes)
 [^m3_9]: [Raising Children Network: turn-taking and talking games](https://raisingchildren.net.au/guides/activity-guides/thinking-and-brain-games/turn-taking-talking-games-for-babies-toddlers)
 [^sp4]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
-
+[^b3m_1]: [Huttenlocher & Dabholkar 1997, Journal of Comparative Neurology](https://pubmed.ncbi.nlm.nih.gov/9336221/)
+[^b3m_2]: [Xiao, Robertson & Emberson 2026, Developmental Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC12750968/)
+[^b3m_3]: [Emberson, Richards & Aslin 2015, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC4534272/)
 
 ## 4 months
 
@@ -389,6 +420,10 @@ The senses are maturing quickly. They can see the full range of colours, though 
 
 Several newborn reflexes are fading as the thinking parts of the brain take over: the rooting reflex is usually gone by about 4 months,[^7] and the hip-wiggle (Galant) reflex by 4 to 6 months.[^8] Babble is picking up consonants,[^9] and sleep is slowly changing too: newborns sleep for an hour or two at a time, day or night, and by 4 to 6 months many babies are starting to tell day from night.[^4m_sl] Total sleep is slowly dropping too: from about 16 to 17 hours a day as a newborn to about 13 to 14 hours by 6 months, with longer stretches.[^4m_sl2] Your baby is waking up to the world.
 
+### What’s happening in the brain
+
+The cerebellum, at the back of the brain, helps with balance and smooth, well-timed movement. In an MRI study, it more than tripled in size in the first year, growing faster than the rest of the brain.[^b4m_1] It’s thought to work by predicting what a movement will do, then correcting the mismatch.[^b4m_2]
+
 ### Meanwhile, at 4 months…
 
 - Polar bear cubs are born weighing about 600 g. By 3 months, they weigh 10 to 12 kg: about 20 times their birth weight in 12 weeks. They leave the den at 3 to 4 months, so a polar bear’s “4 months” is their first look at the world.[^17]
@@ -402,6 +437,8 @@ Several newborn reflexes are fading as the thinking parts of the brain take over
 
 - *Coo conversation.* When your baby coos, coo back, then pause. You may get another coo, and before long you’re taking turns.[^19]
 - *Foot tickle.* Gently touch one of your baby’s feet and see which foot moves. Then, if they’re happy to, cross their legs and try again. At 4 months, many babies still get it right.[^13]
+- *Face-to-face tummy time.* While your baby is awake and you're right there, lie on the floor facing them while they're on their tummy, or pop them tummy-down on your chest. Your face is the best toy in the room.
+    - Why it helps: Pushing up, turning to look at you and wriggling give the brain lots of movement practice. A 2020 review of 16 studies found tummy time was linked with better gross motor skills, with rolling, crawling and moving around on the tummy, and with a lower chance of the back of the head becoming flat.[^b4m_3] A 2024 review found that less tummy time was one of the risk factors for a flat spot on one side of the back of the head.[^b4m_4] Time on the tummy is a fun way to give all that growing movement machinery something to do.[^b4m_3]
 
 ### Looking for milestones?
 
@@ -438,7 +475,7 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^4m_sg]: [Petitto et al. 2004, Cognition](https://mx0.psych.mcgill.ca/labs/mcl/pdf/cognition_2004.pdf)
 
 [^13]: [Begum Ali, Spence & Bremner 2015, Current Biology](https://pubmed.ncbi.nlm.nih.gov/26485368/)
-[^4m_ft]: [Begum Ali, Spence & Bremner 2015, Current Biology (full text)](https://eprints-gro.gold.ac.uk/17710/1/BegumAliSpenceBremner_GRO.pdf)
+[^4m_ft]: [Begum Ali, Spence & Bremner 2015, Current Biology (full text)](https://research.gold.ac.uk/id/eprint/17710/1/BegumAliSpenceBremner_GRO.pdf)
 [^4m_hd]: [Rigato et al. 2014, Current Biology](https://pubmed.ncbi.nlm.nih.gov/24856214/)
 
 [^14]: [Salt taste review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622771/)
@@ -466,6 +503,10 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^4m_sl]: [MSD Manual (consumer version): sleeping in newborns and infants](https://www.msdmanuals.com/home/children-s-health-issues/care-of-newborns-and-infants/sleeping-in-newborns-and-infants); [Gilchrist, Aylward & Laine 2025, Frontiers in Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC12075199/)
 [^4m_sl2]: [O’Connor et al. 2026, “Sleep and infant development in the first year”, Pediatric Research](https://link.springer.com/article/10.1038/s41390-026-04780-4)
 [^4m_pl]: [Australian Museum: platypus](https://australian.museum/learn/animals/mammals/platypus/); [Queensland Government: platypus](https://www.qld.gov.au/environment/plants-animals/animals/discovering-wildlife/platypus)
+[^b4m_1]: [Knickmeyer et al. 2008, Journal of Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC2884385/)
+[^b4m_2]: [Wolpert, Miall & Kawato 1998, “Internal models in the cerebellum”, Trends in Cognitive Sciences](https://pubmed.ncbi.nlm.nih.gov/21227230/)
+[^b4m_3]: [Hewitt et al. 2020, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/32371428/)
+[^b4m_4]: [Hillyar et al. 2024, “Assessing the evidence for nonobstetric risk factors for deformational plagiocephaly”, Interactive Journal of Medical Research](https://pmc.ncbi.nlm.nih.gov/articles/PMC11447428/)
 
 ## 5 months
 
@@ -496,6 +537,10 @@ At 5 months, many babies are reaching, grabbing and rolling, and finding their f
 
 Sound is a big part of their world. They pick out their own name,[^m5_1] they wiggle to music,[^m5_3] and their babble is full of new sounds. Several newborn reflexes, like the hand grip and the fencing pose, are fading as the baby takes control.[^m5_4][^m5_5]
 
+### What’s happening in the brain
+
+In a baby’s brain, hearing and movement are closely linked. In the 2005 bouncing study, the effect still worked when babies were blindfolded, so it wasn’t about what they saw. The researchers think it shows an early link between hearing and the balance system in the inner ear.[^b5m_1]
+
 ### Meanwhile, at 5 months…
 
 - A koala joey spends its first months tucked inside its mother’s pouch. At about 22 weeks, around 5 months, its eyes open and it starts to peep out.[^m5_7]
@@ -507,6 +552,7 @@ Sound is a big part of their world. They pick out their own name,[^m5_1] they wi
 
 - *Silly nose.* Squish and roll a soft red foam ball (a squishy foam clown nose is perfect). Then pop it on your nose with a straight face. Keep the ball out of little mouths afterwards.[^m5_2]
 - *Dance party.* Put on some music, then just talk for a bit. Which one gets more wiggles?[^m5_3]
+    - Why it helps: Pick your baby up while you’re listening to music and bounce or sway to the beat together. They will feel the rhythm through movement as well as hearing it. That’s exactly what the bouncing study found helps shape how babies hear rhythm.[^b5m_1]
 
 ### Further reading
 
@@ -533,6 +579,8 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m5_8]: [Australian Antarctic Program: emperor penguin breeding cycle](https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/)
 [^m5_7]: [Australian Koala Foundation: koala life cycle](https://savethekoala.com/about-koalas/life-cycle-koala/)
 [^sp6]: [NASA: space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/)
+[^b5m_1]: [Phillips-Silver & Trainor 2005, Science](https://pubmed.ncbi.nlm.nih.gov/15933193/)
+[^b5m_2]: [Zentner & Eerola 2010, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC2851927/)
 
 ## 6 months
 
@@ -545,7 +593,6 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
 - At 6 months, babies in one US study already knew “Mommy” and “Daddy”: they looked at a video of the right parent when they heard the word.[^m6_1]
     - They didn’t look at the video of another man or woman, so the words seemed to mean *their* mum and dad.[^m6_1]
     - In a later study, 6-month-olds also linked the words “hand” and “feet” to pictures of hands and feet.[^m6_1b]
-    - Another research team found the same kind of early understanding in 6- to 9-month-olds, for everyday words like foods and body parts (see the next fact).[^m6_2]
 - From about 6 months, babies understand some everyday words, like the names of foods and body parts.
     - Parents named one of two pictures while their baby sat on their lap, and an eye tracker recorded where the baby looked. Babies from 6 to 9 months looked at the named picture. Nobody had taught them these words in the lab: they had picked them up from everyday life.[^m6_2]
 - 6-month-olds can tell individual monkeys apart by their faces. By 9 months, like adults, most babies can’t.[^m6_3]
@@ -572,6 +619,10 @@ Around 6 months, many babies are ready to start solid food.[^m6_7] The iron a ba
 
 Language is quietly racing ahead. Babies babble in syllables,[^m6_4] and they understand more than they can say, including some everyday words.[^m6_2] Their brain is also tuning in to the faces and sounds around them.[^m6_3] Many babies are learning to sit on their own. In a large WHO study, babies first sat without support anywhere between about 4 and 9 months, usually a few months before crawling, for those who crawl.[^m6_8]
 
+### What’s happening in the brain
+
+The brain keeps a map of the body. In an EEG study of 2-month-olds, a touch on the hand, the foot and the lip each produced a different brain response.[^b6m_1] In a brain-scanning study of 7-month-olds, a touch on the hand or foot lit up the matching part of the brain’s touch area. Just watching someone else’s hand or foot being touched also activated the baby’s own touch area a little.[^b6m_2]
+
 ### Meanwhile, at 6 months…
 
 - Baby greater sac-winged bats babble, just like human babies. Their babble shares features with ours, including repeated syllables a bit like “ba ba ba”, and a pup may babble for up to 40 minutes at a time.[^m6_9]
@@ -592,6 +643,7 @@ Language is quietly racing ahead. Babies babble in syllables,[^m6_4] and they un
     - A 2014 review of the research found that baby signing doesn’t get in the way of normal development.[^m6_sg3] Some early studies found signing babies were a little ahead with words,[^m6_sg4] but later, more careful studies haven’t found a clear difference either way.[^m6_sg3]
     - One clear plus: signs can help you understand what your baby wants before they can say it, and in the 2013 study, signing parents became more responsive to their babies’ cues.[^m6_sg2]
 - *Hands and feet.* When you’re changing or dressing your baby, name the body part you’re touching: “Here’s your hand. Here are your feet!”[^m6_1b]
+    - Why it helps: Your baby’s brain can already tell where on their body a touch lands.[^b6m_2] Naming the part as you touch it is a simple way to put a word to that feeling.
 
 ### Further reading
 
@@ -634,6 +686,8 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m6_al4]: [PreventADALL 7-year follow-up, Lancet Child & Adolescent Health](https://pubmed.ncbi.nlm.nih.gov/43039015/)
 [^m6_al5]: [Gabryszewski et al. 2025, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/41110838/)
 [^sp7]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^b6m_1]: [Meltzoff, Saby & Marshall 2019, “Neural representations of the body in 60-day-old human infants”, Developmental Science](https://pubmed.ncbi.nlm.nih.gov/29938877/)
+[^b6m_2]: [Meltzoff et al. 2018, Developmental Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC6045975/)
 
 ## 7 months
 
@@ -655,7 +709,7 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
     - In a series of experiments, babies learned a trick: kicking to make a mobile move, or pressing a lever to make a toy train go. At 2 months, they remembered the trick for a day or two. By 6 months, they remembered it for about 2 weeks, and the older they were, the longer it lasted.[^m7_9][^m7_9b]
     - In another study, 6-month-olds watched a grown-up take a mitten off a puppet. A day later, many of them copied it.[^m7_10]
 - Around this age, many babies start to get upset when a favourite person leaves the room.[^m7_11]
-    - This is linked to memory. Babies now know their favourite people well and can keep them in mind when they’re out of sight, so they notice when someone has gone.[^m7_11] A 1974 study found early signs of a link: babies who better understood that hidden things still exist tended to protest more when a parent left.[^m7_12]
+    - This is linked to memory. Babies now know their favourite people well and can keep them in mind when they’re out of sight, so they notice when someone has gone.[^m7_11] A 1974 study in Guatemala found early signs of a link: babies who better understood that hidden things still exist tended to protest more when a parent left.[^m7_12]
     - Separation anxiety often peaks somewhere between about 14 and 18 months, then gradually eases.[^m7_11]
 
 ### About this age
@@ -663,6 +717,10 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
 At 7 months, babies are starting to explore. They may like to look closely at things, bang them together, or drop them to see what happens.[^m7_6]
 
 Their memory and feelings are growing. Many babies get upset when a favourite person leaves, which is called separation anxiety. It’s a normal sign that they know who their special people are.[^m7_5] Their babble is getting more varied too, with voices or hands.[^m7_3]
+
+### What’s happening in the brain
+
+The two halves of the brain are joined by a thick bridge of nerve fibres called the corpus callosum. It’s one main bridge, not many: a curved band deep in the middle of the brain, running from front to back between the two halves, made of about 200 million nerve fibres. Different parts of the band link matching areas on each side: the front part joins the two frontal lobes, and the back part joins the two vision areas. A few much smaller bridges exist too.[^b7m_1] In an MRI study of people from 1 month to 25 years old, it grew fastest in the first few years of life.[^b7m_2]
 
 ### Meanwhile, at 7 months…
 
@@ -672,6 +730,8 @@ Their memory and feelings are growing. Many babies get upset when a favourite pe
 ### Try this
 
 - *Copy the babble.* When your baby babbles, with voice or hands, copy them back and wait for their turn.[^m7_8]
+- *Reach across.* Hold a big, soft ball out in front of your baby, a little towards one shoulder. Do they reach with the nearest hand, both hands, or across their body? Try a small ball too, and see if it changes.
+    - Why it helps: Reaching across the middle of the body, which therapists call “crossing the midline”, develops naturally in play. In a Dutch study that followed babies from 3 to 6 months, reaches across the body became more common with age. Most happened when babies used two hands to grab a big ball. The researchers concluded it depends on the situation, like the size of the toy, and not just on the brain maturing.[^b7m_3]
 
 ### Further reading
 
@@ -698,6 +758,9 @@ Happy 7 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m7_7]: [Australian Koala Foundation: koala life cycle](https://savethekoala.com/about-koalas/life-cycle-koala/)
 [^m7_8]: [Raising Children Network: how communication develops](https://raisingchildren.net.au/babies/connecting-communicating/communicating/talking-with-babies-toddlers)
 [^sp8]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^b7m_2]: [Tanaka-Arakawa et al. 2015, PLOS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC4366394/)
+[^b7m_3]: [van Hof, van der Kamp & Savelsbergh 2002, Child Development](https://pubmed.ncbi.nlm.nih.gov/12361305/)
+[^b7m_1]: [StatPearls: Neuroanatomy, Corpus Callosum](https://www.ncbi.nlm.nih.gov/books/NBK448209/)
 
 ## 8 months
 
@@ -728,9 +791,13 @@ Happy 7 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ### About this age
 
-At 8 months, babies are learning to find things that have been hidden. They look for things they’ve dropped, and they try to find toys after seeing them hidden.[^m8_7] Their brain is having a growth spurt, including in the frontal lobes, just behind the forehead, which help babies keep things in mind. Connections between brain cells there keep multiplying until after the first birthday.[^m8_10] Brain recordings show frontal activity changing as babies get better at finding hidden toys.[^m8_11][^m8_11b] With a stronger memory, they may form stronger attachments to favourite people, toys and objects.[^m8_8]
+At 8 months, babies are learning to find things that have been hidden. They look for things they’ve dropped, and they try to find toys after seeing them hidden.[^m8_7] With a stronger memory, they may form stronger attachments to favourite people, toys and objects.[^m8_8]
 
 They’re also working out how language is built: where words start and stop,[^m8_1] and which sounds and faces belong to the languages around them.[^m8_3] Their babble starts to have the tune of real speech.[^m8_5]
+
+### What’s happening in the brain
+
+The front of the brain, the prefrontal cortex, is involved in working memory: keeping something in mind for a few seconds, like where a toy went after it was hidden. It’s busy wiring up: synapses there keep increasing until sometime after 15 months.[^b8m_1] In an EEG study of babies from 7 to 12 months, those who got better at finding a hidden toy after longer and longer waits also showed changes in brain activity at the front of the head.[^b8m_2]
 
 ### Meanwhile, at 8 months…
 
@@ -744,6 +811,7 @@ They’re also working out how language is built: where words start and stop,[^m
 ### Try this
 
 - *Where did it go?* Hide a toy under a cloth while they watch. Some babies lose interest; others lift the cloth with great pride.[^m8_7]
+    - Why it helps: To find the toy, your baby has to remember where it went while it’s out of sight. This is one of the first jobs the front of the brain takes on, in the second half of the first year. If your baby finds it easily, make the wait a little longer. Hide the toy, say “Where did it go? One, two, three…”, then let them look. Next time, count a little higher. Finding toys after longer and longer waits is exactly what babies got better at across the second half of the first year.[^b8m_2]
 
 ### Looking for milestones?
 
@@ -776,6 +844,8 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m8_wb]: [Taronga Zoo: wombat joey announcement](https://taronga.org.au/about/newsroom/media-releases/wombat-joey-announcement)
 [^m8_wb2]: [Australian Museum: bare-nosed wombat](https://australian.museum/learn/animals/mammals/bare-nosed-wombat/)
 [^sp9]: [NASA Goddard: measuring the Moon’s distance](https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html)
+[^b8m_1]: [Huttenlocher & Dabholkar 1997, Journal of Comparative Neurology](https://pubmed.ncbi.nlm.nih.gov/9336221/)
+[^b8m_2]: [Bell & Fox 1992, Child Development](https://pubmed.ncbi.nlm.nih.gov/1446545/)
 
 ## 9 months
 
@@ -801,6 +871,10 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 Around 9 months, many babies are crawling, pulling up to stand, and maybe walking while holding on.[^m9_4] Their babble is getting closer to words, and some babies say “mama” or “dada” and know what they mean.[^m9_4] Babies learning sign language often have the sign for “milk” among their first signs, at around this age.[^m9_mk]
 
 Babies this age are also strong social learners. They copy what they see, even a day later,[^m9_3] they tease,[^m9_2] and they learn language best from people who talk with them.[^m9_1] Worry about strangers or being apart from you is common now, and it’s a typical part of development.[^m9_6]
+
+### What’s happening in the brain
+
+Listening to speech isn’t just a job for the hearing areas. In a brain-scanning study, 7-month-olds listening to speech sounds also activated areas that plan speech movements, including Broca’s area and the cerebellum. By 11 to 12 months, those areas responded differently to sounds from their own language and sounds from another, much as adults’ do.[^b9m_1]
 
 ### Meanwhile, at 9 months…
 
@@ -834,6 +908,9 @@ Happy 9 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m9_8c]: [Elmlinger et al. 2023, Developmental Science](https://pubmed.ncbi.nlm.nih.gov/35737680/)
 [^m9_mk]: [Caselli, Lieberman & Pyers 2020, Behavior Research Methods](https://doi.org/10.3758/s13428-020-01376-6)
 [^sp10]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^b9m_1]: [Kuhl et al. 2014, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC4128155/)
+[^b9m_2]: [Goldstein, King & West 2003, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC164707/)
+[^b9m_3]: [Harvard Center on the Developing Child: serve and return](https://developingchild.harvard.edu/key-concepts/serve-and-return/)
 
 ## 10 months
 
@@ -860,6 +937,10 @@ At 10 months, babies are very interested in conversations. They babble and copy 
 
 They love finding hidden toys, looking at picture books and bouncing to music.[^m10_5] They like it when you show them how things work, like putting a lid on a container, and they may stand alone for a few seconds.[^m10_5]
 
+### What’s happening in the brain
+
+Between 6 and 12 months, babies get better at telling apart the sounds of their own language(s), and worse at sounds their languages don’t use. In a study in the USA and Japan, 10- to 12-month-olds were better at English “r” and “l” if they were growing up with English. Babies growing up with Japanese were worse at telling “r” and “l” apart at 10 to 12 months than they had been at 6 to 8 months. The researchers call this the brain “committing” to its native language.[^b10m_1]
+
 ### Meanwhile, at 10 months…
 
 - A baby bare-nosed wombat grows in its mother’s pouch for 6 to 10 months. So at 10 months, some wombat joeys are just climbing out for good.[^m10_6]
@@ -868,7 +949,8 @@ They love finding hidden toys, looking at picture books and bouncing to music.[^
 
 ### Try this
 
-- *Name the people.* Point to family members and say (or sign) their names. Babies often understand words long before they say them.[^m10_4]
+- *Name the people.* Point to family members and say (or sign) their names, and see who your baby looks at.[^m10_4]
+    - Why it helps: Real people make the best teachers for the brain’s language tuning. In a study using Mandarin, American 9-month-olds kept their ear for Mandarin speech sounds after play sessions with a live Mandarin speaker, but not after watching the same speaker on video.[^b10m_2] Naming the people around them, face to face, gives your baby exactly that kind of live, social language. And people’s names are some of the first words babies understand. In a US study, 6-month-olds looked at a video of their own mother when they heard “mommy”, and their own father when they heard “daddy”. With videos of other people’s parents, the words made no difference.[^b10m_3] A 2012 study found that 6- to 9-month-olds already understand many everyday words, like names for foods and body parts.[^b10m_4]
 
 ### Looking for milestones?
 
@@ -886,6 +968,10 @@ Happy 10 months! This page celebrates your baby, and it isn’t a checklist. For
 [^m10_5]: [Raising Children Network: 10 to 11 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/10-11-months)
 [^m10_6]: [Australian Museum: bare-nosed wombat](https://australian.museum/learn/animals/mammals/bare-nosed-wombat/)
 [^sp11]: [NASA: Sun facts](https://science.nasa.gov/sun/facts/)
+[^b10m_1]: [Kuhl et al. 2006, Developmental Science](https://pubmed.ncbi.nlm.nih.gov/16472309/)
+[^b10m_2]: [Kuhl, Tsao & Liu 2003, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC166444/)
+[^b10m_3]: [Tincoff & Jusczyk 1999, “Some beginnings of word comprehension in 6-month-olds”, Psychological Science](https://doi.org/10.1111/1467-9280.00127)
+[^b10m_4]: [Bergelson & Swingley 2012, “At 6–9 months, human infants know the meanings of many common nouns”, PNAS](https://pubmed.ncbi.nlm.nih.gov/22331874/)
 
 ## 11 months
 
@@ -912,6 +998,10 @@ At 11 months, babies communicate in many ways: pointing, nodding, waving, grunti
 
 Play is how babies learn. They look at, shake, bang, throw, drop and poke things,[^m11_4] and they pay special attention to things that surprise them.[^m11_1]
 
+### What’s happening in the brain
+
+Grey matter, where neuron cell bodies and synapses sit, more than doubled in volume in the first year in one MRI study. It’s the main driver of the brain’s growth in this period.[^b11m_1] Social understanding is growing too: between 9 and 11 months, babies start to follow your gaze only when your eyes are open, as if they know you’re looking at something.[^b11m_2]
+
 ### Meanwhile, at 11 months…
 
 - A humpback whale is pregnant for about 11 to 12 months. Her calf is born 4 to 5 metres long and weighs about 2 tonnes.
@@ -922,6 +1012,7 @@ Play is how babies learn. They look at, shake, bang, throw, drop and poke things
 
 - *Sign it.* Pick one thing your baby loves, like milk, and make its sign every time you offer it. You can look up Auslan signs on [Auslan Signbank](https://www.auslan.org.au/).[^m11_6]
 - *Point and look.* Point at something interesting, like a bird or a bus, say what it is, and see if your baby looks where you point.[^m11_4]
+    - Why it helps: Looking where someone else looks is a foundation for learning words. In a US study, babies who followed gaze more at 10 to 11 months had bigger vocabularies at 18 months.[^b11m_2] In another study, Deaf babies of Deaf parents who signed with them followed gaze even better than hearing babies. It’s a reminder that this is about shared attention, not only sound.[^b11m_3]
 
 ### Looking for milestones?
 
@@ -937,6 +1028,9 @@ Happy 11 months! This page celebrates your baby, and it isn’t a checklist. For
 [^m11_5]: [NSW Government: humpback whale](https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/marine-mammals/whales/humpback-whale); [Queensland Government: whales](https://www.qld.gov.au/environment/plants-animals/animals/discovering-wildlife/whales)
 [^m11_6]: [Caselli, Lieberman & Pyers 2020](https://sites.bu.edu/lavalab/files/2020/05/Caselli-Lieberman-Pyers-2020.pdf); [Auslan Signbank](https://www.auslan.org.au/)
 [^sp12]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^b11m_1]: [Knickmeyer et al. 2008, Journal of Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC2884385/)
+[^b11m_2]: [Brooks & Meltzoff 2005, Developmental Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC3640988/)
+[^b11m_3]: [Brooks, Singleton & Meltzoff 2020, Developmental Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC7028450/)
 
 ## 12 months
 
@@ -963,6 +1057,10 @@ At 12 months, many babies are standing, cruising along the furniture or taking f
 
 From 12 months, cow’s milk can be a drink. Too much can crowd out iron-rich food, so the Royal Children’s Hospital suggests less than 500 mL a day.[^m12_7] Many babies are saying a word or two, or signing, and understanding many more.[^m12_3]
 
+### What’s happening in the brain
+
+The cerebellum, the brain’s movement-timing centre, grew much faster in the first year than the brain as a whole: it more than tripled in size, while the whole brain roughly doubled.[^b12m_1] One leading idea is that it predicts what each movement will do, compares that with what actually happens, and uses the difference to fine-tune the next try.[^b12m_2]
+
 ### Meanwhile, at 12 months…
 
 - Koala joeys stay with their mothers for about a year. From 12 months onwards, they head off to find a home of their own.[^m12_8]
@@ -971,6 +1069,7 @@ From 12 months, cow’s milk can be a drink. Too much can crowd out iron-rich fo
 ### Try this
 
 - *Count the tumbles.* Next time your new walker is playing, count the wobbles and bumps for 5 minutes. Then marvel that they keep going.[^m12_1]
+    - Why it helps: Every wobble is information. Each tumble gives the cerebellum another mismatch between what it predicted and what actually happened, which it uses to fine-tune the next step.[^b12m_2]
 
 ### Further reading
 
@@ -993,6 +1092,8 @@ Happy first birthday! This page celebrates your child, and it isn’t a checklis
 [^m12_7]: [Royal Children’s Hospital Melbourne: iron deficiency](https://www.rch.org.au/clinicalguide/guideline_index/iron_deficiency/)
 [^m12_8]: [Australian Koala Foundation: koala life cycle](https://savethekoala.com/about-koalas/life-cycle-koala/)
 [^sp13]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^b12m_1]: [Knickmeyer et al. 2008, Journal of Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC2884385/)
+[^b12m_2]: [Wolpert, Miall & Kawato 1998, Trends in Cognitive Sciences](https://pubmed.ncbi.nlm.nih.gov/21227230/)
 
 ## 15 months
 
@@ -1017,6 +1118,10 @@ At 15 months, many toddlers are walking, or getting close, and they love to expl
 
 Words are building up slowly, with understanding racing ahead of talking.[^m15_6] The skull is nearly closed over, as the soft spot on top fills in.[^m15_3]
 
+### What’s happening in the brain
+
+The brain keeps growing in the second year, though more slowly than in the first: about 15% in one MRI study.[^b15m_1] In the prefrontal cortex, which helps with attention and planning, synapses are still being added, peaking sometime after 15 months.[^b15m_2]
+
 ### Meanwhile, at 15 months…
 
 - Once a young bare-nosed wombat leaves the pouch, it stays close to its mother for another 8 to 10 months before heading off on its own.[^m15_7]
@@ -1026,6 +1131,8 @@ Words are building up slowly, with understanding racing ahead of talking.[^m15_6
 
 - *Oops, I dropped it.* Drop a clothes peg or a pen, and reach for it without asking for help. Watch what they do.[^m15_1]
 - *Copy me, copy you.* Copy your toddler’s sounds and actions, and see if they start copying yours.[^m15_2]
+- *Point and name.* Share a picture book, but don't worry about reading the words. Point at things, name them, and wait to see if your toddler points too. Then say a bit more: "Yes, a dog! A big, fluffy dog."
+    - Why it helps: Sharing books with back-and-forth talk helps language. A 2020 review of 19 trials with children aged 1 to 6 found book-sharing programmes had a small but real benefit for children’s language, especially when families shared books often.[^b15m_3] In a brain-scanning study of 3- to 5-year-olds, children with more reading at home showed more activity in brain areas for meaning and imagery while listening to a story. That’s a link, not proof of cause.[^b15m_4]
 
 ### Looking for milestones?
 
@@ -1044,12 +1151,16 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m15_6]: [Raising Children Network: language 0 to 8](https://raisingchildren.net.au/babies/development/language-development/language-development-0-8)
 [^m15_7]: [Australian Museum: bare-nosed wombat](https://australian.museum/learn/animals/mammals/bare-nosed-wombat/)
 [^sp14]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^b15m_1]: [Knickmeyer et al. 2008, Journal of Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC2884385/)
+[^b15m_2]: [Huttenlocher & Dabholkar 1997, Journal of Comparative Neurology](https://pubmed.ncbi.nlm.nih.gov/9336221/)
+[^b15m_3]: [Dowdall et al. 2020, Child Development](https://pubmed.ncbi.nlm.nih.gov/30737957/)
+[^b15m_4]: [Hutton et al. 2015, Pediatrics](https://pmc.ncbi.nlm.nih.gov/articles/PMC9923605/)
 
 ## 18 months
 
 **Intro:** Words join up, feelings get big, and a sense of self arrives.
 
-**Drawing:** a hand mirror with a toddler’s face in it and a small round sticker on the nose, labelled “sticker on the nose”, and the question “do they reach for their own nose?”. **Caption:** The mirror test. Children who touch the sticker on their own nose seem to know the face in the mirror is theirs. Many pass between about 18 and 24 months,[^m18_4] though it varies between cultures.[^m18_4s2]
+**Drawing:** a hand mirror with a toddler’s face in it and a small round sticker on the nose, labelled “sticker on the nose”, and the question “do they reach for their own nose?”. **Caption:** The mirror test. Children who touch the sticker on their own nose seem to know the face in the mirror is theirs. Many children in Western countries pass between about 18 and 24 months, though it varies between cultures.[^m18_4s2]
 
 ### Fun facts
 
@@ -1061,7 +1172,7 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
     - Two-word phrases often start somewhere around 18 months to 2 years. The range is wide.[^m18_1]
 - Children learning two languages often mix them, like “more leche”. That’s expected, and a normal part of learning both.
     - Bilingual adults mix languages too. It’s a sign of skill, not confusion.[^m18_2]
-- Many signing toddlers (about half in one study) have a sudden “sign spurt” at around 16 to 19 months, just like the word spurt in spoken language.
+- Some signing toddlers have a sudden “sign spurt”, just like the word spurt in spoken language.
     - In one study of deaf children learning British Sign Language at home, new signs suddenly came much faster at around this age.[^m18_3]
 - About 6 in 10 preschoolers in surveys in the US and the Netherlands had a favourite cuddly toy or blanket.
     - Children want it most at bedtime, when they’re tired or unwell, at stressful moments, and on long trips away from home. Many need it with them even when their parents are right there.[^m18_7]
@@ -1072,6 +1183,10 @@ At 18 months, a sense of self is arriving. Many children start to recognise them
 
 Words and signs are starting to join up,[^m18_1] and many toddlers have a sudden burst of new words or signs.[^m18_3] Toddlers also start to understand that other people can want different things from them.[^m18_8]
 
+### What’s happening in the brain
+
+Somewhere between about 15 and 30 months, toddlers start to recognise themselves. In an MRI study of toddlers that age, the ones who recognised themselves in a mirror, used words like “me”, and played pretend had a more mature area on the left side of the brain, where the temporal and parietal lobes meet. This was true even after taking age into account.[^b18m_1]
+
 ### Meanwhile, at 18 months…
 
 - In 2006, an Asian elephant named Happy passed the mirror test. She touched a mark on her head that she could only see in a mirror. She was one of three elephants tested.[^m18_9]
@@ -1081,7 +1196,8 @@ Words and signs are starting to join up,[^m18_1] and many toddlers have a sudden
 
 ### Try this
 
-- *Mirror dot.* While wiping their face, secretly put a small sticker on their nose, then show them a mirror. Some touch their own nose; some go shy; some just admire the baby in the mirror. Use a sticker too big to swallow, and stay close.[^m18_4]
+- *Mirror dot.* While wiping their face, secretly put a small sticker on their nose, then show them a mirror. Some touch their own nose; some go shy; some just admire the baby in the mirror. Use a sticker too big to swallow, and stay close.[^m18_4s2]
+    - Why it helps: Touching the sticker on their own nose, not the one in the mirror, shows your toddler knows “that’s me”. The study linked this sense of self to how mature one brain area was, even after taking age into account. It was a small study of 15 children, so it’s a first clue rather than the full story.[^b18m_1]
 - *Yucky crackers, yummy broccoli.* Taste both. Make a “yuck” face at the crackers and a “yum” face at the broccoli, then ask for some. Younger toddlers tend to hand you crackers (who wouldn’t?). From about 18 months, many give you the broccoli.[^m18_8]
 
 ### Further reading
@@ -1099,9 +1215,9 @@ Happy 18 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m18_2]: [HealthyChildren (AAP, with ASHA)](https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/7-Myths-Facts-Bilingual-Children-Learning-Language.aspx); [Byers-Heinlein & Lew-Williams 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC6168212)
 [^m18_3]: [Woolfe et al. 2010](https://openaccess.city.ac.uk/id/eprint/2218/)
 [^m18_4]: [Simply Psychology: theory of mind](https://www.simplypsychology.org/theory-of-mind.html)
-[^m18_4s2]: [Broesch et al. 2011](https://henrich.fas.harvard.edu/publications/cultural-variations-childrens-mirror-self-recognition) (it differs between cultures)
+[^m18_4s2]: [Broesch et al. 2011, Journal of Cross-Cultural Psychology](https://doi.org/10.1177/0022022110381114)
 [^m18_5]: [DeLoache et al. 2004, press release](https://www.eurekalert.org/news-releases/789242); [Ishibashi & Moriguchi 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5440577)
-[^m18_5s2]: [DeLoache et al. 2004, press release](https://www.eurekalert.org/news-releases/789242)
+[^m18_5s2]: [DeLoache, Uttal & Rosengren 2004, Science](https://pubmed.ncbi.nlm.nih.gov/15143286/); [press release](https://www.eurekalert.org/news-releases/789242)
 [^m18_6]: [Potegal, Kosorok & Davidson 2003](https://pubmed.ncbi.nlm.nih.gov/12806226/)
 [^m18_7]: [van IJzendoorn et al. 1983, Child Psychiatry and Human Development](https://hdl.handle.net/1887/1369)
 [^m18_8]: [Gopnik 2010](https://gwern.net/doc/psychology/2010-gopnik.pdf); [Doan et al. 2015](https://www.pure.ed.ac.uk/ws/portalfiles/portal/19662577/Doan_Denison_ET_AL_2015_Learning_to_reason_about_desires_An_infant_training_study.pdf)
@@ -1109,6 +1225,7 @@ Happy 18 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m18_10]: [Australian Museum: eastern grey kangaroo](https://australian.museum/learn/animals/mammals/eastern-grey-kangaroo/)
 [^sp15]: [NASA: Moon phases](https://science.nasa.gov/moon/moon-phases/)
 [^sp15s2]: [NASA Goddard: measuring the Moon’s distance](https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html)
+[^b18m_1]: [Lewis & Carmody 2008, Developmental Psychology](https://pubmed.ncbi.nlm.nih.gov/18793066/)
 
 ## 21 months
 
@@ -1135,6 +1252,10 @@ At 21 months, toddlers are busy learning how the world fits together, including 
 
 They’re also kind. Many toddlers this age help and share, even when it costs them something.[^m21_1] Lots of children have a favourite comfort object now, and lots don’t: both are normal.[^m21_2]
 
+### What’s happening in the brain
+
+The brain builds a “body schema”, a working sense of where the body is and how big it is, from feedback from muscles, joints, eyes and balance. It keeps updating this as the body grows and moves.[^b21m_1] In a balance study, the sense of body position from muscles and joints (proprioception) seemed to reach adult level at about 3 to 4 years.[^b21m_2]
+
 ### Meanwhile, at 21 months…
 
 - Snow leopard cubs stay with their mother until they’re about 18 to 22 months old. She teaches them to hunt, and then they head off on their own.
@@ -1145,6 +1266,7 @@ They’re also kind. Many toddlers this age help and share, even when it costs t
 ### Try this
 
 - *You’re sitting on it!* While your toddler sits on a small mat, ask them to pass it to you. They may tug at it without getting off first.[^m21_6]
+    - Why it helps: To hand you the mat, your toddler has to realise their own body is in the way. In the study, children’s body mistakes weren’t linked to how well they understood the size of other objects, so knowing your own body seems to be a skill of its own.[^m21_6] The puzzled tugging is a body map still being built.[^b21m_1]
 
 ### Further reading
 
@@ -1164,10 +1286,12 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
 [^m21_3s2]: [Byers-Heinlein & Lew-Williams 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC6168212)
 [^m21_4]: [Better Health Channel (Victorian Government): teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children); [NHS: teething](https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/)
 [^m21_4s2]: [Better Health Channel (Victorian Government): teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children)
-[^m21_5]: [DeLoache et al. 2004, press release](https://www.eurekalert.org/news-releases/789242)
+[^m21_5]: [DeLoache, Uttal & Rosengren 2004, Science](https://pubmed.ncbi.nlm.nih.gov/15143286/); [press release](https://www.eurekalert.org/news-releases/789242)
 [^m21_6]: [Brownell et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC3351035)
 [^m21_7]: [San Diego Zoo Wildlife Alliance: snow leopard](https://animals.sandiegozoo.org/animals/snow-leopard); [Snow Leopard Trust: life cycle](https://snowleopard.org/snow-leopard-facts/life-cycle/)
 [^sp16]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+[^b21m_1]: [Assaiante et al. 2014, Neurophysiologie Clinique](https://pubmed.ncbi.nlm.nih.gov/24502900/)
+[^b21m_2]: [Steindl et al. 2006, Developmental Medicine & Child Neurology](https://pubmed.ncbi.nlm.nih.gov/16700940/)
 
 ## 2 years
 
@@ -1180,7 +1304,7 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
 - Two-year-olds played more with a live hamster, fish, snake and tarantula (safely in cages) than with fancy toys.
     - In the first study, 38 children of about 2 played in a room with 14 attractive toys, like fire trucks and a ball, and two caged animals: a hamster and a fish. They interacted with the animals more than with the toys. A second study added a snake and a tarantula. The children were a little more careful with those two. When parents joined in, they played with the animals more than with the toys, too.[^m2y_4]
 - Legs go on a journey: bowed as babies, straight at about 2, knock-kneed at about 3, and straight again by about 8.
-    - Bowed legs can make a new walker look like a little cowboy. Both bowed legs and knock knees usually sort themselves out. If one leg looks very different from the other, ask your GP.[^m2y_2]
+    - Bowed legs can make a new walker look like a little cowboy. Both bowed legs and knock knees usually sort themselves out.[^m2y_2]
 - How much a child eats swings wildly from meal to meal, but their daily total stays fairly steady.
     - A big meal is usually followed by a small one.[^m2y_3]
 - By age 2, the brain is about 80% of adult size.
@@ -1198,6 +1322,10 @@ All 20 baby teeth have usually arrived, or are nearly there.[^m2y_5]
 
 The blood has changed too. Haemoglobin is the part of red blood cells that carries oxygen. Babies are born with mostly “fetal” haemoglobin, which is good at grabbing oxygen from the placenta. After birth, the body slowly swaps it for the adult kind.[^m2y_7]
 
+### What’s happening in the brain
+
+Tighter packing of nerve fibres, along with more myelin, makes the brain’s wiring develop rapidly through the first 3 years.[^b2y_1] For movement, speed isn’t enough: the brain also has to predict. The cerebellum is thought to make predictions, both about our own movements and about moving things we’re tracking, to make up for the split-second delay before the senses catch up.[^b2y_2][^r_2y_1]
+
 ### Meanwhile, at 2 years…
 
 - A Tasmanian devil mother carries her young in a pouch that opens towards her back legs for about 4 months. Then she leaves them in a den, often a hollow log, until they’re weaned at 5 to 6 months. Devils are grown up, and ready to have babies of their own, in their second year.[^m2y_8]
@@ -1208,6 +1336,7 @@ The blood has changed too. Haemoglobin is the part of red blood cells that carri
 
 - *Answer a why.* Next time you get a “why?”, give a real explanation and see if the next question goes deeper.[^m2y_6]
 - *Big ball catch.* Gently toss a big, soft ball from close up. Do they catch with their whole arms, or with their hands? Step back a little as they get better, and try again in a year to see how the catch has changed.[^m2y_bc]
+    - Why it helps: Catching is all about prediction. Your child has to work out where the ball will be, not where it is now.[^b2y_2] Coming back to it in a year lets you see faster wiring and better prediction at work.[^b2y_1]
 
 ### Further reading
 
@@ -1223,13 +1352,16 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
 [^m2y_1]: [BrainFacts](https://www.brainfacts.org/thinking-sensing-and-behaving/brain-development/2019/the-first-years-of-life-092419); [Knickmeyer et al. 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2884385)
 [^m2y_2]: [Pregnancy, Birth and Baby: bow legs and knock knees](https://www.pregnancybirthbaby.org.au/children/health-and-wellbeing/bow-legs-and-knock-knees-in-children)
 [^m2y_3]: [Birch et al. 1991, New England Journal of Medicine](https://pubmed.ncbi.nlm.nih.gov/1985244/)
-[^m2y_4]: [LoBue et al. 2013, via the British Psychological Society](https://www.bps.org.uk/research-digest/live-animals-versus-fancy-toys-which-do-toddlers-prefer)
+[^m2y_4]: [LoBue et al. 2013, British Journal of Developmental Psychology](https://pubmed.ncbi.nlm.nih.gov/23331106/); [British Psychological Society Research Digest](https://www.bps.org.uk/research-digest/live-animals-versus-fancy-toys-which-do-toddlers-prefer)
 [^m2y_5]: [Better Health Channel (Victorian Government): teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children); [Pregnancy, Birth and Baby: teething](https://www.pregnancybirthbaby.org.au/babies/health-and-wellbeing/teething)
 [^m2y_6]: [Frazier, Gelman & Wellman 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2784636/)
 [^m2y_7]: [MSD Manual Professional: perinatal anaemia](https://www.msdmanuals.com/professional/pediatrics/perinatal-hematologic-disorders/perinatal-anemia)
 [^m2y_8]: [Australian Museum: Tasmanian devil](https://australian.museum/learn/animals/mammals/tasmanian-devil/)
 [^m2y_bc]: [Raising Children Network: playing with balls](https://raisingchildren.net.au/guides/activity-guides/movement/playing-with-balls-activity); [Raising Children Network: development at 2 to 3 years](https://raisingchildren.net.au/toddlers/development/development-tracker-1-3-years/2-3-years)
 [^sp17]: [NASA Imagine the Universe: the nearest star](https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html)
+[^b2y_1]: [Lebel & Deoni 2018, NeuroImage](https://pmc.ncbi.nlm.nih.gov/articles/PMC6030512/)
+[^b2y_2]: [Wolpert, Miall & Kawato 1998, Trends in Cognitive Sciences](https://pubmed.ncbi.nlm.nih.gov/21227230/)
+[^r_2y_1]: [Tanaka et al. 2020, Frontiers in Systems Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC7160920/)
 
 ## 2½ years
 
@@ -1241,7 +1373,7 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
 
 - Preschoolers can ask around 76 questions an hour when chatting with grown-ups.
     - Researchers counted every question in long recordings of four children’s everyday conversations. Most questions asked for facts, like “What’s that?” At 2 to 2½, only about 4 in every 100 asked for an explanation, like “Why?” or “How?”. By 5, about 30 in every 100 did.[^m30_1]
-- Somewhere between 2 and 4 years, strangers start to understand about half of what a child says. A parent knows “nana” means banana; a stranger may not.[^m30_2]
+- Somewhere between about 2½ and 4 years, strangers start to understand about half of what a child says. A parent knows “nana” means banana; a stranger may not.[^m30_2]
     - Family members understand more because they know a child’s words and what they’re likely to be talking about. In one large study, parents rated how well different people understood their child, and the gap between family and strangers shrank as children grew.[^m30_2s2] Clear speech keeps developing right through the primary school years.[^m30_2]
 - Being wary of new foods is normal at this age. Scientists call it food neophobia.[^m30_3]
     - Tasting a new food again and again, without pressure, helps children come to like it. In one school study, children who were simply offered a taste of red capsicum every day for 8 days liked it more and ate more of it afterwards. Children promised a sticker for eating it didn’t change as much.[^m30_4]
@@ -1254,6 +1386,10 @@ At 2½, many children are learning lots of new words, and they may start using s
 
 Feelings are still big, and tantrums are common, because children can’t always put strong feelings into words yet.[^m30_5] Children learning two or more languages, such as Auslan and English, may mix their languages in one sentence. That’s a normal part of learning more than one language.[^m30_6] In one study of 5- and 6-year-olds who spoke English and Mandarin, the children who switched languages more were no weaker in either language.[^m30_7]
 
+### What’s happening in the brain
+
+Hearing a steady beat switches on movement areas of the brain. In a brain-scanning study of adults, rhythms with a clear beat activated the basal ganglia and the supplementary motor area, even when people were only listening.[^b2hy_1] Children start fitting their movements to a beat during the preschool years.[^b2hy_2]
+
 ### Meanwhile, at 2½ years…
 
 - Laughing kookaburra parents often get help from their older children. Young kookaburras from the previous one or two years stay on as “helpers”, and every bird in the group shares the parenting. So a kookaburra only 1 or 2 years old may already be helping to raise its baby brothers and sisters.[^m30_kb]
@@ -1264,6 +1400,8 @@ Feelings are still big, and tantrums are common, because children can’t always
 - *Tiny tastes.* Offer one tiny taste of the same new vegetable every day for a week or so, with no pressure to eat more.[^m30_4]
 - *Question count.* For one meal, keep a tally of their questions. Are they asking “what?” or “why?”[^m30_1][^m30_1s2]
 - *Knee kick.* Sit them on a high chair or bench with their legs dangling. Gently tap just below the kneecap with the side of your hand. Find the right spot and the leg kicks all by itself. The message only travels to the spinal cord and back, so the leg kicks before the brain gets the news.[^m30_kk]
+- *Drum together.* Grab two pots and two wooden spoons, or just use your hands on a table. Sit opposite each other and drum a steady beat. Then slow down or speed up and see if your child follows.
+    - Why it helps: Children keep time better with a real person. In a German study, children aged 2½ could match their drumming to a beat faster or slower than their natural pace, but only when a friendly grown-up drummed with them, not a drum machine or a speaker. Drumming together mixes the beat, movement and a social partner.[^b2hy_2]
 
 ### Looking for milestones?
 
@@ -1286,6 +1424,8 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^sp18]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 [^m30_sp]: [Crowe & McLeod 2020, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/33181047/)
 [^m30_sp2]: [McLeod & Crowe 2018, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/30177993/)
+[^b2hy_1]: [Grahn & Brett 2007, Journal of Cognitive Neuroscience](https://pubmed.ncbi.nlm.nih.gov/17488212/)
+[^b2hy_2]: [Kirschner & Tomasello 2009, Journal of Experimental Child Psychology](https://pubmed.ncbi.nlm.nih.gov/18789454/)
 
 ## 3 years
 
@@ -1316,6 +1456,10 @@ At 3, many children use sentences of three to five words or more, and can have s
 
 Pretend play is getting richer, with tea parties, imaginary friends and trying out roles like doctor or parent.[^m3y_6] Children are more interested in playing with other children, and they’re starting to understand “mine” and “yours”.[^m3y_6]
 
+### What’s happening in the brain
+
+The prefrontal cortex, just behind the forehead, helps us switch from one rule to another. In a brain-imaging study, preschoolers who switched rules successfully showed more activity in the lower part of the prefrontal cortex, a pattern much like adults’.[^b3y_1]
+
 ### Meanwhile, at 3 years…
 
 - Young bottlenose dolphins drink their mother’s milk for about 20 months, and usually stay with her until they’re 3 to 6 years old.[^m3y_an1]
@@ -1327,6 +1471,7 @@ Pretend play is getting richer, with tea parties, imaginary friends and trying o
 - *Can I see you?* When they cover their eyes to hide, ask if you can see them.[^m3y_1]
 - *The extra tap.* Before opening a box, tap the lid twice for no reason, then hand it over.[^m3y_2]
 - *Colour game, number game.* Put out two Uno cards as the “piles”, say a red 3 and a blue 7. Hand over cards like a blue 3 or a red 7, and sort by colour a few times. Then say “now the number game!” and see what happens.[^m3y_3]
+    - Why it helps: This is a homemade version of the card-sorting game researchers use to study rule-switching.[^b3y_2] Sorting by colour, then switching to numbers, asks your child’s prefrontal cortex to let go of the first rule. That’s exactly the skill that was linked to prefrontal activity in the study.[^b3y_1]
 
 ### Looking for milestones?
 
@@ -1335,7 +1480,7 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
 - [Pregnancy, Birth and Baby: development milestones, 3 years](https://www.pregnancybirthbaby.org.au/children/growth-and-development/development-milestones-3-years)
 - [Raising Children Network: 3 to 4 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/3-4-years)
 
-[^m3y_1]: [University of Cambridge: windows to the self](https://www.cam.ac.uk/research/news/windows-to-the-self)
+[^m3y_1]: [Russell, Gee & Bullard 2012, Journal of Cognition and Development](https://doi.org/10.1080/15248372.2011.594826); [University of Cambridge: windows to the self](https://www.cam.ac.uk/research/news/windows-to-the-self)
 [^m3y_2]: [Lyons, Young & Keil 2007, PNAS](https://pubmed.ncbi.nlm.nih.gov/18056814/)
 [^m3y_3]: [Zelazo 2006, Nature Protocols](https://pubmed.ncbi.nlm.nih.gov/17406248/)
 [^m3y_4]: [REM sleep review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9602694/)
@@ -1347,6 +1492,8 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
 [^m3y_bl]: [Ybarra, Passman & Eisenberg 2000, Journal of Consulting and Clinical Psychology](https://pubmed.ncbi.nlm.nih.gov/10780133/)
 [^m3y_in]: [DeLoache, Simcock & Macari 2007, Developmental Psychology](https://pubmed.ncbi.nlm.nih.gov/18020834/); [Alexander et al. 2008, Cognitive Development](https://www3.nd.edu/~kkelley/publications/articles/Alexander_Johnson_Leibham_Kelley_CD_2008.pdf)
 [^sp19]: [NASA: space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/)
+[^b3y_1]: [Moriguchi & Hiraki 2009, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC2667026/)
+[^b3y_2]: [Zelazo 2006, Nature Protocols](https://pubmed.ncbi.nlm.nih.gov/17406248/)
 
 ## 3½ years
 
@@ -1371,6 +1518,10 @@ At 3½, many children are fascinated by the world and ask a lot of questions.[^m
 
 Children are starting to understand other people’s minds: what someone else knows, wants or believes.[^m42_1] They care about how other people act and show kindness to others.[^m42_2]
 
+### What’s happening in the brain
+
+The brain has a network for thinking about other people’s thoughts, and a separate one for thinking about their bodies and feelings, like pain. In an MIT brain-scanning study of 122 children aged 3 to 12, the two networks were already distinct by age 3. They became more specialised through childhood.[^b3hy_1]
+
 ### Meanwhile, at 3½ years…
 
 - Western scrub-jays hide food to eat later. If another jay was watching, jays that have stolen food themselves come back once the watcher has gone, and move it somewhere new. Jays that have never stolen don’t bother.[^m42_4]
@@ -1379,6 +1530,7 @@ Children are starting to understand other people’s minds: what someone else kn
 ### Try this
 
 - *Puppet story.* You need any two toys, a basket, a box and a ball. Tell the story with your toys, for example: Teddy puts his ball in the basket and goes for a walk. While he’s gone, Bunny moves the ball into the box. Then Teddy comes back. Where will he look for his ball? Lots of younger children say the box, because that’s where the ball really is. Somewhere around 4 (anywhere from 3 to 5), many start saying the basket, because they’re thinking about what Teddy believes. Either answer is a lovely peek at how they’re thinking. This is a story game, not a test of anything, and a sleepy day or a tricky question can change the answer. Favourite toys make it even better, and you can tell it in signs or pictures too.[^m42_5]
+    - Why it helps: Working out where Teddy will look means imagining what Teddy thinks, which uses that “other minds” network. Interestingly, the same study found no sudden jump in the brain when children start passing this kind of task. The network develops gradually. That fits the “either answer is a lovely peek” spirit of the game.[^b3hy_1]
 
 ### Looking for milestones?
 
@@ -1394,6 +1546,7 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^m42_5]: [Simply Psychology: theory of mind](https://www.simplypsychology.org/theory-of-mind.html); [Wellman et al. 2001](https://pubmed.ncbi.nlm.nih.gov/11405571/)
 [^sp20]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 [^m42_sp]: [Crowe & McLeod 2020, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/33181047/)
+[^b3hy_1]: [Richardson et al. 2018, Nature Communications](https://pmc.ncbi.nlm.nih.gov/articles/PMC5847587/)
 
 ## 4 years
 
@@ -1405,8 +1558,8 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
 
 - Kneecaps start slowly turning from cartilage into bone at about 3 to 6 years.
     - Bone starts in several small spots inside the kneecap. They grow and join up, and the kneecap isn’t completely bone until the teenage years.[^m4y_1]
-- In one study of music students, 63% of Mandarin speakers had perfect pitch, compared with 7% of English-speaking Americans.
-    - Perfect pitch means being able to name a note just by hearing it. The study played 36 notes to Mandarin-speaking music students in China and English-speaking music students in the US. In both groups, students who started music lessons before age 6 were more likely to have perfect pitch. In Mandarin, the pitch of a word changes its meaning. The researcher thinks that children who learn early to link pitches with meanings, as tone-language speakers do from babyhood, may find it easier to learn the names of musical notes too.[^m4y_3]
+- In one study of music students who started lessons at age 4 or 5, about 60% of Mandarin speakers in China had perfect pitch, compared with about 14% of English speakers in the US.
+    - Perfect pitch means being able to name a note just by hearing it. The study played 36 notes to Mandarin-speaking music students in China and English-speaking music students in the US. In both groups, the earlier students had started music lessons, the more likely they were to have perfect pitch. In Mandarin, the pitch of a word changes its meaning. The researcher thinks that children who learn early to link pitches with meanings, as tone-language speakers do from babyhood, may find it easier to learn the names of musical notes too.[^m4y_3]
 - Most 4-year-olds have started telling the odd fib. In one study of children at home, 94% of 4-year-olds told at least one lie.[^m4y_lys2] To lie, you need to understand that other people don’t know what you know, so psychologists see it as a sign of a growing mind.[^m4y_ly]
     - In “don’t peek” experiments, a child is left alone with a hidden toy and asked not to look. Most peek. Asked about it later, many say they didn’t, but younger children often give themselves away by naming the toy.[^m4y_lys3]
 - Whether swimming lessons start at 2, 3 or 4, children tend to gain water confidence and basic swimming skills at about 4, and swim freestyle at about 5½.
@@ -1417,6 +1570,10 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
 At 4, many children know hundreds of words and use sentences of five or six words or more.[^m4y_4] They love telling stories, asking questions and saying words that rhyme, and many have a growing sense of humour.[^m4y_4]
 
 Make-believe play is a big part of life, and children are learning the difference between fantasy and reality.[^m4y_4] Underneath, bones are still growing and changing.[^m4y_1]
+
+### What’s happening in the brain
+
+Language relies on a bundle of nerve fibres, the arcuate fasciculus, that links the brain’s language areas. In an MIT study of 4- to 6-year-olds, children who had more back-and-forth conversations at home had stronger connections in this pathway, especially near Broca’s area, a key language area. What mattered was conversation, not just the number of words children heard.[^b4y_1]
 
 ### Meanwhile, at 4 years…
 
@@ -1431,6 +1588,8 @@ Make-believe play is a big part of life, and children are learning the differenc
 
 - *Kneecap check.* Ask them to feel their kneecaps, then tell them that inside, they’re still slowly turning from soft cartilage into bone.[^m4y_1]
 - *Which hand?* Hide a small toy in one hand and let them guess. Then swap, and let them hide it. Can they keep a straight face, or do they show you where it is?[^m4y_ly]
+- *Talk, pause, talk.* At dinner or in the car, ask about something from their day, then leave a real pause for their answer. Build on what they say with another question, and see how many turns the chat lasts.
+    - Why it helps: In a related study by the same team, 4- to 6-year-olds who had more conversational turns at home showed more activity in Broca’s area while listening to a story. This helped explain their stronger language skills. Counting words heard didn’t explain it. Taking turns did. These studies show links, so they can’t prove cause, but they fit well with the serve-and-return idea from babyhood.[^b4y_2]
 
 ### Further reading
 
@@ -1445,7 +1604,7 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
 
 [^m4y_1]: [Ogden 1984, Skeletal Radiology](https://link.springer.com/doi/10.1007/BF00351348); [Genetics of the patella, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6461774/) (often 5 to 6 years, sometimes earlier)
 [^m4y_2]: [Genetics of the patella, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6461774/)
-[^m4y_3]: [Deutsch, APA Monitor](https://www.apa.org/monitor/feb05/pitch)
+[^m4y_3]: [Deutsch et al. 2006, Journal of the Acoustical Society of America](https://pubmed.ncbi.nlm.nih.gov/16521731/); [ScienceDaily 2004](https://www.sciencedaily.com/releases/2004/11/041114235846.htm)
 [^m4y_4]: [Raising Children Network: 4 to 5 years](https://raisingchildren.net.au/preschoolers/development/development-tracker/4-5-years)
 [^m4y_5]: [Australian Museum: platypus](https://australian.museum/learn/animals/mammals/platypus/)
 [^m4y_an1]: [PBS Nature: gorilla fact sheet](https://www.pbs.org/wnet/nature/blog/gorilla-fact-sheet); [Dian Fossey Gorilla Fund: gorilla night routines](https://gorillafund.org/gorilla-night-routines/)
@@ -1454,6 +1613,8 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
 [^m4y_lys3]: [Evans & Lee 2013, Developmental Psychology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3788848/)
 [^m4y_sw]: [Royal Life Saving Society Australia: when is the right time to learn to swim?](https://www.royallifesaving.com.au/about/news-and-updates/news/When-is-the-right-time-for-children-to-learn-to-swim); [Pregnancy, Birth and Baby: babies and swimming](https://www.pregnancybirthbaby.org.au/parenting-and-family/family-safety/babies-and-swimming)
 [^sp21]: [NASA Imagine the Universe: the nearest star](https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html)
+[^b4y_1]: [Romeo et al. 2018, Journal of Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC6125810/)
+[^b4y_2]: [Romeo et al. 2018, Psychological Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC5945324/)
 
 ## 4½ years
 
@@ -1466,7 +1627,7 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
 - Around ages 4 to 5, the brain uses about two-thirds of the energy the body burns at rest. No wonder snacks vanish.
     - Researchers combined brain scans to work out how much energy the brain uses at each age. It peaks in early childhood, at about the same age body growth is slowest. The researchers think the body may slow its growth to free up energy for the busy, growing brain.[^m54_1]
 - Flat feet are normal in little children. Most develop an arch by age 6.
-    - Most children under 3 have flat feet. Arches usually appear on their own as children grow, and arch supports don’t help an arch form. See a doctor if feet are painful or stiff, or one foot is different from the other.[^m54_2]
+    - Most children under 3 have flat feet. Arches usually appear on their own as children grow, and arch supports don’t help an arch form.[^m54_2]
 - Children are happy to have their toys copied, except the one they cuddle at bedtime.
     - Researchers showed children aged 3 to 6 a “copying machine” that seemed to make exact copies of objects (it was really a magic trick). Children were happy with copies of ordinary toys. But when it came to the special toy or blanket they took to bed, a quarter refused to have it copied at all, and most of the others wanted the original back.[^m54_3]
 - Between 4 and 5, children usually add the hissing and buzzing sounds s, z and v, plus l, j, “ch” and “sh”.[^m54_sp]
@@ -1478,6 +1639,10 @@ At 4½, many children love make-believe, singing, dancing and acting, and enjoy 
 
 They may know the names of letters and numbers, count to 10, and talk about their ideas.[^m54_4] Some feel nervous about starting school, which is very normal.[^m54_4]
 
+### What’s happening in the brain
+
+Balance uses three senses: body position from muscles and joints, vision, and the balance organs in the inner ear. In an Austrian study, the muscle-and-joint sense seemed to reach adult level at about 3 to 4 years. Using vision and the inner ear for balance kept maturing until about 15 or 16.[^b4hy_1] The brain keeps refining how it combines these senses right through childhood.[^b4hy_2]
+
 ### Meanwhile, at 4½ years…
 
 - Young chimpanzees ride on their mother’s back until they stop drinking her milk, at about 3 to 5 years old. Then they keep travelling with her for another 4 or 5 years.[^m54_an1]
@@ -1488,6 +1653,8 @@ They may know the names of letters and numbers, count to 10, and talk about thei
 
 - *Footprints.* Wet their feet and walk them across dry paving or a sheet of brown paper. Look at the shapes together, and try again in a year.[^m54_2]
 - *Which one is real?* Ask what would happen if a machine could make a perfect copy of their favourite toy. Which one would they want to keep?[^m54_3]
+- *Animal walks.* Take turns being animals: a bear walking on hands and feet, a crab walking backwards, a flamingo on one leg, a frog jumping. Close your eyes for the flamingo and see what happens.
+    - Why it helps: Each animal asks the brain to juggle balance senses in a new way. The flamingo with eyes closed takes away vision, so the body has to rely on the other senses, which are still developing at this age. It’s playful practice for a system that keeps maturing for years.[^b4hy_1]
 
 ### Further reading
 
@@ -1509,6 +1676,8 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 [^sp22]: [NASA Imagine the Universe: the nearest star](https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html)
 [^m54_sp]: [Crowe & McLeod 2020, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/33181047/)
 [^m54_sp2]: [McLeod & Crowe 2018, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/30177993/)
+[^b4hy_1]: [Steindl et al. 2006, Developmental Medicine & Child Neurology](https://pubmed.ncbi.nlm.nih.gov/16700940/)
+[^b4hy_2]: [Assaiante et al. 2014, Neurophysiologie Clinique](https://pubmed.ncbi.nlm.nih.gov/24502900/)
 
 ## 5 years
 
@@ -1519,7 +1688,7 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 ### Fun facts
 
 - By 5, nearly a third of a child’s questions are asking for an explanation.[^m5y_q]
-    - Another study found that children care about the answers.[^m5y_1] After a real explanation, children were more likely to agree or ask a follow-up question. After a non-answer, they were more likely to ask again or offer their own explanation.[^m5y_1]
+    - Another study found that children care about the answers. After a real explanation, children were more likely to agree or ask a follow-up question. After a non-answer, they were more likely to ask again or offer their own explanation.[^m5y_1]
 - Teach a 4- or 5-year-old a brand new fact, and they may tell you they’ve always known it.
     - In the study, children learned new facts about animals. Soon afterwards, many said they’d known them for a long time, and that other children would know them too. In a version with new colour words, 5-year-olds were better than 4-year-olds at telling new words from ones they’d always known.[^m5y_2]
 - By age 5, the brain is often said to be about 90% of adult size.
@@ -1537,6 +1706,10 @@ At 5, many children speak clearly, use longer sentences and follow instructions 
 
 Many children start school around now. Friendships matter more and more, and children are getting better at seeing other people’s points of view.[^m5y_6]
 
+### What’s happening in the brain
+
+The hippocampus, a seahorse-shaped structure deep in the brain, is key for remembering events. In a US study, memory for events was linked to the size of the front part of the hippocampus in 6-year-olds, but not yet in 4-year-olds. The researchers think the way the hippocampus supports memory is changing during these years.[^b5y_1]
+
 ### Meanwhile, at 5 years…
 
 - Horses have baby teeth too. They start losing them at about 2½, and by 5, a horse has all its adult teeth. Horse people call this a “full mouth”.
@@ -1547,6 +1720,7 @@ Many children start school around now. Friendships matter more and more, and chi
 
 - *Colour game, round two.* If you played the [Uno card game at 3](../3-years/#try-this), play it again and see what’s changed.[^m5y_3]
 - *When did you learn that?* Teach them a surprising animal fact. The next day, ask how long they’ve known it.[^m5y_2]
+    - Why it helps: Keeping track of *when* you learned something is still tricky at this age.[^m5y_2] Memory for events is changing a lot in these years, alongside the hippocampus.[^b5y_1]
 
 ### Further reading
 
@@ -1570,6 +1744,7 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 [^m5y_in]: [Alexander et al. 2008, Cognitive Development](https://www3.nd.edu/~kkelley/publications/articles/Alexander_Johnson_Leibham_Kelley_CD_2008.pdf); [Johnson et al. 2004, Cognitive Development](https://groups.psych.northwestern.edu/biothought/articles/johnson%202004.pdf)
 [^sp23]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 [^m5y_sp]: [Crowe & McLeod 2020, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/33181047/)
+[^b5y_1]: [Riggins et al. 2015, Child Development](https://pmc.ncbi.nlm.nih.gov/articles/PMC5875696/)
 
 ## Older children (5 to 7)
 
@@ -1603,14 +1778,19 @@ Thinking is changing too. Children start to understand cause and effect, and may
 
 Children aged 5 to 13 need about 9 to 11 hours of sleep a night, according to Australian guidelines.[^m57_sl]
 
+### What’s happening in the brain
+
+Synapse trimming is well under way. In the hearing part of the cortex it’s finished by about age 12, but in the prefrontal cortex it carries on into the mid-teens.[^bolderchi_1] The prefrontal cortex helps children stop a quick, wrong first guess. In a French brain-scanning study of a similar puzzle, where one of two equal rows of coins is spread out so it looks like more, activity in a frontal area during the task was linked to children’s self-control.[^bolderchi_2]
+
 ### Meanwhile, at 5 to 7…
 
-- Young Sumatran orangutans may keep drinking their mother’s milk for more than eight years, longer than any other wild animal.[^m57_8]
+- Young Sumatran orangutans may keep drinking their mother’s milk for more than eight years, longer than any other wild mammal.[^m57_8]
 - The two Voyager spacecraft each carry a golden record of sounds and greetings from Earth, in 55 languages.[^sp24] The English greeting says: “Hello from the children of planet Earth.”[^sp24s2]
 
 ### Try this
 
 - *Water glasses.* Pour the same water from a short, wide glass into a tall, thin one. Ask: same, or more? Younger children answer very confidently.[^m57_1]
+    - Why it helps: The tall glass *looks* like more. To get it right, your child has to ignore that first impression and think about what actually happened. In a brain-scanning study of a similar coin puzzle, this kind of “hold on, don’t trust your eyes” thinking was linked to frontal self-control areas.[^bolderchi_2]
 - *Tooth count.* With a torch and a mirror, count teeth together. Look right at the back for a new adult molar coming through.[^m57_2]
 
 ### Looking for milestones?
@@ -1621,14 +1801,14 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 - [Raising Children Network: 5 to 6 years](https://raisingchildren.net.au/school-age/development/development-tracker/5-6-years)
 - [Raising Children Network: 6 to 8 years](https://raisingchildren.net.au/school-age/development/development-tracker/6-8-years)
 
-[^m57_1]: [Simply Psychology: conservation](https://www.simplypsychology.org/conservation.html)
+[^m57_1]: [Simply Psychology: conservation](https://www.simplypsychology.org/conservation.html); [Houdé et al. 2011, Journal of Experimental Child Psychology](https://pubmed.ncbi.nlm.nih.gov/21636095/)
 [^m57_2]: [Better Health Channel: teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children)
 [^m57_3]: [Ogden 1984, Skeletal Radiology](https://pubmed.ncbi.nlm.nih.gov/6729496/); [Genetics of the patella, review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6461774/)
 [^m57_4]: [UNSW Embryology](https://embryology.med.unsw.edu.au/embryology/index.php/Musculoskeletal_System_-_Bone_Development_Timeline); [Rutgers textbook](https://openpub.libraries.rutgers.edu/developmentacrossthelifespan/?p=396)
 [^m57_5]: [Pregnancy, Birth and Baby: bow legs and knock knees](https://www.pregnancybirthbaby.org.au/children/health-and-wellbeing/bow-legs-and-knock-knees-in-children)
 [^m57_6]: [Raising Children Network: 5 to 6 years](https://raisingchildren.net.au/school-age/development/development-tracker/5-6-years)
 [^m57_7]: [Raising Children Network: 6 to 8 years](https://raisingchildren.net.au/school-age/development/development-tracker/6-8-years)
-[^m57_8]: [The Conversation: the lengthy childhood of orangutans](https://theconversation.com/the-lengthy-childhood-of-endangered-orangutans-is-written-in-their-teeth-77564)
+[^m57_8]: [Smith et al. 2017, Science Advances](https://pubmed.ncbi.nlm.nih.gov/28560319/); [The Conversation: the lengthy childhood of orangutans](https://theconversation.com/the-lengthy-childhood-of-endangered-orangutans-is-written-in-their-teeth-77564)
 [^m57_9]: [Dalskov et al. 2016, Pediatric Research](https://pubmed.ncbi.nlm.nih.gov/26488554/); [Malling-Hansen in the Glasgow Herald, 1886](https://www.malling-hansen.org/periods-in-the-growth-of-children/glasgow-herald-1886.html)
 [^m57_9s2]: [Malling-Hansen in the Glasgow Herald, 1886](https://www.malling-hansen.org/periods-in-the-growth-of-children/glasgow-herald-1886.html)
 [^m57_9s3]: [Dalskov et al. 2016, Pediatric Research](https://pubmed.ncbi.nlm.nih.gov/26488554/)
@@ -1641,3 +1821,5 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 [^m57_sl]: [Australian Government Department of Health: physical activity and sleep, 5 to 17 years](https://www.health.gov.au/topics/physical-activity-and-exercise/physical-activity-and-exercise-guidelines-for-all-australians/recommendations-for-children-and-young-people-5-to-17-years)
 [^sp24]: [NASA: Golden Record contents](https://science.nasa.gov/mission/voyager/golden-record-contents/)
 [^sp24s2]: [NASA: Golden Record greetings](https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/)
+[^bolderchi_1]: [Huttenlocher & Dabholkar 1997, Journal of Comparative Neurology](https://pubmed.ncbi.nlm.nih.gov/9336221/)
+[^bolderchi_2]: [Poirel et al. 2012, PLOS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC3397932/)
