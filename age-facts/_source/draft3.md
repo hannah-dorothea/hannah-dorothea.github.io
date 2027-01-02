@@ -714,37 +714,41 @@ Happy 7 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 - After just 2 minutes of listening, 8-month-olds can work out where words start and stop.
     - Researchers made up a language of nonsense words and played it as one long, unbroken stream of syllables. Afterwards, babies could tell the “words” from the bits in between, just from which syllables usually went together.[^m8_1]
+    - Newer studies suggest this skill starts even earlier. When researchers recorded the brain activity of sleeping newborns listening to a similar stream, their brains picked out where the made-up words began.[^m8_1b] In a 2022 study, this showed up in newborns’ brain activity after about 2 minutes of listening.[^m8_1c]
 - 8-month-olds are little statisticians. They looked surprised when a scoop of mostly white balls came out of a box full of mostly red ones.
     - The researchers ran six experiments. Babies could guess what was likely to be in the box from a small sample, and what was likely to come out of the box from seeing what was in it.[^m8_2]
 - Babies of 4 and 6 months could tell English from French just by watching silent videos of people talking. By 8 months, only babies growing up with both languages still could.
     - The researchers turned off the sound, so babies had only lip and face movements to go on. Babies growing up bilingual kept the skill, perhaps because they need it to keep their two languages apart.[^m8_3]
 - Many babies choose a favourite comfort object, like a blanket or soft toy, between about 8 and 12 months.[^m8_4]
-    - It’s not a sign of insecurity. In one study, toddlers with a favourite blanket were just as securely attached to their mothers as toddlers without one.[^m8_4b] Plenty of babies never pick one, and that’s fine too.[^m8_4]
+    - It’s not a sign of insecurity. In one study, toddlers with a favourite blanket were just as securely attached to their mothers as toddlers without one.[^m8_4b]
+    - How many children pick one varies a lot. Western studies have found rates as high as about 60%. In an Israeli study of more than 1,000 3-year-olds, it was about a third. Comfort objects are less common in cultures where young children sleep close to their mothers.[^m8_4c] Plenty of children never pick one, and that’s fine too.[^m8_4]
+    - A comfort object isn’t quite the same as a favourite toy. In one study, a magic trick seemed to make an exact copy of a child’s toy. Young children were much less willing to swap their comfort object for the copy than a favourite toy.[^m8_4d]
+    - Comfort objects can stay special for years. In a Finnish study of 14-year-olds, almost a third still had one: 37% of girls and 18% of boys.[^m8_4e]
 - Around 8 to 9 months, babbling can start to sound like real chatting, with ups and downs like a sentence. Some people call it the “jargon” phase.
     - It can sound like your baby is telling you a long, serious story in a language you don’t quite speak.[^m8_5]
 - Babies who see signing every day may make their first sign anywhere from about 8 to 16 months.
     - In Australia, that might be Auslan. Babies usually understand many more signs, or words, than they can make.[^m8_6]
+    - Signing and speaking children seem to build their first vocabularies at a similar pace.[^m8_6b] But signs don’t need tricky mouth sounds, which children keep learning until about age 5.[^m8_6c] So a toddler might sign a word like “bicycle” long before they can say all three syllables.
+    - Signs that look like what they mean tend to be among the first signs children learn.[^m8_6d]
 
 ### About this age
 
-At 8 months, babies are learning to find things that have been hidden. They look for things they’ve dropped, and they try to find toys after seeing them hidden.[^m8_7] Their brain is having a growth spurt, which helps their memory, so they may form stronger attachments to favourite people, toys and objects.[^m8_8]
+At 8 months, babies are learning to find things that have been hidden. They look for things they’ve dropped, and they try to find toys after seeing them hidden.[^m8_7] Their brain is having a growth spurt, including in the frontal lobes, just behind the forehead, which help babies keep things in mind. Connections between brain cells there keep multiplying until after the first birthday.[^m8_10] Brain recordings show frontal activity changing as babies get better at finding hidden toys.[^m8_11][^m8_11b] With a stronger memory, they may form stronger attachments to favourite people, toys and objects.[^m8_8]
 
 They’re also working out how language is built: where words start and stop,[^m8_1] and which sounds and faces belong to the languages around them.[^m8_3] Their babble starts to have the tune of real speech.[^m8_5]
 
 ### Meanwhile, at 8 months…
 
-- A hippo is pregnant for about 8 months, a little less than a human, but her calf is born about 10 times bigger than a human baby.
-    - Hippo calves are often born underwater. The newborn comes up to the surface for its first breath, sometimes with a push from its mother.[^m8_9]
+- Around 7 to 8 months, lion cubs start drinking much less milk and eating mostly meat. Once they’re weaned, their mother calls them over to a kill with soft grunts.
+    - Cubs may sneak a drink from other nursing lionesses in the pride until about 12 months old. They won’t be skilled hunters until they’re about 2.[^m8_li]
+- A wombat joey starts venturing out of its mother’s pouch at around 7 months.[^m8_wb]
+    - It leaves the pouch for good somewhere between about 6 and 10 months, then stays with its mother for another 8 to 10 months.[^m8_wb2]
 - Since your baby was born, the Moon has drifted about 2½ cm farther from Earth.
     - It moves away about 3.8 cm a year. Scientists measure this by bouncing lasers off mirrors that Apollo astronauts left on the Moon.[^sp9]
 
 ### Try this
 
 - *Where did it go?* Hide a toy under a cloth while they watch. Some babies lose interest; others lift the cloth with great pride.[^m8_7]
-
-### Further reading
-
-- ***NurtureShock*** by Po Bronson and Ashley Merryman (2009). Two journalists look at research that challenges common ideas about raising children, with chapters on praise, sleep, siblings and how babies learn to talk. It’s written for a general audience, and was published in 2009, so some research has moved on since. [Goodreads](https://www.goodreads.com/book/show/6496815) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=nurtureshock)
 
 ### Looking for milestones?
 
@@ -760,9 +764,22 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m8_4b]: [Donate-Bartfield & Passman 2004, Journal of Family Psychology](https://pubmed.ncbi.nlm.nih.gov/15382970/)
 [^m8_5]: [Raising Children Network: language 3 to 12 months](https://raisingchildren.net.au/babies/development/language-development/language-3-12-months)
 [^m8_6]: [Deaf Children Australia: early signing](https://www.deafchildrenaustralia.org.au/news/early-signing-hints-links-and-more)
-[^m8_7]: [Raising Children Network: 7 to 8 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/7-8-months); [Simply Psychology: object permanence](https://www.simplypsychology.org/object-permanence.html)
+[^m8_7]: [Raising Children Network: 7 to 8 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/7-8-months)
 [^m8_8]: [Raising Children Network: 8 to 9 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/8-9-months)
-[^m8_9]: [San Diego Zoo Wildlife Alliance: hippo](https://animals.sandiegozoo.org/animals/hippo); [Cheyenne Mountain Zoo: first baby hippo in 32 years](https://www.cmzoo.org/news/archive/hip-hippo-hooray-cheyenne-mountain-zoo-welcomes-its-first-baby-hippo-in-32-years/)
+[^m8_1b]: [Teinonen et al. 2009, BMC Neuroscience](https://pubmed.ncbi.nlm.nih.gov/19284661/)
+[^m8_1c]: [Fló et al. 2022, Scientific Reports](https://pubmed.ncbi.nlm.nih.gov/35292694/)
+[^m8_4c]: [Fortuna et al. 2014, Frontiers in Psychology](https://doi.org/10.3389/fpsyg.2014.00486)
+[^m8_4d]: [Hood & Bloom 2008, Cognition](https://pubmed.ncbi.nlm.nih.gov/17335793/)
+[^m8_4e]: [Erkolahti & Nyström 2009, European Child & Adolescent Psychiatry](https://pubmed.ncbi.nlm.nih.gov/19221854/)
+[^m8_6b]: [Anderson & Reilly 2002, Journal of Deaf Studies and Deaf Education](https://pubmed.ncbi.nlm.nih.gov/15451878/)
+[^m8_6c]: [McLeod & Crowe 2018, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/30177993/)
+[^m8_6d]: [Thompson et al. 2012, Psychological Science](https://pubmed.ncbi.nlm.nih.gov/23150275/)
+[^m8_10]: [Huttenlocher & Dabholkar 1997, Journal of Comparative Neurology](https://pubmed.ncbi.nlm.nih.gov/9336221/)
+[^m8_11]: [Bell & Fox 1992, Child Development](https://pubmed.ncbi.nlm.nih.gov/1446545/)
+[^m8_11b]: [Bell & Fox 1997, Developmental Psychobiology](https://pubmed.ncbi.nlm.nih.gov/9413676/)
+[^m8_li]: [San Diego Zoo Wildlife Alliance Library: lion reproduction and development](https://ielc.libguides.com/sdzg/factsheets/lions/reproduction)
+[^m8_wb]: [Taronga Zoo: wombat joey announcement](https://taronga.org.au/about/newsroom/media-releases/wombat-joey-announcement)
+[^m8_wb2]: [Australian Museum: bare-nosed wombat](https://australian.museum/learn/animals/mammals/bare-nosed-wombat/)
 [^sp9]: [NASA Goddard: measuring the Moon’s distance](https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html)
 
 ## 9 months

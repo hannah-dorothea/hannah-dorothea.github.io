@@ -425,6 +425,8 @@ Your bump is growing fast too. Your belly button might be stretched flat or even
 
 - A chimpanzee’s pregnancy lasts about 235 days, about 33½ weeks.[^pw32_11]
 - A red kangaroo joey leaves its mother’s pouch for good at about 235 days old, also about 33½ weeks.[^pw32_kg]
+- A hippo’s pregnancy lasts about 8 months, a little less than a human’s, but her calf is born about 10 times bigger than a human baby.
+    - Hippo calves can be born in water or on land. A calf born underwater needs a push from its mother to reach the surface for its first breath.[^pw32_hp]
 - Happy Venus birthday! A year on Venus is 224.7 Earth days, and 32 weeks is 224 days. So since your pregnancy began, Venus has gone round the Sun once.[^sp43]
 
 ### Try this
@@ -450,6 +452,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 [^pw32_5]: [Parncutt 2006, “Prenatal development”, in *The Child as Musician* (Oxford University Press)](https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa06_prenatal.pdf)
 [^pw32_6]: [NHS Best Start in Life: week 30](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-30/); [NHS Best Start in Life: week 32](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-32/); [NHS Best Start in Life: week 33](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-33/)
 [^pw32_10]: [Raising Children Network: 32 weeks pregnant](https://raisingchildren.net.au/pregnancy/week-by-week/third-trimester/32-weeks)
+[^pw32_hp]: [San Diego Zoo Wildlife Alliance: hippo](https://animals.sandiegozoo.org/animals/hippo)
 [^pw32_kg]: [Australian Museum: red kangaroo](https://australian.museum/learn/animals/mammals/red-kangaroo/)
 [^pw32_11]: [Taronga Zoo: chimpanzee](https://www.taronga.org.au/wildlife-and-conservation/animals/detail/chimpanzee)
 [^pw32_sl]: [Brändle et al. 2015, Frontiers in Human Neuroscience](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00147/full)
