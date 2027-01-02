@@ -781,14 +781,14 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 **Intro:** The start of teasing, copying, and real back-and-forth.
 
-**Drawing:** two small scenes side by side. On the left, a person sitting with a baby and a picture book, labelled “a real person speaking Mandarin: babies learned the sounds”. On the right, a baby in front of a screen, labelled “the same speaker on a screen: no learning”. **Caption:** In this study, 9-month-old American babies who played with Mandarin speakers in 12 short sessions kept their ear for Mandarin sounds. Babies who watched the same speakers on video didn’t.[^m9_1]
+**Drawing:** two small scenes side by side. On the left, a person sitting with a baby and a picture book, labelled “a real person speaking Mandarin: babies learned the sounds”. On the right, a baby in front of a screen, labelled “the same speaker on a video: no learning”. **Caption:** In this study, 9-month-old American babies who played with Mandarin speakers in 12 short sessions kept their ear for Mandarin sounds. Babies who watched the same speakers on video didn’t.[^m9_1]
 
 ### Fun facts
 
-- Babies learn language best from real people. In one study, 9-month-olds learned Mandarin sounds from a live speaker, but not from the same speaker on a screen.
+- Babies learn language best from real people. In one study, 9-month-olds learned Mandarin sounds from a live speaker, but not from the same speaker on a video.
     - Between 6 and 12 months, babies start to lose their ear for sounds their languages don’t use. American babies who spent 12 short sessions with Mandarin speakers kept their ear for Mandarin sounds. Babies who saw the same speakers on video, or only heard them, didn’t. The researchers think the back-and-forth with a real person is what helps.[^m9_1]
 - From about 9 months, babies start to tease.
-    - They might offer you a toy, then snatch it back with a cheeky grin, or do something they know they shouldn’t while watching you. Researchers see it as an early sign that babies are thinking about what *you* expect.[^m9_2]
+    - They might offer you a toy, then snatch it back with a cheeky grin, or do something they know they shouldn’t while watching you. Younger babies already clown around, repeating a silly face or noise that made you laugh before. Teasing goes a step further: babies play with what you expect them to do, then watch closely to see how you react. One researcher calls it doing the “mis-expected”. A baby can only tease once they’ve noticed what you expect, so researchers see it as an early sign that babies are thinking about other people’s minds, long before they can talk about them.[^m9_2]
 - 9-month-olds can copy something they saw the day before.
     - In the study, babies watched a grown-up do simple new actions with toys they’d never seen. Even after a 24-hour break, the babies copied them. That’s memory at work, long before babies can talk about it.[^m9_3]
 - Many babies now understand simple words like “no” and gestures like waving goodbye.
@@ -798,7 +798,7 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ### About this age
 
-Around 9 months, many babies are crawling, pulling up to stand, and maybe walking while holding on.[^m9_4] Their babble is getting closer to words, and some babies say “mama” or “dada” and know what they mean.[^m9_4]
+Around 9 months, many babies are crawling, pulling up to stand, and maybe walking while holding on.[^m9_4] Their babble is getting closer to words, and some babies say “mama” or “dada” and know what they mean.[^m9_4] Babies learning sign language often have the sign for “milk” among their first signs, at around this age.[^m9_mk]
 
 Babies this age are also strong social learners. They copy what they see, even a day later,[^m9_3] they tease,[^m9_2] and they learn language best from people who talk with them.[^m9_1] Worry about strangers or being apart from you is common now, and it’s a typical part of development.[^m9_6]
 
@@ -811,6 +811,7 @@ Babies this age are also strong social learners. They copy what they see, even a
 ### Try this
 
 - *Say it back.* When your baby babbles “ba ba”, say “ba ba” back and wait. It’s their first conversation.[^m9_8]
+    - Your reply changes their babble. In a US study, when mothers responded straight after their 8-month-old babbled, the babies quickly started making more mature, speech-like sounds. When mothers responded at random moments, this didn’t happen, so the timing is what matters.[^m9_8b] Babies learn early that their sounds get answers: in a 2023 study, 5-month-olds babbled more when a grown-up suddenly stopped responding, as if trying to restart the conversation. Babies whose carers usually answered them did this the most.[^m9_8c]
 - *Copy me tomorrow.* Show your baby something simple and new, like tapping a spoon on a cup lid. Tomorrow, hand them the same things and see what they do.[^m9_3]
 
 ### Looking for milestones?
@@ -821,7 +822,7 @@ Happy 9 months! This page celebrates your baby, and it isn’t a checklist. For 
 - [Raising Children Network: 8 to 9 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/8-9-months)
 
 [^m9_1]: [Kuhl, Tsao & Liu 2003, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC166444/)
-[^m9_2]: [Reddy & Mireault 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC6171105)
+[^m9_2]: [Reddy & Mireault 2015, Current Biology](https://pmc.ncbi.nlm.nih.gov/articles/PMC6171105)
 [^m9_3]: [Meltzoff 1988, Child Development](https://pmc.ncbi.nlm.nih.gov/articles/PMC3652622/)
 [^m9_4]: [Raising Children Network: 9 to 10 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/9-10-months)
 [^m9_5]: [Better Health Channel (Victorian Government): teeth development in children](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/teeth-development-in-children); [NHS: teething](https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/)
@@ -829,6 +830,9 @@ Happy 9 months! This page celebrates your baby, and it isn’t a checklist. For 
 [^m9_6]: [Raising Children Network: 8 to 9 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/8-9-months)
 [^m9_7]: [Australian Museum: eastern grey kangaroo](https://australian.museum/learn/animals/mammals/eastern-grey-kangaroo/)
 [^m9_8]: [Raising Children Network: turn-taking and talking games](https://raisingchildren.net.au/guides/activity-guides/thinking-and-brain-games/turn-taking-talking-games-for-babies-toddlers)
+[^m9_8b]: [Goldstein, King & West 2003, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC164707/)
+[^m9_8c]: [Elmlinger et al. 2023, Developmental Science](https://pubmed.ncbi.nlm.nih.gov/35737680/)
+[^m9_mk]: [Caselli, Lieberman & Pyers 2020, Behavior Research Methods](https://doi.org/10.3758/s13428-020-01376-6)
 [^sp10]: [NASA: planetary fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
 
 ## 10 months
@@ -1579,6 +1583,8 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
     - Our brains are built to treat a thing and its mirror image as the same: a cup is a cup whichever way the handle points. Letters and numbers are one of the few things where the direction matters, so children have to learn to switch that habit off.[^m57_mw]
 - Learning to read changes the brain. A small patch at the back of the left side starts to specialise in written words.
     - The study compared adults who learned to read as children, adults who learned later, and adults who never had the chance to learn. Most of the changes happened even in people who learned to read as adults.[^m57_rd]
+- The “th” sounds, as in “thumb” and “this”, are some of the last sounds children learn to say. Many are still working on them at 6 or 7.
+    - Speech sounds arrive in a rough order. Babbling in syllables, like “bababa”, often starts around 6 months,[^m57_bb] and many children say a first word somewhere around 10 to 12 months.[^m57_fw] Then the sounds keep coming for years. A review of 15 studies of nearly 19,000 American children found the ages by which 9 in 10 children could say each sound: p, b, m, n, h, w and d between 2 and 3; k, g, f, t, y and the “ng” in “sing” between 3 and 4; s, z, l, v, j, “ch” and “sh” between 4 and 5; r, the “th” in “this” and the middle sound in “measure” between 5 and 6; and the “th” in “thumb” between 6 and 7.[^m57_th] A review of 27 languages found the same broad pattern: most children can say most of their language’s consonants by about 5.[^m57_th2]
 
 ### About this age
 
@@ -1617,6 +1623,10 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 [^m57_9]: [Dalskov et al. 2016, Pediatric Research](https://pubmed.ncbi.nlm.nih.gov/26488554/); [Malling-Hansen in the Glasgow Herald, 1886](https://www.malling-hansen.org/periods-in-the-growth-of-children/glasgow-herald-1886.html)
 [^m57_9s2]: [Malling-Hansen in the Glasgow Herald, 1886](https://www.malling-hansen.org/periods-in-the-growth-of-children/glasgow-herald-1886.html)
 [^m57_9s3]: [Dalskov et al. 2016, Pediatric Research](https://pubmed.ncbi.nlm.nih.gov/26488554/)
+[^m57_bb]: [Healthdirect: speech development in children](https://www.healthdirect.gov.au/life-stages/babies-and-toddlers-health/speech-development-in-children)
+[^m57_fw]: [Raising Children Network: language 0 to 8](https://raisingchildren.net.au/babies/development/language-development/language-development-0-8)
+[^m57_th]: [Crowe & McLeod 2020, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/33181047/)
+[^m57_th2]: [McLeod & Crowe 2018, American Journal of Speech-Language Pathology](https://pubmed.ncbi.nlm.nih.gov/30177993/)
 [^m57_mw]: [Fischer 2025, Cortex](https://pubmed.ncbi.nlm.nih.gov/39613563/)
 [^m57_rd]: [Dehaene et al. 2010, Science](https://pubmed.ncbi.nlm.nih.gov/21071632/)
 [^m57_sl]: [Australian Government Department of Health: physical activity and sleep, 5 to 17 years](https://www.health.gov.au/topics/physical-activity-and-exercise/physical-activity-and-exercise-guidelines-for-all-australians/recommendations-for-children-and-young-people-5-to-17-years)
