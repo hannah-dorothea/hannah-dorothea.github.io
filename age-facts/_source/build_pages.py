@@ -60,6 +60,9 @@ FOOTER = """    <footer class="cf-footer">
 
 DRAWINGS_DIR = Path(__file__).parent / "drawings"
 
+# Shown at the bottom of every page. A page can override it with a "**Last reviewed:** <month year>" line in its draft section.
+REVIEWED = "January 2027"
+
 
 def esc(s):
     return html.escape(s, quote=True)
@@ -141,6 +144,8 @@ def parse_v3(path):
         page["caption2"] = m.group(1).strip() if m else ""
         m = re.search(r"^\*\*Drawing goes after:\*\*\s*(.+)", body, flags=re.M)
         page["figure_after"] = m.group(1).strip() if m else None
+        m = re.search(r"^\*\*Last reviewed:\*\*\s*(.+)", body, flags=re.M)
+        page["reviewed"] = m.group(1).strip() if m else None
         for part in re.split(r"^### ", body, flags=re.M)[1:]:
             name, _, content = part.partition("\n")
             items, paras = [], []
@@ -219,8 +224,9 @@ def head(title, desc, depth):
 """
 
 
-def tail():
-    return f"{FOOTER}\n  </main>\n{ANALYTICS}\n</body>\n</html>\n"
+def tail(reviewed=None):
+    line = f'    <p class="cf-reviewed small">Last reviewed: {esc(reviewed or REVIEWED)}</p>\n'
+    return f"{line}{FOOTER}\n  </main>\n{ANALYTICS}\n</body>\n</html>\n"
 
 
 def age_page(i):
@@ -292,7 +298,7 @@ def age_page(i):
             out.append('    <h2 class="cf-h">Try this</h2>\n    <ul class="cf-list">' + "".join(f"<li><p>{render(t, notes)}</p></li>" for t in p["tries"]) + "</ul>")
         out.append("    " + notes.html())
     out.append("    " + nav(i))
-    out.append(tail())
+    out.append(tail(p.get("reviewed")))
     d = out_dir / slug
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text("\n".join(out), encoding="utf-8")
