@@ -98,7 +98,7 @@ The skeleton is still mostly soft. There are about 275 to 300 bones and bone pie
 - A giraffe calf is born by falling more than 2 metres onto the ground, because its mother gives birth standing up. Soon after, it’s up on its wobbly legs.[^nb16]
 - A newborn kangaroo weighs less than 1 gram. It climbs into its mother’s pouch all by itself, then stays there for months.[^nb17]
 - Australian brush-turkey chicks hatch inside a mound of leaves, dig their way out, and are on their own from then on. They can fly a few hours after hatching.[^nb18]
-- Radio messages take about a day to reach Voyager 1, the farthest spacecraft from Earth. In November 2026 it became the first human-made thing to reach one “light-day” away, about 26 billion km.[^sp1]
+- Radio messages take about a day to reach Voyager 1, the farthest spacecraft from Earth. In November 2026 it became the first human-made thing to reach one “light-day” away, about 26 billion km.
     - Voyager 1 launched in 1977 and is still sending messages home.[^sp1]
 
 ### Try this
@@ -252,7 +252,7 @@ The body is changing quickly too. The soft spot at the back of the skull is usua
 
 - Giant panda cubs are born with their eyes closed. They start to open at about 6 weeks and are fully open at around 8 weeks.[^m2_8]
 - Baby echidnas, called puggles, live in their mother’s pouch for about 2 months, until their spines start to grow. Then she leaves them in a burrow and pops back every 3 to 6 days to feed them.[^m2_9]
-- By 2 months, a baby has travelled farther round the Sun than the whole distance from Earth to the Sun: about 157 million km.[^sp3]
+- By 2 months, a baby has travelled farther round the Sun than the whole distance from Earth to the Sun: about 157 million km.
     - Earth carries us about 2.6 million km a day. The Sun is about 150 million km away.[^sp3]
 
 ### Try this
@@ -327,7 +327,7 @@ Their thinking is growing fast too. Babies this age won’t search for a hidden 
 
 - Lion cubs start eating meat at about 3 months, though they keep drinking milk until about 6 months.[^m3_8]
 - Grey-headed flying fox pups start to fly by themselves at about 3 months, heading out at night to look for food. Before that, they cling to their mothers, then wait in a nursery group in the camp while the adults go out.[^m3_8b]
-- Happy Mercury birthday! Mercury goes round the Sun every 88 days, so a baby has their first “Mercury birthday” just before 3 months.[^sp4]
+- Happy Mercury birthday! Mercury goes round the Sun every 88 days, so a baby has their first “Mercury birthday” just before 3 months.
     - Mercury is the smallest planet and the closest to the Sun.[^sp4]
 
 ### Try this
@@ -491,9 +491,9 @@ Happy 4 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ### Fun facts
 
-- Babies know the sound of their own name by about 4½ months, long before they know what a name is.[^m5_1]
+- Babies know the sound of their own name by about 4½ months, long before they know what a name is.
     - Researchers played babies recordings of their own name and of other names. The babies listened longer to their own, even when the other name had the same rhythm, like two names that both sound “DUM-da”. It’s one of the very first words babies pick out.[^m5_1]
-- Babies can find things funny all by themselves. In one study, babies of about 5 months laughed when a researcher popped a squishy red foam ball on their own nose, even when the grown-ups kept a straight face.[^m5_2]
+- Babies can find things funny all by themselves. In one study, babies of about 5 months laughed when a researcher popped a squishy red foam ball on their own nose, even when the grown-ups kept a straight face.
     - Because the grown-ups stayed serious, the babies weren’t just copying a laugh. They seemed to notice for themselves that something was silly.[^m5_2]
 - Babies boogie more to music and drumbeats than to talking. They don’t keep time with it, though.[^m5_3]
     - In the study, 120 babies from 5 months to 2 years heard music, drumbeats and speech. They moved rhythmically much more to music and drumbeats, and faster music got somewhat faster wiggles. Babies whose movements matched the music better also smiled more.[^m5_3]
@@ -514,7 +514,7 @@ Sound is a big part of their world. They pick out their own name,[^m5_1] they wi
 
 - A koala joey spends its first months tucked inside its mother’s pouch. At about 22 weeks, around 5 months, its eyes open and it starts to peep out.[^m5_7]
 - By about 5 months old, emperor penguin chicks are nearly as big as their parents. Little black patches appear on their flippers as their real, waterproof feathers start to grow through the fluffy down.[^m5_8]
-- In 5 months, astronauts on the space station have watched about 2,400 sunrises.[^sp6]
+- In 5 months, astronauts on the space station have watched about 2,400 sunrises.
     - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day.[^sp6]
 
 ### Try this
@@ -560,17 +560,17 @@ Happy 5 months! This page celebrates your baby, and it isn’t a checklist. For 
     - They didn’t look at the video of another man or woman, so the words seemed to mean *their* mum and dad.[^m6_1]
     - In a later study, 6-month-olds also linked the words “hand” and “feet” to pictures of hands and feet.[^m6_1b]
     - Another research team found the same kind of early understanding in 6- to 9-month-olds, for everyday words like foods and body parts (see the next fact).[^m6_2]
-- From about 6 months, babies understand some everyday words, like the names of foods and body parts.[^m6_2]
+- From about 6 months, babies understand some everyday words, like the names of foods and body parts.
     - Parents named one of two pictures while their baby sat on their lap, and an eye tracker recorded where the baby looked. Babies from 6 to 9 months looked at the named picture. Nobody had taught them these words in the lab: they had picked them up from everyday life.[^m6_2]
 - 6-month-olds can tell individual monkeys apart by their faces. By 9 months, like adults, most babies can’t.[^m6_3]
     - At 6 months, babies noticed when they were shown a new monkey face, just as they did with human faces. At 9 months, they only noticed new human faces.[^m6_3]
     - In a follow-up study, parents showed their babies a folder of six monkey photos, each with a name, for a minute or two a day from 6 months. At 9 months, those babies could still tell monkeys apart. The brain tunes in to the faces a baby sees most.[^m6_3b]
 - Babbling in syllables, like “bababa”, often starts around 6 months.[^m6_4] Babies hearing two languages start babbling at about the same age as babies hearing only one.[^m6_4s2]
     - Babbling isn’t random. It’s practice for the sounds and rhythms of speech, and babies’ babble slowly starts to sound like the language around them.[^m6_4][^m6_4s2]
-- Baby teeth don’t arrive in a neat row from front to back. The first molars at the back usually come before the pointy canines.[^m6_5]
-    - The usual order: the two bottom front teeth, then the two top front teeth, then the four teeth beside them. Next come the first molars at the back, then the canines in the gaps, and last of all the back molars.[^m6_5]
+- Baby teeth don’t arrive in a neat row from front to back. The first molars at the back usually come before the pointy canines.
+    - The usual order: the two bottom front teeth, then the two top front teeth, then the four teeth beside them. Next come the first molars at the back, then the canines in the gaps, and last of all the back molars.
     - First teeth often arrive around 6 months. Some babies start before 4 months, some after 12, and a few are born with one. The order is more predictable than the timing.[^m6_5]
-- The startle reflex, where a baby flings out their arms at a sudden noise, usually fades somewhere between about 2 and 6 months.[^m6_6]
+- The startle reflex, where a baby flings out their arms at a sudden noise, usually fades somewhere between about 2 and 6 months.
     - It’s called the Moro reflex. As it fades, babies are less likely to startle themselves awake.[^m6_6]
 - Babies are born with their own supply of iron, built up in the womb. It runs low at about 6 months, around the time many babies are ready for solid food.[^m6_ir]
 - Scientists are rethinking food allergies. Studies now suggest that babies who eat common allergy foods early, and keep eating them, are less likely to become allergic.[^m6_al1][^m6_al3]
@@ -593,9 +593,9 @@ Language is quietly racing ahead. Babies babble in syllables,[^m6_4] and they un
     - For about seven weeks, pups spend almost a third of their active daytime hours babbling. Their babble mixes adult-like sounds with plain gibberish.[^m6_9b]
     - Apart from humans, these bats are the clearest example of a mammal that learns complex sounds by babbling.[^m6_9c]
 - Emu chicks can walk soon after hatching, and their dad stays with them for five to seven months. He may even adopt chicks from other families.[^m6_emu]
-- Half a lap! At 6 months, Earth is on the far side of the Sun from where it was on your baby’s birthday.[^sp7]
+- Half a lap! At 6 months, Earth is on the far side of the Sun from where it was on your baby’s birthday.
     - Mercury has already been round twice: its second “birthday” came at about 5¾ months.[^sp7]
-- Most astronauts on the space station stay for about 6 months at a time. So your baby has been on Earth about as long as a typical stay in space.[^m6_iss]
+- Most astronauts on the space station stay for about 6 months at a time. So your baby has been on Earth about as long as a typical stay in space.
     - A few astronauts have stayed about a year, like Scott Kelly, Christina Koch and Frank Rubio.[^m6_iss]
 
 ### Try this
@@ -651,32 +651,36 @@ Happy 6 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ## 7 months
 
-**Intro:** Every baby finds their own way of getting around.
+**Intro:** Time to celebrate your baby’s first Venus birthday!
 
 **Drawing:** a simple timeline from 3 to 18 months, with a bar for each of six movement milestones: sitting without support, standing with help, crawling on hands and knees, walking with help, standing alone, walking alone. The bars are long and overlap. **Caption:** The World Health Organization followed healthy children in several countries. The age they first did each of these things varied hugely: walking alone, for example, started anywhere from about 8 to 18 months.[^m7_1]
 
 ### Fun facts
 
-- Some babies skip crawling altogether. In a World Health Organization study, about 1 in 23 healthy children never crawled on hands and knees.[^m7_2]
+- Some babies skip crawling altogether. In a World Health Organization study, about 1 in 23 children never crawled on hands and knees.
     - They shuffled on their bottoms, rolled, commando-crawled on their tummies, or went straight to standing. All of these are ways of getting around.[^m7_2]
-- Healthy babies start crawling anywhere from about 5 to 13½ months.[^m7_1]
-    - That range covers almost all of the healthy children in the World Health Organization study, which followed children in several countries around the world.[^m7_1]
-- Hearing babies of Deaf signing parents made rhythmic hand movements that other babies didn’t: babbling, in sign.[^m7_3]
+- Babies can start crawling anywhere from about 5 to 13½ months.
+    - That range covers almost all of the children in the World Health Organization study, which followed children in several countries around the world.[^m7_1]
+- Hearing babies of Deaf signing parents made rhythmic hand movements that other babies didn’t: babbling, in sign.
     - The researchers put tiny lights on the babies’ hands and tracked every movement. It was a small study, of 3 babies with Deaf parents and 3 with hearing parents, but it suggests babbling is about the rhythm of language, not just the mouth.[^m7_3]
-- Eye colour can keep changing until about 12 months.[^m7_4]
+- Eye colour can keep changing until about 12 months.
     - So if you’re wondering what colour your baby’s eyes will be, it’s worth waiting until after their first birthday.[^m7_4]
-- Around now, a baby’s imagination comes alive, and they get better at remembering favourite people, toys and books.[^m7_5]
-    - Around the same age, many babies start to get upset when a favourite person leaves the room.[^m7_5]
+- Babies’ memories are getting longer.
+    - In a series of experiments, babies learned a trick: kicking to make a mobile move, or pressing a lever to make a toy train go. At 2 months, they remembered the trick for a day or two. By 6 months, they remembered it for about 2 weeks, and the older they were, the longer it lasted.[^m7_9][^m7_9b]
+    - In another study, 6-month-olds watched a grown-up take a mitten off a puppet. A day later, many of them copied it.[^m7_10]
+- Around this age, many babies start to get upset when a favourite person leaves the room.[^m7_11]
+    - This is linked to memory. Babies now know their favourite people well and can keep them in mind when they’re out of sight, so they notice when someone has gone.[^m7_11] A 1974 study found early signs of a link: babies who better understood that hidden things still exist tended to protest more when a parent left.[^m7_12]
+    - Separation anxiety often peaks somewhere between about 14 and 18 months, then gradually eases.[^m7_11]
 
 ### About this age
 
-At 7 months, babies are on the move in all sorts of ways: rolling, sitting, shuffling, crawling, or happily staying put.[^m7_1] They explore by looking closely at things, banging them together and dropping them to see what happens.[^m7_6]
+At 7 months, babies are starting to explore. They may like to look closely at things, bang them together, or drop them to see what happens.[^m7_6]
 
 Their memory and feelings are growing. Many babies get upset when a favourite person leaves, which is called separation anxiety. It’s a normal sign that they know who their special people are.[^m7_5] Their babble is getting more varied too, with voices or hands.[^m7_3]
 
 ### Meanwhile, at 7 months…
 
-- From about 22 to 30 weeks, around 5 to 7 months, a koala joey starts eating “pap”, a special kind of droppings from its mother. It helps the joey’s tummy get ready to digest gum leaves.[^m7_7]
+- From about 5 to 7 months, a koala joey starts eating “pap”, a special kind of droppings from its mother. It helps the joey’s tummy get ready to digest gum leaves.[^m7_7]
 - A Venus birthday is coming up. Venus takes 224.7 days to go round the Sun, so a baby’s first “Venus birthday” is at about 7½ months.[^sp8]
 
 ### Try this
@@ -686,7 +690,6 @@ Their memory and feelings are growing. Many babies get upset when a favourite pe
 ### Further reading
 
 - ***Bluey: “Baby Race”*** (ABC Kids, about 7 minutes). Chilli remembers when Bluey and Judo, the puppy next door, were babies, and how she couldn’t help comparing who rolled, crawled and walked first. Its message: “run your own race”. It came second in the ABC’s 2023 vote for the best Bluey episode. [Watch on ABC iview](https://iview.abc.net.au/show/bluey/series/2/video/CH1903Q037S00) · [ABC News: the top five Bluey episodes](https://www.abc.net.au/news/2023-11-19/your-top-five-bluey-episodes-biggest-little-bluey-countdown/103078468)
-- ***The Gardener and the Carpenter*** by Alison Gopnik (2016). A child psychologist argues that “parenting” as a job of shaping a child into a particular adult doesn’t work well. Instead, she suggests being like a gardener: making a safe, rich space where children can explore and grow in their own way. It’s thought-provoking and focused on ideas about parenting rather than practical advice, with lots of research on how children learn. [Goodreads](https://www.goodreads.com/book/show/28595855) · [Find it in a library (Trove)](https://trove.nla.gov.au/search/category/books?keyword=gardener%20and%20the%20carpenter%20gopnik)
 
 ### Looking for milestones?
 
@@ -697,9 +700,14 @@ Happy 7 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 [^m7_1]: [WHO Motor Development Study: windows of achievement (table)](https://cdn.who.int/media/docs/default-source/child-growth/child-growth-standards/indicators/motor-development-milestones/mm_windows_table.pdf); [WHO: motor development milestones](https://www.who.int/tools/child-growth-standards/standards/motor-development-milestones)
 [^m7_2]: [RTI summary of the WHO motor development study](https://www.rti.org/publication/motor-development-study-windows-achievement-six-gross-motor-development-milestones)
-[^m7_3]: [Scientific American, 2001](https://www.scientificamerican.com/article/hearing-babies-of-deaf-pa/); [Petitto et al. 2004](https://mx0.psych.mcgill.ca/labs/mcl/pdf/cognition_2004.pdf)
+[^m7_3]: [Petitto et al. 2001, Nature](https://doi.org/10.1038/35092613)
 [^m7_4]: [Pregnancy, Birth and Baby: newborn head to toe](https://www.pregnancybirthbaby.org.au/babies/health-and-wellbeing/your-newborn-babys-health-head-to-toe)
 [^m7_5]: [Raising Children Network: 6 to 7 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/6-7-months)
+[^m7_9]: [Hartshorn et al. 1998, Developmental Psychobiology](https://pubmed.ncbi.nlm.nih.gov/9526683/)
+[^m7_9b]: [Rovee-Collier 1999, Current Directions in Psychological Science](https://doi.org/10.1111/1467-8721.00019)
+[^m7_10]: [Barr, Dowden & Hayne 1996, Infant Behavior and Development](https://doi.org/10.1016/S0163-6383(96)90015-6)
+[^m7_11]: [Healthdirect: separation anxiety](https://www.healthdirect.gov.au/separation-anxiety)
+[^m7_12]: [Lester et al. 1974, Developmental Psychology](https://doi.org/10.1037/h0035562)
 [^m7_6]: [Raising Children Network: 7 to 8 months](https://raisingchildren.net.au/babies/development/development-tracker-3-12-months/7-8-months)
 [^m7_7]: [Australian Koala Foundation: koala life cycle](https://savethekoala.com/about-koalas/life-cycle-koala/)
 [^m7_8]: [Raising Children Network: how communication develops](https://raisingchildren.net.au/babies/connecting-communicating/communicating/talking-with-babies-toddlers)
@@ -713,17 +721,17 @@ Happy 7 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ### Fun facts
 
-- After just 2 minutes of listening, 8-month-olds can work out where words start and stop.[^m8_1]
+- After just 2 minutes of listening, 8-month-olds can work out where words start and stop.
     - Researchers made up a language of nonsense words and played it as one long, unbroken stream of syllables. Afterwards, babies could tell the “words” from the bits in between, just from which syllables usually went together.[^m8_1]
-- 8-month-olds are little statisticians. They looked surprised when a scoop of mostly white balls came out of a box full of mostly red ones.[^m8_2]
+- 8-month-olds are little statisticians. They looked surprised when a scoop of mostly white balls came out of a box full of mostly red ones.
     - The researchers ran six experiments. Babies could guess what was likely to be in the box from a small sample, and what was likely to come out of the box from seeing what was in it.[^m8_2]
-- Babies of 4 and 6 months could tell English from French just by watching silent videos of people talking. By 8 months, only babies growing up with both languages still could.[^m8_3]
+- Babies of 4 and 6 months could tell English from French just by watching silent videos of people talking. By 8 months, only babies growing up with both languages still could.
     - The researchers turned off the sound, so babies had only lip and face movements to go on. Babies growing up bilingual kept the skill, perhaps because they need it to keep their two languages apart.[^m8_3]
 - Many babies choose a favourite comfort object, like a blanket or soft toy, between about 8 and 12 months.[^m8_4]
     - It’s not a sign of insecurity. In one study, toddlers with a favourite blanket were just as securely attached to their mothers as toddlers without one.[^m8_4b] Plenty of babies never pick one, and that’s fine too.[^m8_4]
-- Around 8 to 9 months, babbling can start to sound like real chatting, with ups and downs like a sentence. Some people call it the “jargon” phase.[^m8_5]
+- Around 8 to 9 months, babbling can start to sound like real chatting, with ups and downs like a sentence. Some people call it the “jargon” phase.
     - It can sound like your baby is telling you a long, serious story in a language you don’t quite speak.[^m8_5]
-- Babies who see signing every day may make their first sign anywhere from about 8 to 16 months.[^m8_6]
+- Babies who see signing every day may make their first sign anywhere from about 8 to 16 months.
     - In Australia, that might be Auslan. Babies usually understand many more signs, or words, than they can make.[^m8_6]
 
 ### About this age
@@ -734,9 +742,9 @@ They’re also working out how language is built: where words start and stop,[^m
 
 ### Meanwhile, at 8 months…
 
-- A hippo is pregnant for about 8 months, a little less than a human, but her calf is born about 10 times bigger than a human baby.[^m8_9]
+- A hippo is pregnant for about 8 months, a little less than a human, but her calf is born about 10 times bigger than a human baby.
     - Hippo calves are often born underwater. The newborn comes up to the surface for its first breath, sometimes with a push from its mother.[^m8_9]
-- Since your baby was born, the Moon has drifted about 2½ cm farther from Earth.[^sp9]
+- Since your baby was born, the Moon has drifted about 2½ cm farther from Earth.
     - It moves away about 3.8 cm a year. Scientists measure this by bouncing lasers off mirrors that Apollo astronauts left on the Moon.[^sp9]
 
 ### Try this
@@ -774,13 +782,13 @@ Happy 8 months! This page celebrates your baby, and it isn’t a checklist. For 
 
 ### Fun facts
 
-- Babies learn language best from real people. In one study, 9-month-olds learned Mandarin sounds from a live speaker, but not from the same speaker on a screen.[^m9_1]
+- Babies learn language best from real people. In one study, 9-month-olds learned Mandarin sounds from a live speaker, but not from the same speaker on a screen.
     - Between 6 and 12 months, babies start to lose their ear for sounds their languages don’t use. American babies who spent 12 short sessions with Mandarin speakers kept their ear for Mandarin sounds. Babies who saw the same speakers on video, or only heard them, didn’t. The researchers think the back-and-forth with a real person is what helps.[^m9_1]
-- From about 9 months, babies start to tease.[^m9_2]
+- From about 9 months, babies start to tease.
     - They might offer you a toy, then snatch it back with a cheeky grin, or do something they know they shouldn’t while watching you. Researchers see it as an early sign that babies are thinking about what *you* expect.[^m9_2]
-- 9-month-olds can copy something they saw the day before.[^m9_3]
+- 9-month-olds can copy something they saw the day before.
     - In the study, babies watched a grown-up do simple new actions with toys they’d never seen. Even after a 24-hour break, the babies copied them. That’s memory at work, long before babies can talk about it.[^m9_3]
-- Many babies now understand simple words like “no” and gestures like waving goodbye.[^m9_4]
+- Many babies now understand simple words like “no” and gestures like waving goodbye.
     - They may also turn when they hear their name, or look for a familiar person or toy when you name it.[^m9_4]
 - The side front teeth often arrive around now, after the two middle ones. Every child’s timing is different.[^m9_5]
     - In Australian health guidance, the top side front teeth usually arrive somewhere between about 9 and 13 months, and the bottom ones between about 10 and 16 months, so “around now” covers a wide range.[^m9_5s2]
@@ -794,7 +802,7 @@ Babies this age are also strong social learners. They copy what they see, even a
 ### Meanwhile, at 9 months…
 
 - A young eastern grey kangaroo leaves its mother’s pouch at around 9 months, but it isn’t fully independent until it’s about 18 months old.[^m9_7]
-- A 9-month-old has had three Mercury birthdays. The third was at about 8¾ months.[^sp10]
+- A 9-month-old has had three Mercury birthdays. The third was at about 8¾ months.
     - A year on Mercury is just 88 days.[^sp10]
 
 ### Try this
@@ -836,11 +844,11 @@ Happy 9 months! This page celebrates your baby, and it isn’t a checklist. For 
     - The 2025 study was run by 37 labs on five continents, including the original researcher. When the babies chose a character, about half picked the helper, which is what you’d expect by chance. The researchers say the preference may be weaker than first thought, may not exist, or may develop later.[^m10_1s2] That’s science working as it should.[^m10_1s2]
 - Many children say a first word somewhere around 10 to 12 months.[^m10_2] Children learning two or more languages get there at the same age.[^m10_2s2]
     - A first word might be “mama”, “dada”, or something that only your family recognises, like “ba” for ball. If it’s used the same way each time, it counts.[^m10_2]
-- “Milk” is often one of the very first signs for babies who grow up signing, at around 10 months.[^m10_3]
+- “Milk” is often one of the very first signs for babies who grow up signing, at around 10 months.
     - For babies who sign, the first signs are often for things they want or see every day, just like hearing babies’ first words.[^m10_3]
-- Babies often understand words long before they say them.[^m10_4]
+- Babies often understand words long before they say them.
     - At this age, many babies respond to simple instructions, like crawling to you when you say “come here” and hold out your arms.[^m10_4]
-- Many babies are less wary of strangers than they were a month or two ago.[^m10_5]
+- Many babies are less wary of strangers than they were a month or two ago.
     - Worry about strangers often peaks a little earlier, then eases. Every baby is different.[^m10_5]
 
 ### About this age
@@ -852,7 +860,7 @@ They love finding hidden toys, looking at picture books and bouncing to music.[^
 ### Meanwhile, at 10 months…
 
 - A baby bare-nosed wombat grows in its mother’s pouch for 6 to 10 months. So at 10 months, some wombat joeys are just climbing out for good.[^m10_6]
-- In 10 months, the whole Solar System has travelled about 5 billion km around the Milky Way.[^sp11]
+- In 10 months, the whole Solar System has travelled about 5 billion km around the Milky Way.
     - Even at about 720,000 km an hour, one lap of the galaxy takes about 230 million years.[^sp11]
 
 ### Try this
@@ -888,15 +896,15 @@ Happy 10 months! This page celebrates your baby, and it isn’t a checklist. For
 
 ### Fun facts
 
-- 11-month-olds test things that surprise them. After seeing a toy seem to pass through a wall, babies banged it. After seeing a toy seem to float in mid-air, they dropped it.[^m11_1]
+- 11-month-olds test things that surprise them. After seeing a toy seem to pass through a wall, babies banged it. After seeing a toy seem to float in mid-air, they dropped it.
     - The researchers used a hidden trick to make the toys seem to do impossible things. Babies who saw a surprise also learned more about that toy afterwards, like which sound it made. Surprise seems to tell babies: “Pay attention, there’s something to learn here!”[^m11_1]
-- Children understand more signs and words than they can make, all through the toddler years.[^m11_2]
+- Children understand more signs and words than they can make, all through the toddler years.
     - In one study of deaf children learning British Sign Language at home, children understood more signs than they used, at every age from 8 months to 3.[^m11_2]
-- Signs that look like what they mean, such as “eat”, seem to be easier for young children to learn.[^m11_3]
+- Signs that look like what they mean, such as “eat”, seem to be easier for young children to learn.
     - In Auslan and other sign languages, some signs look a bit like the thing or action. Researchers studying British and American Sign Language found children tend to learn these signs earlier.[^m11_3]
-- Babies point to show you things, not only to ask for them.[^m11_4]
+- Babies point to show you things, not only to ask for them.
     - At around 11 to 12 months, many babies point at something and then look at you, as if to say: “Look at that!” They also look at what you point to.[^m11_4]
-- Pretend play may start around now, like pretending to drink from an empty cup.[^m11_4]
+- Pretend play may start around now, like pretending to drink from an empty cup.
     - It’s one of the first signs of imagination: using an object as if it were something else.[^m11_4]
 
 ### About this age
@@ -907,7 +915,7 @@ Play is how babies learn. They look at, shake, bang, throw, drop and poke things
 
 ### Meanwhile, at 11 months…
 
-- A humpback whale is pregnant for about 11 to 12 months. Her calf is born 4 to 5 metres long and weighs about 2 tonnes.[^m11_5]
+- A humpback whale is pregnant for about 11 to 12 months. Her calf is born 4 to 5 metres long and weighs about 2 tonnes.
     - Humpbacks that visit Australia spend summer feeding near Antarctica, then swim north to warm waters off Queensland to have their calves. You can see them passing the NSW coast from May to July, and again from September to November.[^m11_5]
 - By 11 months, your baby is halfway to their first Mars birthday. A year on Mars is 687 Earth days.[^sp12]
 
@@ -945,13 +953,13 @@ Happy 11 months! This page celebrates your baby, and it isn’t a checklist. For
 
 - Babies learning to walk take about 2,400 steps and fall about 17 times an hour while they play. They keep going anyway.[^m12_1]
     - Researchers filmed new walkers playing freely and counted every step and every fall.[^m12_1] Lots of practice, and lots of tumbles, is how walking is learned.[^m12_1s2]
-- Babies do make memories. Brain scans show it, most clearly after the first birthday, even though we can’t remember them later.[^m12_2]
+- Babies do make memories. Brain scans show it, most clearly after the first birthday, even though we can’t remember them later.
     - In the study, babies and toddlers looked at pictures in a brain scanner, and then saw them again later. When the memory part of the brain was more active the first time, babies looked longer at the pictures they’d seen before. Why we forget these early memories is still a mystery.[^m12_2]
-- At 1 year, only 2 of the 8 small wrist bones show on an X-ray. The rest are still soft cartilage.[^m12_6]
+- At 1 year, only 2 of the 8 small wrist bones show on an X-ray. The rest are still soft cartilage.
     - The wrist bones harden one by one, in a regular order, over about 10 years. Doctors can use a hand X-ray to estimate a child’s “bone age”.[^m12_6]
-- Children growing up with signing often have their first 10 signs around their first birthday, often people, animals and food.[^m12_3]
+- Children growing up with signing often have their first 10 signs around their first birthday, often people, animals and food.
     - Just like spoken first words, early signs are for the people and things that matter most to a baby.[^m12_3]
-- The toe-fan reflex usually fades somewhere between 1 and 2 years.[^m12_4]
+- The toe-fan reflex usually fades somewhere between 1 and 2 years.
     - Stroke the sole of a baby’s foot and their big toe points up while the others fan out. When it fades, the toes curl down instead, like an adult’s.[^m12_4]
 
 ### About this age
@@ -999,9 +1007,9 @@ Happy first birthday! This page celebrates your child, and it isn’t a checklis
 
 ### Fun facts
 
-- Toddlers are natural helpers. Drop a peg and reach for it, and many will pick it up for you, without being asked.[^m15_1]
+- Toddlers are natural helpers. Drop a peg and reach for it, and many will pick it up for you, without being asked.
     - In the experiment, 14-month-olds helped with simple problems, like a grown-up reaching for something they’d dropped. They helped without being asked and without any reward. They seemed to understand what the grown-up was trying to do.[^m15_1]
-- Copycats are made: toddlers whose mothers copied them more at 14 months copied more themselves at 18 months.[^m15_2]
+- Copycats are made: toddlers whose mothers copied them more at 14 months copied more themselves at 18 months.
     - The researchers followed mothers and babies over time. The more a mother copied her baby at 14 months, the better that baby was at copying at 18 months. Copying seems to be learned, at least partly, by being copied.[^m15_2]
 - The soft spot on top of the head closes somewhere between about 7 and 19 months.[^m15_3] About half have closed by 14 months.[^m15_3s2]
     - It’s called the anterior fontanelle. The bones around it keep growing for years, giving the brain room to grow.[^m15_3]
@@ -1056,15 +1064,15 @@ Happy 15 months! This page celebrates your toddler, and it isn’t a checklist. 
 
 - Toddlers sometimes try, quite seriously, to sit in a doll-sized chair or climb into a toy car. Scientists call these “scale errors”.[^m18_5]
     - The study began when the researchers’ own toddlers tried to climb into a toy car, a miniature room and a doll’s cot. In the lab, many children aged 18 to 30 months seriously tried to slide down tiny slides and squeeze into tiny cars. The researchers think the part of the brain that recognises things (“a chair!”) and the part that guides movement aren’t talking to each other perfectly yet.[^m18_5s2]
-- The most common tantrum lasts just 30 seconds to a minute. Anger peaks right at the start and then fades, while wanting comfort slowly builds, so the end is often cuddle time.[^m18_6]
+- The most common tantrum lasts just 30 seconds to a minute. Anger peaks right at the start and then fades, while wanting comfort slowly builds, so the end is often cuddle time.
     - Researchers analysed parents’ detailed descriptions of tantrums by 335 children aged 18 months to 5 years. Three in four tantrums were over within 5 minutes. Anger came early; crying and reaching for comfort came later. So the end of a tantrum is often the moment a child most wants a cuddle.[^m18_6]
-- Many toddlers start putting two words or signs together, like “more milk” or “want milk”.[^m18_1]
+- Many toddlers start putting two words or signs together, like “more milk” or “want milk”.
     - Two-word phrases often start somewhere around 18 months to 2 years. The range is wide.[^m18_1]
-- Children learning two languages often mix them, like “more leche”. That’s expected, and a normal part of learning both.[^m18_2]
+- Children learning two languages often mix them, like “more leche”. That’s expected, and a normal part of learning both.
     - Bilingual adults mix languages too. It’s a sign of skill, not confusion.[^m18_2]
-- Many signing toddlers (about half in one study) have a sudden “sign spurt” at around 16 to 19 months, just like the word spurt in spoken language.[^m18_3]
+- Many signing toddlers (about half in one study) have a sudden “sign spurt” at around 16 to 19 months, just like the word spurt in spoken language.
     - In one study of deaf children learning British Sign Language at home, new signs suddenly came much faster at around this age.[^m18_3]
-- About 6 in 10 preschoolers in surveys in the US and the Netherlands had a favourite cuddly toy or blanket.[^m18_7]
+- About 6 in 10 preschoolers in surveys in the US and the Netherlands had a favourite cuddly toy or blanket.
     - Children want it most at bedtime, when they’re tired or unwell, at stressful moments, and on long trips away from home. Many need it with them even when their parents are right there.[^m18_7]
 
 ### About this age
@@ -1119,7 +1127,7 @@ Happy 18 months! This page celebrates your toddler, and it isn’t a checklist. 
 
 ### Fun facts
 
-- Hungry 19-month-olds will still hand a dropped snack back to a stranger.[^m21_1]
+- Hungry 19-month-olds will still hand a dropped snack back to a stranger.
     - In the study, a grown-up “accidentally” dropped a piece of fruit and reached for it. Many toddlers handed it over, even when their snack had been delayed, so they were hungry and wanted the food themselves. Their experiences at home seemed to make a difference to how often they shared.[^m21_1]
 - Comfort objects are much less common in cultures where a grown-up is close by all the time, even at night.[^m21_2]
     - Studies in Italy and Korea found big differences between families living in different ways, for example in the city and the countryside.[^m21_2s2] One idea is that a teddy stands in for a grown-up who isn’t within reach. Having one and not having one are both normal.[^m21_2]
@@ -1127,7 +1135,7 @@ Happy 18 months! This page celebrates your toddler, and it isn’t a checklist. 
     - Spoken vocabulary grows at a similar pace. Children learning two languages may have fewer words in each one, but about the same number, or more, when you count both.[^m21_3s2]
 - The pointy canine teeth often arrive around 18 months, a while after the first molars.[^m21_4]
     - The canines usually arrive somewhere between about 16 and 23 months.[^m21_4s2]
-- While sitting on a small mat, a toddler asked to pass it over may tug at it without getting off first.[^m21_6]
+- While sitting on a small mat, a toddler asked to pass it over may tug at it without getting off first.
     - It takes time to understand that your own body can be in the way. In one study of children aged 18 to 26 months, every child made at least one mistake like this, and the mistakes got rarer with age.[^m21_6]
 
 ### About this age
@@ -1138,9 +1146,9 @@ They’re also kind. Many toddlers this age help and share, even when it costs t
 
 ### Meanwhile, at 21 months…
 
-- Snow leopard cubs stay with their mother until they’re about 18 to 22 months old. She teaches them to hunt, and then they head off on their own.[^m21_7]
+- Snow leopard cubs stay with their mother until they’re about 18 to 22 months old. She teaches them to hunt, and then they head off on their own.
     - Snow leopards wrap their long, thick tails around their bodies to keep warm, like a built-in blanket.[^m21_7]
-- A Mars birthday is coming! A year on Mars lasts 687 Earth days, so the first “Mars birthday” is at about 22½ months.[^sp16]
+- A Mars birthday is coming! A year on Mars lasts 687 Earth days, so the first “Mars birthday” is at about 22½ months.
     - Mars is the red planet. Its year is nearly twice as long as ours.[^sp16]
 
 ### Try this
@@ -1178,17 +1186,17 @@ Happy 21 months! This page celebrates your toddler, and it isn’t a checklist. 
 
 ### Fun facts
 
-- Two-year-olds played more with a live hamster, fish, snake and tarantula (safely in cages) than with fancy toys.[^m2y_4]
+- Two-year-olds played more with a live hamster, fish, snake and tarantula (safely in cages) than with fancy toys.
     - In the first study, 38 children of about 2 played in a room with 14 attractive toys, like fire trucks and a ball, and two caged animals: a hamster and a fish. They interacted with the animals more than with the toys. A second study added a snake and a tarantula. The children were a little more careful with those two. When parents joined in, they played with the animals more than with the toys, too.[^m2y_4]
-- Legs go on a journey: bowed as babies, straight at about 2, knock-kneed at about 3, and straight again by about 8.[^m2y_2]
+- Legs go on a journey: bowed as babies, straight at about 2, knock-kneed at about 3, and straight again by about 8.
     - Bowed legs can make a new walker look like a little cowboy. Both bowed legs and knock knees usually sort themselves out. If one leg looks very different from the other, ask your GP.[^m2y_2]
-- How much a child eats swings wildly from meal to meal, but their daily total stays fairly steady.[^m2y_3]
+- How much a child eats swings wildly from meal to meal, but their daily total stays fairly steady.
     - A big meal is usually followed by a small one.[^m2y_3]
-- By age 2, the brain is about 80% of adult size.[^m2y_1]
+- By age 2, the brain is about 80% of adult size.
     - Much of the growth is in the connections between brain cells, and in myelin, the fatty coating that helps messages travel fast. Myelin keeps being added well into adulthood.[^m2y_1]
-- All the baby teeth have usually arrived by about 3 years.[^m2y_5]
+- All the baby teeth have usually arrived by about 3 years.
     - That’s 20 teeth. Adults have 32. Some of those adult teeth are already growing, hidden in the jaw, at birth.[^m2y_5]
-- When children ask “why?”, they really want to know. Given a real explanation, they tend to agree or ask a follow-up question. Given a non-answer, they ask again, or offer their own explanation.[^m2y_6]
+- When children ask “why?”, they really want to know. Given a real explanation, they tend to agree or ask a follow-up question. Given a non-answer, they ask again, or offer their own explanation.
     - Researchers looked at everyday conversations with children aged 2 to 4, and ran a lab study with 3- to 5-year-olds. Children reacted differently depending on whether they got a real explanation, which suggests they’re actively hunting for one.[^m2y_6]
 
 ### About this age
@@ -1202,7 +1210,7 @@ The blood has changed too. Haemoglobin is the part of red blood cells that carri
 ### Meanwhile, at 2 years…
 
 - A Tasmanian devil mother carries her young in a pouch that opens towards her back legs for about 4 months. Then she leaves them in a den, often a hollow log, until they’re weaned at 5 to 6 months. Devils are grown up, and ready to have babies of their own, in their second year.[^m2y_8]
-- Light that left Earth on your child’s birthday is now 2 light-years away: nearly halfway to the nearest star.[^sp17]
+- Light that left Earth on your child’s birthday is now 2 light-years away: nearly halfway to the nearest star.
     - The closest star after the Sun, Proxima Centauri, is about 4¼ light-years away. A light-year is about 9.5 million million km.[^sp17]
 
 ### Try this
@@ -1240,7 +1248,7 @@ Happy 2nd birthday! This page celebrates your child, and it isn’t a checklist.
 
 ### Fun facts
 
-- Preschoolers can ask around 76 questions an hour when chatting with grown-ups.[^m30_1]
+- Preschoolers can ask around 76 questions an hour when chatting with grown-ups.
     - Researchers counted every question in long recordings of four children’s everyday conversations. Most questions asked for facts, like “What’s that?” At 2 to 2½, only about 4 in every 100 asked for an explanation, like “Why?” or “How?”. By 5, about 30 in every 100 did.[^m30_1]
 - Somewhere between 2 and 4 years, strangers start to understand about half of what a child says. A parent knows “nana” means banana; a stranger may not.[^m30_2]
     - Family members understand more because they know a child’s words and what they’re likely to be talking about. In one large study, parents rated how well different people understood their child, and the gap between family and strangers shrank as children grew.[^m30_2s2] Clear speech keeps developing right through the primary school years.[^m30_2]
@@ -1296,19 +1304,19 @@ Happy 2½ years! This page celebrates your child, and it isn’t a checklist. Fo
 
 ### Fun facts
 
-- Children of 3 and 4 often think they’re hidden when their eyes are covered, even though they agree you can still see their head and body.[^m3y_1]
+- Children of 3 and 4 often think they’re hidden when their eyes are covered, even though they agree you can still see their head and body.
     - Researchers at the University of Cambridge asked children about blindfolds and special goggles. Children seemed to feel hidden whenever their own eyes were hidden. The researchers think young children believe that being seen needs two pairs of eyes to meet.[^m3y_1]
-- Show a child how to open a box, with a pointless extra tap on the lid first, and they’ll often copy the tap too. Chimpanzees skip it.[^m3y_2]
+- Show a child how to open a box, with a pointless extra tap on the lid first, and they’ll often copy the tap too. Chimpanzees skip it.
     - Scientists call this “over-imitation”. Children seem to assume that every step a grown-up does on purpose must matter. That helps them learn quickly how unfamiliar things work, even if it means copying a few silly steps along the way.[^m3y_2]
-- Most 3-year-olds can’t switch from sorting cards by colour to sorting by shape, even when they can tell you the new rule. Most 5-year-olds can.[^m3y_3]
+- Most 3-year-olds can’t switch from sorting cards by colour to sorting by shape, even when they can tell you the new rule. Most 5-year-olds can.
     - It’s called the card sorting game. Children sort cards with, say, red rabbits and blue boats, first by colour and then by shape. Switching takes self-control and flexible thinking, which grow a lot in the preschool years. You can play it at home with Uno cards, using colour and number instead of colour and shape.[^m3y_3]
-- By age 3, only about a fifth of sleep is dream (REM) sleep, down from most of it before birth.[^m3y_4]
+- By age 3, only about a fifth of sleep is dream (REM) sleep, down from most of it before birth.
     - REM sleep is the stage when the eyes flicker and the brain is busy. The share of REM sleep keeps falling through early childhood.[^m3y_4]
 - A newborn’s eyeball is about 16 mm long. By 3, it’s about 22 mm, a third longer.[^m3y_5]
     - “Long” here means front to back. An adult eye is about 22 to 25 mm long, so by 3 the eye has done most of its growing.[^m3y_5b] These numbers come from a review of 27 studies measuring more than 6,000 eyes.[^m3y_5]
-- At a doctor’s check-up, 3-year-olds who loved a particular blanket were just as calm holding it as having their mother with them. Having both didn’t help any more than one.[^m3y_bl]
+- At a doctor’s check-up, 3-year-olds who loved a particular blanket were just as calm holding it as having their mother with them. Having both didn’t help any more than one.
     - In the study, 64 children had four routine check-up procedures with their mother, their blanket, both, or neither. Children with no comfort at all were the most upset, so the researchers suggest children shouldn’t be examined without one.[^m3y_bl]
-- Nearly a third of young children develop an extremely intense interest in one thing, such as trains, trucks, dinosaurs or horses.[^m3y_in]
+- Nearly a third of young children develop an extremely intense interest in one thing, such as trains, trucks, dinosaurs or horses.
     - In these studies, boys were more likely than girls to have one. The researchers point out that toys like dinosaur models and bug-collecting kits are often marketed to boys, and that parents’ expectations may play a part too.[^m3y_in]
 
 ### About this age
@@ -1320,7 +1328,7 @@ Pretend play is getting richer, with tea parties, imaginary friends and trying o
 ### Meanwhile, at 3 years…
 
 - Young bottlenose dolphins drink their mother’s milk for about 20 months, and usually stay with her until they’re 3 to 6 years old.[^m3y_an1]
-- Since your child was born, the space station has circled Earth about 17,500 times.[^sp19]
+- Since your child was born, the space station has circled Earth about 17,500 times.
     - Astronauts on board see 16 sunrises and 16 sunsets every day.[^sp19]
 
 ### Try this
@@ -1365,7 +1373,7 @@ Happy 3rd birthday! This page celebrates your child, and it isn’t a checklist.
 
 - Around age 4 (anywhere from 3 to 5), children start to understand that someone else can believe something that isn’t true.[^m42_1]
     - This is a big part of what scientists call “theory of mind”: understanding that other people have their own thoughts, wishes and beliefs, which can be different from yours. Understanding “false belief” is one piece of it. A big review pulled together 178 studies of it. In every country studied, children went from mostly getting it wrong to mostly getting it right during the preschool years, though the age varied a little between countries.[^m42_1s2]
-- By about 4, many children love tricking people and telling you about it: “Mum thought I was asleep!”[^m42_2]
+- By about 4, many children love tricking people and telling you about it: “Mum thought I was asleep!”
     - A trick only works if you know someone else can believe something that isn’t true. At the same time, children start to worry about being tricked themselves.[^m42_2]
 
 ### About this age
@@ -1409,13 +1417,13 @@ Happy 3½ years! This page celebrates your child, and it isn’t a checklist. Fo
 
 ### Fun facts
 
-- Kneecaps start slowly turning from cartilage into bone at about 3 to 6 years.[^m4y_1]
+- Kneecaps start slowly turning from cartilage into bone at about 3 to 6 years.
     - Bone starts in several small spots inside the kneecap. They grow and join up, and the kneecap isn’t completely bone until the teenage years.[^m4y_1]
-- In one study of music students, 63% of Mandarin speakers had perfect pitch, compared with 7% of English-speaking Americans.[^m4y_3]
+- In one study of music students, 63% of Mandarin speakers had perfect pitch, compared with 7% of English-speaking Americans.
     - Perfect pitch means being able to name a note just by hearing it. The study played 36 notes to Mandarin-speaking music students in China and English-speaking music students in the US. In both groups, students who started music lessons before age 6 were more likely to have perfect pitch. In Mandarin, the pitch of a word changes its meaning. The researcher thinks that children who learn early to link pitches with meanings, as tone-language speakers do from babyhood, may find it easier to learn the names of musical notes too.[^m4y_3]
 - Most 4-year-olds have started telling the odd fib. In one study of children at home, 94% of 4-year-olds told at least one lie.[^m4y_lys2] To lie, you need to understand that other people don’t know what you know, so psychologists see it as a sign of a growing mind.[^m4y_ly]
     - In “don’t peek” experiments, a child is left alone with a hidden toy and asked not to look. Most peek. Asked about it later, many say they didn’t, but younger children often give themselves away by naming the toy.[^m4y_lys3]
-- Whether swimming lessons start at 2, 3 or 4, children tend to gain water confidence and basic swimming skills at about 4, and swim freestyle at about 5½.[^m4y_sw]
+- Whether swimming lessons start at 2, 3 or 4, children tend to gain water confidence and basic swimming skills at about 4, and swim freestyle at about 5½.
     - Swimming often, in lessons or just for fun, helps children do better in lessons. Floaties can give a false sense of how safe a child is in the water, so a grown-up still needs to stay within reach.[^m4y_sw]
 
 ### About this age
@@ -1427,9 +1435,9 @@ Make-believe play is a big part of life, and children are learning the differenc
 ### Meanwhile, at 4 years…
 
 - Young gorillas share their mother’s sleeping nest until they’re about 4 to 6 years old. Before that, they practise building little nests of their own during the day.[^m4y_an1]
-- For dinosaur fans: dinosaurs had no kneecaps. Birds, their descendants, do.[^m4y_2]
+- For dinosaur fans: dinosaurs had no kneecaps. Birds, their descendants, do.
     - Bony kneecaps seem to have evolved separately at least three times: in birds, in lizards and in mammals. Turtles and crocodiles don’t have them.[^m4y_2]
-- Most marsupials don’t have a bony kneecap either.[^m4y_2]
+- Most marsupials don’t have a bony kneecap either.
     - Almost all placental mammals, like us, have kneecaps. Among marsupials, only a few species do.[^m4y_2]
 - Light from Proxima Centauri, the nearest star after the Sun, takes about 4¼ years to reach us. The light arriving tonight set off just before your child was born.[^sp21]
 
@@ -1469,11 +1477,11 @@ Happy 4th birthday! This page celebrates your child, and it isn’t a checklist.
 
 ### Fun facts
 
-- Around ages 4 to 5, the brain uses about two-thirds of the energy the body burns at rest. No wonder snacks vanish.[^m54_1]
+- Around ages 4 to 5, the brain uses about two-thirds of the energy the body burns at rest. No wonder snacks vanish.
     - Researchers combined brain scans to work out how much energy the brain uses at each age. It peaks in early childhood, at about the same age body growth is slowest. The researchers think the body may slow its growth to free up energy for the busy, growing brain.[^m54_1]
-- Flat feet are normal in little children. Most develop an arch by age 6.[^m54_2]
+- Flat feet are normal in little children. Most develop an arch by age 6.
     - Most children under 3 have flat feet. Arches usually appear on their own as children grow, and arch supports don’t help an arch form. See a doctor if feet are painful or stiff, or one foot is different from the other.[^m54_2]
-- Children are happy to have their toys copied, except the one they cuddle at bedtime.[^m54_3]
+- Children are happy to have their toys copied, except the one they cuddle at bedtime.
     - Researchers showed children aged 3 to 6 a “copying machine” that seemed to make exact copies of objects (it was really a magic trick). Children were happy with copies of ordinary toys. But when it came to the special toy or blanket they took to bed, a quarter refused to have it copied at all, and most of the others wanted the original back.[^m54_3]
 
 ### About this age
@@ -1485,7 +1493,7 @@ They may know the names of letters and numbers, count to 10, and talk about thei
 ### Meanwhile, at 4½ years…
 
 - Young chimpanzees ride on their mother’s back until they stop drinking her milk, at about 3 to 5 years old. Then they keep travelling with her for another 4 or 5 years.[^m54_an1]
-- Alpha Centauri looks like one star, but it’s really two stars close together. Their light takes about 4⅓ years to reach us, so tonight’s starlight set off around the time your child was born.[^sp22]
+- Alpha Centauri looks like one star, but it’s really two stars close together. Their light takes about 4⅓ years to reach us, so tonight’s starlight set off around the time your child was born.
     - A third, small star in the same family, Proxima Centauri, is the nearest star to the Sun.[^sp22]
 
 ### Try this
@@ -1522,13 +1530,13 @@ Happy 4½ years! This page celebrates your child, and it isn’t a checklist. Fo
 
 - By 5, nearly a third of a child’s questions are asking for an explanation.[^m5y_q]
     - Another study found that children care about the answers.[^m5y_1] After a real explanation, children were more likely to agree or ask a follow-up question. After a non-answer, they were more likely to ask again or offer their own explanation.[^m5y_1]
-- Teach a 4- or 5-year-old a brand new fact, and they may tell you they’ve always known it.[^m5y_2]
+- Teach a 4- or 5-year-old a brand new fact, and they may tell you they’ve always known it.
     - In the study, children learned new facts about animals. Soon afterwards, many said they’d known them for a long time, and that other children would know them too. In a version with new colour words, 5-year-olds were better than 4-year-olds at telling new words from ones they’d always known.[^m5y_2]
-- By age 5, the brain is often said to be about 90% of adult size.[^m5y_4]
+- By age 5, the brain is often said to be about 90% of adult size.
     - Figures vary with how the brain is measured.[^m5y_4]
-- Most 5-year-olds can switch from the colour game to the shape game without a hitch.[^m5y_3]
+- Most 5-year-olds can switch from the colour game to the shape game without a hitch.
     - If you played the [card game at 3](../3-years/#try-this), this is a fun one to repeat.[^m5y_3]
-- Big passions for topics like dinosaurs or horses often fade once school starts. Researchers think it’s partly because there’s less free time, and so many new things to be interested in.[^m5y_in]
+- Big passions for topics like dinosaurs or horses often fade once school starts. Researchers think it’s partly because there’s less free time, and so many new things to be interested in.
     - In a study of 211 four-year-olds, children were more likely to keep up an interest when their families had time for free play and enjoyed learning things together.[^m5y_in]
 
 ### About this age
@@ -1539,7 +1547,7 @@ Many children start school around now. Friendships matter more and more, and chi
 
 ### Meanwhile, at 5 years…
 
-- Horses have baby teeth too. They start losing them at about 2½, and by 5, a horse has all its adult teeth. Horse people call this a “full mouth”.[^m5y_7]
+- Horses have baby teeth too. They start losing them at about 2½, and by 5, a horse has all its adult teeth. Horse people call this a “full mouth”.
     - That’s why people can guess a young horse’s age by looking at its teeth.[^m5y_7]
 - By a 5th birthday, a child has had about 20 Mercury birthdays. The 20th came at about 4 years 10 months.[^sp23]
 
@@ -1578,18 +1586,18 @@ Happy 5th birthday! This page celebrates your child, and it isn’t a checklist.
 
 ### Fun facts
 
-- Before about 6 or 7, children are sure that water poured into a taller glass is “more”, even though it’s the same water.[^m57_1]
+- Before about 6 or 7, children are sure that water poured into a taller glass is “more”, even though it’s the same water.
     - The Swiss psychologist Jean Piaget first described this. Later studies found that some 4- and 5-year-olds can get it right when the task is made simpler and more natural, so the age depends partly on how you ask.[^m57_1]
-- The first adult molars usually come through at about 6 or 7 years. They grow in behind the baby teeth, so no baby tooth falls out to make room.[^m57_2]
+- The first adult molars usually come through at about 6 or 7 years. They grow in behind the baby teeth, so no baby tooth falls out to make room.
     - Baby teeth usually start getting wobbly at about 6. Losing the first tooth up to 2 years earlier or later than that is perfectly normal. The first to go is usually at the front of the bottom jaw.[^m57_2]
 - Kneecaps keep turning to bone right through childhood, and aren’t finished until the teens.[^m57_3]
 - Many bones are still in pieces joined by cartilage. They keep fusing until the late teens or twenties, which is how a baby’s 300 or so bones become an adult’s 206.[^m57_4]
 - Knock knees, often first noticed at around 2 or 3, usually straighten out by about 8.[^m57_5]
 - Children’s growth seems to speed up and slow down with the seasons. It all evens out over the year.[^m57_9]
     - People have noticed this since at least the 1880s.[^m57_9s2] In a 2016 study, 760 Danish children aged 8 to 11 grew taller fastest from January to April, Denmark’s late winter and spring. No one is quite sure why.[^m57_9s3]
-- Lots of 5- and 6-year-olds write some numbers and letters backwards, especially ones that face left, like 3, 7, J and Z.[^m57_mw]
+- Lots of 5- and 6-year-olds write some numbers and letters backwards, especially ones that face left, like 3, 7, J and Z.
     - Our brains are built to treat a thing and its mirror image as the same: a cup is a cup whichever way the handle points. Letters and numbers are one of the few things where the direction matters, so children have to learn to switch that habit off.[^m57_mw]
-- Learning to read changes the brain. A small patch at the back of the left side starts to specialise in written words.[^m57_rd]
+- Learning to read changes the brain. A small patch at the back of the left side starts to specialise in written words.
     - The study compared adults who learned to read as children, adults who learned later, and adults who never had the chance to learn. Most of the changes happened even in people who learned to read as adults.[^m57_rd]
 
 ### About this age

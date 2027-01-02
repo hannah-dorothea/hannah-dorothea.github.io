@@ -7,13 +7,13 @@
 ### Fun facts
 
 - The average 8-year-old learns about 20 new words a day, mostly from reading or being read to.[^a8_wd]
-- Wisdom teeth start to harden inside the jaw at about 8 to 10, years before anyone can see them.[^a8_wt]
+- Wisdom teeth start to harden inside the jaw at about 8 to 10, years before anyone can see them.
     - Researchers tracked wisdom teeth on dental X-rays of children in London and South Africa. On average, the first hard tooth material appeared at about 8 to 10. The roots weren’t finished until about 19 to 21.[^a8_wt]
-- The baby back teeth aren’t replaced by adult molars. The adult teeth that grow into their spaces are premolars, which usually come through between 9 and 13.[^a8_te]
+- The baby back teeth aren’t replaced by adult molars. The adult teeth that grow into their spaces are premolars, which usually come through between 9 and 13.
     - A full set of baby teeth is 20. A full set of adult teeth is up to 32, including the wisdom teeth. Some people have only 28, because their wisdom teeth never form or never come through.[^a8_te]
-- The last wrist bone to show on an X-ray is the pea-shaped pisiform, at about 8 to 12.[^a8_wr]
+- The last wrist bone to show on an X-ray is the pea-shaped pisiform, at about 8 to 12.
     - The wrist bones harden in a regular order. The first appears in the first few months of life, and the pisiform is always last. If you saw the [hand drawing at 12 months](../12-months/), this is the bone that finishes the set.[^a8_wr]
-- Children’s ears are more sensitive than adults’ to very high sounds, above about 8,000 vibrations a second (8 kHz).[^a8_hf]
+- Children’s ears are more sensitive than adults’ to very high sounds, above about 8,000 vibrations a second (8 kHz).
     - In a 2025 study of children aged 4 to 14, those very high sounds helped children pick out one voice when several people were talking at once.[^a8_hf]
 - From about age 2 or 3 until puberty, children grow on average about 5 cm a year.[^a8_gr]
 
@@ -34,9 +34,9 @@ Children aged 5 to 13 need about 9 to 11 hours of sleep a night, according to Au
 ### Meanwhile, at 8 to 10…
 
 - Wandering albatrosses usually raise their first chick at about 7 to 10 years old. In a long study of albatrosses on the Crozet Islands, in the southern Indian Ocean, females started at about 7½ to 9 and males at about 9 to 10.[^a8_al]
-- Sirius, the brightest star in the night sky, is 8.6 light-years away. The light you see from it tonight set off when an 8½-year-old was born.[^sp25]
+- Sirius, the brightest star in the night sky, is 8.6 light-years away. The light you see from it tonight set off when an 8½-year-old was born.
     - Sirius has a tiny companion star, a white dwarf, too faint to see without a big telescope.[^sp25]
-- By a 10th birthday, a person has travelled about 9.4 billion km around the Sun.[^a8_sun]
+- By a 10th birthday, a person has travelled about 9.4 billion km around the Sun.
     - Earth moves along its orbit at about 30 km every second, which adds up to about 940 million km a year.[^a8_sun]
 
 ### Try this
@@ -76,15 +76,15 @@ This page celebrates your child, and it isn’t a checklist. For developmental m
 
 ### Fun facts
 
-- Puberty can start any time from about 8 to 14. Once it starts, it can take as little as 18 months, or as long as 5 years.[^a11_pu]
+- Puberty can start any time from about 8 to 14. Once it starts, it can take as little as 18 months, or as long as 5 years.
     - Raising Children Network gives the usual start as about 10 to 11 for many girls and 11 to 12 for many boys. The earliest changes happen inside the brain and can’t be seen.[^a11_pu]
-- The hands and feet often grow first. The arms and legs catch up later, then the body.[^a11_hf]
+- The hands and feet often grow first. The arms and legs catch up later, then the body.
     - Parts like the head, face and hands can grow faster than the arms, legs and body, so for a while proportions can look a little different.[^a11_hf]
 - Some clumsiness in a growth spurt is normal. The body’s balance point moves as it grows, and the brain takes a while to catch up.[^a11_pu]
 - In puberty, growth speeds up to about twice the rate of the years before.[^a11_hf]
 - On average, the brain reaches its biggest size at around 11 to 13. After that, it gets more efficient rather than bigger.[^a11_bc][^a11_br]
     - A 2022 study combined over 120,000 brain scans from more than 100,000 people, from before birth to age 100. The surface area of the brain’s outer layer was largest, on average, at about 11, and total brain size at about 12½.[^a11_bc]
-- The body clock moves later. The brain starts releasing melatonin, the “sleepy” hormone, later at night than it did in childhood.[^a11_sl]
+- The body clock moves later. The brain starts releasing melatonin, the “sleepy” hormone, later at night than it did in childhood.
     - Sleep researchers think teenagers don’t need much less sleep than younger children, even though they usually get less.[^a11_sl]
 - The second adult molars, sometimes called “12-year molars”, usually come through between 11 and 13.[^a11_te]
 
@@ -104,7 +104,7 @@ Young people are busy working out who they are. Many try out new styles, music, 
 ### Meanwhile, at 11 to 13…
 
 - Young male African elephants leave their mother’s family herd at around 10 to 15. Many join “bachelor herds”, where older males act as role models. Male elephants keep growing for most of their lives.[^a11_el]
-- Happy Jupiter birthday! Jupiter takes almost 12 Earth years to go round the Sun, so a first “Jupiter birthday” is at about 11 years 10 months.[^sp26]
+- Happy Jupiter birthday! Jupiter takes almost 12 Earth years to go round the Sun, so a first “Jupiter birthday” is at about 11 years 10 months.
     - Jupiter is the biggest planet. Each Jupiter year is 4,331 Earth days.[^sp26]
 
 ### Try this
@@ -143,14 +143,14 @@ This page celebrates your child, and it isn’t a checklist. For information abo
 
 ### Fun facts
 
-- In puberty, the voice box grows larger and thicker in everyone. The change is just much bigger in some people than others.[^a14_vo]
+- In puberty, the voice box grows larger and thicker in everyone. The change is just much bigger in some people than others.
     - Many girls’ voices drop by only a couple of tones, which is hard to notice. Many boys’ voices drop a lot further.[^a14_vo]
 - When the voice box grows a lot, it tilts inside the neck, and part of it sticks out at the front. That’s the “Adam’s apple”.[^a14_vo]
 - Voice cracks happen while the brain gets used to a bigger voice box. They usually settle within a few months.[^a14_vo]
     - Raising Children Network says some voices jump from high to low and back again, even in one sentence. This stops in time.[^a14_vos2]
 - It isn’t only the voice box. The bones of the face grow, and the spaces in the nose, sinuses and throat get bigger, giving the voice more room to resonate.[^a14_vo]
 - A new kind of sweat gland switches on in puberty, in the armpits and groin. Body odour comes from skin bacteria feeding on this new sweat.[^a14_sw]
-- Bones grow longer at growth plates, made of rubbery cartilage near the ends of long bones like the thighbone. They usually close near the end of puberty, and then that bone stops getting longer.[^a14_gp]
+- Bones grow longer at growth plates, made of rubbery cartilage near the ends of long bones like the thighbone. They usually close near the end of puberty, and then that bone stops getting longer.
     - KidsHealth gives about 13 to 15 for many girls and 15 to 17 for many boys, but it varies, and different bones finish at different times.[^a14_gp]
 - Most teenagers need 8 to 10 hours of sleep a night. Some need as little as 7, and some as much as 11.[^a14_sl]
 
@@ -211,7 +211,7 @@ This page celebrates your teenager, and it isn’t a checklist. For information 
 - The roots of the wisdom teeth are usually the very last tooth roots to finish growing, at about 19 to 21.[^a17_wr]
 - Many girls reach their adult height at around 16 or 17, and many boys at around 18 to 20.[^a17_ht]
 - Up to 90% of the bone a person will ever have is built by about 18 to 20.[^a17_bm]
-- The brain’s white matter, the wiring that links its different parts, keeps growing until the late 20s.[^a17_wm]
+- The brain’s white matter, the wiring that links its different parts, keeps growing until the late 20s.
     - In a study combining over 120,000 brain scans, total white matter was greatest, on average, at about 29.[^a17_wm]
 - Different thinking skills are at their best at different ages. In a study of nearly 50,000 people, speed at a quick symbol-matching puzzle was best in the late teens, memory for lists around the 20s and 30s, and vocabulary much later.[^a17_hg]
 
@@ -276,7 +276,7 @@ This page celebrates you, and it isn’t a checklist. For information about deve
 - Your collarbones are the last bones in your body to finish growing. The inner ends, next to your breastbone, are often still joining up in your early to mid-20s.[^a20_cl]
     - In a German study of CT scans from 502 people aged 10 to 35, the inner end was first seen fully joined at age 21. The faint line where it joined had completely gone only from age 26.[^a20_cls2]
 - Your bones are at their strongest some time in your 20s. Sources differ a little: some say the early 20s, others around 30.[^a20_bm]
-- Wisdom teeth usually come through between about 17 and 21, though some arrive as late as 25, if they come at all. Some people never get any.[^a20_wt]
+- Wisdom teeth usually come through between about 17 and 21, though some arrive as late as 25, if they come at all. Some people never get any.
     - You can have up to four. They’re the last teeth to appear, right at the back of your mouth. A few people have more than four.[^a20_wt]
 - Your brain’s white matter, the wiring that links different areas, keeps growing right through your 20s. In a study of more than 120,000 brain scans, it peaked at about 29, on average.[^a20_wm]
     - Grey matter peaked much earlier, at about 6.[^a20_wm] You may have heard that the brain is “finished at 25”. There’s no single finishing age: different parts and measures mature at different times, and scientists find the end of adolescence hard to pin down.[^a20_25]
@@ -300,7 +300,7 @@ Your brain is still fine-tuning too. Its wiring keeps growing and getting more e
 
 - Bowhead whales are grown up at about 25 years old, when they’re about 11 to 14 metres long. Scientists think they can live for more than 200 years.[^a20_bw]
 - Your first Saturn birthday comes at about 29 years 5 months. Saturn takes 10,747 Earth days to go round the Sun once.[^sp29]
-- By your 25th birthday, you’ve travelled about 23.5 billion km around the Sun.[^a20_sun]
+- By your 25th birthday, you’ve travelled about 23.5 billion km around the Sun.
     - Earth moves around the Sun at about 30 km every second. One lap is about 940 million km.[^a20_sun]
 
 ### Try this
@@ -342,13 +342,13 @@ This page is for fun. For health information at any age, visit:
 
 - Your skill at learning new faces keeps improving until just after 30.[^a30_fc]
     - Over 60,000 people took part in three online experiments. Other skills, like remembering names or recognising upside-down faces, stopped improving years earlier.[^a30_fcs2]
-- At around 32, your brain’s wiring shifts into “adult mode”, according to a 2025 study.[^a30_br]
+- At around 32, your brain’s wiring shifts into “adult mode”, according to a 2025 study.
     - Cambridge researchers studied brain scans from about 4,000 people aged 0 to 90. They found four big turning points, at around 9, 32, 66 and 83. The one at 32 was the biggest. After it, the wiring stays fairly steady for about 30 years.[^a30_br]
-- Your skeleton is being rebuilt all the time. Each bone is rebuilt from scratch about every 10 years.[^a30_bn]
+- Your skeleton is being rebuilt all the time. Each bone is rebuilt from scratch about every 10 years.
     - Cells called osteoclasts break down old bone, and cells called osteoblasts build new bone.[^a30_bn]
-- The cells in your taste buds only last about 8 to 12 days before new ones replace them.[^a30_tb]
+- The cells in your taste buds only last about 8 to 12 days before new ones replace them.
     - Each taste bud is shaped a bit like an onion, with 50 to 100 cells packed tightly together.[^a30_tb]
-- Working memory, the kind you use to hold a phone number in your head for a moment, peaked at around 30 in a big online study.[^a30_wm]
+- Working memory, the kind you use to hold a phone number in your head for a moment, peaked at around 30 in a big online study.
     - More than 10,000 people aged 10 to 69 took part. Vocabulary kept improving well after that.[^a30_wm]
 
 ### About this age
@@ -369,7 +369,7 @@ Some skills are at their best around now, like learning new faces and holding in
 - Elephants go through six sets of big back teeth in their lifetime. At around 30, an African elephant starts using its sixth and final set.[^a30_el]
 - Migaloo, a white humpback whale, was first officially spotted off Byron Bay in 1991. Scientists think he was born around 1989.[^a30_mg]
 - Charlie Duke walked on the Moon at 36, the youngest person ever to do so. He left a photo of his family there, signed: “This is the family of Astronaut Duke from Planet Earth. Landed on the Moon, April 1972.”[^sp30]
-- By your 35th birthday, there have been about 433 full moons since you were born.[^a30_mn]
+- By your 35th birthday, there have been about 433 full moons since you were born.
     - From one full moon to the next takes about 29.5 days, so there are about 12.4 full moons a year.[^a30_mn]
 
 ### Try this
@@ -406,14 +406,14 @@ This page is for fun. For health information at any age, visit:
 
 ### Fun facts
 
-- From around 40, most people find it harder to focus up close. It’s called presbyopia, and it’s a natural part of ageing.[^a40_pr]
+- From around 40, most people find it harder to focus up close. It’s called presbyopia, and it’s a natural part of ageing.
     - It happens because the lens in your eye gets harder and less flexible. A common sign is holding things at arm’s length to read them. It usually keeps changing until about 65.[^a40_pr]
 - The lens in your eye never stops growing. It adds new layers of cells all through life, arranged in rings a bit like an onion.[^a40_ln]
-- Reading feelings from someone’s eyes is a skill that stays at its best from about 40 to 60.[^a40_em]
+- Reading feelings from someone’s eyes is a skill that stays at its best from about 40 to 60.
     - In an online test, over 11,000 people looked at photos showing only the eyes and picked the word that matched the feeling. The peak was broader than for any other skill in the study.[^a40_em]
-- Some thinking skills peak around the end of school, some in early adulthood, and some not until your 40s or later.[^a40_hg]
+- Some thinking skills peak around the end of school, some in early adulthood, and some not until your 40s or later.
     - Skills built on what you’ve learned, like vocabulary, general knowledge and arithmetic, peaked later than speed and short-term memory.[^a40_hg]
-- Perimenopause, the lead-up to menopause, usually begins in the 40s.[^a40_pm]
+- Perimenopause, the lead-up to menopause, usually begins in the 40s.
     - Periods start to change, and some women notice other changes too. It usually lasts about 4 to 8 years, but it can be shorter or longer.[^a40_pm]
 
 ### About this age
@@ -471,12 +471,12 @@ This page is for fun. For health information at any age, visit:
 
 - Your ears keep getting longer, by about 0.2 mm a year on average.[^a50_er]
     - Four GPs in England asked patients aged 30 to 93 if they could measure their left ear with a clear ruler. Nobody said no. The published paper accidentally gave the average ear length as 675 mm, and an accountant wrote in to point out that would be elephant-sized. (It was 67.5 mm.)[^a50_ers2]
-- Most women reach menopause between 45 and 55. The average age in Australia is 51.[^a50_mp]
+- Most women reach menopause between 45 and 55. The average age in Australia is 51.
     - Menopause is the final period. You know you’ve reached it once there’s been no period for 12 months. It’s a natural life stage.[^a50_mp]
-- The “50-50-50 rule”, that half of people are half grey by 50, turns out to be a myth. In a worldwide study, only 6 to 23% of 50-year-olds had that much grey.[^a50_gr]
+- The “50-50-50 rule”, that half of people are half grey by 50, turns out to be a myth. In a worldwide study, only 6 to 23% of 50-year-olds had that much grey.
     - The study looked at 4,192 people. Between 45 and 65, about three in four had some grey hair. On average, people of Asian and African descent went grey later.[^a50_gr]
 - Hair goes grey when the stem cells that make its colour stop doing their job. In mice, researchers found these cells get stranded in the wrong part of the hair root.[^a50_st]
-- Your vocabulary is probably still growing. Older test data put the peak in the late 40s or around 50, and a much bigger online study found it later still, in the late 60s or early 70s.[^a50_vc]
+- Your vocabulary is probably still growing. Older test data put the peak in the late 40s or around 50, and a much bigger online study found it later still, in the late 60s or early 70s.
     - Other skills based on knowledge, like general knowledge and arithmetic, also peaked later than speed and memory.[^a50_vc]
 
 ### About this age
@@ -534,15 +534,15 @@ This page is for fun. For health information at any age, visit:
 
 ### Fun facts
 
-- Your vocabulary may still be growing. In a big online study, vocabulary scores were highest in the late 60s or early 70s.[^a60_vo]
+- Your vocabulary may still be growing. In a big online study, vocabulary scores were highest in the late 60s or early 70s.
     - Over 10,000 people took the vocabulary test. Older test data had put the vocabulary peak in the late 40s or around 50, but the newer, larger study found it much later. Different skills peak at very different ages, and some don’t peak until the 40s or later.[^a60_vo]
-- In a 10-year study of everyday feelings, emotional life became more positive and more stable with age. The researchers suggest it may not peak until well into a person’s 60s.[^a60_em]
+- In a 10-year study of everyday feelings, emotional life became more positive and more stable with age. The researchers suggest it may not peak until well into a person’s 60s.
     - People reported how they felt five times a day, for a week at a time, three times over 10 years. With age, feelings grew more positive, and more often a mix of good and bad together.[^a60_em]
 - Many large surveys find that wellbeing rises again after about 50, in a U-shape across adult life.[^a60_u]
     - In a 2008 US survey of over 340,000 people, stress fell steadily from the early 20s, and worry fell after middle age.[^a60_us2] Not every researcher agrees the U-shape is real for everyone. Some argue that studies following the same people over time give a more mixed picture.[^a60_us3]
 - The lens in your eye slowly turns a little more yellow with age, so it lets through a bit less blue light.[^a60_ln]
     - Even so, in a study of 50 people aged 11 to 78, the light that looked pure white was, on average, the same at every age. The researchers think the visual system adjusts to keep colours steady.[^a60_lns2]
-- After middle age, the body clock gradually shifts earlier. Sleep hormones are released earlier in the day, so many people feel sleepy sooner and wake earlier.[^a60_sl]
+- After middle age, the body clock gradually shifts earlier. Sleep hormones are released earlier in the day, so many people feel sleepy sooner and wake earlier.
     - Most adults in their 60s still need about the same sleep as other adults, around 7 to 8 hours a night.[^a60_sl]
 - In a small study, adults aged 60 to 85 who had never played music took 6 months of piano lessons. They got better at some thinking tests compared with a group who didn’t.[^a60_pi]
 
@@ -605,13 +605,13 @@ This page is for fun. For health information at any age, visit:
 
 ### Fun facts
 
-- In many studies, older adults notice and remember a larger share of the positive than younger adults do. Researchers call this the “positivity effect”.[^a70_po]
+- In many studies, older adults notice and remember a larger share of the positive than younger adults do. Researchers call this the “positivity effect”.
     - Shown a mix of happy, neutral and unpleasant pictures, older adults tend to remember a larger share of the happy ones than younger adults do. Researchers think it comes from caring more about how you feel, and steering attention to match.[^a70_po]
-- In a Michigan study, people aged 60 to 90 reasoned more wisely about conflicts than younger adults.[^a70_wr]
+- In a Michigan study, people aged 60 to 90 reasoned more wisely about conflicts than younger adults.
     - People read stories about disagreements and said how they thought each one would unfold. Older people were more likely to consider other points of view, look for compromise, and admit what they couldn’t know.[^a70_wr]
-- Your ears are probably bigger than they were. In a study of 843 people aged 4 to 73, ear size was bigger in older age groups.[^a70_ea]
+- Your ears are probably bigger than they were. In a study of 843 people aged 4 to 73, ear size was bigger in older age groups.
     - The same study found that, with age, ears also become a little narrower compared with their length.[^a70_ea]
-- In a one-week Scottish Gaelic course, learners aged 18 to 78 got better at switching attention. Age made no difference.[^a70_la]
+- In a one-week Scottish Gaelic course, learners aged 18 to 78 got better at switching attention. Age made no difference.
     - Nine months later, everyone who had kept practising for 5 hours or more a week was still better than at the start.[^a70_la]
 
 ### About this age
@@ -628,9 +628,9 @@ Your body is still changing in small, normal ways. Ears keep slowly changing sha
 ### Meanwhile, in your 70s…
 
 - A Laysan albatross called Wisdom is at least 75 years old. She was first banded in 1956, and in December 2026 she returned to Midway Atoll for nesting season. Staff estimate she has raised as many as 30 chicks.[^a70_wi]
-- Halley’s Comet comes round about every 76 years, so a 76th birthday is one Halley lap. It was last seen in 1986 and is due back in 2061.[^sp34]
+- Halley’s Comet comes round about every 76 years, so a 76th birthday is one Halley lap. It was last seen in 1986 and is due back in 2061.
     - Each May and October, Earth passes through its dust and we see meteor showers.[^sp34]
-- By 70, you’ve seen about 866 full moons.[^a70_fm]
+- By 70, you’ve seen about 866 full moons.
     - A full moon comes round about every 29.5 days, so there are about 12.4 a year.[^a70_fm]
 
 ### Try this
@@ -664,12 +664,12 @@ This page is for fun. For health information at any age, visit:
 
 ### Fun facts
 
-- Your mind may wander less than it did when you were young. In a week-long study of daily life, people over 60 also said their thoughts were more pleasant, interesting and clear.[^a80_mw]
+- Your mind may wander less than it did when you were young. In a week-long study of daily life, people over 60 also said their thoughts were more pleasant, interesting and clear.
     - Young adults said their wandering thoughts were more dreamlike, strange and racing.[^a80_mw]
-- You probably remember most from the years between about 10 and 30. It’s also where most people’s favourite music, films and books come from.[^a80_rb]
+- You probably remember most from the years between about 10 and 30. It’s also where most people’s favourite music, films and books come from.
     - In tests ten years apart, older adults were better at quiz questions about films, sport and news from those years than from other times in their lives.[^a80_rb]
 - Your skeleton is constantly being rebuilt. The body keeps breaking down old bone and building new bone, so each bone is rebuilt from scratch about every decade.[^a80_bo]
-- In a study of people aged 60 to 90, learning digital photography for about 15 hours a week for 3 months improved memory.[^a80_ph]
+- In a study of people aged 60 to 90, learning digital photography for about 15 hours a week for 3 months improved memory.
     - Doing both photography and quilting helped too. Quilting alone showed a smaller improvement that wasn’t clear-cut. Social activities without new learning helped less than the researchers expected.[^a80_ph]
 
 ### About this age
@@ -686,7 +686,7 @@ Memories from your teens and twenties are often the most vivid, and that’s whe
 
 - Sulphur-crested cockatoos have been known to live up to 80 years in captivity. In the wild, young birds stay with their parents all year round, and families can stay together for a long time.[^a80_co]
 - Happy Uranus birthday! Uranus takes 30,589 Earth days to go round the Sun, so a first “Uranus birthday” is at about 83¾.[^sp35]
-- At 80, you’ve been round the Sun 80 times, travelling about 75 billion km.[^a80_su]
+- At 80, you’ve been round the Sun 80 times, travelling about 75 billion km.
     - Earth travels about 940 million km in each lap.[^a80_su]
 
 ### Try this
@@ -719,7 +719,7 @@ This page is for fun. For health information at any age, visit:
 
 ### Fun facts
 
-- The very centre of your eye lens was made around the time you were born, and it has stayed with you, unchanged, ever since.[^a90_le]
+- The very centre of your eye lens was made around the time you were born, and it has stayed with you, unchanged, ever since.
     - Scientists can work out a person’s birth year from it, using a rise in a type of carbon in the air in the 1950s and 60s. Until this study, tooth enamel was the only part of the body known to last a whole life like this.[^a90_le]
 - In a 10-year study of people aged 18 to 94, everyday feelings grew more positive with age until the mid-60s. Even in the oldest people, they stayed more positive than in young adults.[^a90_em]
 - Memories from your teens and twenties are often the clearest of all, even decades later.[^a90_rb]

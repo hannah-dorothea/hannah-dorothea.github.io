@@ -6,7 +6,7 @@
 
 ### Fun facts
 
-- Your baby is about 1.2 to 1.6 cm long, about the size of a raspberry.[^pw8_1]
+- Your baby is about 1.2 to 1.6 cm long, about the size of a raspberry.
     - The head is large compared with the body, because the brain is growing so fast. The arms are getting longer, and they’re ahead of the legs, because the top half of the body grows faster than the bottom half.[^pw8_1]
 - Your baby still has a little tail. It’s getting shorter and will disappear.[^pw8_2]
 - Tiny fingers are starting to grow from paddle-shaped hands. For now, the arms and legs are made of soft cartilage, not bone.[^pw8_2]
@@ -27,13 +27,13 @@ Your uterus has grown to about the size of a tennis ball, and for many mothers t
 
 - A cat’s whole pregnancy lasts about 60 to 65 days, around 9 weeks.[^pw8_6]
     - Vets count a cat’s pregnancy from mating. Cats release their eggs when they mate, so that’s also about when the kittens are conceived.[^pw8_6] Human pregnancy weeks start about 2 weeks before conception, so 9 weeks for a cat is more like 11 weeks of a human pregnancy.[^pw8_6s2] After birth, kittens drink their mother’s milk until about 8 weeks, and wild kittens often stay with her for several months.[^pw8_6s3]
-- Emu dads do all the egg sitting. For about 8 weeks, the father hardly moves and doesn’t eat or drink.[^pw8_emu]
+- Emu dads do all the egg sitting. For about 8 weeks, the father hardly moves and doesn’t eat or drink.
     - When the chicks hatch, they can walk almost straight away, and dad looks after them for months.[^pw8_emu]
-- A weedy seadragon father carries the eggs stuck under his tail for about 8 weeks. Up to 250 babies can hatch from one batch.[^pw8_sd]
+- A weedy seadragon father carries the eggs stuck under his tail for about 8 weeks. Up to 250 babies can hatch from one batch.
     - Once they hatch, the babies are on their own straight away. They feed themselves from the start, and their father’s job is done.[^pw8_sd]
 - Monkeys have tails, but apes, including us, don’t. Apes lost their tails about 25 million years ago, when they split off from monkeys. In 2024, scientists found a small piece of extra DNA that apes share and monkeys don’t, which may be part of the reason.[^pw8_tl]
     - Human embryos still start to grow a little tail, but it shrinks away again in the first weeks of pregnancy.[^pw8_tls2]
-- In the 8 weeks since your pregnancy began, Earth has carried you about 144 million km around the Sun. That’s almost the whole distance from Earth to the Sun.[^sp37]
+- In the 8 weeks since your pregnancy began, Earth has carried you about 144 million km around the Sun. That’s almost the whole distance from Earth to the Sun.
     - Earth travels about 2.6 million km a day on its lap round the Sun. The Sun is about 150 million km away.[^sp37]
 
 ### Try this
@@ -139,14 +139,14 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 ### Fun facts
 
-- Your baby is about 11.5 cm from head to bottom and weighs about 110 grams, about the size of an avocado.[^pw16_2]
+- Your baby is about 11.5 cm from head to bottom and weighs about 110 grams, about the size of an avocado.
     - Your baby is about to have a growth spurt, and will roughly double in size over the next month.[^pw16_2]
 - Your baby pulls faces: frowns and little smiles. For now they’re random, because the face muscles aren’t under control yet.[^pw16_3]
 - Your baby may have started sucking their thumb. It’s good practice for feeding after birth.[^pw16_11]
     - In a Belfast study, researchers watched babies on ultrasound from 15 weeks until birth. Most preferred to suck the thumb of their right hand, and kept the same preference all through pregnancy.[^pw16_11s2]
-- Your baby sometimes holds on to the umbilical cord.[^pw16_4]
+- Your baby sometimes holds on to the umbilical cord.
     - All the joints work now, and your baby can wiggle their fingers and toes and make fists. The umbilical cord is fully formed, with three blood vessels inside: two arteries and a vein.[^pw16_4]
-- Twins reach out for each other. By 14 weeks, twins make movements aimed at their twin, not just at the walls of the womb.[^pw16_12]
+- Twins reach out for each other. By 14 weeks, twins make movements aimed at their twin, not just at the walls of the womb.
     - Italian researchers filmed five pairs of twins with 4D ultrasound (a 3D scan that moves, like a film) at 14 and 18 weeks. Movements towards the other twin were slower and more careful than movements towards the womb wall, just like the gentle movements babies make towards their own eyes.[^pw16_12]
 - The tongue already has taste buds, and the fluid around your baby carries flavours from your food.[^pw16_5]
     - In one study, mothers took either garlic capsules or plain capsules about 45 minutes before a routine test that collected a little of the fluid around the baby. A panel of adults sniffed the samples. Most of the samples from the garlic group smelled more of garlic.[^pw16_5s2] In another study, babies whose mothers drank carrot juice in late pregnancy pulled fewer faces at carrot-flavoured cereal months later.[^pw16_5s3]
@@ -207,12 +207,12 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 ### Fun facts
 
-- Your baby is about 25 cm long and weighs about 320 grams, about the size of a mango.[^pw20_1]
+- Your baby is about 25 cm long and weighs about 320 grams, about the size of a mango.
     - From about 20 weeks, babies are measured from head to heel. Before that, they’re measured from head to bottom, because the legs are curled up and hard to see on a scan.[^pw20_1]
 - Your baby has fingerprints. Even identical twins have different fingerprints.[^pw20_2]
     - Scientists in Edinburgh found that fingerprint ridges start at a few spots on each fingertip and spread outwards in waves. Where the waves begin and meet decides whether a fingerprint becomes a loop, a whorl or an arch.[^pw20_3]
     - The ridges start forming at about 10 weeks, and by about 16 weeks the pattern is set for life. From then on, fingerprints just grow bigger along with your baby.[^pw20_15]
-- Your baby can hear. The first sounds babies respond to are middle-pitched hums, and they hear low sounds before high ones.[^pw20_4]
+- Your baby can hear. The first sounds babies respond to are middle-pitched hums, and they hear low sounds before high ones.
     - In a study in Belfast, researchers played single notes through a speaker on the mother’s belly and watched for movements on ultrasound. The first response was at 19 weeks, to a note of 500 Hz, close to the B above middle C. Babies then started to respond to lower notes, and only later to high ones.[^pw20_4]
 - Your baby’s soundtrack includes your heartbeat and the gurgles of your tummy.[^pw20_12]
 - The adult teeth are getting started, lined up in the gums behind the baby teeth.[^pw20_5]
@@ -285,9 +285,9 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - Your baby’s eyes can sense light.[^pw24_3]
     - The eyelids have been closed for weeks. From about now they separate, and by around 26 weeks your baby opens their eyes for the first time.
     - Red light gets through skin and muscle much better than blue light. In a computer model of late pregnancy, a red light shone on the belly lit up the womb about as brightly as an overcast night, or a full moon on a clear night.[^pw24_10]
-- Your baby is learning to plan ahead. More and more often, they open their mouth *before* their hand reaches it, not after.[^pw24_8]
+- Your baby is learning to plan ahead. More and more often, they open their mouth *before* their hand reaches it, not after.
     - In a study at Durham University in England, 15 babies were scanned at 24, 28, 32 and 36 weeks. With each extra week, babies were more likely to open their mouth just before their hand arrived, as if they knew it was coming.[^pw24_8]
-- Your baby can tell when you touch your bump. In one study, babies moved their arms, head and mouth more when their mother stroked her belly.[^pw24_4]
+- Your baby can tell when you touch your bump. In one study, babies moved their arms, head and mouth more when their mother stroked her belly.
     - The researchers filmed babies from 21 to 33 weeks with 4D ultrasound. When the mother talked, babies moved their arms and head less, as if they were listening. Older babies were more likely to respond by touching their own body, crossing their arms or yawning.[^pw24_4]
 - Faces are getting more complicated. In a small study that followed two babies, between 24 and 35 weeks, their face movements started to combine into recognisable expressions, like a “cry face” or a “laughter face”.[^pw24_5]
 
@@ -338,15 +338,15 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 ### Fun facts
 
 - Your baby is about 37 cm long and weighs about 1 kg, about the size of a papaya.[^pw28_1]
-- Your baby’s heart beats about 140 times a minute. Your own heart beats about 80 to 85 times a minute.[^pw28_2]
+- Your baby’s heart beats about 140 times a minute. Your own heart beats about 80 to 85 times a minute.
     - A baby’s heart is so small that it can’t pump much blood with each beat, so it makes up for it by beating faster. By birth, it slows to about 130 beats a minute.[^pw28_2]
-- The tiny bones of the middle ear are already almost adult size.[^pw28_3]
+- The tiny bones of the middle ear are already almost adult size.
     - There are three of them, called the hammer, the anvil and the stirrup. They pass sound from the eardrum to the inner ear.[^pw28_3]
 - Your baby is practising breathing, using the fluid around them instead of air.[^pw28_4s2] These practice breaths increase most between about 26 and 32 weeks.[^pw28_4]
 - Your baby can open their eyes and is learning to blink.[^pw28_5]
 - Your baby knows familiar voices, including yours, and may jump at a loud noise.[^pw28_6]
 - Your baby may still get the hiccups. They’re caused by the diaphragm tightening, and they’re perfectly normal.[^pw28_6]
-- Flavours from your food reach your baby. In one study, babies whose mothers drank carrot juice in late pregnancy pulled fewer faces at carrot-flavoured cereal months later.[^pw28_cj]
+- Flavours from your food reach your baby. In one study, babies whose mothers drank carrot juice in late pregnancy pulled fewer faces at carrot-flavoured cereal months later.
     - Some mothers drank carrot juice for several weeks near the end of pregnancy, and others drank water. Babies swallow the fluid around them, which carries flavours from food.[^pw28_cj]
 
 ### About this age
@@ -358,7 +358,7 @@ Some babies are still head-up at this stage, and most turn head-down by the time
 ### Meanwhile, at 28 weeks…
 
 - A pygmy hippo’s pregnancy lasts about 190 to 210 days, about 27 to 30 weeks.[^pw28_8]
-- In 28 weeks, astronauts on the space station have seen more than 3,000 sunrises.[^sp42]
+- In 28 weeks, astronauts on the space station have seen more than 3,000 sunrises.
     - The station goes round Earth about every 90 minutes, so the crew see 16 sunrises a day. Down here on Earth, 28 weeks is 196 sunrises.[^sp42]
 - NASA’s Perseverance rover took 203 days, about 29 weeks, to fly from Earth to Mars. It launched on 30 July 2020 and landed on 18 February 2021.[^sp42b]
 
@@ -400,19 +400,19 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 
 ### Fun facts
 
-- Your baby is about 42 cm long and weighs about 1.7 kg, about the size of a pumpkin. They’ve put on about 700 grams in the past 4 weeks.[^pw32_1]
+- Your baby is about 42 cm long and weighs about 1.7 kg, about the size of a pumpkin. They’ve put on about 700 grams in the past 4 weeks.
     - From now on, your baby gets heavier faster than they get longer.[^pw32_1]
 - Your baby spends most of their time asleep.[^pw32_2]
     - In a German study that recorded babies’ heartbeats and movements, babies after 32 weeks spent about 9 in every 10 minutes asleep, mostly in active (dream) sleep, and about 1 in 10 minutes awake.[^pw32_sl] Quiet sleep and dream sleep can be told apart in the last 10 weeks of pregnancy.[^pw32_sls2]
-- Your baby can taste the difference between carrot and kale, and pulls faces to match.[^pw32_3]
+- Your baby can taste the difference between carrot and kale, and pulls faces to match.
     - Researchers in England gave mothers a capsule of carrot or kale powder, then filmed their babies’ faces with 4D ultrasound. After carrot, babies more often pulled the corners of their mouth up, in a “laughter face”. After kale, they more often made a “cry face”.[^pw32_3]
-- Babies learn sounds before birth. Babies who often heard a made-up word in late pregnancy, “tatata”, recognised it after birth.[^pw32_4]
+- Babies learn sounds before birth. Babies who often heard a made-up word in late pregnancy, “tatata”, recognised it after birth.
     - In a Finnish study, mothers played a recording of the made-up word several times a week, from 29 weeks until birth. After birth, recordings of the babies’ brainwaves showed they reacted more strongly to that word, and to small changes in how it was said, than babies who hadn’t heard it.[^pw32_4]
 - Inside the womb, voices sound muffled, a bit like hearing someone through a wall. The ups and downs of speech come through clearly, and babies can still tell many speech sounds apart.[^pw32_5]
 - Your baby’s eyes can now focus.[^pw32_6]
-- Most of your baby’s sleep is dream (REM) sleep.[^pw32_rem]
+- Most of your baby’s sleep is dream (REM) sleep.
     - REM sleep is the stage when the eyes flicker and the brain is busy. It stays high after birth, which is why newborns twitch and smile in their sleep. By age 3, only about a fifth of sleep is REM.[^pw32_rem]
-- The hip-wiggle reflex is already there by 32 weeks.[^pw32_hip]
+- The hip-wiggle reflex is already there by 32 weeks.
     - After birth, stroke down one side of your baby’s back and their hip swings towards your finger (try it on the [Newborn page](../newborn/)). Doctors think this wiggle may help babies wriggle into position for birth.[^pw32_hip]
 
 ### About this age
@@ -475,7 +475,7 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 - The soft, fine hair called lanugo is mostly gone by now, though some babies are born with patches of it.[^pw36_5]
 - Your baby is trying out faces like frowns and smiles. They’re still random, not signs of feelings.[^pw36_6]
 - By around 36 weeks, a baby shows four of the five states a newborn has: quiet sleep, dream (REM) sleep, quiet awake, and active awake. (The fifth is crying.)[^pw36_7]
-- At 34 weeks, babies turned their heads to follow three dots of light shaped like a face more often than the same dots upside down.[^pw36_fc]
+- At 34 weeks, babies turned their heads to follow three dots of light shaped like a face more often than the same dots upside down.
     - Researchers shone three dots of red light through the belly: two on top, like eyes, and one below, like a mouth. A liking for faces seems to start before birth. (The researchers ask: please don’t shine bright lights at your bump.)[^pw36_fc]
 - In one study at 36 weeks, babies whose mother had been chatting went still for about 10 seconds when she started reading aloud, as if listening.[^pw36_vo]
     - In the study, 69 mothers each read a short, ordinary passage aloud. If a mother had been awake and chatting beforehand, her baby went still and their heart rate dipped a little: the same “what’s that?” response we show when something catches our attention. If she had been resting quietly beforehand, her baby’s heart rate went up and they moved more instead, as if her voice had woken them.[^pw36_vo] That’s one way researchers know babies are listening. Within hours of birth, newborns already prefer their mother’s voice to others.[^pw36_vos2]
@@ -539,13 +539,13 @@ This page celebrates your baby, and it isn’t a checklist. For how pregnancy us
 ### Fun facts
 
 - Babies born in Australia at 40 weeks weigh about 3.5 kg on average: girls a little less, boys a little more. Eight in 10 weigh between about 3 and 4.2 kg.[^pw40_1] Newborns are about 50 cm long.[^pw40_1s2] That’s about the size of a watermelon.[^pw40_1s3]
-- Only about 1 in 20 babies is born on their due date. About 2 in 3 are born within a week either side.[^pw40_2]
+- Only about 1 in 20 babies is born on their due date. About 2 in 3 are born within a week either side.
     - Babies are “full term” anywhere from 37 to 42 weeks. The due date is a best guess at the middle.[^pw40_2]
 - The 40-week due date comes from a German doctor, Franz Naegele, who lived from 1778 to 1851. His rule: add 9 months and 7 days to the first day of your last period.[^pw40_8]
     - An [Australian review in 2021](https://pubmed.ncbi.nlm.nih.gov/33079400/) says the rule is a good guide, not a definite date, because pregnancies naturally vary in length. In a Swedish study of more than 400,000 births, the most common length of pregnancy was 283 days, 3 days after the due date.[^pw40_sw] When labour starts on its own, it often starts after the due date. In a Swedish study of women with regular 28-day cycles whose labour started on its own, half were still pregnant 4 days after their due date.[^pw40_ki] Datayze’s [labour probability chart](https://datayze.com/labor-probability-chart?mode=table) puts the most likely days for labour to start between 40 weeks and 4 days, and 41 weeks. To work out your own dates, try the [due date calculator](../../tools/due-date-calculator/).
 - Nobody knows exactly what starts labour. It’s most likely a mix of signals from both mother and baby.[^pw40_3]
     - One signal may come from the placenta. In an Australian study of 485 pregnant women, a hormone made by the placenta, called CRH, rose faster and faster towards the end of pregnancy, reaching its highest levels around the time labour began. The researchers called it a “placental clock”.[^pw40_cl] Another signal may come from the baby. As your baby’s lungs mature, they release a protein into the fluid around them, and in studies in mice, this helps tell the mother’s body that it’s time.[^pw40_lu]
-- Your baby already knows the sounds of your language.[^pw40_10]
+- Your baby already knows the sounds of your language.
     - In a study in Sweden and the US, babies just hours old reacted differently to vowel sounds from their own language and from a foreign one. They sucked more on a dummy to hear the unfamiliar vowels, as if those were new and interesting.[^pw40_10]
 - A little of your baby may stay with you. During pregnancy, some of your baby’s cells cross into your body, and some can stay for decades.[^pw40_11]
     - Scientists call this microchimerism. It works both ways: some of your cells cross into your baby too.[^pw40_11b] Baby cells have been found in many parts of mothers’ bodies, and researchers are studying what they do there. One idea is that they may help with things like healing wounds.[^pw40_11c] A famous study in 1996 found cells from sons in their mothers’ blood up to 27 years after birth.[^pw40_11d]
@@ -563,7 +563,7 @@ Your baby is ready to meet you, and already has so many skills. They can swallow
 
 - Cows are pregnant for about 283 days, about 40 weeks, almost exactly as long as people.[^pw40_7]
 - An American bison is pregnant for about 285 days, only five days longer than the 280 days of a human pregnancy. Bison calves are born with a reddish-tan coat. Within about 30 minutes they can stand and drink milk, and within a couple of hours they’re walking with the herd.[^pw40_bi]
-- Over a whole pregnancy, the Moon drifts about 3 cm farther from Earth.[^sp45]
+- Over a whole pregnancy, the Moon drifts about 3 cm farther from Earth.
     - It moves away about 3.8 cm a year. Scientists measure this by bouncing lasers off mirrors that Apollo astronauts left on the Moon.[^sp45]
 - Forty weeks is 280 days. That’s about 9½ trips of the Moon through all its phases,[^pw40_9] and a bit more than 9 calendar months. So a “nine-month” pregnancy is really closer to nine and a quarter.[^pw40_9s2]
 
